@@ -150,7 +150,7 @@ class CatalogTests(unittest.TestCase):
         r['year']+=1
         self.assertRaises(ValueError,apply_proposals,{w:r},{w:drafts[w]})
         hits=call('search_anime',dict(q='페이트 제로',year=2011))
-        self.assertTrue(any((h['ko'] or '').startswith('Fate/Zero') for h in hits['results']))
+        self.assertTrue(any(h['original'].startswith('Fate/Zero') for h in hits['results']))
         w=next(w for w,e in drafts.items() if e.get('reading_of')=='PSYCHO-PASS 2')
         entry=read(ROOT/'rules/fields.json')['entries'][w]
         item=deepcopy(index[w])
@@ -275,7 +275,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(byid['AN-0bbbe00de052328192']['ko'],'RWBY Volume 1-3: The Beginning')
         wid='AN-acf1df52b14822c683'
         checks=call('article_brief',dict(id=wid))['needs_verification']
-        if byid[wid]['edition'].get('supplement',{}).get('ko',{}).get('notation')=='season':
+        if call('get_anime',dict(id=wid))['edition'].get('supplement',{}).get('ko',{}).get('notation')=='season':
             self.assertTrue(any('편집명' in check for check in checks))
         for source,url in [('ko-lexicon','https://anidb.net/search'),
                            ('ko-institution','https://news.seoul.go.kr/search'),
