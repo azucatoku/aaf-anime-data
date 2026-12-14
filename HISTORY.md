@@ -1,4 +1,4 @@
-# a.a.f 버전별 기록
+# A.A.F 버전별 기록
 
 그때의 수치와 조사 내용입니다. 지금 수치는 [manifest.json](manifest.json)과 [coverage.json](data/coverage.json)을 보세요.
 
@@ -117,8 +117,8 @@ TVA의 나머지 2,500건은 원제를 옮긴 **검색용 임시안**으로만 �
 - [영화진흥위원회 영화관입장권통합전산망](https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieList.do)에서 제작 연도·시리즈·부제와 영화코드를 대조했습니다. `ko-kobis` 40건은 해당 등록 표기를 사용한 B등급입니다. [영화코드별 예시](https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20234654)에서 국내 표기를 확인할 수 있습니다.
 - 나무위키 [방영일 기준 목록](https://namu.wiki/w/애니메이션/방영일%20기준%20목록)에서 연결되는 2000년 1월~2026년 10월 108개 분기 문서를 참고해 일본 원제와 판본을 대조했습니다. `ko-common` 3,684건은 해당 분기의 한국어권 표기를 참고한 C 후보입니다. [각 판본의 출처](rules/fields.json)에서 연결한 문서의 ‘역사’에 참여자가 표시됩니다. 예를 들어 [2014년 1월 문서 기여자](https://namu.wiki/activity/애니메이션/2014년%201월)를 확인할 수 있습니다.
 - 나무위키 각 문서 기여자들의 원문에는 [CC BY-NC-SA 2.0 KR](https://creativecommons.org/licenses/by-nc-sa/2.0/kr/)이 표시됩니다. 작품 식별과 명칭을 대조해 기수·부제·공백을 조정했습니다. 위키의 설명문·이미지·편성표 원문은 담지 않았습니다. 이 자료 중 나무위키의 보호되는 표현을 이용한 부분에는 같은 저작자표시·비영리·동일조건변경허락 조건을 적용합니다. 상업적 이용 전 해당 출처의 권리를 별도 확인하세요. 다른 출처의 이용 조건은 각각 유지됩니다.
-- [a.a.f의 기존 애니메이션 색인](https://azunyaa.tistory.com/35) 및 한국어 위키백과에서 각각 43건과 25건을 추가 대조했습니다. 이전 C 후보 중 16건은 분기 문서와 자체 색인 양쪽에서 확인한 영문 표기를 우선했습니다. [이전 표기와 링크](rules/ko-preferences.json)도 남겼습니다.
-- [원제 기반 임시안 및 검색 독음](rules/ko-proposals.json)은 a.a.f에서 제안한 음역·번역입니다. 판본별 원제와 원자료 식별자는 카탈로그의 `original`, `sources.records`, `sources.work`에서 확인합니다.
+- [A.A.F의 기존 애니메이션 색인](https://azunyaa.tistory.com/35) 및 한국어 위키백과에서 각각 43건과 25건을 추가 대조했습니다. 이전 C 후보 중 16건은 분기 문서와 자체 색인 양쪽에서 확인한 영문 표기를 우선했습니다. [이전 표기와 링크](rules/ko-preferences.json)도 남겼습니다.
+- [원제 기반 임시안 및 검색 독음](rules/ko-proposals.json)은 A.A.F에서 제안한 음역·번역입니다. 판본별 원제와 원자료 식별자는 카탈로그의 `original`, `sources.records`, `sources.work`에서 확인합니다.
 
 ## 2.2 국내 편성·유통 자료로 확인한 한국어명
 

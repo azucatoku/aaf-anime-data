@@ -1,4 +1,4 @@
-"""a.a.f search, article briefs, MCP stdio server (read-only) and the two local edit commands."""
+"""A.A.F search, article briefs, MCP stdio server (read-only) and the two local edit commands."""
 import argparse, csv, json, re, sys, unicodedata
 from functools import lru_cache
 from build import DATA, ROOT, RAW, read, rows, dump, appearances
@@ -121,7 +121,7 @@ def article_brief(id):
                                        else r['edition']['ko_preference']['urls'] if field=='ko' and 'ko_preference' in r['edition']
                                        else r['edition'].get('supplement',{}).get(field,{}).get('urls',src[link])),
                                  source_key=src['date'] if field=='date' else None))
-    return dict(id=id,citation=f'a.a.f {id} · {RAW}/index/works/{id[3:6]}.json',
+    return dict(id=id,citation=f'A.A.F {id} · {RAW}/index/works/{id[3:6]}.json',
                 year=r['year'],country_status=r['country_status'],release_status=r['release_status'],
                 series_id=r['series_id'],series_name=r['series_name'],edition=r['edition'],broadcast_day=r['broadcast_day'],
                 quarter=r['quarter'],windows=r['windows'],parts=r['parts'],
@@ -138,7 +138,7 @@ def tool(name,desc,fields,required):
     return dict(name=name,description=desc,inputSchema=dict(type='object',properties=fields,
                                                           required=required,additionalProperties=False))
 
-ID={'id':dict(string('a.a.f work ID'),pattern='^AN-[a-f0-9]{18}$')}
+ID={'id':dict(string('A.A.F work ID'),pattern='^AN-[a-f0-9]{18}$')}
 TOOLS=[
     tool('search_anime','Search Japanese anime. Specify a title or filter. Related titles are hints only.',
          dict(q=string('Korean, original, English or ID'),year=integer(1800,2200),
