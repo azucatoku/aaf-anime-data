@@ -236,9 +236,15 @@ class CatalogTests(unittest.TestCase):
         expected=original|{a['id'] for a in read(ROOT/'rules/reviewed.json')['additions']}
         self.assertEqual(expected,set(byid)|set(read(ROOT/'data/redirects.json'))|set(self.hidden))
         seen=[]
+        moved=read(ROOT/'data/series-redirects.json')
+        live={r['series_id'] for r in self.records}
         for file in (ROOT/'index/series').glob('*.json'):
             for sid,family in read(file).items():
                 self.assertEqual(sid[3:5],file.stem)
+                if isinstance(family,dict):
+                    self.assertEqual(moved.pop(sid),family['redirect'])
+                    self.assertIn(family['redirect'],live)
+                    continue
                 for entry in family:
                     r=byid[entry['id']]
                     self.assertEqual(entry,build.summary(r))
@@ -246,6 +252,7 @@ class CatalogTests(unittest.TestCase):
                     self.assertEqual(len(family),r['series_size'])
                     seen.append(r['id'])
         self.assertCountEqual(seen,byid.keys())
+        self.assertFalse(moved)
         events=set()
         for r in self.records:
             for q,status in build.appearances(r):

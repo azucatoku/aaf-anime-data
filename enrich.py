@@ -106,7 +106,7 @@ def duplicates(rows,manual):
             rows[current]['merged_ids'].append(old)
     return {w:r for w,r in rows.items() if w not in redirects},redirects,reason,review
 
-def series(records,facts):
+def series(records,facts,known={}):
     rules={}
     for line in (RULE/'names.txt').read_text(encoding='utf8').splitlines():
         if not line or line.startswith('#'):continue
@@ -151,16 +151,23 @@ def series(records,facts):
                 token=min(keys,key=lambda t:(-len(owners[t]),t))
                 assigned[w]=(token,token.split('/')[0])
     groups=defaultdict(list)
+    published=set(known.values())
     for w,r in records.items():
         token,method=assigned.get(w,('single/'+w,'single'))
         groups[token].append(r)
+    used=set()
     for token,items in groups.items():
         items.sort(key=first)
+        # Keep the published ID when a sequel or a new rule changes the evidence behind a group.
+        votes=Counter(known[w] for r in items for w in (r['id'],*r['merged_ids']) if w in known)
+        sid=next((s for s,_ in votes.most_common() if s not in used),None) or 'AS-'+digest(token)
+        if sid in used or sid in published and sid not in votes:sid='AS-'+digest(token+'/'+items[0]['id'])
+        used.add(sid)
         label,aliases=labels.get(token,(items[0]['ko'] or items[0]['original'],[]))
         common=seq([label,*aliases]) if token in labels else []
         for r in items:
             method=assigned.get(r['id'],(None,'single'))[1]
-            r['series_id']='AS-'+digest(token)
+            r['series_id']=sid
             r['series_name']=label
             r['series_basis']=token if method!='linked' else 'linked/'+token
             r['series_size']=len(items)
@@ -262,11 +269,11 @@ def prepare(raw):
     apply_proposals(records)
     return records,redirects,reason,review
 
-def enrich(raw,feed,sides,asof):
+def enrich(raw,feed,sides,asof,known={}):
     from curation import curate
     lookup=read(RULE/'lookup.json')
     records,redirects,reason,review=prepare(raw)
     excluded,review=curate(records,redirects,reason,review,read(RULE/'curation.json'))
-    groups=series(records,lookup['records'])
+    groups=series(records,lookup['records'],known)
     broadcast(records,lookup,feed,sides,read(RULE/'parts.json'),redirects,asof)
     return sorted(records.values(),key=lambda r:(r['year'],r['id'])),redirects,reason,review,groups,excluded

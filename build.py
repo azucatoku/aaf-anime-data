@@ -56,15 +56,31 @@ def appearances(r):
 def summary(r):
     return {k:r[k] for k in ('id','year','date','format','ko','original','series_id','series_name','listing')}
 
+def series_redirects(known,records,redirects):
+    """Every published series ID keeps leading to the group that now holds its works."""
+    path=ROOT/'data/series-redirects.json'
+    old=read(path) if path.exists() else {}
+    current={r['id']:r['series_id'] for r in records}
+    votes=defaultdict(Counter)
+    for w,sid in known.items():
+        target=current.get(redirects.get(w,w))
+        if target:votes[sid][target]+=1
+    live=set(current.values())
+    moved={sid:c.most_common(1)[0][0] for sid,c in votes.items() if sid not in live}
+    return {sid:moved.get(t,t) for sid,t in {**old,**moved}.items() if sid not in live}
+
 def index(asof):
     date.fromisoformat(asof)
     from enrich import enrich
     raw=list(rows(SOURCE))
-    records,redirects,why,review,groups,excluded=enrich(raw,read(BG/'bangumi-ko.json'),read(BG/'ko-overlay.json'),asof)
+    known={w:r['series_id'] for r in rows() for w in (r['id'],*r['merged_ids'])}
+    records,redirects,why,review,groups,excluded=enrich(raw,read(BG/'bangumi-ko.json'),read(BG/'ko-overlay.json'),asof,known)
     columns='id reason source_id year date format original ko refs'.split()
     table(ROOT/'data/excluded.tsv',columns,([excluded[w][k] for k in columns] for w in sorted(excluded)),'\t')
     write(DATA,''.join(dump(r)+'\n' for r in records))
     write(ROOT/'data/redirects.json',dump(redirects)+'\n')
+    moved=series_redirects(known,records,redirects)
+    write(ROOT/'data/series-redirects.json',dump(moved)+'\n')
     table(ROOT/'data/merges.tsv',['old_id','canonical_id','basis'],([a,b,why[a]] for a,b in sorted(redirects.items())),'\t')
     table(ROOT/'data/review.tsv',['date','format','title','reason','ids'],(v[:4]+[v[4:]] for v in review),'\t')
     quarters=defaultdict(list)
@@ -75,6 +91,7 @@ def index(asof):
         families[sid[3:5]][sid]=[summary(r) for r in group]
         terms=sorted({term for r in group for term in r['search_aliases']})
         if terms:aliases.append([sid,group[0]['series_name'],len(group),terms])
+    for old,sid in moved.items():families[old[3:5]][old]=dict(id=old,redirect=sid)
     table(ROOT/'index/aliases.tsv',['series_id','series_name','works','search_aliases'],sorted(aliases),'\t')
     for prefix in (f'{i:02x}' for i in range(256)):
         write(ROOT/f'index/series/{prefix}.json',dump(families[prefix])+'\n')
@@ -109,7 +126,7 @@ def index(asof):
            +[r['grades'].get('studios'),r['grades'].get('genres'),r['edition'].get('ko_proposal')] for r in records))
     meta=read(BG/'ko-overlay.json')['meta']
     files=['data/catalog.jsonl','data/catalog.csv','bangumi/bangumi-ko.json','bangumi/ko-overlay.json']
-    files+=['data/source.jsonl','data/redirects.json','data/merges.tsv','data/review.tsv','rules/lookup.json','rules/names.txt','rules/reviewed.json','rules/parts.json','index/aliases.tsv']
+    files+=['data/source.jsonl','data/redirects.json','data/series-redirects.json','data/merges.tsv','data/review.tsv','rules/lookup.json','rules/names.txt','rules/reviewed.json','rules/parts.json','index/aliases.tsv']
     from fields import coverage
     pending=sorted((r for r in records if r['year']>=2000 and not r['ko']),
                    key=lambda r:(r['format']!='TVA',-r['year'],r['format'],r['date'] or '',r['id']))

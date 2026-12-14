@@ -1662,6 +1662,7 @@
     "data/merges.tsv": "8b7b97de6adf9f5b8a6e31550729861422e77b408ae5efacfa5fc14183596c4d",
     "data/redirects.json": "3ba244c22312df4b8293b4a776e7cd94a2e6145c595ae64bf9612ce26b2f3b89",
     "data/review.tsv": "5db410f99a42050157f3e302fb0b1cbe17d6c49a3eecdd0e73accb9da7130113",
+    "data/series-redirects.json": "fc6b72fc42556f79356cbdb08aa76d31a1d62b8f2f29256f497cec8dd8a01eb0",
     "data/source.jsonl": "accdee9a144cdaa13e27bbbd5f3ddcf294b21cfb5df6d451b1dd11c0df67e64b",
     "index/aliases.tsv": "43051b2939a98530c5a00309251c0c969952729ccca0e4b1b85912635dfe6f14",
     "rules/curation.json": "a2bbdb5a345760b5d316cb692491722ff956c63d36f4ea58616589ad39d80198",
