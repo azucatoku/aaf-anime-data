@@ -258,7 +258,7 @@ def fetch(url):
     with urlopen(Request(url,headers=headers),timeout=60) as response:
         return response.read()
 
-def update(asof,health):
+def update(asof):
     manifest=read(ROOT/'manifest.json')
     if asof<manifest['as_of']:raise ValueError('Refusing older date')
     tag=json.loads(fetch('https://api.github.com/repos/bangumi-data/bangumi-data/releases/latest'))['tag_name']
@@ -268,29 +268,28 @@ def update(asof,health):
     notice=fetch(base+'/README.md').decode()
     if 'CC BY 4.0' not in notice or 'creativecommons.org/licenses/by/4.0' not in notice:
         raise ValueError('Review license')
-    if not health:
-        blob=fetch(base+'/dist/data.json')
-        digest=sha(blob.replace(b'\r\n',b'\n'))
-        old=read(BG/'ko-overlay.json')
-        if prior==tag and digest!=old['meta']['sha256LF']:raise ValueError('Same tag changed')
-        # Manual edits move manifest as_of. New broadcasts are counted from the last upstream check.
-        old['meta']['as_of']=read(ROOT/'upstream.json')['checked']
-        records=list(rows(SOURCE))
-        output,overlay,changes=merge(json.loads(blob),old,read(BG/'bangumi-ko.json'),records,asof,tag,digest)
-        overlay['meta'].pop('as_of',None)
-        write(SOURCE,''.join(dump(r)+'\n' for r in sorted(records,key=lambda r:(r['year'],r['id']))))
-        write(BG/'bangumi-ko.json',dump(output)+'\n')
-        write(BG/'ko-overlay.json',dump(overlay)+'\n')
-        write(BG/'README.md',(BG/'README.md').read_text(encoding='utf8').replace(prior,tag))
-        if changes:table(ROOT/f'changes/{tag}.tsv',['key','status','title'],changes,'\t')
-        index(asof)
+    blob=fetch(base+'/dist/data.json')
+    digest=sha(blob.replace(b'\r\n',b'\n'))
+    old=read(BG/'ko-overlay.json')
+    if prior==tag and digest!=old['meta']['sha256LF']:raise ValueError('Same tag changed')
+    # Manual edits move manifest as_of. New broadcasts are counted from the last upstream check.
+    old['meta']['as_of']=read(ROOT/'upstream.json')['checked']
+    records=list(rows(SOURCE))
+    output,overlay,changes=merge(json.loads(blob),old,read(BG/'bangumi-ko.json'),records,asof,tag,digest)
+    overlay['meta'].pop('as_of',None)
+    write(SOURCE,''.join(dump(r)+'\n' for r in sorted(records,key=lambda r:(r['year'],r['id']))))
+    write(BG/'bangumi-ko.json',dump(output)+'\n')
+    write(BG/'ko-overlay.json',dump(overlay)+'\n')
+    write(BG/'README.md',(BG/'README.md').read_text(encoding='utf8').replace(prior,tag))
+    if changes:table(ROOT/f'changes/{tag}.tsv',['key','status','title'],changes,'\t')
+    index(asof)
     write(ROOT/'upstream.json',dump(dict(checked=asof,latest=tag,license='CC BY 4.0',applied=read(ROOT/'manifest.json')['upstream']))+'\n')
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
-    parser.add_argument('command',choices=('index','update','health'))
+    parser.add_argument('command',choices=('index','update'))
     parser.add_argument('--as-of',default=datetime.now(JST).date().isoformat())
     a=parser.parse_args()
     date.fromisoformat(a.as_of)
     if a.command=='index':index(a.as_of)
-    else:update(a.as_of,a.command=='health')
+    else:update(a.as_of)
