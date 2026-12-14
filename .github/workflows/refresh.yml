@@ -1,16 +1,16 @@
-name: a.a.f catalog refresh
+name: A.A.F catalog refresh
 on:
   schedule:
     - cron: '37 2 4 * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
 permissions:
-  contents: write
-concurrency:
-  group: aaf-main-refresh
-  cancel-in-progress: false
+  contents: read
 jobs:
-  refresh:
-    if: github.ref == 'refs/heads/main'
+  # Every push and pull request: the files pass, and a rebuild gives the same files.
+  check:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -18,23 +18,52 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: '3.12'
-      - name: Check published files
-        run: python test_catalog.py
-      - name: Check upstream monthly and apply quarterly
+      - run: python test_catalog.py
+      - name: Rebuild and compare
+        run: |
+          python build.py index --as-of "$(python -c "import json;print(json.load(open('manifest.json'))['as_of'])")"
+          git add -A
+          git diff --cached --stat --exit-code
+
+  # Every month: take the new upstream release, test, publish.
+  refresh:
+    needs: check
+    if: github.ref == 'refs/heads/main' && contains(fromJSON('["schedule", "workflow_dispatch"]'), github.event_name)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: aaf-main-refresh
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - run: python build.py update
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          mode=health
-          case "$(date -u +%m)" in 01|04|07|10) mode=update ;; esac
-          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then mode=update; fi
-          python build.py "$mode"
-      - name: Verify generated files and MCP
-        run: python test_catalog.py
-      - name: Publish validated changes
+      - run: python test_catalog.py
+      - name: Publish
         run: |
           git add -- data bangumi index manifest.json upstream.json changes
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "a.a.f catalog check $(date -u +%F)"
+          git commit -m "A.A.F catalog update $(date -u +%F)"
           git push origin HEAD:main
+
+  # A failed monthly run opens an issue, so it cannot go unnoticed.
+  alert:
+    needs: [check, refresh]
+    if: failure() && contains(fromJSON('["schedule", "workflow_dispatch"]'), github.event_name)
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - run: >
+          gh issue create --repo "$GITHUB_REPOSITORY" --assignee "$GITHUB_REPOSITORY_OWNER"
+          --title "애니 목록 자동 갱신 실패 ($(date -u +%F))"
+          --body "목록은 실패하기 전 그대로입니다. 실행 기록: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

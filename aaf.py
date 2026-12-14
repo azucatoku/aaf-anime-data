@@ -1,4 +1,4 @@
-"""Read-only a.a.f search, article briefs and MCP stdio server."""
+"""A.A.F search, article briefs, MCP stdio server (read-only) and the two local edit commands."""
 import argparse, csv, json, re, sys, unicodedata
 from functools import lru_cache
 from build import DATA, ROOT, RAW, read, rows, dump, appearances
@@ -84,6 +84,9 @@ def get_series(id,limit=20,offset=0):
     if id.startswith('AN-'):id=record(id)['series_id']
     if not re.fullmatch('AS-[0-9a-f]{18}',id):raise ValueError('Expected AN or AS ID')
     members=read(ROOT/f'index/series/{id[3:5]}.json').get(id)
+    if isinstance(members,dict):
+        if 'excluded' in members:raise ValueError(f"Excluded {id} ({members['excluded']}) — see data/excluded.tsv")
+        return get_series(members['redirect'],limit,offset)
     if not members:raise ValueError('Unknown series')
     results=[]
     for member in members[offset:offset+limit]:
@@ -114,10 +117,11 @@ def article_brief(id):
                               ('genres','genres','genres'),('subgenres','genres','genres')]:
         if r[field]:
             evidence.append(dict(field=field,value=r[field],grade=r['grades'].get(grade),
-                                 urls=(r['edition']['ko_preference']['urls'] if field=='ko' and 'ko_preference' in r['edition']
+                                 urls=([r['edition']['ko_edit']] if field=='ko' and 'ko_edit' in r['edition']
+                                       else r['edition']['ko_preference']['urls'] if field=='ko' and 'ko_preference' in r['edition']
                                        else r['edition'].get('supplement',{}).get(field,{}).get('urls',src[link])),
                                  source_key=src['date'] if field=='date' else None))
-    return dict(id=id,citation=f'a.a.f {id} · {RAW}/index/works/{id[3:6]}.json',
+    return dict(id=id,citation=f'A.A.F {id} · {RAW}/index/works/{id[3:6]}.json',
                 year=r['year'],country_status=r['country_status'],release_status=r['release_status'],
                 series_id=r['series_id'],series_name=r['series_name'],edition=r['edition'],broadcast_day=r['broadcast_day'],
                 quarter=r['quarter'],windows=r['windows'],parts=r['parts'],
@@ -134,7 +138,7 @@ def tool(name,desc,fields,required):
     return dict(name=name,description=desc,inputSchema=dict(type='object',properties=fields,
                                                           required=required,additionalProperties=False))
 
-ID={'id':dict(string('a.a.f work ID'),pattern='^AN-[a-f0-9]{18}$')}
+ID={'id':dict(string('A.A.F work ID'),pattern='^AN-[a-f0-9]{18}$')}
 TOOLS=[
     tool('search_anime','Search Japanese anime. Specify a title or filter. Related titles are hints only.',
          dict(q=string('Korean, original, English or ID'),year=integer(1800,2200),
@@ -205,8 +209,20 @@ if __name__=='__main__':
     series.add_argument('id')
     for field in ['limit','offset']:series.add_argument('--'+field,type=int)
     for op in ('get','brief'):sub.add_parser(op).add_argument('id')
+    add=sub.add_parser('add',help='새 작품 한 편 추가')
+    add.add_argument('original',help='일본어 원제')
+    for field in ['date','format','link']:add.add_argument('--'+field,required=True)
+    for field in ['ko','ko-link']:add.add_argument('--'+field)
+    title=sub.add_parser('title',help='한국어 제목 고치기')
+    for field in ['id','ko']:title.add_argument(field)
+    title.add_argument('--link',required=True)
     opts=vars(parser.parse_args());cmd=opts.pop('command')
     if cmd=='mcp':serve()
+    elif cmd in ('add','title'):
+        import edit
+        sys.stdout.reconfigure(encoding='utf8');sys.stderr.reconfigure(encoding='utf8')
+        try:print(getattr(edit,cmd)(**opts)+'\n검사까지 끝났습니다. 올릴 때는 커밋하고 푸시하세요.')
+        except ValueError as exc:sys.exit('하지 못했습니다: '+str(exc))
     else:
         try:
             full=opts.pop('all',False)
