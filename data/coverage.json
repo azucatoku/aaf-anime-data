@@ -72,7 +72,7 @@
       }
     },
     "ko": {
-      "added": 5394,
+      "added": 5391,
       "domestic_archive": {
         "program": 108,
         "schedule": 48,
@@ -80,9 +80,9 @@
       },
       "filled": 6972,
       "grades": {
-        "A": 529,
+        "A": 533,
         "B": 46,
-        "C": 6394,
+        "C": 6390,
         "개별 대조": 3
       },
       "latin_only": 304,
@@ -94,10 +94,10 @@
       "preferred_latin": 16,
       "proposals": 578,
       "sources": {
-        "aaf-review": 85,
+        "aaf-review": 84,
         "interwiki": 24,
-        "ko-anime": 666,
-        "ko-common": 3256,
+        "ko-anime": 665,
+        "ko-common": 3255,
         "ko-film": 18,
         "ko-institution": 8,
         "ko-kobis": 38,
@@ -310,7 +310,7 @@
         }
       },
       "ko": {
-        "added": 4441,
+        "added": 4438,
         "domestic_archive": {
           "program": 101,
           "schedule": 45,
@@ -318,9 +318,9 @@
         },
         "filled": 5350,
         "grades": {
-          "A": 409,
+          "A": 413,
           "B": 8,
-          "C": 4933
+          "C": 4929
         },
         "latin_only": 253,
         "missing": 578,
@@ -331,10 +331,10 @@
         "preferred_latin": 16,
         "proposals": 578,
         "sources": {
-          "aaf-review": 81,
+          "aaf-review": 80,
           "interwiki": 17,
-          "ko-anime": 659,
-          "ko-common": 2481,
+          "ko-anime": 658,
+          "ko-common": 2480,
           "ko-institution": 8,
           "ko-lexicon": 156,
           "ko-local": 99,
@@ -662,7 +662,7 @@
       }
     },
     "ko": {
-      "added": 5417,
+      "added": 5414,
       "domestic_archive": {
         "program": 108,
         "schedule": 48,
@@ -670,9 +670,9 @@
       },
       "filled": 7448,
       "grades": {
-        "A": 538,
+        "A": 542,
         "B": 52,
-        "C": 6855,
+        "C": 6851,
         "개별 대조": 3
       },
       "latin_only": 305,
@@ -684,10 +684,10 @@
       "preferred_latin": 16,
       "proposals": 578,
       "sources": {
-        "aaf-review": 85,
+        "aaf-review": 84,
         "interwiki": 24,
-        "ko-anime": 688,
-        "ko-common": 3256,
+        "ko-anime": 687,
+        "ko-common": 3255,
         "ko-film": 18,
         "ko-institution": 8,
         "ko-kobis": 38,
@@ -4417,7 +4417,7 @@
         }
       },
       "ko": {
-        "added": 208,
+        "added": 207,
         "domestic_archive": {
           "service": 2
         },
@@ -4438,7 +4438,7 @@
           "aaf-review": 3,
           "interwiki": 2,
           "ko-anime": 26,
-          "ko-common": 128,
+          "ko-common": 127,
           "ko-film": 4,
           "ko-institution": 1,
           "ko-lexicon": 3,
@@ -4743,7 +4743,7 @@
         }
       },
       "ko": {
-        "added": 255,
+        "added": 254,
         "domestic_archive": {
           "program": 1,
           "schedule": 2,
@@ -4751,8 +4751,8 @@
         },
         "filled": 314,
         "grades": {
-          "A": 25,
-          "C": 289
+          "A": 26,
+          "C": 288
         },
         "latin_only": 27,
         "missing": 117,
@@ -4763,7 +4763,7 @@
         "preferred_latin": 3,
         "proposals": 22,
         "sources": {
-          "aaf-review": 7,
+          "aaf-review": 6,
           "interwiki": 1,
           "ko-anime": 26,
           "ko-common": 157,
@@ -4939,15 +4939,15 @@
         }
       },
       "ko": {
-        "added": 190,
+        "added": 189,
         "domestic_archive": {
           "program": 4,
           "service": 9
         },
         "filled": 249,
         "grades": {
-          "A": 30,
-          "C": 219
+          "A": 31,
+          "C": 218
         },
         "latin_only": 11,
         "missing": 53,
@@ -4958,7 +4958,7 @@
         "proposals": 6,
         "sources": {
           "aaf-review": 5,
-          "ko-anime": 16,
+          "ko-anime": 15,
           "ko-common": 137,
           "ko-local": 8,
           "ko-service": 15,
@@ -5011,9 +5011,9 @@
         },
         "filled": 309,
         "grades": {
-          "A": 33,
+          "A": 35,
           "B": 3,
-          "C": 273
+          "C": 271
         },
         "latin_only": 22,
         "missing": 55,
