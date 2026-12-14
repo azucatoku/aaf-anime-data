@@ -1,0 +1,40 @@
+name: a.a.f catalog refresh
+on:
+  schedule:
+    - cron: '37 2 4 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: aaf-main-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Check published files
+        run: python test_catalog.py
+      - name: Check upstream monthly and apply quarterly
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mode=health
+          case "$(date -u +%m)" in 01|04|07|10) mode=update ;; esac
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then mode=update; fi
+          python build.py "$mode"
+      - name: Verify generated files and MCP
+        run: python test_catalog.py
+      - name: Publish validated changes
+        run: |
+          git add -- data bangumi index manifest.json upstream.json changes
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "a.a.f catalog check $(date -u +%F)"
+          git push origin HEAD:main

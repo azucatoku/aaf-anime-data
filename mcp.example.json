@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "aaf-anime": {
+      "command": "python",
+      "args": [
+        "/absolute/path/aaf-anime-data/aaf.py",
+        "mcp"
+      ]
+    }
+  }
+}

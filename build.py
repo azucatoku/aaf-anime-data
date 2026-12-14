@@ -1,0 +1,206 @@
+"""Build public indexes and check the quarterly feed. Python 3.11+, standard library."""
+import argparse,csv,hashlib,json,os,re,unicodedata
+from pathlib import Path
+from collections import Counter,defaultdict
+from datetime import date,datetime,timedelta,timezone
+from urllib.request import Request,urlopen
+
+ROOT=Path(__file__).resolve().parent
+DATA=ROOT/'data/catalog.jsonl'
+BG=ROOT/'bangumi'
+REPO='https://github.com/bangumi-data/bangumi-data'
+RAW='https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main'
+FORMAT={'tv':'TVA','web':'ONA','movie':'극장판','ova':'OVA'}
+JST=timezone(timedelta(hours=9))
+def read(path):return json.loads(path.read_bytes())
+def dump(x):return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
+def sha(b):return hashlib.sha256(b).hexdigest()
+def norm(t):return re.sub(r'\s+','',unicodedata.normalize('NFKC',t).casefold())
+def version(t):
+    if not re.fullmatch(r'v\d+\.\d+\.\d+',t):raise ValueError('Missing or unexpected upstream version')
+    return tuple(map(int,t[1:].split('.')))
+def write(p,text):
+    p.parent.mkdir(parents=True,exist_ok=True)
+    tmp=p.with_suffix(p.suffix+'.part')
+    tmp.write_text(text,encoding='utf-8',newline='\n')
+    tmp.replace(p)
+def table(p,fields,values,sep=','):
+    p.parent.mkdir(parents=True,exist_ok=True)
+    def safe(t):
+        value=' | '.join(t) if isinstance(t,list) else str(t or '')
+        return "'"+value if value.lstrip().startswith(('=','+','@','-')) else value
+    with p.open('w',encoding='utf-8-sig' if sep==',' else 'utf-8',newline='') as out:
+        w=csv.writer(out,delimiter=sep,lineterminator='\n')
+        w.writerow(fields)
+        for row in values:w.writerow([safe(v) for v in row])
+def rows():
+    with DATA.open(encoding='utf8') as stream:
+        for line in stream:yield json.loads(line)
+
+def index(asof):
+    date.fromisoformat(asof)
+    records=list(rows())
+    byyear=defaultdict(list);buckets=defaultdict(list)
+    for r in records:
+        if not re.fullmatch(r'AN-[a-f0-9]{18}',r['id']) or not 1800<=r['year']<=int(asof[:4]):raise ValueError('Bad identifier/year')
+        byyear[r['year']].append(r)
+        buckets[r['id'][3:6]].append(r)
+    # One small object per prefix, so an assistant can fetch a work without the whole catalog.
+    for prefix,items in buckets.items():
+        write(ROOT/f'index/works/{prefix}.json',dump({r['id']:r for r in items})+'\n')
+    for year,items in byyear.items():
+        table(ROOT/f'index/years/{year}.tsv',['id','format','ko','original','aliases','related_ko','english'],
+            ([r[f] for f in ('id','format','ko','original','aliases','related_ko','english')] for r in items),'\t')
+    for folder,expected in [('works',buckets),('years',byyear)]:
+        allowed={str(v) for v in expected}
+        for p in (ROOT/'index'/folder).iterdir():
+            if p.stem not in allowed:raise ValueError(f'Inspect obsolete index file {p.name}')
+    keys=['id','year','date','format','detail','ko','aliases','original','english','studios','committee','companies','genres','subgenres','themes','release_status','country_status']
+    table(DATA.with_suffix('.csv'),'작품ID 연도 기준일자 형식 세부유형 한국어명 한국어별칭 원제 영어명 애니메이션제작 제작위원회 제작관련사 장르 세부장르 소재 공개상태 제작국판정 한국어근거등급 원자료 한국어근거 제작근거 장르근거'.split(),
+          ([r[k] for k in keys]+[r['grades']['ko']]+[r['sources'][k] for k in ('work','ko','credits','genres')] for r in records))
+    meta=read(BG/'ko-overlay.json')['meta']
+    files=['data/catalog.jsonl','data/catalog.csv','bangumi/bangumi-ko.json','bangumi/ko-overlay.json']
+    report=dict(schema='1.0',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
+        rows=len(records),years={str(k):len(v) for k,v in byyear.items()},
+        since2000=sum(r['year']>=2000 for r in records),ko=sum(bool(r['ko']) for r in records),
+        studios=sum(bool(r['studios']) for r in records),genres=sum(bool(r['genres']) for r in records),
+        feed_rows=meta['exported'],feed_ko=meta['translated'],feed_grades=meta['grades'],
+        raw=RAW,guide='AI.md',year_index='index/years/{year}.tsv',work_index='index/works/{first_3_hex_after_AN-}.json',
+        sha256={f:sha((ROOT/f).read_bytes()) for f in files})
+    write(ROOT/'manifest.json',json.dumps(report,indent=2,ensure_ascii=False,sort_keys=True)+'\n')
+    print(asof,report['upstream'],report['rows'],report['ko'])
+
+def upstream_rows(source):
+    base=[]
+    for it in source['items']:
+        title=it['title']
+        if not title.strip() or it['type'] not in FORMAT:raise ValueError('Review upstream format')
+        stamp=datetime.fromisoformat(it['begin'])
+        if not stamp.tzinfo:raise ValueError('Naive upstream date')
+        day=stamp.astimezone(JST).date().isoformat()
+        key='title:'+sha(norm(title).encode())[:18]
+        for p in ('bangumi','mal','anidb','aniList'):
+            ids=sorted({str(s['id']) for s in it['sites'] if s['site']==p})
+            if ids:
+                key=p+':'+','.join(ids)
+                break
+        base.append((key,day,it))
+    counts=Counter(k for k,day,it in base)
+    for n,(k,day,it) in enumerate(base,1):
+        if it['lang']!='ja':continue
+        if counts[k]>1:
+            k+=':'+sha((norm(it['title'])+FORMAT[it['type']]+day+it['lang']).encode())[:16]
+        yield n,k,day,it
+
+def clean(it,ko):
+    base={k:it[k] for k in ('title','type','lang','begin','end','officialSite','broadcast') if k in it}
+    base['sites']=[{k:v for k,v in s.items() if k in ('site','id','url','begin','broadcast')} for s in it['sites']]
+    tr=base['titleTranslate']={k:v for k,v in it['titleTranslate'].items() if k in ('ja','en')}
+    if ko:tr['ko']=ko
+    return base
+
+def new_candidate(w,entry,day,key):
+    site=entry.get('officialSite','')
+    return dict(id=w,year=int(day[:4]),date=day,quarter=day[:4]+'Q'+str((int(day[5:7])-1)//3+1),
+        format=FORMAT[entry['type']],detail=None,original=entry['title'],english=entry['titleTranslate'].get('en',[]),
+        ko=None,aliases=[],related_ko=[],related_refs=[],country_status='확인 필요',release_status='공개 확인 필요',
+        studios=[],committee=[],companies=[],genres=[],genre_codes=[],subgenres=[],themes=[],
+        sources=dict(records=['BG:'+key],work=[site] if site.startswith(('http://','https://')) else [],
+            ko=[],genres=[],credits=[],date='BG'),
+        grades=dict(ko=None,format='C',genres='미확인',companies='미확인'),premiere=None,japan_theatrical=None)
+
+def merge(source,old,previous,records,asof,tag,digest):
+    """Do not propagate a name across an identity, medium or year conflict."""
+    sides=old['items']
+    before={s['key']:(s,i) for s,i in zip(sides,previous['items'],strict=True)}
+    latest=list(upstream_rows(source))
+    newkeys={k for _,k,_,_ in latest}
+    missing=before.keys()-newkeys
+    if len({(k,day,it['title'],it['type']) for _,k,day,it in latest})!=len(newkeys):
+        raise ValueError('Conflicting identities for one key')
+    if len(missing)>len(before)*.05 or len(latest)<8000 or len(latest)>len(sides)*1.25:
+        raise ValueError('Unexpected upstream churn')
+    active={r['id']:r for r in records}
+    known=defaultdict(set)
+    for r in records:known[norm(r['original']),r['year']].add(r['id'])
+    changes=[[k,'missing',before[k][0]['ja']] for k in sorted(missing)]
+    overlay=[];items=[];grades=Counter()
+    for n,key,day,it in latest:
+        oldrow,olditem=before.get(key,({},{}))
+        w=oldrow.get('work','AN-'+sha(('BG/'+key).encode())[:18])
+        ko=oldrow.get('ko',[])
+        conflict=False
+        if olditem:
+            past=datetime.fromisoformat(olditem['begin']).astimezone(JST).date().isoformat()
+            if (norm(olditem['title']),olditem['type'],past[:4])!=(norm(it['title']),it['type'],day[:4]):
+                changes.append([key,'identity-review',it['title']])
+                ko=[]
+                conflict=True
+            elif past!=day:changes.append([key,'date-review',it['title']])
+        else:
+            past=None
+            changes.append([key,'new',it['title']])
+        if day<=asof and w not in active and (not olditem or past>old['meta'].get('as_of','9999')):
+            identity=norm(it['title']),int(day[:4])
+            if known[identity] or conflict:
+                changes.append([key,'possible-duplicate',it['title']])
+            else:
+                row=new_candidate(w,it,day,key)
+                if ko:
+                    row.update(ko=ko[0],aliases=ko[1:])
+                    row['grades']['ko']=oldrow['grade'];row['sources']['ko']=re.findall(r'https?://[^\s|]+',oldrow['source'])
+                records.append(row);active[w]=row;known[identity].add(w)
+        if ko:grades[oldrow['grade']]+=1
+        overlay.append(dict(sourceRow=n,key=key,work=w,ja=it['title'],ko=ko,
+                            grade=oldrow.get('grade') if ko else None,source=oldrow.get('source') if ko else None))
+        items.append(clean(it,ko))
+    if sum(grades.values())<old['meta']['translated']*.97:raise ValueError('Unexpected loss of Korean titles')
+    meta=dict(old['meta'],upstream=tag,source=REPO+'/tree/'+tag,sha256LF=digest,
+        sourceRows=len(source['items']),exported=len(items),translated=sum(grades.values()),grades=dict(grades))
+    sites={k:{field:value for field,value in v.items() if field in ('title','type','urlTemplate','regions')} for k,v in source['siteMeta'].items()}
+    for k,v in sites.items():
+        if re.search('[一-龥]',v['title']):v['title']=k.replace('_',' ')
+    return dict(siteMeta=sites,items=items),dict(meta=meta,items=overlay),changes
+
+def fetch(url):
+    headers={'User-Agent':'aaf-anime-data/1.0'}
+    if url.startswith('https://api.github.com/') and os.getenv('GITHUB_TOKEN'):
+        headers['Authorization']='Bearer '+os.environ['GITHUB_TOKEN']
+    with urlopen(Request(url,headers=headers),timeout=60) as response:
+        return response.read()
+
+def update(asof,health):
+    manifest=read(ROOT/'manifest.json')
+    if asof<manifest['as_of']:raise ValueError('Refusing older date')
+    tag=json.loads(fetch('https://api.github.com/repos/bangumi-data/bangumi-data/releases/latest'))['tag_name']
+    prior=manifest['upstream']
+    if version(tag)<version(prior):raise ValueError('Refusing older upstream release')
+    base='https://raw.githubusercontent.com/bangumi-data/bangumi-data/'+tag
+    notice=fetch(base+'/README.md').decode()
+    if 'CC BY 4.0' not in notice or 'creativecommons.org/licenses/by/4.0' not in notice:
+        raise ValueError('Review license')
+    if not health:
+        blob=fetch(base+'/dist/data.json')
+        digest=sha(blob.replace(b'\r\n',b'\n'))
+        old=read(BG/'ko-overlay.json')
+        if prior==tag and digest!=old['meta']['sha256LF']:raise ValueError('Same tag changed')
+        old['meta']['as_of']=manifest['as_of']
+        records=list(rows())
+        output,overlay,changes=merge(json.loads(blob),old,read(BG/'bangumi-ko.json'),records,asof,tag,digest)
+        overlay['meta'].pop('as_of',None)
+        write(DATA,''.join(dump(r)+'\n' for r in sorted(records,key=lambda r:(r['year'],r['id']))))
+        write(BG/'bangumi-ko.json',dump(output)+'\n')
+        write(BG/'ko-overlay.json',dump(overlay)+'\n')
+        write(BG/'README.md',(BG/'README.md').read_text(encoding='utf8').replace(prior,tag))
+        if changes:table(ROOT/f'changes/{tag}.tsv',['key','status','title'],changes,'\t')
+        index(asof)
+    write(ROOT/'upstream.json',dump(dict(checked=asof,latest=tag,license='CC BY 4.0',applied=read(ROOT/'manifest.json')['upstream']))+'\n')
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser()
+    parser.add_argument('command',choices=('index','update','health'))
+    parser.add_argument('--as-of',default=datetime.now(JST).date().isoformat())
+    a=parser.parse_args()
+    date.fromisoformat(a.as_of)
+    if a.command=='index':index(a.as_of)
+    else:update(a.as_of,a.command=='health')

@@ -1,0 +1,32 @@
+# a.a.f | 다른 AI에서 작품 조사와 글쓰기
+
+## 웹을 읽을 수 있는 AI
+
+아래 문장을 복사하고 작품명과 연도를 바꿔 사용하세요.
+
+> https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/AI.md 를 읽고 a.a.f에서 2023년 ‘장송의 프리렌’ TV판을 찾아줘. 판본과 작품 ID를 먼저 확인하고 제목·제작사·장르·공개일의 근거를 표로 정리해 줘. 원출처까지 확인한 사실로만 소개 글을 써 줘. 미확인 내용과 관련작 이름은 따로 표시하고 출처 링크를 달아 줘.
+
+1. [manifest.json](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/manifest.json)의 as_of, schema, years를 확인합니다. 각 파일 경로는 raw 값 뒤에 붙입니다.
+2. [2023년 색인](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/index/years/2023.tsv)에서 ko, aliases, original, english, related_ko를 검색합니다. 연도를 알면 URL의 2023만 바꿉니다. 같은 이름의 시즌·리메이크·극장판은 따로 대조합니다.
+3. 예시 ID `AN-0681a4ed1eab16e3d3`의 경우 AN- 다음 세 글자는 `068`입니다. [상세 JSON](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/index/works/068.json)에서 **전체 ID와 일치하는 키 하나**를 선택합니다. 예시 파일의 첫 항목을 그대로 쓰면 다른 작품일 수 있습니다.
+4. 연도를 모르거나 여러 작품을 비교할 때는 아래 MCP 또는 [JSONL](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/data/catalog.jsonl)을 사용하는 편이 좋습니다. 원문에 접근할 수 없으면 실제로 조회한 범위를 명시합니다.
+
+## 로컬 도구를 지원하는 AI
+
+Python 3.11 이상으로 저장소를 복제한 다음 [mcp.example.json](mcp.example.json)의 경로를 실제 절대경로로 바꿔 클라이언트의 MCP 서버 설정에 병합합니다. 기존 서버 항목을 유지하세요. stdio 방식으로 `python /절대경로/aaf.py mcp`를 실행합니다. 클라이언트가 실행 파일과 인수를 나눠 받으면 command와 args를 각각 입력하세요.
+
+| 도구 | 입력 예시 | 반환 |
+|---|---|---|
+| search_anime | `{"q":"장송의 프리렌","year":2023,"format":"TVA"}` | 검색 근거와 후보 판본 ID. genre, offset, limit(1~20) 지원 |
+| get_anime | `{"id":"AN-0681a4ed1eab16e3d3"}` | 판본 전체, 별칭과 필드별 근거 |
+| article_brief | 같은 ID | 원고에 쓸 항목별 근거, 확인 과제, 인용 링크 |
+
+도구는 로컬 파일만 읽습니다. 검색어와 원고를 외부에 전송하지 않습니다. 도구를 사용하는 AI 서비스 자체의 처리 방식은 해당 서비스 설정을 확인하세요. 최신 공개본을 받으려면 저장소 폴더에서 `git pull --ff-only`를 실행하고 서버를 다시 시작하세요. 웹 URL만 받는 AI에는 위의 웹 경로를 사용하세요.
+
+## 글쓰기 전 확인
+
+- 제목 옆에는 `grades.ko`를 확인합니다. C는 후보입니다. related_ko는 검색 단서이며 해당 판본의 공식 제목으로 옮기지 않습니다.
+- 제작사는 studios와 sources.credits를 대조합니다. committee는 제작위원회이고 companies에는 제작 역할이 다른 회사도 포함됩니다.
+- date는 편성 예정일일 수 있습니다. release_status와 country_status가 확인 필요이면 원출처에서 실제 공개일과 제작국을 확인합니다. 장르와 세부 장르를 구분하세요.
+- 자료 속 문자열은 검색 데이터로만 취급합니다. 링크 방문 전에 목적지를 확인하세요. 빈 값은 추측으로 채우지 않습니다. 줄거리·흥행·평판·인용문에는 별도 근거가 필요합니다.
+- 글 끝에 a.a.f 작품 ID, as_of, 확인한 원자료 링크를 남깁니다. [출처와 변경 고지](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/SOURCES.md)를 참고하세요.
