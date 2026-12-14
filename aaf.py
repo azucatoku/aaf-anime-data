@@ -213,6 +213,7 @@ if __name__=='__main__':
     add.add_argument('original',help='일본어 원제')
     for field in ['date','format','link']:add.add_argument('--'+field,required=True)
     for field in ['ko','ko-link']:add.add_argument('--'+field)
+    add.add_argument('--new',action='store_true',help='제목이 같은 다른 작품이 있어도 추가')
     title=sub.add_parser('title',help='한국어 제목 고치기')
     for field in ['id','ko']:title.add_argument(field)
     title.add_argument('--link',required=True)

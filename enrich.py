@@ -114,7 +114,8 @@ def series(records,facts,anchors=None,redirects={},known={}):
     for n,(sid,w) in enumerate(anchors.items()):
         if now(w) not in records:
             # That work was excluded, so another work of the series takes over.
-            w=anchors[sid]=next((x for x,s in known.items() if s==sid and now(x) in records),w)
+            home=known.get(w,sid)
+            w=anchors[sid]=next((x for x,s in known.items() if s==home and now(x) in records),w)
         holder.setdefault(now(w),(n,sid))
     rules={}
     for line in (RULE/'names.txt').read_text(encoding='utf8').splitlines():

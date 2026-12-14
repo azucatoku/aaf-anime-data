@@ -65,7 +65,7 @@ def index(asof):
     date.fromisoformat(asof)
     from enrich import enrich
     raw=list(rows(SOURCE))
-    known={r['id']:r['series_id'] for r in rows()}
+    known={w:r['series_id'] for r in rows() for w in (r['id'],*r['merged_ids'])}
     anchors=series_ids()
     records,redirects,why,review,groups,excluded=enrich(raw,read(BG/'bangumi-ko.json'),read(BG/'ko-overlay.json'),asof,anchors,known)
     columns='id reason source_id year date format original ko refs'.split()
@@ -104,6 +104,9 @@ def index(asof):
     # One small object per prefix, so an assistant can fetch a work without the whole catalog.
     for old,target in redirects.items():
         buckets[old[3:6]].append(dict(id=old,redirect=target))
+    for w,part in read(ROOT/'rules/parts.json').items():
+        target=redirects.get(part['target'],part['target'])
+        if target in current:buckets[w[3:6]].append(dict(id=w,redirect=target))
     for w,item in excluded.items():
         buckets[w[3:6]].append(dict(id=w,excluded=item['reason']))
     for prefix,items in buckets.items():
@@ -114,7 +117,7 @@ def index(asof):
     for folder,expected in [('works',buckets),('years',byyear),('quarters',quarters)]:
         allowed={str(v) for v in expected}
         for p in (ROOT/'index'/folder).iterdir():
-            if p.stem not in allowed:p.unlink()
+            if p.stem not in allowed and p.suffix==('.json' if folder=='works' else '.tsv'):p.unlink()
     keys=['id','year','date','format','detail','ko','aliases','original','english','studios','committee','companies','genres','subgenres','themes','release_status','country_status']
     keys+='series_id series_name series_size search_aliases merged_ids quarter listing broadcast_day continuing resumed estimated'.split()
     table(DATA.with_suffix('.csv'),'작품ID 연도 기준일자 형식 세부유형 한국어명 한국어별칭 원제 영어명 애니메이션제작 제작위원회 제작관련사 장르 세부장르 소재 공개상태 제작국판정 시리즈ID 시리즈검색명 시리즈작품수 검색별칭 통합된ID 시작분기 분류 방송사편성일 계속방영분기 재개분기 편성추정분기 한국어근거등급 원자료 한국어근거 제작근거 장르근거 애니메이션제작근거등급 장르근거등급 한국어임시안'.split(),
@@ -214,22 +217,21 @@ def merge(source,old,previous,records,asof,tag,digest):
     overlay=[];items=[];grades=Counter()
     for n,key,day,it in latest:
         oldrow,olditem=before.get(key,({},{}))
-        w=oldrow.get('work') or manual.get((norm(it['title']),day,FORMAT[it['type']])) or 'AN-'+sha(('BG/'+key).encode())[:18]
+        w=oldrow.get('work') or 'AN-'+sha(('BG/'+key).encode())[:18]
+        if w not in active:w=manual.get((norm(it['title']),day,FORMAT[it['type']]),w)
         ko=oldrow.get('ko',[])
-        conflict=False
         if olditem:
             past=datetime.fromisoformat(olditem['begin']).astimezone(JST).date().isoformat()
             if (norm(olditem['title']),olditem['type'],past[:4])!=(norm(it['title']),it['type'],day[:4]):
                 changes.append([key,'identity-review',it['title']])
                 ko=[]
-                conflict=True
             elif past!=day:changes.append([key,'date-review',it['title']])
         else:
             past=None
             changes.append([key,'new',it['title']])
         if day<=asof and w not in active and w not in manual.values() and (not olditem or past>old['meta'].get('as_of','9999')):
             identity=norm(it['title']),int(day[:4]),FORMAT[it['type']]
-            if known[identity] or conflict:
+            if known[identity]:
                 changes.append([key,'possible-duplicate',it['title']])
             else:
                 row=new_candidate(w,it,day,key)
@@ -279,7 +281,7 @@ def update(asof):
     write(BG/'bangumi-ko.json',dump(output)+'\n')
     write(BG/'ko-overlay.json',dump(overlay)+'\n')
     write(BG/'README.md',(BG/'README.md').read_text(encoding='utf8').replace(prior,tag))
-    if changes:table(ROOT/f'changes/{tag}.tsv',['key','status','title'],changes,'\t')
+    if changes:table(ROOT/f'changes/{asof}-{tag}.tsv',['key','status','title'],changes,'\t')
     index(asof)
     write(ROOT/'upstream.json',dump(dict(checked=asof,latest=tag,license='CC BY 4.0',applied=read(ROOT/'manifest.json')['upstream']))+'\n')
 
