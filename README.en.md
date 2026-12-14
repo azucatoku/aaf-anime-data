@@ -37,6 +37,6 @@ python aaf.py brief AN-0681a4ed1eab16e3d3
 
 ---
 
-Sources and terms are in [SOURCES.md](SOURCES.md). They differ by source, and no licence has been chosen yet for the code and our own edits.
+The code is released under the [MIT License](LICENSE). **It does not cover the data.** Terms differ by source and some Korean titles are for non-commercial use only, so check [SOURCES.md](SOURCES.md) before reusing it.
 
 This is not an official product of any studio, broadcaster or data provider.
