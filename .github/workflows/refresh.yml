@@ -9,7 +9,7 @@ on:
 permissions:
   contents: read
 jobs:
-  # Every push and pull request: the files pass, and a rebuild gives the same files.
+  # Every push to main and every pull request: the files pass, and a rebuild gives the same files.
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 15

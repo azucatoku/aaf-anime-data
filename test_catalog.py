@@ -210,6 +210,8 @@ class CatalogTests(unittest.TestCase):
             index.update(bucket)
         redirects=read(ROOT/'data/redirects.json')
         self.assertEqual(len(self.hidden),self.m['excluded'])
+        for w,part in read(ROOT/'rules/parts.json').items():
+            if part['target'] not in self.hidden:self.assertIn(index.pop(w)['redirect'],index)
         for w,r in self.hidden.items():
             self.assertEqual(index.pop(w),dict(id=w,excluded=r['reason']))
         self.assertEqual(len(index),len(self.records)+len(redirects))
@@ -323,14 +325,14 @@ class CatalogTests(unittest.TestCase):
             hits=call('search_anime',dict(q=term))
             self.assertGreaterEqual(hits['total'],6)
             self.assertEqual(len({h['series_id'] for h in hits['results']}),1)
-        first=hits['results'][0]
+        first=call('get_anime',dict(id='AN-fadb73bb03e4ca866a'))
         family=call('get_series',dict(id=first['id']))
         self.assertEqual(family,call('get_series',dict(id='내청코')))
         self.assertEqual(family,call('get_series',dict(id=first['series_id'])))
         reviewed=[r for r in family['results'] if 'order' in r['edition']]
         self.assertEqual([r['edition']['order'] for r in reviewed],list(range(1,7)))
         self.assertEqual([r['date'] for r in reviewed if r['format']=='OVA'],['2013-09-19','2016-10-27','2023-04-27'])
-        self.assertEqual(family['results'][0]['broadcast_day'],'2013-04-04')
+        self.assertEqual(first['broadcast_day'],'2013-04-04')
         self.assertEqual(sum(r['edition']['episodes'] for r in reviewed),41)
         for q in ['어과초','나히아','소아온','강연금','리제로','귀칼','스파패','진격거','프리렌']:
             self.assertGreaterEqual(call('search_anime',dict(q=q))['total'],2)

@@ -34,7 +34,7 @@
 1. [약칭 색인](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/index/aliases.tsv)에서 검색합니다. 내청코의 ID는 AS-9ecbbe624ad4aac8cc입니다. AS- 다음 두 글자로 [시리즈 색인](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/index/series/9e.json)을 열고 전체 키를 조회합니다. 값에 `redirect`가 있으면 그 ID로 다시 조회합니다. 약칭이 여러 시리즈를 가리키면 원제와 판본을 대조합니다.
 2. 작품별 AN- 다음 세 글자를 사용해 상세 JSON을 읽습니다. redirect가 있으면 그 값으로 대표 작품을 다시 조회합니다. parts는 분할 방영분입니다. broadcast_day는 방송사 편성일, date는 달력상 기준일입니다. edition.refs에서 개별 근거를 확인하세요.
 3. [2013Q2 색인](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/index/quarters/2013Q2.tsv)에서 format=TVA를 고르고 status별로 구분합니다. new는 신작·새 시즌, continuing은 이전 분기부터 계속 방영, resumed는 재개, special은 별도 편성입니다. estimated와 review는 기본 집계에서 제외합니다. 다른 분기는 파일 이름의 연도와 분기를 바꿉니다.
-4. MCP로 조회할 경우 `get_series({"id":"내청코"})`, `search_anime({"quarter":"2013Q2","status":"continuing","format":"TVA","limit":20})`를 사용합니다. offset을 반환된 건수만큼 늘려 total까지 읽습니다. 로컬 CLI는 `python aaf.py series 내청코 --all` 또는 `python aaf.py search --quarter 2013Q2 --format TVA --all`로 전체를 받습니다.
+4. MCP로 조회할 경우 `get_series({"id":"내청코"})`, `search_anime({"quarter":"2013Q2","status":"continuing","format":"TVA","limit":20})`를 사용합니다. offset을 반환된 건수만큼 늘려 total까지 읽습니다. 로컬 CLI는 `python aaf.py series 내청코 --all` 또는 `python aaf.py search --quarter 2013Q2 --format TVA --status airing --all`로 그 분기에 방영한 TV 작품 전체를 받습니다. `--status`를 빼면 그 분기에 시작한 작품만 나옵니다.
 
 검색 별칭과 어절 첫 글자로 만든 자동 약칭은 공식명 근거에서 제외하세요. [규칙 및 한계](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/RULES.md)를 확인하세요.
 
