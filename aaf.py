@@ -97,10 +97,15 @@ def get_series(id,limit=20,offset=0):
                 caution='시리즈 후보에는 리메이크와 외전도 포함됩니다. parts는 분할 방영분입니다.')
 
 def article_brief(id):
+    from studios import studio_names
     r=record(id)
     id=r['id']
     src=r['sources']
     checks=[]
+    korean=studio_names(korean=True)
+    spellings=[dict(name=s,ko=korean.get(s)) for s in r['studios']]
+    if any(not v['ko'] and re.search('[ぁ-ヿ一-龥]',v['name']) for v in spellings):
+        checks.append('대조표에 없는 제작사는 글에 쓸 한국어나 영문 표기를 확인하세요.')
     if r['edition'].get('supplement',{}).get('ko',{}).get('notation') in ('season','edition'):
         checks.append('국내 표기와 원판 기수·판본을 조합한 편집명입니다. 국내 유통사의 기수와 부제를 별도로 확인하세요.')
     if r['edition'].get('ko_proposal'):checks.append('ko_proposal은 원제 기반 임시 표기입니다. 인용 전 국내 사용례 확인')
@@ -126,6 +131,7 @@ def article_brief(id):
                 series_id=r['series_id'],series_name=r['series_name'],edition=r['edition'],broadcast_day=r['broadcast_day'],
                 quarter=r['quarter'],windows=r['windows'],parts=r['parts'],
                 evidence=evidence,source_records=src['records'],needs_verification=checks,
+                studio_spellings=spellings,
                 editorial_note='원출처에서 각 주장을 대조하세요. C는 후보입니다. 줄거리·평가·인용문은 별도 출처가 필요합니다.')
 
 def string(description):

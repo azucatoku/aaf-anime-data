@@ -17,7 +17,7 @@ continuing	TVA	AN-7f0b6d5c09574f5667	10가락 애니	10本アニメ	10가락 애
 continuing	TVA	AN-8c8cafcef3039b0925	금색의 갓슈!!	金色の ガッシュベル!!	금색의 갓슈!!		
 continuing	TVA	AN-9458691de2d88c3c5e		てれび絵本	てれび絵本		텔레비전 그림책
 continuing	TVA	AN-e2263a6fe0ee425a9d		福島民話館 ねえ みんな…	福島民話館 ねえ みんな…		후쿠시마 민화관 얘들아, 있잖아…
-continuing	TVA	AN-03339bb8195faf0722	이니셜D Fourth Stage	頭文字D Fourth Stage	頭文字D		
+continuing	TVA	AN-03339bb8195faf0722	이니셜D Fourth Stage	頭文字D Fourth Stage	頭文字D	頭文字D	
 continuing	TVA	AN-04ed988d34504e19ee		パンツぱんくろう	パンツぱんくろう		팬티 판쿠로
 continuing	TVA	AN-12de8e66c757ed3ca1	기동전사 건담 SEED DESTINY	機動戦士ガンダムSEED DESTINY	기동전사 건담	기동전사 건담 | 건담 | Gundam	
 continuing	TVA	AN-18de14253b1c636436	따끈따끈 베이커리	焼きたて!! ジャぱん	따끈따끈 베이커리		
@@ -35,7 +35,7 @@ new	TVA	AN-083543138353f583d9		スチーム係長 STEAM HEAD	スチーム係長 
 new	극장판	AN-0d20d4ba768de5567b		NAGASAKI・1945 ～アンゼラスの鐘～	NAGASAKI 1945 アンゼラスの鐘		
 new	극장판	AN-0f2a1e69ad9bef0c0a		ストリートファイターALPHAジェネレーション	ストリートファイターALPHAジェネレーション		
 new	TVA	AN-1048f19ddfb8198bc8	기동전사 건담 SEED DESTINY FINAL PLUS 선택받은 미래	機動戦士ガンダムSEED DESTINY FINAL PLUS 選ばれた未来	기동전사 건담	기동전사 건담 | 건담 | Gundam	
-continuing	TVA	AN-108b9669d245e46754	교향시편 유레카 세븐	交響詩篇 エウレカセブン	エウレカセブン	エウレカセブン	
+continuing	TVA	AN-108b9669d245e46754	교향시편 유레카 세븐	交響詩篇 エウレカセブン	교향시편 유레카 세븐	교향시편 유레카 세븐 | エウレカセブン | 에우레카 세븐 | 유레카 7 | 유레카 세븐 | Eureka Seven	
 continuing	TVA	AN-11df1f0640f964ea88	유리가면	ガラスの仮面	유리가면		
 new	ONA	AN-12d5194447a5c032a7		リーンの翼	リーンの翼		
 new	TVA	AN-1605461e4fba49552c	엔젤하트	Angel Heart	シティーハンター		
@@ -43,24 +43,24 @@ new	TVA	AN-199a9ccccb560bfe0e	태고의 달인 클레이메이션 2기	クレイ
 continuing	TVA	AN-1c1d609256ab81b1e6	오늘부터 마왕 세컨드 시즌	今日から〔○マ〕王!［第2期］	오늘부터 마왕		
 new	TVA	AN-1c5f2875e86fc4726a	격투미신 무룡	格闘美神 武龍 第1期	격투미신 무룡		
 continuing	TVA	AN-1d6869a4ace5753762	SHUFFLE!	SHUFFLE!	SHUFFLE!		
-new	TVA	AN-1dd90ff7ee044a82c8	메이저 2기	メジャー2	메이저	메이저 | メジャー	
+new	TVA	AN-1dd90ff7ee044a82c8	메이저 2기	メジャー2	메이저	메이저	
 continuing	TVA	AN-1eae4e3f6a530c9472		五味太郎 ことわざムービーズ	五味太郎 ことわざムービーズ		고미 타로의 속담 무비
 new	TVA	AN-1ed7fe7028741e7f67	FNS 지구특수대 다이버스터	FNS地球特捜隊ダイバスター	FNS地球特捜隊 ダイバスター［スペシャル］		
 continuing	TVA	AN-22323184c6989fadc5	딸기 마시마로	苺ましまろ	딸기 마시마로		
 new	TVA	AN-25cb907727381d3a5d		よみきかせ日本昔ばなし	よみきかせ日本昔ばなし		읽어 주는 일본 옛날이야기
-new	TVA	AN-27f684cf5ba5c0887c	작안의 샤나	灼眼のシャナ	작안의 샤나		
+new	TVA	AN-27f684cf5ba5c0887c	작안의 샤나	灼眼のシャナ	작안의 샤나	작안의 샤나	
 new	TVA	AN-28e4cb85d5717ee362	ToHeart2	ToHeart2	To Heart	투하트 2	
 new	OVA	AN-2bb818b906768aabd5		七瀬恋	七瀬恋		
 new	극장판	AN-2d216a505a51c05c7d	극장판 두 사람은 프리큐어 Max Heart 2 눈 내리는 하늘의 친구들	映画 ふたりはプリキュア Max Heart2 雪空のともだち	프리큐어	프리큐어 | Precure | Pretty Cure	
 new	OVA	AN-2f3a8c1f4934e2a569		とっとこハム太郎 おたのしみDVDブック	とっとこハム太郎 おたのしみDVDブック		
 new	극장판	AN-303b9899dfd89babde		劇場版 甲虫王者ムシキング グレイテストチャンピオンへの道	劇場版 甲虫王者ムシキング グレイテストチャンピオンへの道		
 new	TVA	AN-36dab5774a331d48d3	CANVAS2 ~무지개빛 팔레트~	Canvas2 キャンバス2～虹色のスケッチ～	CANVAS2 ~무지개빛 팔레트~	캔버스 2 무지갯빛 팔레트	
-new	극장판	AN-37f1addd6c65ec3ed9		機動戦士Zガンダム A New Translation 恋人たち	기동전사 Z 건담		
+new	극장판	AN-37f1addd6c65ec3ed9		機動戦士Zガンダム A New Translation 恋人たち	기동전사 Z 건담	기동전사 Z 건담	
 continuing	TVA	AN-38d9cc22461bc448a8	숲 속의 전설 무시킹	甲虫王者ムシキング 森の民の伝説	숲 속의 전설 무시킹		
 new	OVA	AN-394512dd381e83ed92		セイント・ビースト〜幾千の昼と夜 編〜	セイント・ビースト〜幾千の昼と夜 編〜		
 new	극장판	AN-3b7acda47ed4e73e53		映画 ふたりはプリキュア マックスハート2 雪空のともだち	映画 ふたりはプリキュア マックスハート2 雪空のともだち		
 new	TVA	AN-3bf19cf04ca3314458	BLOOD+	BLOOD+	블러드 더 라스트 뱀파이어	블러드+	
-new	TVA	AN-3d33f084d7429b83d4	몬스터 스페셜 버전	MONSTER[特別編]	MONSTER		
+special	TVA	AN-3d33f084d7429b83d4	몬스터 스페셜 버전	MONSTER[特別編]	몬스터	몬스터	
 continuing	TVA	AN-3d5f8c2bc28e406808		ウキウキ わんちゃんず	ウキウキ わんちゃんず		신나는 강아지들
 continuing	TVA	AN-3db5f752df00b99ec6	풀 메탈 패닉! 더 세컨드 레이드	フルメタル・パニック! The Second Raid	フルメタル・パニック!	フルメタル・パニック!	
 new	극장판	AN-3fb1b81402c504c0d4		MOTTAINAIもったいない	MOTTAINAIもったいない		
@@ -78,13 +78,12 @@ continuing	TVA	AN-578fbd7793c6f02b1c	성실하게 불성실한 쾌걸 조로리	
 new	TVA	AN-5813c79be4fa20280a	창궁의 파프너 라이트 오브 레프트	蒼穹のファフナー RIGHT OF LEFT	창궁의 파프너		
 continuing	TVA	AN-5979586bf99b705576	러브메이트	涼風	러브메이트		
 new	TVA	AN-59804d37b06ad73362	장금이의 꿈	少女チャングムの夢	장금이의 꿈		
-new	TVA	AN-5987b0578c8e7d1063	몬스터	MONSTER	MONSTER		
 new	OVA	AN-5a1aadd6987fbabc73	아이즈 Pure	"I""s Pure"	아이즈 Pure		
 new	TVA	AN-5f98a615a717b23d63	클러스터 엣지	CLUSTER EDGE	CLUSTER EDGE		
-continuing	TVA	AN-6324169d1a19dd17bf	강식장갑 가이버	強殖装甲ガイバー	強殖装甲ガイバー		
-new	TVA	AN-64d27cdbc3d71e4f5d	세인트 세이야 명왕 하데스 명계편 - 전편	聖闘士星矢 冥王ハーデス冥界編	聖闘士星矢		
+continuing	TVA	AN-6324169d1a19dd17bf	강식장갑 가이버	強殖装甲ガイバー	強殖装甲ガイバー	強殖装甲ガイバー	
+new	TVA	AN-64d27cdbc3d71e4f5d	세인트 세이야 명왕 하데스 명계편 - 전편	聖闘士星矢 冥王ハーデス冥界編	聖闘士星矢	聖闘士星矢	
 new	TVA	AN-6b40ab7ef69ae5d058	투패전설 아카기 ~어둠에 내려앉은 천재~	闘牌伝説アカギ 〜闇に舞い降りた天才〜	투패전설 아카기 ~어둠에 내려앉은 천재~		
-continuing	TVA	AN-6d24eceefdf035c4f9	절체절명 데인저러스 할아버지 3기	絶体絶命 でんぢゃらす じーさん [第3期]	절체절명 위험한 할아버지		
+continuing	TVA	AN-6d24eceefdf035c4f9	절체절명 데인저러스 할아버지 3기	絶体絶命 でんぢゃらす じーさん [第3期]	절체절명 위험한 할아버지	절체절명 위험한 할아버지	
 new	OVA	AN-6eae9240f31cef998d		スクールランブル 一学期補習	스쿨럼블	스쿨럼블 | スクールランブル	
 new	TVA	AN-6ec6937350e69b1e6b	해피 세븐	はっぴぃセブン 〜ざ・テレビまんが〜	해피 세븐		
 continuing	TVA	AN-703bc2e1288479af9b		せかいのえほん	せかいのえほん		세계의 그림책
@@ -105,20 +104,19 @@ continuing	TVA	AN-8b9c3c39fe8f92a3d3		スキマの国のポルタ	スキマの�
 new	TVA	AN-8f08a97633147b5655	두근두근 비밀친구	アニマル横町	두근두근 비밀친구		
 continuing	TVA	AN-8fd6579837034da816	아이실드 21	アイシールド21	아이실드 21		
 new	TVA	AN-92ef232494904dd7c1	카린	かりん	카린		
-continuing	TVA	AN-934f27849689a59cca	이나이이나이바앗! 10기	いない いない ばあっ!［第10期］	いないいないばあっ![パイロット版]		
+continuing	TVA	AN-934f27849689a59cca	이나이이나이바앗! 10기	いない いない ばあっ!［第10期］	いない いない ばあっ!	いない いない ばあっ!	
 new	OVA	AN-946d8574fbc4ae2960		スーパーロボット大戦ORIGINAL GENERATION THE ANIMATION	スーパーロボット大戦ORIGINAL GENERATION THE ANIMATION		
 continuing	TVA	AN-95112c1f684af0bb06	츠바사 크로니클	ツバサ・クロニクル　年代記[第1期]	츠바사 크로니클		
 continuing	TVA	AN-96b5f6d1543e93879e	트리니티 블러드	トリニティ・ブラッド	트리니티 블러드		
 new	TVA	AN-975ec80eb21baaa493	다이노 브레이커	ディノブレイカー	다이노 브레이커		
 new	TVA	AN-99a3349faa537635b1	건퍼레이드 오케스트라	ガンパレード・オーケストラ	건퍼레이드 마치 ~새로운 행군가~		
-new	TVA	AN-9e468b62716bb1847f	메이저 제2시리즈	メジャー[第2期]	메이저		
 continuing	TVA	AN-a22244d73bafff4a3a	부탁해! 마이멜로디	おねがいマイメロディ	マイメロディの赤ずきん		
 new	극장판	AN-a5328a1e44b8bd3f71		Dr. ピノコの森の冒険	Dr. ピノコの森の冒険		
 continuing	TVA	AN-a699533b472f7c4c8a	트랜스포머 갤럭시 포스	トランスフォーマー ギャラクシーフォース	戦え!超ロボット生命体 トランスフォーマー		
 new	OVA	AN-a8e2543d882ff03488		スクールランブルOVA 一学期補習	スクールランブルOVA 一学期補習		
 new	TVA	AN-a8e3ca98cd07730f89	마법소녀 리리컬 나노하 A's	魔法少女リリカルなのはA's	마법소녀 리리컬 나노하	마법소녀 리리컬 나노하 | 나노하 | 리리컬나노하	
 new	TVA	AN-aa76aaaf043f137a1f		超ぽじてぃぶ! ファイターズ超ぽじてぃぶ ファイターズ 11魔人!篇	초 포지티브! 파이터즈		초긍정! 파이터즈 11마인 편
-new	극장판	AN-af2dd9379cadebb90a		ブラック・ジャック ふたりの黒い医者	블랙 잭 극장판		
+new	극장판	AN-af2dd9379cadebb90a		ブラック・ジャック ふたりの黒い医者	ブラック・ジャック	ブラック・ジャック	
 continuing	TVA	AN-b64e8a9b4d98c59520	메르헤븐	MÄR	메르헤븐		
 new	TVA	AN-b71c29c0f16c7592bb		福島民話館 ねぇ みんな…2	福島民話館 ねえ みんな…		후쿠시마 민화관 얘들아, 있잖아… 2
 continuing	TVA	AN-b85b617d305e7042ee	B-전설 배틀 비드맨 염혼	B-伝説！ バトルビーダマン炎魂	爆球連発!! スーパービーダマン		
@@ -152,11 +150,10 @@ continuing	TVA	AN-e590341dc4b5e62d3a		ななみちゃんのわくわくどうぶ
 new	극장판	AN-e77c76503bd1a72d6d		甲虫王者 ムシキング グレイテストチャンピオンへの道 劇場版	숲 속의 전설 무시킹		
 new	TVA	AN-eaa01880a2d4282554	카페타	capeta	카페타		
 continuing	TVA	AN-ee7cc5efd17aa044c1	우에키의 법칙(배틀짱)	うえきの法則	우에키의 법칙(배틀짱)		
-continuing	TVA	AN-efca43eae5781cef6e	오자루마루	おじゃる丸	おじゃる丸[第2期]		
+continuing	TVA	AN-efca43eae5781cef6e	오자루마루	おじゃる丸	오자루마루	오자루마루	
 new	OVA	AN-f10d7215a9c3aa8b7b		いちご100％ スペシャルDVD もぎたて編	いちご100％ スペシャルDVD もぎたて編		
-new	극장판	AN-f15af136cb81745da7		機動戦士ΖガンダムII A New Translation -恋人たち-	機動戦士ΖガンダムII A New Translation -恋人たち-		
+new	극장판	AN-f15af136cb81745da7		機動戦士ΖガンダムII A New Translation -恋人たち-	기동전사 Z 건담	기동전사 Z 건담	
 continuing	TVA	AN-f1cb794a6be49d402b	D.C.S.S ~다카포~ 2nd season	D.C.S.S. ～ダ・カーポ セカンドシーズン～	D.C. 다카포		
 new	TVA	AN-f302882c84cf993331	솔티레이	Solty Rei	솔티레이		
-new	TVA	AN-f33cdc05f9f39b1f38	마이 오토메	舞-乙HiME	마이 히메	마이 히메 2 | 마이 히메2 | 마이오토메 | 마이히메2	
+new	TVA	AN-f33cdc05f9f39b1f38	마이 오토메	舞-乙HiME	마이 히메	마이 히메 2 | 마이 히메2 | 마이오토메 | 마이히메2 | 마이 히메	
 new	OVA	AN-fe9639f24b7a5c058a		聖闘士星矢 冥王ハーデス冥界編 前章	聖闘士星矢 冥王ハーデス冥界編 前章		
-continuing	TVA	AN-ffcbe56e38c71d7dc1	츠바사 클로니클 1기	ツバサ・クロニクル	츠바사 클로니클 1기		

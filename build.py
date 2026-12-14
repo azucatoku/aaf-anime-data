@@ -68,6 +68,8 @@ def index(asof):
     known={w:r['series_id'] for r in rows() for w in (r['id'],*r['merged_ids'])}
     anchors=series_ids()
     records,redirects,why,review,groups,excluded=enrich(raw,read(BG/'bangumi-ko.json'),read(BG/'ko-overlay.json'),asof,anchors,known)
+    from studios import normalize_studios
+    normalize_studios(records)
     columns='id reason source_id year date format original ko refs'.split()
     table(ROOT/'data/excluded.tsv',columns,([excluded[w][k] for k in columns] for w in sorted(excluded)),'\t')
     write(DATA,''.join(dump(r)+'\n' for r in records))
@@ -137,7 +139,8 @@ def index(asof):
     write(ROOT/'data/coverage.json',json.dumps(coverage(records,asof),indent=2,ensure_ascii=False,sort_keys=True)+'\n')
     files+=['rules/ko-proposals.json','rules/ko-preferences.json','data/coverage.json','rules/fields.json','rules/genre-aliases.csv','rules/source-priority.csv']
     files+=['rules/curation.json','rules/titles.tsv','data/excluded.tsv']
-    report=dict(schema='2.7',coverage='data/coverage.json',brand='A.A.F',as_of=asof,upstream=meta['upstream'],
+    files+=['rules/families.tsv','rules/editions.json','rules/studios.tsv']
+    report=dict(schema='2.8',coverage='data/coverage.json',brand='A.A.F',as_of=asof,upstream=meta['upstream'],
         source_rows=len(raw),additions=len(records)+len(redirects)+len(excluded)-len(raw),
         excluded=len(excluded),excluded_works=dict(Counter(r['reason'] for w,r in excluded.items() if w==r['source_id'])),
         merged=len(redirects),needs_review=len(review),

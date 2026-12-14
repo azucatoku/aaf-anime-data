@@ -32,7 +32,7 @@ continuing	TVA	AN-18bcc1efae646364a4	미니모니 하는 거야 뿅!	ミニモ�
 new	TVA	AN-1927e306cf0fadbde2		バブーファクトリー	バブーファクトリー		바부 팩토리
 new	OVA	AN-1ac502682f35f853d2		Memories Off ＃5 とぎれたフィルム THE ANIMATION	Memories Off ＃5 とぎれたフィルム THE ANIMATION		
 continuing	TVA	AN-20e67005478f9541d2	탑블레이드	爆転シュート ベイブレード	탑블레이드		
-new	TVA	AN-2137080c4741bb23ef	하품요정 아쿠비	よばれてとびでて! アクビちゃん	하쿠숀 대마왕		
+new	TVA	AN-2137080c4741bb23ef	하품요정 아쿠비	よばれてとびでて! アクビちゃん	하쿠숀 대마왕	하쿠숀 대마왕	
 new	OVA	AN-22cb4028924884d0ce		Grasshoppa!	Grasshoppa!		
 continuing	TVA	AN-2531ad9c38e76e2a3d	슈퍼갤즈	超ギャルズ！寿蘭	슈퍼갤즈		
 new	OVA	AN-27815e6d7e76916be3		完全勝利ダイテイオー	完全勝利ダイテイオー		
@@ -71,13 +71,13 @@ new	TVA	AN-68243a51e3754b98fb	뱀파이얀 키즈	バンパイヤン・キッズ
 continuing	TVA	AN-6949844f7f5a36f7bd	Dr.링에게 물어봐!	Dr.リンにきいてみて!	Dr.링에게 물어봐!		
 new	기타 확인	AN-700c55f54ad5555a5a		私たちの暮らしと土木	私たちの暮らしと土木		
 continuing	TVA	AN-724662598c6a085385	피규어17 츠바사&히카루	フィギュア17 つばさ＆ヒカル	피규어17 츠바사&히카루		
-new	TVA	AN-735aa33f2e15bc8af8	테니스의 왕자	テニスの王子様	테니스의 왕자		
+new	TVA	AN-735aa33f2e15bc8af8	테니스의 왕자	テニスの王子様	테니스의 왕자	테니스의 왕자	
 new	극장판	AN-786a7b703a7c2c91f3		劇場版 とっとこ ハム太郎 ハムハムランド 大冒険	톳토코 함타로		
 new	TVA	AN-7d00d7b1471c105fcb	헬싱	Hellsing	헬싱		
 new	TVA	AN-84070a6ff603d38534	프로젝트 암즈 2기	PROJECT ARMS The 2nd Chapter	프로젝트 암스		
 continuing	TVA	AN-84dbc583f8663b8c0d		［ボキャレース］	［ボキャレース］		보카 레이스
 new	TVA	AN-8526762154773c590a		reckless bear	reckless bear		레클리스 베어
-continuing	TVA	AN-86602d1d22a1ea01fd	오자루마루 4기	おじゃる丸[第4期]	おじゃる丸[第2期]		
+continuing	TVA	AN-86602d1d22a1ea01fd	오자루마루 4기	おじゃる丸[第4期]	오자루마루	오자루마루	
 new	ONA	AN-871f3096b4d32f4815	i-wish you were here- ~당신이 여기에 있었으면 좋겠어~	i-wish you were here-	i-wish you were here- ~당신이 여기에 있었으면 좋겠어~	아이 위시 유 워 히어	
 new	TVA	AN-8b4c1f978868bed8d7	가이스터즈	ガイスターズ FRACTIONS OF THE EARTH	가이스터즈		
 new	극장판	AN-921e4b947374ed513b		スレイヤーズ ぷれみあむ	슬레이어즈	슬레이어즈 | スレイヤーズ	
@@ -85,7 +85,7 @@ new	TVA	AN-9225f9800fcb16db3b	격투요리전설 비스트로 레시피	格闘�
 new	OVA	AN-93b1294440cd34592d		顔のない月	얼굴없는 달		
 new	TVA	AN-97c681ab3c84f402d1	코코로 도서관	ココロ図書館	코코로 도서관		
 new	OVA	AN-9aea514c2d536624e6		メモリーズオフ	メモリーズオフ		
-continuing	TVA	AN-a0d00d79935928329a	닌자보이 란타로 9기	忍たま乱太郎［第9期］	닌자보이 란타로		
+continuing	TVA	AN-a0d00d79935928329a	닌자보이 란타로 9기	忍たま乱太郎［第9期］	닌자보이 란타로	닌자보이 란타로	
 new	TVA	AN-a31a20f23bca70779f		テレペット	テレペット		텔레펫
 continuing	TVA	AN-a52f823c7b546978c0	붕붕 차차 2기	だいすき! ぶぶ チャチャ	붕붕 차차 2기		
 continuing	TVA	AN-a5ec24e96d357d5f56	디지몬 테이머즈	デジモンテイマーズ	디지몬	디지몬 | Digimon	
@@ -121,12 +121,11 @@ estimated	TVA	AN-ec3e353bd589cc0df3	바스토프레몬	幻影闘士バストフ�
 continuing	TVA	AN-ee26b41c3a44e8ffd0		ムービングマンガ劇場 恐怖の夢路館	ムービングマンガ劇場 恐怖の夢路館		무빙 만화극장 공포의 유메지관
 new	OVA	AN-ee45dd6840a74ce1e9		ハローキティの桃太郎	ハローキティの桃太郎		
 new	극장판	AN-ee85b2161d04af2b0b		あずまんが 大王 THE ANIMATION	あずまんが 大王 THE ANIMATION		
-new	OVA	AN-eeeb150be95558f622		魔法遊戯 3D	魔法遊戯 3D		
 new	TVA	AN-f0369c4500184256ba	크러시기어	激闘!クラッシュギアTURBO	크러시기어		
 new	TVA	AN-f074945bba7b9ef407	격투! 크러시기어 TURBO	激闘! クラッシュギアT[TURBO]	격투! 크러시기어 TURBO		
 new	OVA	AN-f32a9e2d87bea25206		それゆけ まりんちゃん	それゆけ まりんちゃん		
 new	TVA	AN-f35be4b030157d369e		タイニートゥーンズ 真夜中の怪	スピルバーグのアニメ タイニー・トゥーン		타이니 툰 한밤의 괴담
 new	TVA	AN-f4fb0943d455bee16e	사이보그 009	サイボーグ009 THE CYBORG SOLDIER	サイボーグ009		
-continuing	TVA	AN-fab0a4e1558df0b08a	이나이이나이바앗! 6기	いない いない ばあっ!［第6期］	いないいないばあっ![パイロット版]		
+continuing	TVA	AN-fab0a4e1558df0b08a	이나이이나이바앗! 6기	いない いない ばあっ!［第6期］	いない いない ばあっ!	いない いない ばあっ!	
 new	극장판	AN-fbd76f02095d02e6b8		増田こうすけ劇場 ギャグマンガ日和	増田こうすけ劇場 ギャグマンガ日和		
-new	TVA	AN-ff6eaa0f02a6019926	캡틴 츠바사	キャプテン翼	キャプテン翼		
+new	TVA	AN-ff6eaa0f02a6019926	캡틴 츠바사	キャプテン翼	キャプテン翼	キャプテン翼	

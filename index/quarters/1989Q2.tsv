@@ -1,7 +1,7 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
 continuing	TVA	AN-a16f06556e04cf2055		まんが日本昔ばなし	まんが日本昔ばなし		
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
-continuing	TVA	AN-064abbfaf61d3057e1		聖闘士星矢	聖闘士星矢		
+continuing	TVA	AN-064abbfaf61d3057e1		聖闘士星矢	聖闘士星矢	聖闘士星矢	
 continuing	TVA	AN-ac1f34d0feeb774636		こんなこいるかな	こんなこいるかな		
 continuing	TVA	AN-b2226ce882caff33b6	드래곤볼	ドラゴンボール	드래곤볼	드래곤볼 | 드볼 | Dragon Ball	
 continuing	TVA	AN-09e5176add5e9b35be		ことわざハウス健康編	ことわざハウス健康編		
@@ -25,7 +25,7 @@ new	행사	AN-1630448a03adf44a6c		うる星やつら	うる星やつら
 new	TVA	AN-17a4a383601901275b		ミラクル・ジャイアンツ 童夢くん	ミラクル・ジャイアンツ 童夢くん		
 new	TVA	AN-18317a8328eeea7c51	푸른 망아지 브링크	青いブリンク	푸른 망아지 브링크		
 new	행사	AN-1909ab89f74a0a6bf5		ウルトラマンUSA	ウルトラマンUSA		
-new	극장판	AN-1b355b0307dd0c0044		うる星やつら [ファン大会用作品4]	시끌별 녀석들		
+new	극장판	AN-1b355b0307dd0c0044		うる星やつら [ファン大会用作品4]	시끌별 녀석들	시끌별 녀석들	
 special	TV 스페셜	AN-1b7493a2ffc8df1bb8		ルパン三世 バイバイ・リバティー・危機一発!	ルパン三世 バイバイ・リバティー・危機一発!		
 continuing	TVA	AN-1e4554282f99baeafc		おぼっちゃまくん	おぼっちゃまくん		
 new	극장판	AN-3f969c5f386ee363b2		妖魔	妖魔		
@@ -41,7 +41,7 @@ new	OVA	AN-6f2a4b9fe186f5f3eb		朱鷺色怪魔	朱鷺色怪魔
 new	TVA	AN-717e9a9a5d265799c9		妖魔	妖魔		
 new	OVA	AN-78e00bda2536e2ba93		星猫フルハウス	星猫フルハウス		
 new	OVA	AN-883689fd7af4ef2f98		笑劇 新選組	笑劇 新選組		
-new	TVA	AN-8dae86e05ed5b18a71	란마 ½ (1989년판)	らんま1/2	란마 ½ (1989년판)		
+new	TVA	AN-8dae86e05ed5b18a71	란마 ½ (1989년판)	らんま1/2	란마 ½	란마 ½	
 new	OVA	AN-940bb3578fdf544855		サンリオ キャラクターシリーズ	サンリオキャラクターシリーズ		
 new	TVA	AN-a371fcd1e6edf99861		あひるのクワック	あひるのクワック		
 new	극장판	AN-a84010c4c124545191		妖刀伝 劇場版	妖刀伝 劇場版		

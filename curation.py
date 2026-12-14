@@ -35,7 +35,7 @@ def curate(records,redirects,reason,review,plan):
     old=[w for g in groups.values() for w in g['ids']]
     touched=set(old)|set(groups)
     if (plan['schema']!=1 or len(touched)!=len(old)+len(groups)
-        or set(plan['identity'])!=touched|set(plan['excluded'])|set(plan['dates'])
+        or set(plan['identity'])!=touched|set(plan['excluded'])|set(plan['dates'])|set(plan.get('changes',{}))
         or not plan['films'].keys()<=plan['dates'].keys()
         or not plan['references'].keys()<=plan['identity'].keys()):
         raise ValueError('Overlapping or incomplete curation rules')

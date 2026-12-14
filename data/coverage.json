@@ -1,21 +1,21 @@
 {
   "as_of": "2026-12-15",
   "before2000": {
-    "all_three": 105,
+    "all_three": 107,
     "genres": {
       "added": 16,
       "filled": 1007,
       "grades": {
         "C": 1007
       },
-      "missing": 4405,
+      "missing": 4365,
       "sources": {
         "ja-anime-category": 10,
         "ja-genre": 6
       }
     },
     "ko": {
-      "added": 22,
+      "added": 23,
       "domestic_archive": {},
       "filled": 476,
       "grades": {
@@ -24,16 +24,17 @@
         "C": 461
       },
       "latin_only": 1,
-      "missing": 4936,
+      "missing": 4896,
       "notation": {},
       "preferred_latin": 0,
       "proposals": 0,
       "sources": {
-        "ko-anime": 22
+        "ko-anime": 22,
+        "ko-usage": 1
       },
       "with_proposals": 476
     },
-    "rows": 5412,
+    "rows": 5372,
     "studios": {
       "added": 72,
       "filled": 511,
@@ -41,7 +42,7 @@
         "C": 72,
         "ungraded": 439
       },
-      "missing": 4901,
+      "missing": 4861,
       "sources": {
         "en-credit": 15,
         "ja-credit": 32,
@@ -51,16 +52,16 @@
     }
   },
   "since2000": {
-    "all_three": 3068,
+    "all_three": 3071,
     "genres": {
       "added": 1035,
-      "filled": 3877,
+      "filled": 3875,
       "grades": {
         "A": 63,
-        "C": 3813,
+        "C": 3811,
         "개별 대조": 1
       },
-      "missing": 6889,
+      "missing": 6774,
       "sources": {
         "aaf-review": 68,
         "en-genre": 23,
@@ -71,52 +72,52 @@
       }
     },
     "ko": {
-      "added": 5450,
+      "added": 5394,
       "domestic_archive": {
         "program": 108,
         "schedule": 48,
         "service": 153
       },
-      "filled": 7035,
+      "filled": 6972,
       "grades": {
         "A": 529,
         "B": 46,
-        "C": 6457,
+        "C": 6394,
         "개별 대조": 3
       },
-      "latin_only": 309,
-      "missing": 3731,
+      "latin_only": 304,
+      "missing": 3677,
       "notation": {
         "edition": 8,
-        "season": 157
+        "season": 155
       },
       "preferred_latin": 16,
-      "proposals": 585,
+      "proposals": 578,
       "sources": {
         "aaf-review": 85,
-        "interwiki": 25,
-        "ko-anime": 671,
-        "ko-common": 3284,
+        "interwiki": 24,
+        "ko-anime": 666,
+        "ko-common": 3256,
         "ko-film": 18,
         "ko-institution": 8,
         "ko-kobis": 38,
-        "ko-lexicon": 159,
-        "ko-local": 104,
+        "ko-lexicon": 158,
+        "ko-local": 102,
         "ko-service": 370,
-        "ko-usage": 688
+        "ko-usage": 669
       },
-      "with_proposals": 7620
+      "with_proposals": 7550
     },
-    "rows": 10766,
+    "rows": 10649,
     "studios": {
       "added": 918,
-      "filled": 5672,
+      "filled": 5643,
       "grades": {
         "A": 7,
         "C": 911,
-        "ungraded": 4754
+        "ungraded": 4725
       },
-      "missing": 5094,
+      "missing": 5006,
       "sources": {
         "en-credit": 71,
         "ja-credit": 736,
@@ -128,15 +129,15 @@
   },
   "since2000_by_format": {
     "ONA": {
-      "all_three": 37,
+      "all_three": 38,
       "genres": {
         "added": 13,
-        "filled": 101,
+        "filled": 102,
         "grades": {
           "A": 31,
-          "C": 70
+          "C": 71
         },
-        "missing": 482,
+        "missing": 481,
         "sources": {
           "aaf-review": 1,
           "en-genre": 1,
@@ -144,39 +145,39 @@
         }
       },
       "ko": {
-        "added": 130,
+        "added": 132,
         "domestic_archive": {
           "program": 1,
           "service": 18
         },
-        "filled": 218,
+        "filled": 220,
         "grades": {
           "A": 52,
-          "C": 166
+          "C": 168
         },
         "latin_only": 11,
-        "missing": 365,
+        "missing": 363,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {
           "aaf-review": 2,
           "interwiki": 4,
-          "ko-common": 101,
+          "ko-common": 103,
           "ko-service": 19,
           "ko-usage": 4
         },
-        "with_proposals": 218
+        "with_proposals": 220
       },
       "rows": 583,
       "studios": {
         "added": 139,
-        "filled": 147,
+        "filled": 150,
         "grades": {
           "C": 139,
-          "ungraded": 8
+          "ungraded": 11
         },
-        "missing": 436,
+        "missing": 433,
         "sources": {
           "en-credit": 16,
           "ja-credit": 123
@@ -191,7 +192,7 @@
         "grades": {
           "C": 220
         },
-        "missing": 1622,
+        "missing": 1615,
         "sources": {
           "en-genre": 3,
           "ja-anime-category": 15,
@@ -199,18 +200,18 @@
         }
       },
       "ko": {
-        "added": 190,
+        "added": 189,
         "domestic_archive": {
           "program": 3,
           "service": 16
         },
         "filled": 240,
         "grades": {
-          "A": 19,
-          "C": 221
+          "A": 20,
+          "C": 220
         },
         "latin_only": 13,
-        "missing": 1602,
+        "missing": 1595,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -218,13 +219,13 @@
           "aaf-review": 2,
           "interwiki": 3,
           "ko-anime": 4,
-          "ko-common": 161,
+          "ko-common": 160,
           "ko-service": 19,
           "ko-usage": 1
         },
         "with_proposals": 240
       },
-      "rows": 1842,
+      "rows": 1835,
       "studios": {
         "added": 122,
         "filled": 242,
@@ -232,7 +233,7 @@
           "C": 122,
           "ungraded": 120
         },
-        "missing": 1600,
+        "missing": 1593,
         "sources": {
           "en-credit": 24,
           "ja-credit": 91,
@@ -244,25 +245,25 @@
       "all_three": 3,
       "genres": {
         "added": 1,
-        "filled": 22,
+        "filled": 21,
         "grades": {
-          "C": 22
+          "C": 21
         },
-        "missing": 133,
+        "missing": 132,
         "sources": {
           "ja-anime-category": 1
         }
       },
       "ko": {
-        "added": 27,
+        "added": 28,
         "domestic_archive": {},
-        "filled": 40,
+        "filled": 41,
         "grades": {
           "A": 3,
-          "C": 37
+          "C": 38
         },
         "latin_only": 3,
-        "missing": 115,
+        "missing": 112,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -270,11 +271,11 @@
           "ko-common": 10,
           "ko-lexicon": 1,
           "ko-local": 3,
-          "ko-usage": 13
+          "ko-usage": 14
         },
-        "with_proposals": 40
+        "with_proposals": 41
       },
-      "rows": 155,
+      "rows": 153,
       "studios": {
         "added": 4,
         "filled": 38,
@@ -282,7 +283,7 @@
           "C": 4,
           "ungraded": 34
         },
-        "missing": 117,
+        "missing": 115,
         "sources": {
           "ja-credit": 3,
           "syoboi": 1
@@ -293,12 +294,12 @@
       "all_three": 2820,
       "genres": {
         "added": 979,
-        "filled": 2967,
+        "filled": 2965,
         "grades": {
           "A": 23,
-          "C": 2944
+          "C": 2942
         },
-        "missing": 3024,
+        "missing": 2963,
         "sources": {
           "aaf-review": 67,
           "en-genre": 19,
@@ -309,49 +310,49 @@
         }
       },
       "ko": {
-        "added": 4497,
+        "added": 4441,
         "domestic_archive": {
           "program": 101,
           "schedule": 45,
           "service": 91
         },
-        "filled": 5406,
+        "filled": 5350,
         "grades": {
-          "A": 410,
+          "A": 409,
           "B": 8,
-          "C": 4988
+          "C": 4933
         },
-        "latin_only": 257,
-        "missing": 585,
+        "latin_only": 253,
+        "missing": 578,
         "notation": {
           "edition": 8,
-          "season": 157
+          "season": 155
         },
         "preferred_latin": 16,
-        "proposals": 585,
+        "proposals": 578,
         "sources": {
           "aaf-review": 81,
-          "interwiki": 18,
-          "ko-anime": 664,
-          "ko-common": 2507,
+          "interwiki": 17,
+          "ko-anime": 659,
+          "ko-common": 2481,
           "ko-institution": 8,
-          "ko-lexicon": 157,
-          "ko-local": 101,
+          "ko-lexicon": 156,
+          "ko-local": 99,
           "ko-service": 298,
-          "ko-usage": 663
+          "ko-usage": 642
         },
-        "with_proposals": 5991
+        "with_proposals": 5928
       },
-      "rows": 5991,
+      "rows": 5928,
       "studios": {
         "added": 628,
-        "filled": 4685,
+        "filled": 4655,
         "grades": {
           "A": 7,
           "C": 621,
-          "ungraded": 4057
+          "ungraded": 4027
         },
-        "missing": 1306,
+        "missing": 1273,
         "sources": {
           "en-credit": 28,
           "ja-credit": 514,
@@ -362,7 +363,7 @@
       }
     },
     "극장판": {
-      "all_three": 184,
+      "all_three": 186,
       "genres": {
         "added": 23,
         "filled": 516,
@@ -371,7 +372,7 @@
           "C": 506,
           "개별 대조": 1
         },
-        "missing": 1487,
+        "missing": 1448,
         "sources": {
           "ja-anime-category": 23
         }
@@ -383,38 +384,38 @@
           "schedule": 3,
           "service": 28
         },
-        "filled": 1085,
+        "filled": 1078,
         "grades": {
           "A": 45,
           "B": 38,
-          "C": 1000,
+          "C": 993,
           "개별 대조": 2
         },
-        "latin_only": 24,
-        "missing": 918,
+        "latin_only": 23,
+        "missing": 886,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {
           "ko-anime": 3,
-          "ko-common": 484,
+          "ko-common": 483,
           "ko-film": 18,
           "ko-kobis": 38,
           "ko-lexicon": 1,
           "ko-service": 34,
-          "ko-usage": 7
+          "ko-usage": 8
         },
-        "with_proposals": 1085
+        "with_proposals": 1078
       },
-      "rows": 2003,
+      "rows": 1964,
       "studios": {
         "added": 25,
-        "filled": 552,
+        "filled": 550,
         "grades": {
           "C": 25,
-          "ungraded": 527
+          "ungraded": 525
         },
-        "missing": 1451,
+        "missing": 1414,
         "sources": {
           "en-credit": 3,
           "ja-credit": 5,
@@ -466,7 +467,7 @@
         "grades": {
           "C": 1
         },
-        "missing": 33,
+        "missing": 32,
         "sources": {}
       },
       "ko": {
@@ -477,7 +478,7 @@
           "C": 1
         },
         "latin_only": 0,
-        "missing": 33,
+        "missing": 32,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -486,12 +487,12 @@
         },
         "with_proposals": 1
       },
-      "rows": 34,
+      "rows": 33,
       "studios": {
         "added": 0,
         "filled": 0,
         "grades": {},
-        "missing": 34,
+        "missing": 33,
         "sources": {}
       }
     },
@@ -501,7 +502,7 @@
         "added": 0,
         "filled": 0,
         "grades": {},
-        "missing": 7,
+        "missing": 6,
         "sources": {}
       },
       "ko": {
@@ -512,19 +513,19 @@
           "C": 1
         },
         "latin_only": 1,
-        "missing": 6,
+        "missing": 5,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {},
         "with_proposals": 1
       },
-      "rows": 7,
+      "rows": 6,
       "studios": {
         "added": 0,
         "filled": 0,
         "grades": {},
-        "missing": 7,
+        "missing": 6,
         "sources": {}
       }
     },
@@ -536,15 +537,15 @@
         "grades": {
           "C": 39
         },
-        "missing": 50,
+        "missing": 48,
         "sources": {}
       },
       "ko": {
-        "added": 14,
+        "added": 12,
         "domestic_archive": {},
-        "filled": 33,
+        "filled": 31,
         "grades": {
-          "C": 33
+          "C": 31
         },
         "latin_only": 0,
         "missing": 56,
@@ -552,18 +553,18 @@
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {
-          "ko-common": 14
+          "ko-common": 12
         },
-        "with_proposals": 33
+        "with_proposals": 31
       },
-      "rows": 89,
+      "rows": 87,
       "studios": {
         "added": 0,
         "filled": 4,
         "grades": {
           "ungraded": 4
         },
-        "missing": 85,
+        "missing": 83,
         "sources": {}
       }
     },
@@ -575,32 +576,32 @@
         "grades": {
           "C": 11
         },
-        "missing": 20,
+        "missing": 18,
         "sources": {}
       },
       "ko": {
         "added": 3,
         "domestic_archive": {},
-        "filled": 7,
+        "filled": 6,
         "grades": {
-          "C": 7
+          "C": 6
         },
         "latin_only": 0,
-        "missing": 24,
+        "missing": 23,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {
           "ko-common": 3
         },
-        "with_proposals": 7
+        "with_proposals": 6
       },
-      "rows": 31,
+      "rows": 29,
       "studios": {
         "added": 0,
         "filled": 0,
         "grades": {},
-        "missing": 31,
+        "missing": 29,
         "sources": {}
       }
     },
@@ -641,16 +642,16 @@
     }
   },
   "total": {
-    "all_three": 3173,
+    "all_three": 3178,
     "genres": {
       "added": 1051,
-      "filled": 4884,
+      "filled": 4882,
       "grades": {
         "A": 63,
-        "C": 4820,
+        "C": 4818,
         "개별 대조": 1
       },
-      "missing": 11294,
+      "missing": 11139,
       "sources": {
         "aaf-review": 68,
         "en-genre": 23,
@@ -661,52 +662,52 @@
       }
     },
     "ko": {
-      "added": 5472,
+      "added": 5417,
       "domestic_archive": {
         "program": 108,
         "schedule": 48,
         "service": 153
       },
-      "filled": 7511,
+      "filled": 7448,
       "grades": {
         "A": 538,
         "B": 52,
-        "C": 6918,
+        "C": 6855,
         "개별 대조": 3
       },
-      "latin_only": 310,
-      "missing": 8667,
+      "latin_only": 305,
+      "missing": 8573,
       "notation": {
         "edition": 8,
-        "season": 157
+        "season": 155
       },
       "preferred_latin": 16,
-      "proposals": 585,
+      "proposals": 578,
       "sources": {
         "aaf-review": 85,
-        "interwiki": 25,
-        "ko-anime": 693,
-        "ko-common": 3284,
+        "interwiki": 24,
+        "ko-anime": 688,
+        "ko-common": 3256,
         "ko-film": 18,
         "ko-institution": 8,
         "ko-kobis": 38,
-        "ko-lexicon": 159,
-        "ko-local": 104,
+        "ko-lexicon": 158,
+        "ko-local": 102,
         "ko-service": 370,
-        "ko-usage": 688
+        "ko-usage": 670
       },
-      "with_proposals": 8096
+      "with_proposals": 8026
     },
-    "rows": 16178,
+    "rows": 16021,
     "studios": {
       "added": 990,
-      "filled": 6183,
+      "filled": 6154,
       "grades": {
         "A": 7,
         "C": 983,
-        "ungraded": 5193
+        "ungraded": 5164
       },
-      "missing": 9995,
+      "missing": 9867,
       "sources": {
         "en-credit": 86,
         "ja-credit": 768,
@@ -1041,7 +1042,7 @@
         "grades": {
           "C": 1
         },
-        "missing": 24,
+        "missing": 23,
         "sources": {}
       },
       "ko": {
@@ -1050,19 +1051,19 @@
         "filled": 0,
         "grades": {},
         "latin_only": 0,
-        "missing": 25,
+        "missing": 24,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {},
         "with_proposals": 0
       },
-      "rows": 25,
+      "rows": 24,
       "studios": {
         "added": 0,
         "filled": 0,
         "grades": {},
-        "missing": 25,
+        "missing": 24,
         "sources": {}
       }
     },
@@ -2464,7 +2465,7 @@
         "grades": {
           "C": 7
         },
-        "missing": 44,
+        "missing": 43,
         "sources": {
           "ja-genre": 1
         }
@@ -2477,7 +2478,7 @@
           "C": 2
         },
         "latin_only": 0,
-        "missing": 49,
+        "missing": 48,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -2486,7 +2487,7 @@
         },
         "with_proposals": 2
       },
-      "rows": 51,
+      "rows": 50,
       "studios": {
         "added": 2,
         "filled": 5,
@@ -2494,7 +2495,7 @@
           "C": 2,
           "ungraded": 3
         },
-        "missing": 46,
+        "missing": 45,
         "sources": {
           "en-credit": 1,
           "ja-credit": 1
@@ -2711,7 +2712,7 @@
         "grades": {
           "C": 15
         },
-        "missing": 39,
+        "missing": 38,
         "sources": {}
       },
       "ko": {
@@ -2722,21 +2723,21 @@
           "C": 11
         },
         "latin_only": 0,
-        "missing": 43,
+        "missing": 42,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {},
         "with_proposals": 11
       },
-      "rows": 54,
+      "rows": 53,
       "studios": {
         "added": 0,
         "filled": 2,
         "grades": {
           "ungraded": 2
         },
-        "missing": 52,
+        "missing": 51,
         "sources": {}
       }
     },
@@ -2748,7 +2749,7 @@
         "grades": {
           "C": 18
         },
-        "missing": 35,
+        "missing": 33,
         "sources": {}
       },
       "ko": {
@@ -2760,21 +2761,21 @@
           "C": 12
         },
         "latin_only": 0,
-        "missing": 40,
+        "missing": 38,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {},
         "with_proposals": 13
       },
-      "rows": 53,
+      "rows": 51,
       "studios": {
         "added": 0,
         "filled": 4,
         "grades": {
           "ungraded": 4
         },
-        "missing": 49,
+        "missing": 47,
         "sources": {}
       }
     },
@@ -2786,7 +2787,7 @@
         "grades": {
           "C": 22
         },
-        "missing": 46,
+        "missing": 44,
         "sources": {}
       },
       "ko": {
@@ -2798,14 +2799,14 @@
           "C": 12
         },
         "latin_only": 0,
-        "missing": 55,
+        "missing": 53,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {},
         "with_proposals": 13
       },
-      "rows": 68,
+      "rows": 66,
       "studios": {
         "added": 2,
         "filled": 7,
@@ -2813,7 +2814,7 @@
           "C": 2,
           "ungraded": 5
         },
-        "missing": 61,
+        "missing": 59,
         "sources": {
           "en-credit": 1,
           "syoboi": 1
@@ -2828,7 +2829,7 @@
         "grades": {
           "C": 25
         },
-        "missing": 57,
+        "missing": 53,
         "sources": {}
       },
       "ko": {
@@ -2840,14 +2841,14 @@
           "C": 14
         },
         "latin_only": 0,
-        "missing": 67,
+        "missing": 63,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {},
         "with_proposals": 15
       },
-      "rows": 82,
+      "rows": 78,
       "studios": {
         "added": 2,
         "filled": 6,
@@ -2855,7 +2856,7 @@
           "C": 2,
           "ungraded": 4
         },
-        "missing": 76,
+        "missing": 72,
         "sources": {
           "madb": 2
         }
@@ -2908,7 +2909,7 @@
         "grades": {
           "C": 27
         },
-        "missing": 55,
+        "missing": 53,
         "sources": {}
       },
       "ko": {
@@ -2919,33 +2920,33 @@
           "C": 8
         },
         "latin_only": 0,
-        "missing": 74,
+        "missing": 72,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {},
         "with_proposals": 8
       },
-      "rows": 82,
+      "rows": 80,
       "studios": {
         "added": 0,
         "filled": 2,
         "grades": {
           "ungraded": 2
         },
-        "missing": 80,
+        "missing": 78,
         "sources": {}
       }
     },
     "1983": {
-      "all_three": 2,
+      "all_three": 3,
       "genres": {
         "added": 1,
         "filled": 29,
         "grades": {
           "C": 29
         },
-        "missing": 55,
+        "missing": 53,
         "sources": {
           "ja-genre": 1
         }
@@ -2958,7 +2959,7 @@
           "C": 18
         },
         "latin_only": 0,
-        "missing": 66,
+        "missing": 64,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -2967,7 +2968,7 @@
         },
         "with_proposals": 18
       },
-      "rows": 84,
+      "rows": 82,
       "studios": {
         "added": 3,
         "filled": 7,
@@ -2975,7 +2976,7 @@
           "C": 3,
           "ungraded": 4
         },
-        "missing": 77,
+        "missing": 75,
         "sources": {
           "en-credit": 1,
           "ja-credit": 1,
@@ -2991,7 +2992,7 @@
         "grades": {
           "C": 29
         },
-        "missing": 69,
+        "missing": 68,
         "sources": {
           "ja-anime-category": 1
         }
@@ -3004,7 +3005,7 @@
           "C": 12
         },
         "latin_only": 0,
-        "missing": 86,
+        "missing": 85,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -3013,7 +3014,7 @@
         },
         "with_proposals": 12
       },
-      "rows": 98,
+      "rows": 97,
       "studios": {
         "added": 5,
         "filled": 10,
@@ -3021,7 +3022,7 @@
           "C": 5,
           "ungraded": 5
         },
-        "missing": 88,
+        "missing": 87,
         "sources": {
           "en-credit": 2,
           "madb": 1,
@@ -3037,7 +3038,7 @@
         "grades": {
           "C": 29
         },
-        "missing": 103,
+        "missing": 100,
         "sources": {}
       },
       "ko": {
@@ -3048,7 +3049,7 @@
           "C": 14
         },
         "latin_only": 0,
-        "missing": 118,
+        "missing": 115,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -3057,7 +3058,7 @@
         },
         "with_proposals": 14
       },
-      "rows": 132,
+      "rows": 129,
       "studios": {
         "added": 1,
         "filled": 7,
@@ -3065,7 +3066,7 @@
           "C": 1,
           "ungraded": 6
         },
-        "missing": 125,
+        "missing": 122,
         "sources": {
           "ja-credit": 1
         }
@@ -3119,7 +3120,7 @@
         "grades": {
           "C": 36
         },
-        "missing": 153,
+        "missing": 151,
         "sources": {}
       },
       "ko": {
@@ -3130,7 +3131,7 @@
           "C": 15
         },
         "latin_only": 0,
-        "missing": 174,
+        "missing": 172,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -3139,7 +3140,7 @@
         },
         "with_proposals": 15
       },
-      "rows": 189,
+      "rows": 187,
       "studios": {
         "added": 1,
         "filled": 5,
@@ -3147,7 +3148,7 @@
           "C": 1,
           "ungraded": 4
         },
-        "missing": 184,
+        "missing": 182,
         "sources": {
           "madb": 1
         }
@@ -3201,7 +3202,7 @@
         "grades": {
           "C": 49
         },
-        "missing": 225,
+        "missing": 223,
         "sources": {
           "ja-genre": 1
         }
@@ -3214,7 +3215,7 @@
           "C": 19
         },
         "latin_only": 0,
-        "missing": 255,
+        "missing": 253,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -3223,7 +3224,7 @@
         },
         "with_proposals": 19
       },
-      "rows": 274,
+      "rows": 272,
       "studios": {
         "added": 2,
         "filled": 27,
@@ -3231,7 +3232,7 @@
           "C": 2,
           "ungraded": 25
         },
-        "missing": 247,
+        "missing": 245,
         "sources": {
           "en-credit": 1,
           "ja-credit": 1
@@ -3246,7 +3247,7 @@
         "grades": {
           "C": 34
         },
-        "missing": 189,
+        "missing": 188,
         "sources": {}
       },
       "ko": {
@@ -3257,14 +3258,14 @@
           "C": 9
         },
         "latin_only": 0,
-        "missing": 214,
+        "missing": 213,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {},
         "with_proposals": 9
       },
-      "rows": 223,
+      "rows": 222,
       "studios": {
         "added": 2,
         "filled": 13,
@@ -3272,7 +3273,7 @@
           "C": 2,
           "ungraded": 11
         },
-        "missing": 210,
+        "missing": 209,
         "sources": {
           "madb": 2
         }
@@ -3286,7 +3287,7 @@
         "grades": {
           "C": 37
         },
-        "missing": 214,
+        "missing": 212,
         "sources": {
           "ja-anime-category": 1
         }
@@ -3300,7 +3301,7 @@
           "C": 18
         },
         "latin_only": 0,
-        "missing": 232,
+        "missing": 230,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -3309,7 +3310,7 @@
         },
         "with_proposals": 19
       },
-      "rows": 251,
+      "rows": 249,
       "studios": {
         "added": 6,
         "filled": 17,
@@ -3317,7 +3318,7 @@
           "C": 6,
           "ungraded": 11
         },
-        "missing": 234,
+        "missing": 232,
         "sources": {
           "en-credit": 1,
           "ja-credit": 2,
@@ -3420,7 +3421,7 @@
         "grades": {
           "C": 45
         },
-        "missing": 242,
+        "missing": 241,
         "sources": {
           "ja-anime-category": 1
         }
@@ -3433,7 +3434,7 @@
           "C": 23
         },
         "latin_only": 0,
-        "missing": 264,
+        "missing": 263,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -3442,7 +3443,7 @@
         },
         "with_proposals": 23
       },
-      "rows": 287,
+      "rows": 286,
       "studios": {
         "added": 4,
         "filled": 36,
@@ -3450,7 +3451,7 @@
           "C": 4,
           "ungraded": 32
         },
-        "missing": 251,
+        "missing": 250,
         "sources": {
           "ja-credit": 1,
           "madb": 3
@@ -3465,7 +3466,7 @@
         "grades": {
           "C": 46
         },
-        "missing": 237,
+        "missing": 236,
         "sources": {}
       },
       "ko": {
@@ -3477,7 +3478,7 @@
           "C": 23
         },
         "latin_only": 1,
-        "missing": 259,
+        "missing": 258,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -3486,7 +3487,7 @@
         },
         "with_proposals": 24
       },
-      "rows": 283,
+      "rows": 282,
       "studios": {
         "added": 3,
         "filled": 29,
@@ -3494,7 +3495,7 @@
           "C": 3,
           "ungraded": 26
         },
-        "missing": 254,
+        "missing": 253,
         "sources": {
           "ja-credit": 2,
           "madb": 1
@@ -3509,7 +3510,7 @@
         "grades": {
           "C": 60
         },
-        "missing": 220,
+        "missing": 217,
         "sources": {
           "ja-genre": 1
         }
@@ -3523,7 +3524,7 @@
           "C": 24
         },
         "latin_only": 0,
-        "missing": 255,
+        "missing": 252,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -3532,7 +3533,7 @@
         },
         "with_proposals": 25
       },
-      "rows": 280,
+      "rows": 277,
       "studios": {
         "added": 2,
         "filled": 34,
@@ -3540,7 +3541,7 @@
           "C": 2,
           "ungraded": 32
         },
-        "missing": 246,
+        "missing": 243,
         "sources": {
           "ja-credit": 1,
           "syoboi": 1
@@ -3555,7 +3556,7 @@
         "grades": {
           "C": 55
         },
-        "missing": 223,
+        "missing": 220,
         "sources": {
           "ja-genre": 1
         }
@@ -3569,7 +3570,7 @@
           "C": 15
         },
         "latin_only": 0,
-        "missing": 262,
+        "missing": 259,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
@@ -3578,7 +3579,7 @@
         },
         "with_proposals": 16
       },
-      "rows": 278,
+      "rows": 275,
       "studios": {
         "added": 5,
         "filled": 47,
@@ -3586,7 +3587,7 @@
           "C": 5,
           "ungraded": 42
         },
-        "missing": 231,
+        "missing": 228,
         "sources": {
           "en-credit": 1,
           "ja-credit": 3,
@@ -3602,7 +3603,7 @@
         "grades": {
           "C": 66
         },
-        "missing": 242,
+        "missing": 240,
         "sources": {
           "ja-anime-category": 1
         }
@@ -3616,14 +3617,14 @@
           "C": 22
         },
         "latin_only": 0,
-        "missing": 285,
+        "missing": 283,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
         "sources": {},
         "with_proposals": 23
       },
-      "rows": 308,
+      "rows": 306,
       "studios": {
         "added": 3,
         "filled": 60,
@@ -3631,7 +3632,7 @@
           "C": 3,
           "ungraded": 57
         },
-        "missing": 248,
+        "missing": 246,
         "sources": {
           "ja-credit": 2,
           "madb": 1
@@ -3639,20 +3640,20 @@
       }
     },
     "1999": {
-      "all_three": 13,
+      "all_three": 14,
       "genres": {
         "added": 3,
         "filled": 71,
         "grades": {
           "C": 71
         },
-        "missing": 239,
+        "missing": 235,
         "sources": {
           "ja-anime-category": 3
         }
       },
       "ko": {
-        "added": 0,
+        "added": 1,
         "domestic_archive": {},
         "filled": 34,
         "grades": {
@@ -3660,14 +3661,16 @@
           "C": 30
         },
         "latin_only": 0,
-        "missing": 276,
+        "missing": 272,
         "notation": {},
         "preferred_latin": 0,
         "proposals": 0,
-        "sources": {},
+        "sources": {
+          "ko-usage": 1
+        },
         "with_proposals": 34
       },
-      "rows": 310,
+      "rows": 306,
       "studios": {
         "added": 10,
         "filled": 79,
@@ -3675,7 +3678,7 @@
           "C": 10,
           "ungraded": 69
         },
-        "missing": 231,
+        "missing": 227,
         "sources": {
           "en-credit": 1,
           "ja-credit": 7,
@@ -3687,11 +3690,11 @@
       "all_three": 40,
       "genres": {
         "added": 18,
-        "filled": 78,
+        "filled": 79,
         "grades": {
-          "C": 78
+          "C": 79
         },
-        "missing": 175,
+        "missing": 172,
         "sources": {
           "ja-anime-category": 16,
           "ja-genre": 2
@@ -3705,7 +3708,7 @@
           "C": 115
         },
         "latin_only": 2,
-        "missing": 138,
+        "missing": 136,
         "notation": {
           "season": 3
         },
@@ -3720,7 +3723,7 @@
         },
         "with_proposals": 146
       },
-      "rows": 253,
+      "rows": 251,
       "studios": {
         "added": 18,
         "filled": 63,
@@ -3728,7 +3731,7 @@
           "C": 18,
           "ungraded": 45
         },
-        "missing": 190,
+        "missing": 188,
         "sources": {
           "ja-credit": 18
         }
@@ -3738,30 +3741,30 @@
       "all_three": 61,
       "genres": {
         "added": 11,
-        "filled": 102,
+        "filled": 100,
         "grades": {
           "A": 2,
-          "C": 100
+          "C": 98
         },
-        "missing": 182,
+        "missing": 181,
         "sources": {
           "ja-anime-category": 7,
           "ja-genre": 4
         }
       },
       "ko": {
-        "added": 113,
+        "added": 112,
         "domestic_archive": {
           "service": 2
         },
-        "filled": 147,
+        "filled": 146,
         "grades": {
           "A": 4,
           "B": 1,
-          "C": 142
+          "C": 141
         },
         "latin_only": 5,
-        "missing": 137,
+        "missing": 135,
         "notation": {
           "season": 4
         },
@@ -3776,11 +3779,11 @@
           "ko-institution": 1,
           "ko-lexicon": 6,
           "ko-service": 2,
-          "ko-usage": 18
+          "ko-usage": 17
         },
-        "with_proposals": 171
+        "with_proposals": 170
       },
-      "rows": 284,
+      "rows": 281,
       "studios": {
         "added": 30,
         "filled": 101,
@@ -3788,7 +3791,7 @@
           "C": 30,
           "ungraded": 71
         },
-        "missing": 183,
+        "missing": 180,
         "sources": {
           "en-credit": 4,
           "ja-credit": 26
@@ -3799,28 +3802,28 @@
       "all_three": 68,
       "genres": {
         "added": 16,
-        "filled": 104,
+        "filled": 105,
         "grades": {
-          "C": 104
+          "C": 105
         },
-        "missing": 203,
+        "missing": 198,
         "sources": {
           "en-genre": 1,
           "ja-anime-category": 15
         }
       },
       "ko": {
-        "added": 99,
+        "added": 98,
         "domestic_archive": {
           "service": 3
         },
-        "filled": 139,
+        "filled": 138,
         "grades": {
           "A": 3,
-          "C": 136
+          "C": 135
         },
-        "latin_only": 3,
-        "missing": 168,
+        "latin_only": 2,
+        "missing": 165,
         "notation": {
           "season": 3
         },
@@ -3830,15 +3833,15 @@
           "aaf-review": 1,
           "interwiki": 1,
           "ko-anime": 14,
-          "ko-common": 66,
+          "ko-common": 65,
           "ko-film": 2,
           "ko-lexicon": 3,
           "ko-service": 3,
           "ko-usage": 9
         },
-        "with_proposals": 163
+        "with_proposals": 162
       },
-      "rows": 307,
+      "rows": 303,
       "studios": {
         "added": 29,
         "filled": 101,
@@ -3846,7 +3849,7 @@
           "C": 29,
           "ungraded": 72
         },
-        "missing": 206,
+        "missing": 202,
         "sources": {
           "en-credit": 4,
           "ja-credit": 25
@@ -3862,32 +3865,32 @@
           "A": 1,
           "C": 107
         },
-        "missing": 205,
+        "missing": 200,
         "sources": {
           "ja-anime-category": 18,
           "ja-genre": 1
         }
       },
       "ko": {
-        "added": 116,
+        "added": 115,
         "domestic_archive": {
           "service": 1
         },
-        "filled": 151,
+        "filled": 150,
         "grades": {
           "A": 5,
           "B": 1,
-          "C": 145
+          "C": 144
         },
         "latin_only": 11,
-        "missing": 162,
+        "missing": 158,
         "notation": {
           "season": 2
         },
         "preferred_latin": 0,
-        "proposals": 25,
+        "proposals": 23,
         "sources": {
-          "interwiki": 2,
+          "interwiki": 1,
           "ko-anime": 7,
           "ko-common": 77,
           "ko-institution": 1,
@@ -3896,9 +3899,9 @@
           "ko-service": 1,
           "ko-usage": 19
         },
-        "with_proposals": 176
+        "with_proposals": 173
       },
-      "rows": 313,
+      "rows": 308,
       "studios": {
         "added": 28,
         "filled": 127,
@@ -3906,7 +3909,7 @@
           "C": 28,
           "ungraded": 99
         },
-        "missing": 186,
+        "missing": 181,
         "sources": {
           "en-credit": 3,
           "ja-credit": 24,
@@ -3922,7 +3925,7 @@
         "grades": {
           "C": 120
         },
-        "missing": 219,
+        "missing": 218,
         "sources": {
           "en-genre": 1,
           "ja-anime-category": 8,
@@ -3940,12 +3943,12 @@
           "C": 175
         },
         "latin_only": 7,
-        "missing": 162,
+        "missing": 161,
         "notation": {
           "season": 6
         },
         "preferred_latin": 1,
-        "proposals": 26,
+        "proposals": 25,
         "sources": {
           "ko-anime": 12,
           "ko-common": 89,
@@ -3954,9 +3957,9 @@
           "ko-service": 1,
           "ko-usage": 13
         },
-        "with_proposals": 203
+        "with_proposals": 202
       },
-      "rows": 339,
+      "rows": 338,
       "studios": {
         "added": 31,
         "filled": 139,
@@ -3964,7 +3967,7 @@
           "C": 31,
           "ungraded": 108
         },
-        "missing": 200,
+        "missing": 199,
         "sources": {
           "en-credit": 3,
           "ja-credit": 28
@@ -3975,54 +3978,54 @@
       "all_three": 82,
       "genres": {
         "added": 19,
-        "filled": 102,
+        "filled": 101,
         "grades": {
           "A": 1,
-          "C": 101
+          "C": 100
         },
-        "missing": 220,
+        "missing": 214,
         "sources": {
           "ja-anime-category": 15,
           "ja-genre": 4
         }
       },
       "ko": {
-        "added": 148,
+        "added": 145,
         "domestic_archive": {
           "schedule": 1,
           "service": 4
         },
-        "filled": 182,
+        "filled": 178,
         "grades": {
-          "A": 11,
-          "C": 171
+          "A": 10,
+          "C": 168
         },
         "latin_only": 10,
-        "missing": 140,
+        "missing": 137,
         "notation": {
           "season": 6
         },
         "preferred_latin": 1,
         "proposals": 24,
         "sources": {
-          "ko-anime": 22,
-          "ko-common": 94,
+          "ko-anime": 21,
+          "ko-common": 93,
           "ko-lexicon": 8,
-          "ko-local": 5,
+          "ko-local": 4,
           "ko-service": 5,
           "ko-usage": 14
         },
-        "with_proposals": 206
+        "with_proposals": 202
       },
-      "rows": 322,
+      "rows": 315,
       "studios": {
         "added": 20,
-        "filled": 147,
+        "filled": 145,
         "grades": {
           "C": 20,
-          "ungraded": 127
+          "ungraded": 125
         },
-        "missing": 175,
+        "missing": 170,
         "sources": {
           "en-credit": 3,
           "ja-credit": 15,
@@ -4031,58 +4034,58 @@
       }
     },
     "2006": {
-      "all_three": 132,
+      "all_three": 133,
       "genres": {
         "added": 22,
         "filled": 169,
         "grades": {
           "C": 169
         },
-        "missing": 242,
+        "missing": 236,
         "sources": {
           "ja-anime-category": 17,
           "ja-genre": 5
         }
       },
       "ko": {
-        "added": 197,
+        "added": 194,
         "domestic_archive": {
           "schedule": 1
         },
-        "filled": 243,
+        "filled": 240,
         "grades": {
           "A": 4,
-          "C": 239
+          "C": 236
         },
-        "latin_only": 16,
-        "missing": 168,
+        "latin_only": 15,
+        "missing": 165,
         "notation": {
           "season": 4
         },
         "preferred_latin": 1,
-        "proposals": 29,
+        "proposals": 28,
         "sources": {
           "aaf-review": 3,
           "interwiki": 2,
           "ko-anime": 23,
-          "ko-common": 118,
+          "ko-common": 115,
           "ko-film": 1,
           "ko-lexicon": 24,
           "ko-local": 2,
           "ko-service": 1,
           "ko-usage": 23
         },
-        "with_proposals": 272
+        "with_proposals": 268
       },
-      "rows": 411,
+      "rows": 405,
       "studios": {
         "added": 25,
-        "filled": 207,
+        "filled": 206,
         "grades": {
           "C": 25,
-          "ungraded": 182
+          "ungraded": 181
         },
-        "missing": 204,
+        "missing": 199,
         "sources": {
           "en-credit": 3,
           "ja-credit": 22
@@ -4093,11 +4096,11 @@
       "all_three": 110,
       "genres": {
         "added": 29,
-        "filled": 151,
+        "filled": 152,
         "grades": {
-          "C": 151
+          "C": 152
         },
-        "missing": 253,
+        "missing": 248,
         "sources": {
           "aaf-review": 1,
           "en-genre": 1,
@@ -4106,17 +4109,17 @@
         }
       },
       "ko": {
-        "added": 176,
+        "added": 175,
         "domestic_archive": {
           "service": 2
         },
-        "filled": 227,
+        "filled": 226,
         "grades": {
           "A": 4,
-          "C": 223
+          "C": 222
         },
         "latin_only": 10,
-        "missing": 177,
+        "missing": 174,
         "notation": {
           "season": 6
         },
@@ -4125,23 +4128,23 @@
         "sources": {
           "aaf-review": 2,
           "ko-anime": 31,
-          "ko-common": 103,
+          "ko-common": 102,
           "ko-lexicon": 14,
           "ko-local": 2,
           "ko-service": 2,
           "ko-usage": 22
         },
-        "with_proposals": 278
+        "with_proposals": 277
       },
-      "rows": 404,
+      "rows": 400,
       "studios": {
         "added": 22,
-        "filled": 206,
+        "filled": 205,
         "grades": {
           "C": 22,
-          "ungraded": 184
+          "ungraded": 183
         },
-        "missing": 198,
+        "missing": 195,
         "sources": {
           "en-credit": 5,
           "ja-credit": 15,
@@ -4157,7 +4160,7 @@
         "grades": {
           "C": 150
         },
-        "missing": 289,
+        "missing": 282,
         "sources": {
           "ja-anime-category": 35,
           "ja-genre": 6,
@@ -4165,19 +4168,19 @@
         }
       },
       "ko": {
-        "added": 186,
+        "added": 183,
         "domestic_archive": {
           "schedule": 1,
           "service": 3
         },
-        "filled": 227,
+        "filled": 224,
         "grades": {
           "A": 5,
           "B": 1,
-          "C": 221
+          "C": 218
         },
         "latin_only": 9,
-        "missing": 212,
+        "missing": 208,
         "notation": {
           "season": 7
         },
@@ -4186,25 +4189,25 @@
         "sources": {
           "aaf-review": 1,
           "interwiki": 1,
-          "ko-anime": 25,
-          "ko-common": 106,
+          "ko-anime": 24,
+          "ko-common": 104,
           "ko-institution": 1,
           "ko-lexicon": 14,
           "ko-local": 1,
           "ko-service": 4,
           "ko-usage": 33
         },
-        "with_proposals": 280
+        "with_proposals": 277
       },
-      "rows": 439,
+      "rows": 432,
       "studios": {
         "added": 34,
-        "filled": 198,
+        "filled": 195,
         "grades": {
           "C": 34,
-          "ungraded": 164
+          "ungraded": 161
         },
-        "missing": 241,
+        "missing": 237,
         "sources": {
           "en-credit": 2,
           "ja-credit": 26,
@@ -4216,11 +4219,11 @@
       "all_three": 93,
       "genres": {
         "added": 21,
-        "filled": 125,
+        "filled": 124,
         "grades": {
-          "C": 125
+          "C": 124
         },
-        "missing": 302,
+        "missing": 295,
         "sources": {
           "ja-anime-category": 15,
           "ja-genre": 5,
@@ -4228,19 +4231,19 @@
         }
       },
       "ko": {
-        "added": 162,
+        "added": 159,
         "domestic_archive": {
           "schedule": 1,
           "service": 4
         },
-        "filled": 212,
+        "filled": 208,
         "grades": {
           "A": 11,
           "B": 4,
-          "C": 197
+          "C": 193
         },
-        "latin_only": 8,
-        "missing": 215,
+        "latin_only": 7,
+        "missing": 211,
         "notation": {
           "season": 4
         },
@@ -4249,7 +4252,7 @@
         "sources": {
           "aaf-review": 1,
           "ko-anime": 22,
-          "ko-common": 85,
+          "ko-common": 82,
           "ko-institution": 2,
           "ko-kobis": 2,
           "ko-lexicon": 11,
@@ -4257,17 +4260,17 @@
           "ko-service": 5,
           "ko-usage": 29
         },
-        "with_proposals": 253
+        "with_proposals": 249
       },
-      "rows": 427,
+      "rows": 419,
       "studios": {
         "added": 30,
-        "filled": 181,
+        "filled": 179,
         "grades": {
           "C": 30,
-          "ungraded": 151
+          "ungraded": 149
         },
-        "missing": 246,
+        "missing": 240,
         "sources": {
           "en-credit": 2,
           "ja-credit": 26,
@@ -4283,25 +4286,25 @@
         "grades": {
           "C": 120
         },
-        "missing": 311,
+        "missing": 305,
         "sources": {
           "ja-anime-category": 27,
           "ja-genre": 6
         }
       },
       "ko": {
-        "added": 161,
+        "added": 157,
         "domestic_archive": {
           "service": 3
         },
-        "filled": 202,
+        "filled": 198,
         "grades": {
           "A": 4,
           "B": 1,
-          "C": 197
+          "C": 193
         },
         "latin_only": 6,
-        "missing": 229,
+        "missing": 227,
         "notation": {
           "season": 5
         },
@@ -4311,25 +4314,25 @@
           "aaf-review": 4,
           "interwiki": 2,
           "ko-anime": 26,
-          "ko-common": 77,
+          "ko-common": 76,
           "ko-film": 1,
           "ko-kobis": 1,
           "ko-lexicon": 10,
           "ko-local": 1,
           "ko-service": 3,
-          "ko-usage": 36
+          "ko-usage": 33
         },
-        "with_proposals": 233
+        "with_proposals": 229
       },
-      "rows": 431,
+      "rows": 425,
       "studios": {
         "added": 35,
-        "filled": 172,
+        "filled": 170,
         "grades": {
           "C": 35,
-          "ungraded": 137
+          "ungraded": 135
         },
-        "missing": 259,
+        "missing": 255,
         "sources": {
           "en-credit": 2,
           "ja-credit": 30,
@@ -4341,29 +4344,29 @@
       "all_three": 93,
       "genres": {
         "added": 25,
-        "filled": 121,
+        "filled": 120,
         "grades": {
-          "C": 121
+          "C": 120
         },
-        "missing": 349,
+        "missing": 348,
         "sources": {
           "ja-anime-category": 23,
           "ja-genre": 2
         }
       },
       "ko": {
-        "added": 187,
+        "added": 186,
         "domestic_archive": {
           "program": 1,
           "schedule": 1,
           "service": 3
         },
-        "filled": 236,
+        "filled": 234,
         "grades": {
           "A": 6,
-          "C": 230
+          "C": 228
         },
-        "latin_only": 13,
+        "latin_only": 12,
         "missing": 234,
         "notation": {
           "edition": 1,
@@ -4374,23 +4377,23 @@
         "sources": {
           "aaf-review": 3,
           "ko-anime": 29,
-          "ko-common": 107,
+          "ko-common": 106,
           "ko-lexicon": 11,
           "ko-local": 1,
           "ko-service": 5,
           "ko-usage": 31
         },
-        "with_proposals": 251
+        "with_proposals": 249
       },
-      "rows": 470,
+      "rows": 468,
       "studios": {
         "added": 28,
-        "filled": 194,
+        "filled": 193,
         "grades": {
           "C": 28,
-          "ungraded": 166
+          "ungraded": 165
         },
-        "missing": 276,
+        "missing": 275,
         "sources": {
           "en-credit": 5,
           "ja-credit": 20,
@@ -4406,7 +4409,7 @@
         "grades": {
           "C": 150
         },
-        "missing": 335,
+        "missing": 332,
         "sources": {
           "aaf-review": 4,
           "ja-anime-category": 25,
@@ -4414,18 +4417,18 @@
         }
       },
       "ko": {
-        "added": 209,
+        "added": 208,
         "domestic_archive": {
           "service": 2
         },
-        "filled": 270,
+        "filled": 268,
         "grades": {
           "A": 9,
           "B": 1,
-          "C": 260
+          "C": 258
         },
         "latin_only": 16,
-        "missing": 215,
+        "missing": 214,
         "notation": {
           "season": 6
         },
@@ -4434,7 +4437,7 @@
         "sources": {
           "aaf-review": 3,
           "interwiki": 2,
-          "ko-anime": 27,
+          "ko-anime": 26,
           "ko-common": 128,
           "ko-film": 4,
           "ko-institution": 1,
@@ -4443,9 +4446,9 @@
           "ko-service": 2,
           "ko-usage": 32
         },
-        "with_proposals": 286
+        "with_proposals": 284
       },
-      "rows": 485,
+      "rows": 482,
       "studios": {
         "added": 34,
         "filled": 224,
@@ -4453,7 +4456,7 @@
           "C": 34,
           "ungraded": 190
         },
-        "missing": 261,
+        "missing": 258,
         "sources": {
           "en-credit": 4,
           "ja-credit": 28,
@@ -4469,7 +4472,7 @@
         "grades": {
           "C": 163
         },
-        "missing": 353,
+        "missing": 341,
         "sources": {
           "aaf-review": 3,
           "ja-anime-category": 30,
@@ -4478,19 +4481,19 @@
         }
       },
       "ko": {
-        "added": 244,
+        "added": 236,
         "domestic_archive": {
           "program": 1,
           "schedule": 1,
           "service": 5
         },
-        "filled": 305,
+        "filled": 296,
         "grades": {
           "A": 14,
-          "C": 291
+          "C": 282
         },
         "latin_only": 9,
-        "missing": 211,
+        "missing": 208,
         "notation": {
           "season": 7
         },
@@ -4499,24 +4502,24 @@
         "sources": {
           "aaf-review": 4,
           "ko-anime": 22,
-          "ko-common": 149,
+          "ko-common": 147,
           "ko-film": 2,
           "ko-lexicon": 14,
           "ko-local": 5,
           "ko-service": 8,
-          "ko-usage": 40
+          "ko-usage": 34
         },
-        "with_proposals": 325
+        "with_proposals": 316
       },
-      "rows": 516,
+      "rows": 504,
       "studios": {
         "added": 36,
-        "filled": 247,
+        "filled": 242,
         "grades": {
           "C": 36,
-          "ungraded": 211
+          "ungraded": 206
         },
-        "missing": 269,
+        "missing": 262,
         "sources": {
           "en-credit": 3,
           "ja-credit": 28,
@@ -4525,14 +4528,14 @@
       }
     },
     "2014": {
-      "all_three": 139,
+      "all_three": 140,
       "genres": {
         "added": 48,
         "filled": 177,
         "grades": {
           "C": 177
         },
-        "missing": 342,
+        "missing": 335,
         "sources": {
           "aaf-review": 1,
           "en-genre": 2,
@@ -4541,19 +4544,19 @@
         }
       },
       "ko": {
-        "added": 262,
+        "added": 258,
         "domestic_archive": {
           "program": 1,
           "service": 7
         },
-        "filled": 320,
+        "filled": 317,
         "grades": {
-          "A": 15,
+          "A": 16,
           "B": 2,
-          "C": 303
+          "C": 299
         },
         "latin_only": 13,
-        "missing": 199,
+        "missing": 195,
         "notation": {
           "edition": 2,
           "season": 12
@@ -4563,26 +4566,26 @@
         "sources": {
           "aaf-review": 3,
           "ko-anime": 47,
-          "ko-common": 141,
+          "ko-common": 139,
           "ko-film": 2,
           "ko-institution": 1,
           "ko-kobis": 1,
-          "ko-lexicon": 2,
+          "ko-lexicon": 1,
           "ko-local": 7,
           "ko-service": 8,
-          "ko-usage": 50
+          "ko-usage": 49
         },
-        "with_proposals": 357
+        "with_proposals": 354
       },
-      "rows": 519,
+      "rows": 512,
       "studios": {
         "added": 37,
-        "filled": 296,
+        "filled": 294,
         "grades": {
           "C": 37,
-          "ungraded": 259
+          "ungraded": 257
         },
-        "missing": 223,
+        "missing": 218,
         "sources": {
           "en-credit": 4,
           "ja-credit": 29,
@@ -4599,7 +4602,7 @@
         "grades": {
           "C": 147
         },
-        "missing": 343,
+        "missing": 336,
         "sources": {
           "aaf-review": 3,
           "en-genre": 1,
@@ -4608,19 +4611,19 @@
         }
       },
       "ko": {
-        "added": 256,
+        "added": 254,
         "domestic_archive": {
           "program": 3,
           "service": 3
         },
-        "filled": 320,
+        "filled": 318,
         "grades": {
-          "A": 17,
+          "A": 16,
           "B": 1,
-          "C": 302
+          "C": 301
         },
         "latin_only": 10,
-        "missing": 170,
+        "missing": 165,
         "notation": {
           "edition": 1,
           "season": 10
@@ -4630,25 +4633,25 @@
         "sources": {
           "aaf-review": 3,
           "ko-anime": 24,
-          "ko-common": 143,
+          "ko-common": 142,
           "ko-film": 1,
           "ko-kobis": 1,
           "ko-lexicon": 5,
-          "ko-local": 11,
+          "ko-local": 10,
           "ko-service": 6,
           "ko-usage": 62
         },
-        "with_proposals": 342
+        "with_proposals": 340
       },
-      "rows": 490,
+      "rows": 483,
       "studios": {
         "added": 35,
-        "filled": 299,
+        "filled": 297,
         "grades": {
           "C": 35,
-          "ungraded": 264
+          "ungraded": 262
         },
-        "missing": 191,
+        "missing": 186,
         "sources": {
           "en-credit": 1,
           "ja-credit": 30,
@@ -4664,7 +4667,7 @@
         "grades": {
           "C": 152
         },
-        "missing": 393,
+        "missing": 373,
         "sources": {
           "aaf-review": 4,
           "en-genre": 1,
@@ -4674,47 +4677,47 @@
         }
       },
       "ko": {
-        "added": 302,
+        "added": 290,
         "domestic_archive": {
           "program": 5,
           "service": 5
         },
-        "filled": 368,
+        "filled": 356,
         "grades": {
           "A": 16,
           "B": 1,
-          "C": 351
+          "C": 339
         },
         "latin_only": 18,
-        "missing": 177,
+        "missing": 169,
         "notation": {
           "edition": 1,
-          "season": 14
+          "season": 13
         },
         "preferred_latin": 1,
-        "proposals": 33,
+        "proposals": 30,
         "sources": {
           "aaf-review": 8,
           "interwiki": 1,
-          "ko-anime": 41,
-          "ko-common": 173,
+          "ko-anime": 40,
+          "ko-common": 168,
           "ko-kobis": 1,
           "ko-lexicon": 1,
           "ko-local": 6,
           "ko-service": 10,
-          "ko-usage": 61
+          "ko-usage": 55
         },
-        "with_proposals": 401
+        "with_proposals": 386
       },
-      "rows": 545,
+      "rows": 525,
       "studios": {
         "added": 36,
-        "filled": 343,
+        "filled": 337,
         "grades": {
           "C": 36,
-          "ungraded": 307
+          "ungraded": 301
         },
-        "missing": 202,
+        "missing": 188,
         "sources": {
           "en-credit": 2,
           "ja-credit": 31,
@@ -4731,7 +4734,7 @@
         "grades": {
           "C": 143
         },
-        "missing": 292,
+        "missing": 288,
         "sources": {
           "aaf-review": 5,
           "en-genre": 1,
@@ -4740,22 +4743,22 @@
         }
       },
       "ko": {
-        "added": 259,
+        "added": 255,
         "domestic_archive": {
           "program": 1,
           "schedule": 2,
           "service": 13
         },
-        "filled": 318,
+        "filled": 314,
         "grades": {
           "A": 25,
-          "C": 293
+          "C": 289
         },
-        "latin_only": 28,
+        "latin_only": 27,
         "missing": 117,
         "notation": {
           "edition": 3,
-          "season": 11
+          "season": 10
         },
         "preferred_latin": 3,
         "proposals": 22,
@@ -4763,24 +4766,24 @@
           "aaf-review": 7,
           "interwiki": 1,
           "ko-anime": 26,
-          "ko-common": 159,
+          "ko-common": 157,
           "ko-film": 1,
           "ko-lexicon": 1,
           "ko-local": 7,
           "ko-service": 18,
-          "ko-usage": 39
+          "ko-usage": 37
         },
-        "with_proposals": 340
+        "with_proposals": 336
       },
-      "rows": 435,
+      "rows": 431,
       "studios": {
         "added": 42,
-        "filled": 259,
+        "filled": 257,
         "grades": {
           "C": 42,
-          "ungraded": 217
+          "ungraded": 215
         },
-        "missing": 176,
+        "missing": 174,
         "sources": {
           "en-credit": 1,
           "ja-credit": 33,
@@ -4797,7 +4800,7 @@
           "A": 1,
           "C": 165
         },
-        "missing": 265,
+        "missing": 264,
         "sources": {
           "aaf-review": 1,
           "en-genre": 1,
@@ -4806,16 +4809,16 @@
         }
       },
       "ko": {
-        "added": 251,
+        "added": 250,
         "domestic_archive": {
           "program": 7,
           "service": 9
         },
-        "filled": 325,
+        "filled": 324,
         "grades": {
-          "A": 23,
+          "A": 24,
           "B": 2,
-          "C": 300
+          "C": 298
         },
         "latin_only": 11,
         "missing": 106,
@@ -4827,7 +4830,7 @@
         "sources": {
           "aaf-review": 3,
           "interwiki": 2,
-          "ko-anime": 39,
+          "ko-anime": 38,
           "ko-common": 167,
           "ko-film": 1,
           "ko-institution": 1,
@@ -4836,9 +4839,9 @@
           "ko-service": 17,
           "ko-usage": 15
         },
-        "with_proposals": 345
+        "with_proposals": 344
       },
-      "rows": 431,
+      "rows": 430,
       "studios": {
         "added": 33,
         "filled": 257,
@@ -4846,7 +4849,7 @@
           "C": 33,
           "ungraded": 224
         },
-        "missing": 174,
+        "missing": 173,
         "sources": {
           "en-credit": 1,
           "ja-credit": 28,
@@ -4919,7 +4922,7 @@
       }
     },
     "2020": {
-      "all_three": 106,
+      "all_three": 107,
       "genres": {
         "added": 48,
         "filled": 133,
@@ -4927,7 +4930,7 @@
           "A": 6,
           "C": 127
         },
-        "missing": 171,
+        "missing": 169,
         "sources": {
           "aaf-review": 5,
           "en-genre": 3,
@@ -4941,10 +4944,10 @@
           "program": 4,
           "service": 9
         },
-        "filled": 251,
+        "filled": 249,
         "grades": {
           "A": 30,
-          "C": 221
+          "C": 219
         },
         "latin_only": 11,
         "missing": 53,
@@ -4961,9 +4964,9 @@
           "ko-service": 15,
           "ko-usage": 9
         },
-        "with_proposals": 257
+        "with_proposals": 255
       },
-      "rows": 304,
+      "rows": 302,
       "studios": {
         "added": 30,
         "filled": 188,
@@ -4972,7 +4975,7 @@
           "C": 29,
           "ungraded": 158
         },
-        "missing": 116,
+        "missing": 114,
         "sources": {
           "en-credit": 3,
           "ja-credit": 23,
@@ -4985,10 +4988,10 @@
       "all_three": 126,
       "genres": {
         "added": 47,
-        "filled": 158,
+        "filled": 157,
         "grades": {
           "A": 3,
-          "C": 155
+          "C": 154
         },
         "missing": 207,
         "sources": {
@@ -5006,11 +5009,11 @@
           "schedule": 1,
           "service": 14
         },
-        "filled": 310,
+        "filled": 309,
         "grades": {
           "A": 33,
           "B": 3,
-          "C": 274
+          "C": 273
         },
         "latin_only": 22,
         "missing": 55,
@@ -5030,9 +5033,9 @@
           "ko-service": 28,
           "ko-usage": 19
         },
-        "with_proposals": 314
+        "with_proposals": 313
       },
-      "rows": 365,
+      "rows": 364,
       "studios": {
         "added": 56,
         "filled": 239,
@@ -5040,7 +5043,7 @@
           "C": 56,
           "ungraded": 183
         },
-        "missing": 126,
+        "missing": 125,
         "sources": {
           "en-credit": 4,
           "ja-credit": 47,
@@ -5052,12 +5055,12 @@
       "all_three": 136,
       "genres": {
         "added": 56,
-        "filled": 163,
+        "filled": 164,
         "grades": {
           "A": 8,
-          "C": 155
+          "C": 156
         },
-        "missing": 183,
+        "missing": 181,
         "sources": {
           "aaf-review": 11,
           "en-genre": 3,
@@ -5081,7 +5084,7 @@
           "개별 대조": 1
         },
         "latin_only": 10,
-        "missing": 56,
+        "missing": 55,
         "notation": {
           "season": 4
         },
@@ -5099,7 +5102,7 @@
         },
         "with_proposals": 295
       },
-      "rows": 346,
+      "rows": 345,
       "studios": {
         "added": 44,
         "filled": 215,
@@ -5108,7 +5111,7 @@
           "C": 43,
           "ungraded": 171
         },
-        "missing": 131,
+        "missing": 130,
         "sources": {
           "en-credit": 2,
           "ja-credit": 34,
@@ -5256,12 +5259,12 @@
       "all_three": 171,
       "genres": {
         "added": 48,
-        "filled": 192,
+        "filled": 191,
         "grades": {
           "A": 6,
-          "C": 186
+          "C": 185
         },
-        "missing": 209,
+        "missing": 207,
         "sources": {
           "aaf-review": 4,
           "en-genre": 3,
@@ -5272,20 +5275,20 @@
         }
       },
       "ko": {
-        "added": 240,
+        "added": 238,
         "domestic_archive": {
           "program": 12,
           "schedule": 9,
           "service": 10
         },
-        "filled": 353,
+        "filled": 351,
         "grades": {
           "A": 46,
           "B": 7,
-          "C": 300
+          "C": 298
         },
         "latin_only": 12,
-        "missing": 48,
+        "missing": 47,
         "notation": {
           "season": 3
         },
@@ -5295,15 +5298,15 @@
           "aaf-review": 2,
           "interwiki": 1,
           "ko-anime": 16,
-          "ko-common": 163,
+          "ko-common": 161,
           "ko-kobis": 7,
           "ko-local": 4,
           "ko-service": 36,
           "ko-usage": 11
         },
-        "with_proposals": 355
+        "with_proposals": 353
       },
-      "rows": 401,
+      "rows": 398,
       "studios": {
         "added": 39,
         "filled": 261,
@@ -5312,7 +5315,7 @@
           "C": 38,
           "ungraded": 222
         },
-        "missing": 140,
+        "missing": 137,
         "sources": {
           "en-credit": 2,
           "ja-credit": 27,
@@ -5325,29 +5328,29 @@
       "all_three": 169,
       "genres": {
         "added": 53,
-        "filled": 188,
+        "filled": 189,
         "grades": {
-          "C": 187,
+          "C": 188,
           "개별 대조": 1
         },
-        "missing": 217,
+        "missing": 215,
         "sources": {
           "ja-anime-category": 47,
           "ja-genre": 6
         }
       },
       "ko": {
-        "added": 291,
+        "added": 290,
         "domestic_archive": {
           "program": 12,
           "schedule": 9,
           "service": 6
         },
-        "filled": 368,
+        "filled": 367,
         "grades": {
           "A": 49,
           "B": 4,
-          "C": 313,
+          "C": 312,
           "개별 대조": 2
         },
         "latin_only": 9,
@@ -5357,15 +5360,15 @@
         "proposals": 1,
         "sources": {
           "ko-anime": 43,
-          "ko-common": 167,
+          "ko-common": 166,
           "ko-kobis": 4,
           "ko-local": 2,
           "ko-service": 47,
           "ko-usage": 28
         },
-        "with_proposals": 369
+        "with_proposals": 368
       },
-      "rows": 405,
+      "rows": 404,
       "studios": {
         "added": 42,
         "filled": 285,
@@ -5374,7 +5377,7 @@
           "C": 41,
           "ungraded": 243
         },
-        "missing": 120,
+        "missing": 119,
         "sources": {
           "en-credit": 2,
           "ja-credit": 25,

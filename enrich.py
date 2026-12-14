@@ -160,6 +160,8 @@ def series(records,facts,anchors=None,redirects={},known={}):
             if keys:
                 token=min(keys,key=lambda t:(-len(owners[t]),t))
                 assigned[w]=(token,token.split('/')[0])
+    from families import link_families
+    link_families(records,assigned,labels)
     groups=defaultdict(list)
     for w,r in records.items():
         token,method=assigned.get(w,('single/'+w,'single'))
@@ -174,7 +176,7 @@ def series(records,facts,anchors=None,redirects={},known={}):
             method=assigned.get(r['id'],(None,'single'))[1]
             r['series_id']=sid
             r['series_name']=label
-            r['series_basis']=token if method!='linked' else 'linked/'+token
+            r['series_basis']=method+'/'+token if method in ('linked','family') else token
             r['series_size']=len(items)
             r['search_aliases']=seq(r['search_aliases']+common)
             r['abbreviations']=seq(short_name(n) for n in [r['ko'],*r['aliases'],*r['related_ko'],*common])
@@ -294,7 +296,13 @@ def enrich(raw,feed,sides,asof,anchors=None,known={}):
     lookup=read(RULE/'lookup.json')
     records,redirects,reason,review=prepare(raw)
     excluded,review=curate(records,redirects,reason,review,read(RULE/'curation.json'))
+    from editions import reconcile
+    review,rejected=reconcile(records,redirects,reason,review)
     apply_titles(records,redirects)
+    # A misattributed season number or a typo must not survive as an exact alias.
+    for wid,wrong in rejected.items():
+        row=records[redirects.get(wid,wid)]
+        row['aliases']=[v for v in row['aliases'] if v!=wrong]
     groups=series(records,lookup['records'],anchors,redirects,known)
     broadcast(records,lookup,feed,sides,read(RULE/'parts.json'),redirects,asof)
     return sorted(records.values(),key=lambda r:(r['year'],r['id'])),redirects,reason,review,groups,excluded

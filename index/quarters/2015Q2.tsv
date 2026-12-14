@@ -1,7 +1,7 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
 continuing	TVA	AN-cc17f0c1e5f2c43e77	나루토 질풍전	NARUTO -ナルト- 疾風伝	나루토	나루토 질풍전 | 나루토 | 나루토질풍전 | 보루토 | Naruto | Boruto	
 continuing	TVA	AN-3d9b7051b7fc5c6aec	고향재생 일본의 옛날 이야기	ふるさと 再生 日本の昔ばなし	고향재생 일본의 옛날 이야기	고향 재생 일본 옛날이야기	
-continuing	TVA	AN-a144a5246488671c47	아이카츠!	アイカツ！-アイドルカツドウ！-	아이카츠!	아이카츠! • 아이엠스타!	
+continuing	TVA	AN-a144a5246488671c47	아이카츠!	アイカツ！-アイドルカツドウ！-	아이카츠!	아이카츠! • 아이엠스타! | 아이카츠! | 아이엠스타! | アイカツフレンズ! | 아이 엠 스타! | アイカツ!	
 continuing	TVA	AN-8b805ecb1b6650b610	포켓몬스터 XY	ポケットモンスター XY	포켓몬스터	포켓몬스터 | 포켓몬 | Pokemon | Pokémon	
 continuing	TVA	AN-e06a67c9256a107249		コロッケトーサンがいく	コロッケトーサンがいく		고로케 아빠가 간다
 continuing	TVA	AN-f9fa908ce1fadb266f	철인 28호 가오!	鉄人 28号 ガオ!	철인 28호	철인 28호 가오!	
@@ -15,26 +15,25 @@ estimated	TVA	AN-5830aceedf06fd10dd	베이워리어즈: 사이보그	ベイウ�
 continuing	TVA	AN-69cc98e74561a3831a	팩월드	パックワールド	팩월드		
 continuing	TVA	AN-6b0ae1a180c8cc913d	유희왕 ARC-V	遊☆戯☆王ARC-V	유희왕	유희왕 | Yu-Gi-Oh!	
 estimated	TVA	AN-6b19bd8ae68ddb1445	소닉 붐	Sonic Boom	소닉 붐		
-continuing	TVA	AN-95f1f0e928a04a9c56	페어리 테일 신 시리즈	FAIRY TAIL(第2期)	페어리 테일		
-estimated	TVA	AN-9eb6d9bcda10d2ebea	아이엠스타 3기	アイカツ!3年目	아이엠스타 3기		
+continuing	TVA	AN-95f1f0e928a04a9c56	페어리 테일 신 시리즈	FAIRY TAIL(第2期)	페어리 테일	페어리 테일	
+estimated	TVA	AN-9eb6d9bcda10d2ebea	아이엠스타 3기	アイカツ!3年目	아이카츠!	아이카츠! | 아이엠스타! | アイカツフレンズ! | 아이 엠 스타! | アイカツ!	
 continuing	TVA	AN-a6f9d95bcbb8b31689	칼리메로	カリメロ(2014)	칼리메로		
 continuing	TVA	AN-a7ae24c5e2111829ac	대롱대롱 요괴지롱	くつだる｡	대롱대롱 요괴지롱		
 continuing	TVA	AN-c5a394ff1f0782665a	트라이브 쿨 크루	トライブ クルクル	트라이브 쿨 크루		
 continuing	TVA	AN-c6a6b04a4011aca94e	카드파이트!! 뱅가드 G	カードファイト!! ヴァンガードG	카드파이트!! 뱅가드		
-continuing	TVA	AN-cbc9d9e6038dc0b77b	프리파라	プリパラ	프리파라		
+continuing	TVA	AN-cbc9d9e6038dc0b77b	프리파라	プリパラ	프리파라	프리파라	
 continuing	TVA	AN-f07b5d53ff46d0be53		接続無用	接続無用		접속 불필요
 new	TVA	AN-0271d2ead485367eb9	도쿄 소녀 레스토랑	東京乙女 レストラン 乙レス SD[サイドディシュ][第1期]	도쿄 소녀 레스토랑		
 new	ONA	AN-04779b44ba1b094e44		ニンジャスレイヤー フロムアニメイシヨン	ニンジャスレイヤー フロムアニメイシヨン		
-new	TVA	AN-079acf7ea40c004790	종말의 세라프	終わりのセラフ	종말의 세라프		
+new	TVA	AN-079acf7ea40c004790	종말의 세라프	終わりのセラフ	종말의 세라프	종말의 세라프	
 new	TVA	AN-0aa373a36e056c20f0	다마고치! 다마 토모 다이슈 GO	たまごっち! たまともだいしゅーGO	다마고치! 다마 토모 다이슈 GO		
 new	OVA	AN-0d0de79a9bffcc5f95		這いよれ！ ニャル子さんＦ	기어와라! 냐루코 양	기어와라! 냐루코 양 | 냐루코 | 냐루코양 | Nyaruko	
 new	TVA	AN-0d7980801a49d50486	건슬링거 스트라토스	ガンスリンガー ストラトス	건슬링거 스트라토스		
 new	TVA	AN-0e590f0a25535a3382	곤 (GON) 2기	GON -ゴン-(第2期)	GON		
-new	극장판	AN-101fb7665fc874afee		百日紅	百日紅		
 continuing	TVA	AN-1242c2bf26056aeff8	펀키스! 2차원	ぱんきす! 2次元	펀키스! 2차원		
 new	TVA	AN-14af9f6f690d69e352	수수께끼 신문 미라이타임즈 1기	謎*新聞 ミライタイムズ [第1期]	수수께끼 신문 미라이타임즈 1기		
 new	TVA	AN-152e239cd228126797		出番ですよ! オニギリズ	出番ですよ!オニギリズ		출동할 시간이에요! 오니기리즈
-continuing	TVA	AN-157cb2b992e4557fcb	아이돌마스터 신데렐라 걸즈	アイドルマスター シンデレラガールズ	아이돌마스터 신데렐라 걸즈		
+continuing	TVA	AN-157cb2b992e4557fcb	아이돌마스터 신데렐라 걸즈	アイドルマスター シンデレラガールズ	아이돌마스터 신데렐라 걸즈	아이돌마스터 신데렐라 걸즈	
 new	TVA	AN-15a3c2c219088712fb	대롱대롱 요괴지롱 2기	くつだる。[第2期]	대롱대롱 요괴지롱		
 continuing	TVA	AN-1891fc7b8b9bae6ebe	창궁의 파프너 EXODUS	蒼穹のファフナー EXODUS	창궁의 파프너		
 continuing	TVA	AN-190b9db41b479c1a23	부탁해! 미라클 캣츠	おまかせ! みらくるキャット団	부탁해! 미라클 캣츠	맡겨줘! 미라클 캣단	
@@ -44,10 +43,10 @@ continuing	TVA	AN-1f4b087aac0ff13b2a	소년 할리우드 -HOLLY STAGE FOR 50-	�
 new	TVA	AN-1f4d4f7ce1b0ff062c	해피 조지	ハッピー ジョージ	해피 조지		
 new	TVA	AN-2085ed4ac446cb4d2e	노래의☆왕자님♪: 진심 LOVE 레볼루션즈	うたの☆プリンスさまっ♪ マジ LOVE レボリューションズ	노래하는 왕자님 진심 LOVE 1000%		
 new	TVA	AN-219d5230dca4ec9d08	야마다와 7인의 마녀	山田くんと7人の魔女	야마다와 7명의 마녀		
-new	TVA	AN-22559b439a3ed95dcd	그리자이아의 낙원	グリザイアの楽園	그리자이아의 과실		
+new	TVA	AN-22559b439a3ed95dcd	그리자이아의 낙원	グリザイアの楽園	그리자이아	그리자이아	
 new	TVA	AN-235e9f5a5c42da6b4f	헬로!! 금빛 모자이크	ハロー!! きんいろモザイク	금빛 모자이크		
 new	TVA	AN-25c1e77b790128e184	테큐 4	てーきゅう(第4期)	테-큐!		
-new	극장판	AN-26e46225246ff6fdb4		新劇場版 頭文字D Legend 2 -闘走-	頭文字D		
+new	극장판	AN-26e46225246ff6fdb4		新劇場版 頭文字D Legend 2 -闘走-	頭文字D	頭文字D	
 new	극장판	AN-2732f87f1c91370e7d	러브 라이브! 더 스쿨 아이돌 무비	ラブライブ! The School Idol Movie	러브 라이브!	러브 라이브! | 럽라 | 러브라이브 | Love Live	
 new	TVA	AN-2b17403da15c346f19		フーパの おでまし大作戦!! 大成功!?	포켓몬스터	포켓몬스터 | 포켓몬 | Pokemon | Pokémon	후파의 등장 대작전!! 대성공!?
 new	TVA	AN-2b75a5f2862f5f9ff9	펀치라인	パンチ ライン	펀치라인		
@@ -56,17 +55,17 @@ new	TVA	AN-2be2effea47e3571ab	괴도 조커 2	怪盗ジョーカー シーズン
 new	TVA	AN-2c5af78b374bf0b092	니세코이:	ニセコイ:	니세코이		
 new	TVA	AN-2ce7bae5080a55e68d	배틀 스피리츠 버닝소울	バトルスピリッツ 烈火魂	배틀 스피리츠 소년돌파 바신		
 new	TVA	AN-2f011a61adad48c9c2	트리아지 X	トリアージX	트리아지 X		
-new	TVA	AN-326d04cb3379bfd418	프리파라 시즌2	プリパラ 2nd season	프리파라 시즌2		
+new	TVA	AN-326d04cb3379bfd418	프리파라 시즌2	プリパラ 2nd season	프리파라	프리파라	
 new	TVA	AN-3417f21b5b67ed2d7c		不思議の国のロンリ劇場 [第2期]	不思議の国のロンリ劇場		이상한 나라의 논리 극장 2기
 new	극장판	AN-351cec6c2df865ac56		蟲師［續章 特別編］	충사		
-continuing	TVA	AN-35c73379b935f6ea45	닌자보이 란타로 23기	忍たま 乱太郎[第23期]	닌자보이 란타로		
+continuing	TVA	AN-35c73379b935f6ea45	닌자보이 란타로 23기	忍たま 乱太郎[第23期]	닌자보이 란타로	닌자보이 란타로	
 new	극장판	AN-3627e781c153c1e356	페르소나 3 THE MOVIE #3 Falling Down	P3 PERSONA3 THE MOVIE -- #3 Falling Down --	페르소나 트리니티 소울		
 new	OVA	AN-374a8d0a313a04ff08	Angel Beats!	Angel Beats! Hell's Kitchen	Angel Beats!		
 new	TVA	AN-3902beca5dd96f088f	은혼°	銀魂゜	은혼	은혼 | Gintama	
 new	TVA	AN-3b80b23f8b50c906a3	내 이야기!!	俺物語!!	내 이야기!!		
 new	극장판	AN-3d042572f4fcc264f2		劇場版　蟲師続章　鈴の雫	劇場版　蟲師続章　鈴の雫		
 continuing	TVA	AN-411ac0570841dea9ea	고! 고! 주방전대 쿡룬	ゴー!ゴー! キッチン戦隊 クックルン	나아가라! 키친 전대 쿳쿠룬		
-new	극장판	AN-412e8cfe13a02d78c1		デュラララ!!×2承 ［外伝!? #4.5］	듀라라라!!		
+new	극장판	AN-412e8cfe13a02d78c1		デュラララ!!×2承 ［外伝!? #4.5］	듀라라라!!	듀라라라!!	
 new	극장판	AN-41850e4ec4ed6dd926		蟲師 特別篇 鈴の雫	蟲師 特別篇 鈴の雫		
 new	극장판	AN-433f98c7586cc40b5a		『たまゆら～卒業写真～』第1部 芽-きざし-	『たまゆら～卒業写真～』第1部 芽-きざし-		
 new	극장판	AN-461e38df3592ac4d85		攻殻機動隊 GHOST IN THE SHELL 新劇場版	공각기동대	공각기동대 | 공각 | Ghost in the Shell | GITS	
@@ -75,21 +74,21 @@ new	TVA	AN-4c846db7f106e5c30c	베이비 스텝 2기	ベイビーステップ(第
 new	TVA	AN-4ce89b99575f70c8d8	Fate/stay night [Unlimited Blade Works] (시즌 2)	Fate/stay night [Unlimited Blade Works] 2ndシーズン	Fate 시리즈	페이트 스테이 나이트 언리미티드 블레이드 웍스 2쿨 | Fate 시리즈 | 페이트 | Fate	
 new	TVA	AN-4de6e06b11568ca14f	듀얼 마스터즈 VSR	デュエル・マスターズVSR	듀얼마스터즈		
 new	TVA	AN-51fefd4d17b0687531	에토타마	えとたま	에토타마		
-new	TVA	AN-5422dec0fdba96286c	오자루마루 18기	おじゃる丸［第18期］	おじゃる丸[第2期]		
+new	TVA	AN-5422dec0fdba96286c	오자루마루 18기	おじゃる丸［第18期］	오자루마루	오자루마루	
 continuing	TVA	AN-557506ad9a805641f2	암살교실	暗殺教室	暗殺教室		
-new	TVA	AN-586fe64bd5768f2dfd	우사비치 ZERO	ウサビッチ[ZERO]	ウサビッチ[シーズン2]		
+new	TVA	AN-586fe64bd5768f2dfd	우사비치 ZERO	ウサビッチ[ZERO]	우사비치 시즌 2	우사비치 시즌 2	
 new	극장판	AN-5b4737f24a90f64cd9		夕やけだん団	夕やけだん団		
 new	TVA	AN-5bdc9652ec6377e7c4	비색 코코아	雨色ココア 第1期	雨色ココア	雨色ココア	
 new	극장판	AN-5f0f968e36b440b4ec		スポンジ・ボブ 海のみんなが世界を救Woo!	スポンジ・ボブ 海のみんなが世界を救Woo!		
 new	극장판	AN-5f93e193a47f3aaf31		翠星のガルガンティア --めぐる航路、遥か-- [後編]	취성의 가르간티아		
-new	TVA	AN-63a55112ac2158c602	피카이아!	ピカイア! 第1期	피카이아!		
+new	TVA	AN-63a55112ac2158c602	피카이아!	ピカイア! 第1期	피카이아!	피카이아!	
 new	극장판	AN-63d312af162109674b		アナと雪の女王／エルサのサプライズ	アナと雪の女王／エルサのサプライズ		
 new	TVA	AN-64da2aee790f545455	뱀파이어 홈즈	VAMPIRE HOLMES	뱀파이어 홈즈		
 new	극장판	AN-6558ba34d387adf4a1		PERSONA3 THE MOVIE #3 -Falling Down-	PERSONA3 THE MOVIE	PERSONA3 THE MOVIE	
 new	TVA	AN-6e9ab958445ed023a1	찾아보자! 부활동 × 견습여신 푸르푸룬 챰	てさぐれ! 部活もの すぴんおふ プルプルんシャルム と遊ぼう	여고생! 수다클럽		
 new	TVA	AN-6f7fe891361d4afc46		かってな ほしうらない	かってな ほしうらない		제멋대로 별점
 new	TVA	AN-7017a8ea205b279d31	판파카 팬츠 오-뉴!	パンパカパンツ おNEW!	えいが パンパカパンツ バナナン王国の秘宝		
-new	극장판	AN-710f649c92e4484396		弱虫ペダル Re:ROAD	겁쟁이 페달		
+new	극장판	AN-710f649c92e4484396		弱虫ペダル Re:ROAD	겁쟁이 페달	겁쟁이 페달 | Yowamushi Pedal	
 continuing	TVA	AN-756a688978f427b821	와시모 -WASIMO- 3기	わし*も[第3期]	와시모 -WASIMO- 3기		
 continuing	TVA	AN-75aab35aabad952519	후낫시의 후나후나후나 날씨	ふなっしーの ふなふなふな日和	후낫시의 후나후나후나 날씨		
 new	극장판	AN-7c7aae7932eb696a15		劇場版 進撃の巨人 [後編] ～自由の翼～	진격의 거인	진격의 거인 | 진격거 | 진거 | 진격의거인 | Attack on Titan | AOT	
@@ -98,8 +97,8 @@ new	ONA	AN-8411740545d7fbb91b		ロボットガールズZプラス	ロボット�
 new	TVA	AN-846d13597b2d222ba0	방과후의 플레이아데스	放課後のプレアデス	放課後のプレアデス		
 new	TVA	AN-84ccfd15e15755c951		世にも 奇妙 な物語 25周年スペシャル・春 ～人気マンガ家競演編～ [第3話]	世にも 奇妙 な物語 25周年スペシャル・春 ～人気マンガ家競演編～ [第3話]		기묘한 이야기 25주년 봄 스페셜 ~인기 만화가 경연편~ 3화
 new	OVA	AN-866c3661aef63c2775		四月は君の嘘 OAD	4월은 너의 거짓말		
-new	TVA	AN-87eb55a11672197a60	시도니아의 기사: 제9행성 전쟁	シドニアの騎士 第九惑星戦役	시도니아의 기사		
-new	TVA	AN-89b1159cca8c192470	아르슬란 전기	アルスラーン戦記	アルスラーン戦記		
+new	TVA	AN-87eb55a11672197a60	시도니아의 기사: 제9행성 전쟁	シドニアの騎士 第九惑星戦役	시도니아의 기사	시도니아의 기사	
+new	TVA	AN-89b1159cca8c192470	아르슬란 전기	アルスラーン戦記	アルスラーン戦記	アルスラーン戦記	
 new	TVA	AN-8d3566fd042146e687	간바레부 NEXT	ガンバレー部 NEXT!	간바레부 NEXT		
 new	극장판	AN-8d3f1789b2b7ab8443	드래곤볼 Z: 부활의 F	ドラゴンボールZ 復活の「F」	드래곤볼	드래곤볼 | 드볼 | Dragon Ball	
 new	극장판	AN-8f5676273cc8691a7f		あなたをずっと あいしてる	미야니시 타츠야 극장 너 맛있어 보인다		
@@ -109,7 +108,7 @@ new	극장판	AN-93552976c293869096		百日紅 -Miss HOKUSAI-	百日紅 -Miss HO
 continuing	TVA	AN-95a7bfa824ec3afa11	죠죠의 기묘한 모험: 스타더스트 크루세이더즈: 이집트 편	ジョジョの奇妙な冒険 スターダストクルセイダース エジプト編	죠죠의 기묘한 모험	죠죠의 기묘한 모험 | 죠죠 | JoJo | JJBA	
 new	TVA	AN-963421acb9d4aed667		極道酒場 でんでん ～極道大戦争外伝～	極道酒場 でんでん ～極道大戦争外伝～		야쿠자 술집 덴덴 ~야쿠자 대전쟁 외전~
 new	극장판	AN-99e4024dcc14d1672e	극장판 경계의 저편 -I'LL BE HERE- 미래편	境界の彼方 ― I'LL BE HERE― 未来篇	경계의 저편		
-new	TVA	AN-9cc70e4db3627b2f01	다이아몬드 에이스 Second Season	ダイヤのA ‐SECOND SEASON‐	다이아몬드 에이스		
+new	TVA	AN-9cc70e4db3627b2f01	다이아몬드 에이스 Second Season	ダイヤのA ‐SECOND SEASON‐	다이아몬드 에이스	다이아몬드 에이스	
 new	극장판	AN-9e72af59cd3dde921d		コードギアス 亡国のアキト 第3章「輝くもの天より堕つ」	코드 기아스	코드 기아스 | 코기 | 코드기어스 | Code Geass	
 new	TVA	AN-9ef8392e253636036d	하이스쿨 DXD BorN (3기)	ハイスクールD×D BorN	하이스쿨 D×D	하이스쿨 D×D | 하이스쿨DXD | 하이스쿨DD	
 new	극장판	AN-a9e1fa4f1b33ff63a2		天才 バカヴォン ～蘇るフランダースの犬～	天才 バカヴォン ～蘇るフランダースの犬～		
@@ -127,20 +126,19 @@ continuing	TVA	AN-be026fcede2bf0f0bb	트랜스포머 어드벤처	トランス�
 new	TVA	AN-c1e7e4b08e014241bb	뉴루뉴루!! 카쿠센군 2	にゅるにゅる!! KAKUSENくん 2期	뉴루뉴루!! 카쿠센군		
 new	극장판	AN-c338bed677d5e92078	공각기동대 신극장판	攻殻機動隊 新劇場版	공각기동대	공각기동대 | 공각 | Ghost in the Shell | GITS	
 new	극장판	AN-c3e08f4ac42f66c8f6	태풍의 노루다	台風のノルダ	태풍의 노루다		
-new	TVA	AN-c61137d9ac40628b54	식극의 소마	食戟 の ソーマ	식극의 소마		
+new	TVA	AN-c61137d9ac40628b54	식극의 소마	食戟のソーマ	식극의 소마	식극의 소마 | 食戟のソーマ | Shokugeki no Soma	
 new	TVA	AN-ce3bb684a417bed1d3	영국 일가 일본을 먹는다	英国一家、日本を食べる	영국 일가 일본을 먹는다		
-new	극장판	AN-cf4eb92388b06be6d6		たまゆら ta ma yu ra ～卒業写真～ 第1部 芽 -きざし-	타마유라 ~히토토세~		
+new	극장판	AN-cf4eb92388b06be6d6		たまゆら ta ma yu ra ～卒業写真～ 第1部 芽 -きざし-	타마유라 ~히토토세~	타마유라 ~히토토세~	
 new	TVA	AN-d3c599b71225dee583	코토리삼바	コトリ サンバ	코토리삼바		
 new	TVA	AN-d466304039a59c2a44	영감!	レーカン!	영감!		
-new	TVA	AN-d4996cd4edef88fcc8	혈계전선	血界戦線	혈계전선		
-new	TVA	AN-d4d6f8b38b28cfdb34	그리자이아의 미궁	グリザイアの迷宮	그리자이아의 미궁		
+new	TVA	AN-d4996cd4edef88fcc8	혈계전선	血界戦線	혈계전선	혈계전선 12화 | 혈계전선	
+new	TVA	AN-d4d6f8b38b28cfdb34	그리자이아의 미궁	グリザイアの迷宮	그리자이아	그리자이아	
 estimated	TVA	AN-d5956aaff6ff4827d5	굿모닝!!! 도론죠	グッド・モーニング!!!ドロンジョ	얏타맨		
 new	TVA	AN-d70632fe43b1bb0b02	던전에서 만남을 추구하면 안 되는 걸까	ダンジョンに出会いを求めるのは間違っているだろうか	던전에서 만남을 추구하면 안 되는 걸까	던전에서 만남을 추구하면 안 되는 걸까 | 던만추 | 던전만남 | Danmachi	
 new	OVA	AN-d9246236f07e5d277f		オオカミ少女と黒王子 OAD	늑대소녀와 흑왕자		
 continuing	TVA	AN-d937cfa1d981e53972	오늘의 요리 비기너즈 9기	きょうの料理 ビギナーズ [第9期]	오늘의 요리 비기너즈		
 new	TVA	AN-d9a19b95a7f2615ea3	역시 내 청춘 러브코미디는 잘못됐다. 속 (続)	やはり俺の青春ラブコメはまちがっている。続	역시 내 청춘 러브코미디는 잘못됐다	역시 내 청춘 러브코미디는 잘못됐다 | 내청코 | 역내청 | 역내청코 | 내청춘 | 오레가이루 | 俺ガイル | OreGairu | My Teen Romantic Comedy SNAFU | 역시 내 청춘의 러브코미디는 잘못됐다 | 역시 내 청춘 러브코메디는 잘못됐다	
 new	TVA	AN-d9e5515d6e07cc3f12	전파교사	電波教師	전파교사		
-new	TVA	AN-dba7707c6298f5427f	하이스쿨 D×D BorN	ハイスクール DXD BorN	하이스쿨 D×D	하이스쿨 D×D | 하이스쿨DXD | 하이스쿨DD	
 new	극장판	AN-e1203fdb58d063b09b		這いよれ! ニャル子さんF	기어와라! 냐루코 양	기어와라! 냐루코 양 | 냐루코 | 냐루코양 | Nyaruko	
 new	TVA	AN-e14a0a66cba5c58a58		ハトゴロウ 宇宙への大冒険	ハトゴロウ 宇宙への大冒険		하토고로 우주로 떠나는 대모험
 new	ONA	AN-e1d26218545c322cd9	세인트 세이야 -Soul of Gold-	聖闘士星矢 黄金魂 -soul of gold-	聖闘士星矢	聖闘士星矢	
@@ -154,7 +152,7 @@ new	TVA	AN-f906fb26065c90ceee	SHOW BY ROCK!!	SHOW BY ROCK!!	SHOW BY ROCK!!	쇼 �
 continuing	TVA	AN-f99c8eba5331b62524	Go! 프린세스 프리큐어	Go! プリンセスプリキュア	프리큐어	프리큐어 | Precure | Pretty Cure	
 new	TVA	AN-faa0b6ff32766e52a7	마법소녀 리리컬 나노하 ViVid	魔法少女リリカルなのはViVid	마법소녀 리리컬 나노하	마법소녀 리리컬 나노하 | 나노하 | 리리컬나노하	
 new	OVA	AN-fb19194f3385d838b6		銀魂 〜布団に入ってから拭き残しに気付いて寝るに寝れない時もある〜	은혼	은혼 | Gintama	
-new	극장판	AN-fb46c986df5f54ce1e		ストライク ウィッチーズ Operation Victory Arrow [Vol.3] アルンヘムの橋	스트라이크 위치스		
+new	극장판	AN-fb46c986df5f54ce1e		ストライク ウィッチーズ Operation Victory Arrow [Vol.3] アルンヘムの橋	스트라이크 위치스	스트라이크 위치스 | ストライクウィッチーズ	
 new	극장판	AN-fc111d270fc7f071dc		映画　きかんしゃトーマス　勇者とソドー島の怪物	映画　きかんしゃトーマス　勇者とソドー島の怪物		
 new	TVA	AN-fd03ef8518fc4b747e	플라스틱 메모리즈	プラスティック・メモリーズ	플라스틱 메모리즈		
 new	TVA	AN-fd2e4ad1a8d38c15a2	타카미야 나스노입니다!	高宮なすのです！～てーきゅうスピンオフ～	테-큐!		

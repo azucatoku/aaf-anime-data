@@ -1,7 +1,7 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
 continuing	TVA	AN-a16f06556e04cf2055		まんが日本昔ばなし	まんが日本昔ばなし		
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
-continuing	TVA	AN-064abbfaf61d3057e1		聖闘士星矢	聖闘士星矢		
+continuing	TVA	AN-064abbfaf61d3057e1		聖闘士星矢	聖闘士星矢	聖闘士星矢	
 continuing	TVA	AN-ac1f34d0feeb774636		こんなこいるかな	こんなこいるかな		
 continuing	TVA	AN-b2226ce882caff33b6	드래곤볼	ドラゴンボール	드래곤볼	드래곤볼 | 드볼 | Dragon Ball	
 continuing	TVA	AN-09e5176add5e9b35be		ことわざハウス健康編	ことわざハウス健康編		
@@ -18,7 +18,7 @@ new	OVA	AN-1fb5719a15a1c87261	톱을 노려라!	トップをねらえ!	톱을 �
 new	OVA	AN-264c60ddc64f126479		たいまんぶるうす -清水直人-	たいまんぶるうす -清水直人-		
 new	OVA	AN-2b33c09e58bebf7fa5		GALL FORCE 3 STARDUST WAR	GALL FORCE 3 STARDUST WAR		
 new	OVA	AN-2be7deccaeba321e95		悪魔の花嫁～蘭の組曲	悪魔の花嫁～蘭の組曲		
-new	TVA	AN-34becdd4b79606e952	날아라 호빵맨	それいけ！アンパンマン	날아라 호빵맨	날아라! 호빵맨	
+new	TVA	AN-34becdd4b79606e952	날아라 호빵맨	それいけ！アンパンマン	날아라 호빵맨	날아라! 호빵맨 | 날아라 호빵맨	
 continuing	TVA	AN-365ed64f419fafcc33		小公子セディ	小公子セディ		
 continuing	TVA	AN-3cc4dbea3d7f2453f7		シティーハンター2	シティーハンター		
 new	OVA	AN-40b87c834bf1353cce		トップをねらえ! 科学講座	トップをねらえ! 科学講座		
@@ -30,19 +30,19 @@ new	OVA	AN-4fc67fd48f49c9974a		亜美・それから 第1部 ～哀しみのな�
 new	OVA	AN-598b9a346c1d50837b		チョーク色のピープル	チョーク色のピープル		
 continuing	TVA	AN-5a648aa73d01d3208c		トランスフォーマー超神マスターフォース	戦え!超ロボット生命体 トランスフォーマー		
 new	TVA	AN-5dbc806bc50ea12b33		ひみつのアッコちゃん	ひみつのアッコちゃん		
-continuing	TVA	AN-5ec469359a65755206		魔神英雄伝ワタル	魔神英雄伝ワタル		
+continuing	TVA	AN-5ec469359a65755206		魔神英雄伝ワタル	魔神英雄伝ワタル	魔神英雄伝ワタル	
 new	OVA	AN-639ba41048d84dfdda		TAMA ＆ FRIENDS 3丁目物語	TAMA ＆ FRIENDS 3丁目物語		
 new	TVA	AN-672b241cc14c8bcdbe		ハーイ　あっこです	ハーイ　あっこです		
 new	OVA	AN-6f88b89275157b13ec		世界名作童話全集	世界名作童話全集		
 new	OVA	AN-77c7a4f105bc1f4456		ビデオえほん館 世界名作童話	ビデオえほん館 世界名作童話		
 continuing	TVA	AN-799ad968040cd9f2eb		めいさくわーるど	めいさくわーるど		
 new	OVA	AN-7bc991a6c0190397b2		一ポンドの福音	一ポンドの福音		
-continuing	TVA	AN-7fa7ccdc64276d9e47		超音戦士ボーグマン	超音戦士ボーグマン		
+continuing	TVA	AN-7fa7ccdc64276d9e47		超音戦士ボーグマン	超音戦士ボーグマン	超音戦士ボーグマン	
 new	OVA	AN-838a429efa8094413d		冥王計画ゼオライマー	冥王計画ゼオライマー		
 new	OVA	AN-87c0ee8c757a3ab84b		機甲猟兵メロウリンク	機甲猟兵メロウリンク		
 new	TVA	AN-8f7fbe36ac01ad109a		労働省アニメスペシャル マンガ がんばるサラリーマンのゆとり進化論	労働省アニメスペシャル マンガ がんばるサラリーマンのゆとり進化論		
 continuing	TVA	AN-9274a9c16dd1bd4ca9	헬로우 레이디 린	ハロー! レディリン	헬로우 레이디 린		
-new	TVA	AN-92a1c60f40bf8bb413		おそ松くん あっぱれ! チビ太の鬼たいじザンス	おそ松くん		
+new	TVA	AN-92a1c60f40bf8bb413		おそ松くん あっぱれ! チビ太の鬼たいじザンス	오소마츠	오소마츠	
 continuing	TVA	AN-9e0e3ef221846448ac		魁！！男塾	魁！！男塾		
 new	OVA	AN-a650754749a53232d3		妖精王	妖精王		
 new	극장판	AN-a6b139d5b7ca71b65e		CYNICAL HYSTERIE HOUR Trip Coaster	CYNICAL HYSTERIE HOUR Trip Coaster		
@@ -61,6 +61,6 @@ new	TVA	AN-db4901076197141b09		夢見るトッポジージョ	夢見るトッポ
 new	OVA	AN-e2cc4e5c52123cec6f		Crying フリーマン	Crying フリーマン		
 new	TVA	AN-e439ced4f836eadf5c		美味しんぼ	美味しんぼ		
 continuing	TVA	AN-e619dd96829f2bfa7c		鉄拳チンミ	鉄拳チンミ		
-new	극장판	AN-f6b0c8bb3c5875cc20		きまぐれオレンジ★ロード あの日に帰りたい	きまぐれオレンジ★ロード[少年ジャンプまつり]		
+new	극장판	AN-f6b0c8bb3c5875cc20		きまぐれオレンジ★ロード あの日に帰りたい	변덕쟁이 오렌지 로드	변덕쟁이 오렌지 로드	
 new	OVA	AN-f803a4592ae9188237		魔界都市<新宿>	魔界都市<新宿>		
 new	극장판	AN-fac1d8bc56c9071316		新きまぐれオレンジ☆ロード ～ そして、あの夏のはじまり	新きまぐれオレンジ☆ロード ～ そして、あの夏のはじまり		

@@ -2,15 +2,15 @@ status	format	id	ko	original	series_name	search_aliases	ko_proposal
 continuing	TVA	AN-a16f06556e04cf2055		まんが日本昔ばなし	まんが日本昔ばなし		
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
 continuing	TVA	AN-a41e8ae8eea8a73029	꾸러기 닌자 토리 (제1작)	忍者ハットリくん	꾸러기 닌자 토리 (제1작)		
-continuing	TVA	AN-a450a33a4fdf980276	시끌별 녀석들	うる星やつら	시끌별 녀석들		
+continuing	TVA	AN-a450a33a4fdf980276	시끌별 녀석들	うる星やつら	시끌별 녀석들	시끌별 녀석들	
 continuing	TVA	AN-c35d3d853f6ad95404	Dr. 슬럼프 아라레쨩	Dr.スランプアラレちゃん	Dr. 슬럼프 아라레쨩		
 continuing	TVA	AN-cb88449ba0501fb39d	플로네의 모험	家族ロビンソン漂流記 ふしぎな島のフローネ	플로네의 모험		
 continuing	TVA	AN-13ff278b5419d54de6		パーマン（新）	파만 (제1작)		
 continuing	TVA	AN-af4534bbcbdd7a3263	미미의 컴퓨터 여행	ミームいろいろ夢の旅	미미의 컴퓨터 여행		
-continuing	TVA	AN-b6c176e22afd14cff2		キャプテン翼	キャプテン翼		
-continuing	TVA	AN-e3b7a0277dddd25a77		キン肉マン	キン肉マン		
-continuing	TVA	AN-320ec17dd68d5ab525		ルパン三世PARTⅢ	ルパン三世		
-continuing	TVA	AN-59ea42c81ea94d8bd5		世紀末救世主伝説 北斗の拳	世紀末救世主伝説 北斗の拳		
+continuing	TVA	AN-b6c176e22afd14cff2		キャプテン翼	キャプテン翼	キャプテン翼	
+continuing	TVA	AN-e3b7a0277dddd25a77		キン肉マン	キン肉マン	キン肉マン	
+continuing	TVA	AN-320ec17dd68d5ab525		ルパン三世PARTⅢ	ルパン三世 1stシリーズ		
+continuing	TVA	AN-59ea42c81ea94d8bd5		世紀末救世主伝説 北斗の拳	世紀末救世主伝説 北斗の拳	世紀末救世主伝説 北斗の拳	
 continuing	TVA	AN-9254857fd926470b93		星銃士ビスマルク	星銃士ビスマルク		
 continuing	TVA	AN-96272b07ea8bd36ade		まんがどうして物語	まんがどうして物語		
 continuing	TVA	AN-a690007fbaccc74dc7		キャッツ・アイ	캣츠 아이		
@@ -25,7 +25,7 @@ continuing	TVA	AN-14a3263a504c3da8fb	모래요정 바람돌이	おねがい!サ�
 new	OVA	AN-1653f3baa5fde1792c		魔法のプリンセス ミンキーモモ 夢の中の輪舞	魔法のプリンセス ミンキーモモ 夢の中の輪舞		
 new	TVA	AN-1da79df037dbf40390		ＯＭＥ－１	ＯＭＥ－１		
 continuing	TVA	AN-2939fec5eb022a3ba7	마법의 스타 매지컬 에미	魔法のスターマジカルエミ	마법의 스타 매지컬 에미		
-new	극장판	AN-41b175c5042ceb748e		キン肉マン 逆襲!宇宙かくれ超人	キン肉マン		
+new	극장판	AN-41b175c5042ceb748e		キン肉マン 逆襲!宇宙かくれ超人	キン肉マン	キン肉マン	
 new	극장판	AN-42655432863aa1e462		エリア88	エリア88		
 new	OVA	AN-43f42b08970d7f6a14		亜美・イマージュ -白い影-	亜美・イマージュ -白い影-		
 continuing	TVA	AN-541a1e03847ed3e00f		は～いステップジュン	は～いステップジュン		
@@ -42,9 +42,9 @@ new	OVA	AN-8aa3d4e0c8b7706702		"装甲騎兵ボトムズVOL.II HIGHLIGHTS FROM T
 continuing	TVA	AN-8bcfacd1e0639114af	소공녀 세라	小公女セーラ	소공녀 세라		
 new	극장판	AN-8e822ce6bf87574dc4		魔法のプリンセス?ミンキーモモ?夢の中の輪舞	요술공주 밍키		
 continuing	TVA	AN-90cdedfb4d8dcf016f		オバケのQ太郎（新）	オバケのQ太郎		
-new	극장판	AN-93f612b8c50ec6febe	캡틴 츠바사 극장판 1: 유럽 대결전	キャプテン翼 ヨーロッパ大決戦	キャプテン翼		
+new	극장판	AN-93f612b8c50ec6febe	캡틴 츠바사 극장판 1: 유럽 대결전	キャプテン翼 ヨーロッパ大決戦	キャプテン翼	キャプテン翼	
 new	OVA	AN-959d584f32afec8f4e		機甲創世記モスピーダ Love, Live, Alive	機甲創世記モスピーダ Love, Live, Alive		
-continuing	TVA	AN-9d5ee7ad25f2fc09ad	기동전사 Z 건담	機動戦士Ζガンダム	기동전사 Z 건담		
+continuing	TVA	AN-9d5ee7ad25f2fc09ad	기동전사 Z 건담	機動戦士Ζガンダム	기동전사 Z 건담	기동전사 Z 건담	
 continuing	TVA	AN-a079a5a1447627f5d8		プロゴルファー猿 （シリーズ）	プロゴルファー猿		
 continuing	TVA	AN-a2aea437de1938dce4		炎のアルペンローゼ ジュディ＆ランディ	炎のアルペンローゼ ジュディ＆ランディ		
 new	극장판	AN-acaf076f85f982f697		Dr.スランプ アラレちゃん ほよよ!夢の都メカポリス	Dr. 슬럼프 아라레쨩		
@@ -52,8 +52,8 @@ new	극장판	AN-aead2da09e9cc3b0a4		魔法の天使クリィミーマミ ロン
 new	OVA	AN-b768967c6002b55507		ダロス スペシャル	ダロス スペシャル		
 new	TVA	AN-b88e85626f2a056458		戦え!超ロボット生命体 トランスフォーマー	戦え!超ロボット生命体 トランスフォーマー		
 continuing	TVA	AN-b92ebbce4a85a10ee6	터치	タッチ	터치		
-new	극장판	AN-bbaeb2af0be2d50ba3		うる星やつら 了子の9月のお茶会	시끌별 녀석들		
-new	극장판	AN-bdf5ef08c89c4ab2e3		ルパン三世 バビロンの黄金伝説	ルパン三世		
+new	극장판	AN-bbaeb2af0be2d50ba3		うる星やつら 了子の9月のお茶会	시끌별 녀석들	시끌별 녀석들	
+new	극장판	AN-bdf5ef08c89c4ab2e3		ルパン三世 バビロンの黄金伝説	ルパン三世 1stシリーズ		
 new	OVA	AN-c56de8032b0ee06c8d		軽井沢シンドローム	軽井沢シンドローム		
 new	OVA	AN-cc01b9b863e38c1266		COSMO POLICE ジャスティ	COSMO POLICE ジャスティ		
 new	OVA	AN-d5edeaab0c130693f2		くりいむレモン パート8 スーパーバージン	くりいむレモン パート8 スーパーバージン		

@@ -38,7 +38,7 @@ continuing	TVA	AN-64b8428d7a436f3047	파이널 판타지 언리미티드	ファ�
 continuing	TVA	AN-68243a51e3754b98fb	뱀파이얀 키즈	バンパイヤン・キッズ	뱀파이얀 키즈		
 continuing	TVA	AN-6949844f7f5a36f7bd	Dr.링에게 물어봐!	Dr.リンにきいてみて!	Dr.링에게 물어봐!		
 continuing	TVA	AN-724662598c6a085385	피규어17 츠바사&히카루	フィギュア17 つばさ＆ヒカル	피규어17 츠바사&히카루		
-continuing	TVA	AN-735aa33f2e15bc8af8	테니스의 왕자	テニスの王子様	테니스의 왕자		
+continuing	TVA	AN-735aa33f2e15bc8af8	테니스의 왕자	テニスの王子様	테니스의 왕자	테니스의 왕자	
 continuing	TVA	AN-7d00d7b1471c105fcb	헬싱	Hellsing	헬싱		
 continuing	TVA	AN-84070a6ff603d38534	프로젝트 암즈 2기	PROJECT ARMS The 2nd Chapter	프로젝트 암스		
 continuing	TVA	AN-84dbc583f8663b8c0d		［ボキャレース］	［ボキャレース］		보카 레이스
@@ -62,13 +62,13 @@ continuing	TVA	AN-e53ce19f82c35f47d2	샤먼킹 (2001년판)	シャーマンキ�
 continuing	TVA	AN-f0369c4500184256ba	크러시기어	激闘!クラッシュギアTURBO	크러시기어		
 continuing	TVA	AN-f074945bba7b9ef407	격투! 크러시기어 TURBO	激闘! クラッシュギアT[TURBO]	격투! 크러시기어 TURBO		
 continuing	TVA	AN-f4fb0943d455bee16e	사이보그 009	サイボーグ009 THE CYBORG SOLDIER	サイボーグ009		
-continuing	TVA	AN-fab0a4e1558df0b08a	이나이이나이바앗! 6기	いない いない ばあっ!［第6期］	いないいないばあっ![パイロット版]		
-continuing	TVA	AN-ff6eaa0f02a6019926	캡틴 츠바사	キャプテン翼	キャプテン翼		
+continuing	TVA	AN-fab0a4e1558df0b08a	이나이이나이바앗! 6기	いない いない ばあっ!［第6期］	いない いない ばあっ!	いない いない ばあっ!	
+continuing	TVA	AN-ff6eaa0f02a6019926	캡틴 츠바사	キャプテン翼	キャプテン翼	キャプテン翼	
 new	OVA	AN-0450b88332ace3d587		YOU'RE UNDER ARREST 〜逮捕しちゃうぞ〜	YOU'RE UNDER ARREST 〜逮捕しちゃうぞ〜		
 new	OVA	AN-05bf761780f64a738b		あじむ～海岸物語～	あじむ 〜海岸物語〜		
-new	TVA	AN-08fecd0a00b266e9ba	라제폰	ラーゼフォン	라제폰		
+new	TVA	AN-08fecd0a00b266e9ba	라제폰	ラーゼフォン	라제폰	라제폰	
 new	OVA	AN-0e2dd2c85fd74d7d0c		Handle with Care..	Handle with Care..		
-new	TVA	AN-18052226a5b8928b4a	Kanon	Kanon	Kanon		
+new	TVA	AN-18052226a5b8928b4a	Kanon	Kanon	Kanon	카논 (2002) | Kanon	
 new	OVA	AN-1ae5cd133d733ccca7		私立荒磯高等学校生徒会執行部	私立荒磯高等学校生徒会執行部		
 new	TVA	AN-1b5d8d1da97ba9f64e	건 프론티어	ガンフロンティア	건 프론티어		
 new	OVA	AN-24eea3cd9523d87fcd		市立荒磯高等学校生徒会執行部	市立荒磯高等学校生徒会執行部		
@@ -77,7 +77,7 @@ new	극장판	AN-307b2112438ba81b0d	파루무의 나무	パルムの樹	파루�
 new	OVA	AN-37dd20bb558b420d8c		零花～rayca	零花～rayca		
 new	OVA	AN-3a70e7f7d9f3d1da89	헌터×헌터 OVA 1기	ハンター×ハンター	헌터×헌터 OVA 1기		
 new	극장판	AN-3bd44f0b5798e250fe	엣쨩의 전쟁	えっちゃんのせんそう	엣쨩의 전쟁		
-new	극장판	AN-42531b33a6d92b6a01	미니패트	ミニ パト	機動警察パトレイバー		
+new	극장판	AN-42531b33a6d92b6a01	미니패트	ミニ パト	기동경찰 패트레이버	기동경찰 패트레이버	
 new	극장판	AN-474eb75e720adc1852	도라에몽 노비타와 로봇왕국	ドラえもん のび太とロボット王国	도라에몽	도라에몽 | Doraemon	
 new	ONA	AN-4c6cad986ea5153985		サイキックアカデミー煌羅万象	サイキックアカデミー煌羅万象		
 new	TVA	AN-4d76e5f226c32db300	아쿠에이리언 에이지	アクエリアンエイジ	아쿠에이리언 에이지	아쿠에리 | 아쿠에리안 에이지	
@@ -106,17 +106,15 @@ new	TVA	AN-9eeada4e7eff8644d4		ヘイ!ヘイ! シュルーム	ヘイ!ヘイ! シ
 new	TVA	AN-a197eead86ae7c4238	체포하겠어 in 아메리카	逮捕しちゃうぞ YOU'RE UNDER ARREST Special Episode. NO MERCY!!	逮捕しちゃうぞ[第1期]		
 new	극장판	AN-abbb1bcf0f6e6916c1	내가 태어난 날	ぼくの生まれた日	내가 태어난 날		
 new	TVA	AN-b312853ab79df5161c	록맨 에그제	ロックマンエグゼ	록맨 에그제		
-new	극장판	AN-b46861ca659f1f5ca4		WXIII 機動警察パトレイバー	WXIII 機動警察パトレイバー		
+new	극장판	AN-b46861ca659f1f5ca4		WXIII 機動警察パトレイバー	기동경찰 패트레이버	기동경찰 패트레이버	
 new	극장판	AN-b6e31d1fb11f06c0e4	디지몬 테이머즈 6기: 폭주 디지몬 특급	デジモンテイマーズ 暴走デジモン特急	디지몬	디지몬 | Digimon	
 new	TVA	AN-c7f30e6eb6066c25b6	환마대전	幻魔大戦 -神話前夜の章-	幻魔大戦		
 new	OVA	AN-c8837109143e707c61	러브히나 Again	ラブひな Again	ラブひな	ラブひな	
 new	TVA	AN-cc0595219a3d3c0445	7인의 나나	七人のナナ	7인의 나나	칠인의 나나	
-new	TVA	AN-d043c8dd4b71ec5858	오네가이 티쳐	おねがい☆ティーチャー	오네가이 티쳐		
-new	TVA	AN-d6d4e4442c5c7ef0af	Kanon(2002)	Kanon カノン	Kanon(2002)	카논 (2002)	
-new	TVA	AN-ee16a7b847ca0a2a2f	근육맨2세	キン肉マンⅡ世	キン肉マン		
+new	TVA	AN-d043c8dd4b71ec5858	오네가이 티쳐	おねがい☆ティーチャー	오네가이 티쳐	오네가이 티쳐	
+new	TVA	AN-ee16a7b847ca0a2a2f	근육맨2세	キン肉マンⅡ世	キン肉マン	キン肉マン	
 new	OVA	AN-f12f78f2c925cded33	머나먼 시공 속에서 자양화 꿈 이야기	遙かなる時空の中で —紫陽花ゆめ語り—	머나먼 시공 속에서 자양화 꿈 이야기		
 new	TVA	AN-f2529acd4e6e462ea3		AT★X ROBO	AT★X ROBO		에이티엑스 로보
 new	OVA	AN-f3b5401be2ab2ed56e	아케이드 게이머 후부키	アーケードゲーマーふぶき	아케이드 게이머 후부키		
-new	극장판	AN-f760f2510c965c841b		WXIII PATLABOR THE MOVIE 3	機動警察パトレイバー		
-new	OVA	AN-f77b66a0ad3e7a5671		ラブひな	ラブひな		
+new	극장판	AN-f760f2510c965c841b		WXIII PATLABOR THE MOVIE 3	기동경찰 패트레이버	기동경찰 패트레이버	
 new	OVA	AN-f9d2707f5f04e3f929		カナリア 〜この想いを歌に乗せて〜	カナリア 〜この想いを歌に乗せて〜		
