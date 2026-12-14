@@ -4,6 +4,7 @@
   "alias_rules": 112,
   "as_of": "2026-12-14",
   "brand": "a.a.f",
+  "coverage": "data/coverage.json",
   "families": 2131,
   "feed_grades": {
     "A": 55,
@@ -12,9 +13,9 @@
   },
   "feed_ko": 1825,
   "feed_rows": 8922,
-  "genres": 3891,
+  "genres": 4962,
   "guide": "AI.md",
-  "ko": 2126,
+  "ko": 2977,
   "linked": 7398,
   "merged": 472,
   "needs_review": 201,
@@ -1451,78 +1452,78 @@
       "special": 1
     },
     "2018Q1": {
-      "continuing": 27,
-      "estimated": 7,
+      "continuing": 28,
+      "estimated": 6,
       "new": 103,
       "special": 7
     },
     "2018Q2": {
-      "continuing": 31,
-      "estimated": 3,
+      "continuing": 32,
+      "estimated": 2,
       "new": 114,
       "special": 5
     },
     "2018Q3": {
-      "continuing": 47,
-      "estimated": 6,
+      "continuing": 48,
+      "estimated": 5,
       "new": 99,
       "special": 3
     },
     "2018Q4": {
-      "continuing": 38,
+      "continuing": 39,
       "estimated": 4,
       "new": 98,
       "special": 2
     },
     "2019Q1": {
-      "continuing": 45,
+      "continuing": 46,
       "estimated": 3,
       "new": 90,
       "special": 7
     },
     "2019Q2": {
-      "continuing": 25,
+      "continuing": 26,
       "estimated": 2,
       "new": 109,
       "special": 2
     },
     "2019Q3": {
-      "continuing": 33,
-      "estimated": 7,
+      "continuing": 35,
+      "estimated": 6,
       "new": 85,
       "special": 5
     },
     "2019Q4": {
-      "continuing": 26,
+      "continuing": 27,
       "estimated": 6,
       "new": 103,
       "resumed": 1,
       "special": 8
     },
     "2020Q1": {
-      "continuing": 32,
+      "continuing": 33,
       "estimated": 5,
       "new": 83
     },
     "2020Q2": {
-      "continuing": 20,
+      "continuing": 21,
       "estimated": 3,
       "new": 67
     },
     "2020Q3": {
-      "continuing": 37,
+      "continuing": 38,
       "estimated": 7,
       "new": 56
     },
     "2020Q4": {
-      "continuing": 29,
+      "continuing": 30,
       "estimated": 4,
       "new": 86,
       "resumed": 1,
       "special": 1
     },
     "2021Q1": {
-      "continuing": 29,
+      "continuing": 30,
       "estimated": 6,
       "new": 84,
       "resumed": 1
@@ -1559,21 +1560,21 @@
       "special": 1
     },
     "2022Q3": {
-      "continuing": 23,
-      "estimated": 2,
+      "continuing": 24,
+      "estimated": 1,
       "new": 94,
       "resumed": 1,
       "special": 1
     },
     "2022Q4": {
-      "continuing": 25,
-      "estimated": 3,
+      "continuing": 27,
+      "estimated": 1,
       "new": 82,
       "resumed": 3
     },
     "2023Q1": {
-      "continuing": 28,
-      "estimated": 3,
+      "continuing": 29,
+      "estimated": 2,
       "new": 90,
       "resumed": 1
     },
@@ -1596,8 +1597,8 @@
       "resumed": 4
     },
     "2024Q1": {
-      "continuing": 22,
-      "estimated": 2,
+      "continuing": 23,
+      "estimated": 1,
       "new": 80,
       "resumed": 1
     },
@@ -1614,8 +1615,8 @@
       "resumed": 1
     },
     "2024Q4": {
-      "continuing": 26,
-      "estimated": 6,
+      "continuing": 27,
+      "estimated": 5,
       "new": 102,
       "resumed": 1,
       "special": 1
@@ -1628,20 +1629,20 @@
       "special": 2
     },
     "2025Q2": {
-      "continuing": 17,
-      "estimated": 2,
+      "continuing": 18,
+      "estimated": 1,
       "new": 102,
       "resumed": 1
     },
     "2025Q3": {
-      "continuing": 20,
-      "estimated": 2,
+      "continuing": 21,
+      "estimated": 1,
       "new": 97,
       "resumed": 2
     },
     "2025Q4": {
-      "continuing": 22,
-      "estimated": 2,
+      "continuing": 23,
+      "estimated": 1,
       "new": 103,
       "resumed": 2,
       "special": 1
@@ -1658,8 +1659,8 @@
       "resumed": 1
     },
     "2026Q3": {
-      "continuing": 14,
-      "estimated": 3,
+      "continuing": 15,
+      "estimated": 2,
       "new": 89,
       "resumed": 1
     },
@@ -1671,30 +1672,34 @@
   },
   "raw": "https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main",
   "rows": 18351,
-  "schema": "2.0",
+  "schema": "2.1",
   "series_index": "index/series/{first_2_hex_after_AS-}.json",
   "sha256": {
     "bangumi/bangumi-ko.json": "e0fe36ae208dfc3d836a947d9aab38c83161d6a3491b7e4c824d33233b986cea",
     "bangumi/ko-overlay.json": "53440b4dfd45a720075ae771cbfba9557cdac89dc67aaa57cf50d0538c93b9cd",
-    "data/catalog.csv": "7a95a35bb08f405c3abbbb392db26ebc35442410edfed2c0e0504b06353a87e3",
-    "data/catalog.jsonl": "a2dc071784ec4071432c1acb9dd1653187e6083589fb9fcb5f6d6af43ef0fc3b",
+    "data/catalog.csv": "0902dd607818181a0bcaadb2b9575ecf42bc4424708b4232f17d966995f5066a",
+    "data/catalog.jsonl": "62955cdb1fa9becca496a835ff89a8d9cd2aaf1a53741153fa37ce374e39f961",
+    "data/coverage.json": "c4424db05252674f18e8147ed2b260ebcdccd4a0960bd07ec7ef3b6d97ed1ff7",
     "data/merges.tsv": "23a8f7b8611929d0600980a1909356b8fbaa2c1f4507daea90c93f8965216d5a",
     "data/redirects.json": "02028f7d1d66c672638605052909d3f980e643f0e1ad6955861eb2ec68753799",
     "data/review.tsv": "4142e214d46f812a7e105fa3e519519f8c57d9a75cda273ab2fa9b2b7838764a",
     "data/source.jsonl": "accdee9a144cdaa13e27bbbd5f3ddcf294b21cfb5df6d451b1dd11c0df67e64b",
-    "index/aliases.tsv": "fa7ba11d03a56dcc5cf5a85e8ad1a4c4a1c0c7838f3de8c382750b3333b57c68",
+    "index/aliases.tsv": "a991670b3e573c23eed0df8c00de14a0f5161a548c09b2ab0e260eed0335265d",
+    "rules/fields.json": "d719b631a1000c983664131c62a1012742292ec082afa6885b84151c19ce4a66",
+    "rules/genre-aliases.csv": "5fdae1f2d83b2c6ae2fedbb868d70129568304ba75ed433aa1d68381aaabce19",
     "rules/lookup.json": "158c5b87a4edcbb063153aee29556bda3e92b4e6c16777eae3d9032f7af35b19",
     "rules/names.txt": "a29e0144417614b5849841d4da59559d202a764b47ee2e63a9e8d1a63bde3684",
     "rules/parts.json": "0755d2e436a5a255c903109682cf51a56d70061dfd82afa87297871cba791cfa",
-    "rules/reviewed.json": "84e09f8b09b219a387c041627d73c193006ac39a180d0c82d824bf5681be6a90"
+    "rules/reviewed.json": "84e09f8b09b219a387c041627d73c193006ac39a180d0c82d824bf5681be6a90",
+    "rules/source-priority.csv": "fad2e7bcb5a4a702690510cf603d29b18a670a5716083e5023932fa3a58a9f98"
   },
   "since2000": 12450,
   "source_rows": 18817,
-  "studios": 5608,
+  "studios": 6599,
   "tv_periods": {
     "conflict": 188,
-    "record": 7153,
-    "schedule": 438
+    "record": 7182,
+    "schedule": 409
   },
   "upstream": "v0.3.240",
   "work_index": "index/works/{first_3_hex_after_AN-}.json",

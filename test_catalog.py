@@ -38,6 +38,52 @@ class CatalogTests(unittest.TestCase):
         with DATA.with_suffix('.csv').open(encoding='utf-8-sig',newline='') as f:
             self.assertEqual([r['작품ID'] for r in csv.DictReader(f)],[r['id'] for r in self.records])
 
+    def test_fields(self):
+        from fields import coverage,apply_fields
+        from copy import deepcopy
+        m=self.m
+        self.assertEqual(read(ROOT/m['coverage']),coverage(self.records,m['as_of']))
+        entries=read(ROOT/'rules/fields.json')['entries']
+        index={r['id']:r for r in self.records}
+        self.assertTrue(entries.keys()<=index.keys())
+        original={r['id']:r for r in rows(ROOT/'data/source.jsonl')}
+        for row in self.records:
+            for k,proof in row['edition'].get('supplement',{}).items():
+                item=entries[row['id']]['fields'][k]
+                self.assertEqual(proof['urls'],item['urls'])
+                self.assertEqual(row['grades'][k],item['grade'])
+                self.assertTrue(row[k])
+                for wid in [row['id'],*row['merged_ids']]:
+                    self.assertFalse(original.get(wid,{}).get(k),wid)
+                if k=='studios':
+                    self.assertNotRegex(' '.join(row[k]),'委員会|위원회')
+                if k=='ko':
+                    self.assertRegex(row[k],'[가-힣]')
+                    self.assertNotRegex(row[k],r'제작위원회|[{}]|\(\)|\(비디오 게임\)')
+        wid='AN-0681a4ed1eab16e3d3'
+        test=deepcopy(index[wid])
+        self.assertEqual(test['ko'],'장송의 프리렌')
+        self.assertEqual(test['grades']['ko'],'A')
+        test['ko']='승인 표기'
+        apply_fields({wid:test},{wid:entries[wid]})
+        self.assertEqual(test['ko'],'승인 표기')
+        test['date']='2026-01-01'
+        self.assertRaises(ValueError,apply_fields,{wid:test},{wid:entries[wid]})
+        for wid in ('AN-a5dd897ea4742c60de','AN-fd5da18f27801b833c','AN-4c47a3d3e2b8d28f47'):
+            self.assertEqual(index[wid]['studios'],['WIT STUDIO','CloverWorks'])
+
+    def test_genre_rules(self):
+        from fields import genre_values
+        self.assertEqual(genre_values(['코메디']),genre_values(['코미디']))
+        combined=genre_values(['코미디','로맨스'])
+        explicit=genre_values(['러브 코미디'])
+        self.assertEqual(explicit['genre_codes'],['ROM','COM'])
+        self.assertEqual(combined['genres'],explicit['genres'])
+        self.assertEqual(combined['subgenres'],[])
+        self.assertEqual(explicit['subgenres'],['러브 코미디'])
+        self.assertRaises(ValueError,genre_values,['이세계'])
+        self.assertRaises(KeyError,genre_values,['등록되지 않은 분류'])
+
     def test_indexes(self):
         index={}
         for file in (ROOT/'index/works').glob('*.json'):

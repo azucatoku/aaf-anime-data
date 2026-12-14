@@ -90,12 +90,16 @@ def index(asof):
             if p.stem not in allowed:raise ValueError(f'Inspect obsolete index file {p.name}')
     keys=['id','year','date','format','detail','ko','aliases','original','english','studios','committee','companies','genres','subgenres','themes','release_status','country_status']
     keys+='series_id series_name series_size search_aliases merged_ids quarter listing broadcast_day continuing resumed estimated'.split()
-    table(DATA.with_suffix('.csv'),'작품ID 연도 기준일자 형식 세부유형 한국어명 한국어별칭 원제 영어명 애니메이션제작 제작위원회 제작관련사 장르 세부장르 소재 공개상태 제작국판정 시리즈ID 시리즈검색명 시리즈작품수 검색별칭 통합된ID 시작분기 분류 방송사편성일 계속방영분기 재개분기 편성추정분기 한국어근거등급 원자료 한국어근거 제작근거 장르근거'.split(),
-          ([r[k] for k in keys]+[r['grades']['ko']]+[r['sources'][k] for k in ('work','ko','credits','genres')] for r in records))
+    table(DATA.with_suffix('.csv'),'작품ID 연도 기준일자 형식 세부유형 한국어명 한국어별칭 원제 영어명 애니메이션제작 제작위원회 제작관련사 장르 세부장르 소재 공개상태 제작국판정 시리즈ID 시리즈검색명 시리즈작품수 검색별칭 통합된ID 시작분기 분류 방송사편성일 계속방영분기 재개분기 편성추정분기 한국어근거등급 원자료 한국어근거 제작근거 장르근거 애니메이션제작근거등급 장르근거등급'.split(),
+          ([r[k] for k in keys]+[r['grades']['ko']]+[r['sources'][k] for k in ('work','ko','credits','genres')]
+           +[r['grades'].get('studios'),r['grades'].get('genres')] for r in records))
     meta=read(BG/'ko-overlay.json')['meta']
     files=['data/catalog.jsonl','data/catalog.csv','bangumi/bangumi-ko.json','bangumi/ko-overlay.json']
     files+=['data/source.jsonl','data/redirects.json','data/merges.tsv','data/review.tsv','rules/lookup.json','rules/names.txt','rules/reviewed.json','rules/parts.json','index/aliases.tsv']
-    report=dict(schema='2.0',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
+    from fields import coverage
+    write(ROOT/'data/coverage.json',json.dumps(coverage(records,asof),indent=2,ensure_ascii=False,sort_keys=True)+'\n')
+    files+=['data/coverage.json','rules/fields.json','rules/genre-aliases.csv','rules/source-priority.csv']
+    report=dict(schema='2.1',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
         source_rows=len(raw),additions=len(records)+len(redirects)-len(raw),merged=len(redirects),needs_review=len(review),
         families=sum(len(g)>1 for g in groups.values()),linked=sum(len(g) for g in groups.values() if len(g)>1),
         alias_rules=sum(bool(x) and not x.startswith('#') for x in (ROOT/'rules/names.txt').read_text(encoding='utf8').splitlines()),

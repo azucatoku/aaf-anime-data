@@ -1,10 +1,10 @@
 status	format	id	ko	original	series_name	search_aliases
 continuing	TVA	AN-887996e62b97179f18	퍼즐드라	パズドラ	퍼즐드라	
-continuing	TVA	AN-b95e68f34679179850		ふしぎ駄菓子屋 銭天堂	ふしぎ駄菓子屋 銭天堂	
+continuing	TVA	AN-b95e68f34679179850	이상한 과자가게 전천당	ふしぎ駄菓子屋 銭天堂	이상한 과자가게 전천당	
 continuing	TVA	AN-27ba2e334464046fb0	유희왕 고 러시!!	遊☆戯☆王ゴーラッシュ!!	유희왕	유희왕 | Yu-Gi-Oh!
 new	TVA	AN-046cf5404b39334f83	BEYBLADE X	BEYBLADE X	BEYBLADE X	
 new	TVA	AN-04fc07ab1e531f7f55	돼지의 간은 가열해라	豚のレバーは加熱しろ	돼지의 간은 가열해라	
-continuing	TVA	AN-0681a4ed1eab16e3d3		葬送のフリーレン 第1期	장송의 프리렌	장송의 프리렌 | 프리렌 | Frieren
+continuing	TVA	AN-0681a4ed1eab16e3d3	장송의 프리렌	葬送のフリーレン 第1期	장송의 프리렌	장송의 프리렌 | 프리렌 | Frieren
 new	TVA	AN-07fff0fd72810d6f34	귀환자의 마법은 특별해야 합니다 1기	帰還者の魔法は特別です 第1期	귀환자의 마법은 특별해야 합니다 1기	귀환자의 마법은 특별해야 합니다(애니메이션 1기
 new	TVA	AN-0800aa3fa2383c03c8		レヱル・ロマネスク２	レヱル・ロマネスク２	
 new	TVA	AN-0995e6d9ade3c55c3b		はめつのおうこく	はめつのおうこく	
@@ -13,7 +13,7 @@ new	TVA	AN-0e9d728e24b8e79237		攻略うぉんてっど！～異世界救いま�
 continuing	TVA	AN-0fd2e425710c614ac6		デュエル・マスターズ WIN 決闘学園編	デュエル・マスターズ WIN 決闘学園編	
 new	판정 보류	AN-115d2960a695584cf1		BURN THE WITCH #0.8	BURN THE WITCH #0.8	
 new	TVA	AN-15b4dedf3e8cd2b382		カッラフルなエッッブリデイ	カッラフルなエッッブリデイ	
-new	TVA	AN-16f963127c4d1cdaa5		ティアムーン帝国物語〜断頭台から始まる、姫の転生逆転ストーリー〜	ティアムーン帝国物語〜断頭台から始まる、姫の転生逆転ストーリー〜	
+new	TVA	AN-16f963127c4d1cdaa5	티어문 제국 이야기 -단두대에서 시작하는 황녀님의 전생 역전 스토리-	ティアムーン帝国物語〜断頭台から始まる、姫の転生逆転ストーリー〜	티어문 제국 이야기 -단두대에서 시작하는 황녀님의 전생 역전 스토리-	
 new	ONA	AN-185f3e32ee2cd2d449	귀무자	鬼武者	귀무자	
 continuing	TVA	AN-19fabd730d65153218		闇芝居 十一期	야미시바이	야미시바이 | 闇芝居
 new	극장판	AN-1f50c384440deff71c	키타로 탄생 게게게의 수수께끼	鬼太郎誕生 ゲゲゲの謎	키타로 탄생 게게게의 수수께끼	
@@ -23,7 +23,7 @@ new	TVA	AN-26167e3e97e4008437		BURN THE WITCH #0.8	BURN THE WITCH #0.8
 new	TVA	AN-2646ab90e57546fe62		キャプテン翼シーズン2 ジュニアユース編	キャプテン翼シーズン2 ジュニアユース編	
 new	TVA	AN-26ffb9dfa53791b6e1		Paradox Live THE ANIMATION	Paradox Live THE ANIMATION	
 resumed	TVA	AN-285abd2517590c9bc9		Dr.STONE NEW WORLD	닥터 스톤	닥터 스톤 | Dr.STONE
-new	ONA	AN-300d234ad6aa95a846		ポケモンコンシェルジュ	포켓몬스터	포켓몬스터 | 포켓몬 | Pokemon | Pokémon
+new	ONA	AN-300d234ad6aa95a846	포켓몬 컨시어지	ポケモンコンシェルジュ	포켓몬스터	포켓몬스터 | 포켓몬 | Pokemon | Pokémon
 resumed	TVA	AN-3051de9b6158e05f13		進撃の巨人 The Final Season 完結編 前編	진격의 거인	진격의 거인 | 진격거 | 진거 | 진격의거인 | Attack on Titan | AOT
 estimated	TVA	AN-307db060768b347656		ダークギャザリング 第1期	ダークギャザリング 第1期	
 new	TVA	AN-31e38e03a38a59056f		DOG SIGNAL	DOG SIGNAL	
@@ -31,11 +31,11 @@ continuing	TVA	AN-3317e36f9d7ddb1539		め組の大吾 救国のオレンジ	め�
 new	TVA	AN-33e4fa58e41aa11004	일곱 개의 대죄: 묵시록의 4기사 2기	黙示録の四騎士	일곱 개의 대죄: 묵시록의 4기사 2기	
 new	극장판	AN-39cf82323dc05b3480	청춘 돼지는 책가방 소녀의 꿈을 꾸지 않는다	青春ブタ野郎はランドセルガールの夢を見ない	청춘 돼지는	청춘 돼지는 | 청춘돼지 | 아오부타 | 청돼 | Rascal Does Not Dream
 new	ONA	AN-3bd35d85082230ec06		ラプソディ	ラプソディ	
-new	TVA	AN-3ccf40b68fb3805550		君のことが大大大大大好きな100人の彼女 第1期	君のことが大大大大大好きな100人の彼女 第1期	
+new	TVA	AN-3ccf40b68fb3805550	너를 너무너무너무너무 좋아하는 100명의 그녀	君のことが大大大大大好きな100人の彼女 第1期	너를 너무너무너무너무 좋아하는 100명의 그녀	
 new	ONA	AN-3d1a1d47497c06bb4d	악마 군	悪魔くん	悪魔くん	
 new	판정 보류	AN-3e7d269401777f73ab	포켓몬 컨시어지	ポケモンコンシェルジュ	포켓몬스터	포켓몬스터 | 포켓몬 | Pokemon | Pokémon
-continuing	TVA	AN-42bb73705e84c6a026		Helck	Helck	
-resumed	TVA	AN-42e06744713e41b62f		魔法使いの嫁 SEASON2	魔法使いの嫁	
+continuing	TVA	AN-42bb73705e84c6a026	헬크	Helck	헬크	
+resumed	TVA	AN-42e06744713e41b62f	마법사의 신부 SEASON2	魔法使いの嫁 SEASON2	마법사의 신부	
 new	TVA	AN-4361a429ca73ff4efd		放課後少年花子くん	放課後少年花子くん	
 new	극장판	AN-4548712d89bd980b48		映画 すみっコぐらし ツギハギ工場のふしぎなコ	映画 すみっコぐらし	映画 すみっコぐらし
 new	극장판	AN-47a4402594ac27b265		劇場版 シルバニアファミリー フレアからのおくりもの	劇場版 シルバニアファミリー フレアからのおくりもの	
@@ -45,23 +45,23 @@ new	TVA	AN-4e531a2127b48bf580		東京リベンジャーズ 天竺編	도쿄 리�
 continuing	TVA	AN-4ee7d1c26c3db5a608		冒険者になりたいと都に出て行った娘がSランクになってた	冒険者になりたいと都に出て行った娘がSランクになってた	
 new	TVA	AN-4faf4c7b14820a6369		オーバーテイク!	オーバーテイク!	
 new	TVA	AN-5080a6e9e60ff539e6		アニメ すみっコぐらし そらいろのまいにち	アニメ すみっコぐらし そらいろのまいにち	
-new	TVA	AN-557ee32c9dc1e56a03		私の推しは悪役令嬢。	私の推しは悪役令嬢。	
+new	TVA	AN-557ee32c9dc1e56a03	내 최애는 악역 영애.	私の推しは悪役令嬢。	내 최애는 악역 영애.	
 new	ONA	AN-593391797790589d67		小刻的画图写话	小刻的画图写话	
 new	TVA	AN-5a7521f0fe0fd4fe9f		B-PROJECT ～熱烈＊ラブコール～	B-PROJECT ～熱烈＊ラブコール～	
 new	TVA	AN-5be61c6f6128ad7942	아이돌마스터 밀리언 라이브!	アイドルマスター ミリオンライブ!	아이돌마스터 밀리언 라이브!	밀리애니
 new	TVA	AN-5e98fe41c978b50ab9	우리들의 비 내리는 프로토콜	僕らの雨いろプロトコル	우리들의 비 내리는 프로토콜	
 new	TVA	AN-5fabb981db93fe1d45	경험 많은 너와 경험 없는 내가 사귀게 된 이야기	経験済みなキミと、経験ゼロなオレが、お付き合いする話。	경험 많은 너와 경험 없는 내가 사귀게 된 이야기	
-new	TVA	AN-60698561b12d3d93fd		聖女の魔力は万能です Season2	聖女の魔力は万能です 第1期	
-new	TVA	AN-61a2d95bd8e2bcc883		薬屋のひとりごと 第1期	약사의 혼잣말	약사의 혼잣말 | 약사혼잣말 | 야쿠야 | The Apothecary Diaries
+new	TVA	AN-60698561b12d3d93fd		聖女の魔力は万能です Season2	성녀의 마력은 만능입니다	
+new	TVA	AN-61a2d95bd8e2bcc883	약사의 혼잣말	薬屋のひとりごと 第1期	약사의 혼잣말	약사의 혼잣말 | 약사혼잣말 | 야쿠야 | The Apothecary Diaries
 new	극장판	AN-62e9d2cdd85b9be10f	북극백화점의 안내원	北極百貨店のコンシェルジュさん	북극백화점의 안내원	
 new	ONA	AN-633d7175e8e571349c		Scavengers Reign	Scavengers Reign	
 new	극장판	AN-69194caf1185dd9304	창가의 토토	窓ぎわのトットちゃん	창가의 토토	
 new	TVA	AN-69f2facc2457f2e536		ヒプノシスマイク -Division Rap Battle- Rhyme Anima ＋	ヒプノシスマイク -Division Rap Battle- Rhyme Anima	
 new	TVA	AN-6a520b67d72f65ad6a		柚木さんちの四兄弟。	柚木さんちの四兄弟。	
 continuing	TVA	AN-6eb7168eed5c8a6c2d		シャドウバースF(セブンシャドウズ編)	シャドウバースF(セブンシャドウズ編)	
-new	TVA	AN-713d7f1a77c680785d		星屑テレパス	星屑テレパス	
+new	TVA	AN-713d7f1a77c680785d	별무리 텔레패스	星屑テレパス	별무리 텔레패스	
 new	ONA	AN-7256777ad1f022d38e	굿 나이트 월드	グッド・ナイト・ワールド	굿 나이트 월드	
-new	TVA	AN-72ef9498a1b640c64e		ミギとダリ	ミギとダリ	
+new	TVA	AN-72ef9498a1b640c64e	미기와 다리	ミギとダリ	미기와 다리	
 new	극장판	AN-747c6e6892c28c2cf3		劇場版 ポールプリンセス!!	ポールプリンセス!!	
 new	TVA	AN-751257428fa2c93113		アンダーニンジャ	アンダーニンジャ	
 continuing	TVA	AN-75fb4dd78d015f6c27		MFゴースト 第1期	MFゴースト 第1期	
@@ -72,15 +72,15 @@ new	극장판	AN-804c1b2cef4927e655		火の鳥 エデンの花	火の鳥 エデ�
 new	극장판	AN-806921e6e454dbff37	코마다 위스키 패밀리	駒田蒸留所へようこそ	코마다 위스키 패밀리	코마다 증류소에 어서오세요
 new	ONA	AN-83c91685224a82678d		ぼくのデーモン	ぼくのデーモン	
 new	ONA	AN-857d1cd7cc8766f15f		あんさんぶるスターズ！！追憶セレクション『クロスロード』	あんさんぶるスターズ！！追憶セレクション『クロスロード』	
-new	TVA	AN-8775812ac6639a9e9f		アンデッドアンラック 第1期	アンデッドアンラック 第1期	
+new	TVA	AN-8775812ac6639a9e9f	언데드 언럭	アンデッドアンラック 第1期	언데드 언럭	
 continuing	TVA	AN-88dc4a464f6f197525		カードファイト!! ヴァンガード will+Dress Season3	カードファイト!! ヴァンガード will+Dress	
 new	ONA	AN-89b038077abece8373		ぬいストーリー	ぬいストーリー	
 new	ONA	AN-8bc344983a1d5b1d35		僕のヒーローアカデミア 雄英ヒーローズ・バトル	나의 히어로 아카데미아	나의 히어로 아카데미아 | 나히아 | 히로아카 | My Hero Academia | MHA
 resumed	TVA	AN-8edb927e1138e4f5d5		デッドマウント・デスプレイ	デッドマウント・デスプレイ	
 new	TVA	AN-91fc91c6b99040f7bb		ラグナクリムゾン	ラグナクリムゾン	
 new	TVA	AN-9927879cf35967d852		アークナイツ【冬隠帰路/PERISH IN FROST】	アークナイツ【冬隠帰路/PERISH IN FROST】	
-continuing	TVA	AN-9aa195a55355c48b7a		青のオーケストラ 第1期	青のオーケストラ 第1期	
-new	TVA	AN-9ac86da871af9c40a5		最果てのパラディン 鉄錆の山の王	最果てのパラディン	最果てのパラディン
+continuing	TVA	AN-9aa195a55355c48b7a	푸른 오케스트라	青のオーケストラ 第1期	푸른 오케스트라	
+new	TVA	AN-9ac86da871af9c40a5	변경의 팔라딘: 철녹산의 왕	最果てのパラディン 鉄錆の山の王	最果てのパラディン	最果てのパラディン
 new	극장판	AN-9ae31eae0ee6e725b7		攻殻機動隊 SAC_2045 最後の人間	공각기동대	공각기동대 | 공각 | Ghost in the Shell | GITS
 new	TVA	AN-9b0dc6ef5ddec4e1cd		新しい上司はど天然	新しい上司はど天然	
 new	TVA	AN-9c252341beefb1def8	카와고에 보이즈 싱	川越ボーイズ・シング	카와고에 보이즈 싱	
@@ -98,7 +98,7 @@ new	ONA	AN-ab8991c447a26e4943		天官賜福 貮	天官賜福 貮
 new	TVA	AN-af14cd8810dc41651a	16bit 센세이션 ANOTHER LAYER	16bitセンセーション ANOTHER LAYER	16bit 센세이션 ANOTHER LAYER	
 new	극장판	AN-b0ee0f47b55c72fdd7		銀魂オンシアター2D バラガキ篇	은혼	은혼 | Gintama
 new	극장판	AN-b1291b4f8e39208f33		屋根裏のラジャー	屋根裏のラジャー	
-new	TVA	AN-b3c2aa5b5a04af17b4		ウマ娘 プリティーダービー Season 3	ウマ娘 プリティーダービー	
+new	TVA	AN-b3c2aa5b5a04af17b4	우마무스메 프리티 더비 Season 3	ウマ娘 プリティーダービー Season 3	우마무스메 프리티 더비 (1기)	
 new	ONA	AN-b766c466c3ebff82da		僕の心のヤバイやつ ツイヤバ	僕の心のヤバイやつ ツイヤバ	
 new	TVA	AN-b86bd24b834f1768a1	외톨이 흡혈 공주의 고뇌	ひきこまり吸血姫の悶々	외톨이 흡혈 공주의 고뇌	
 new	ONA	AN-ba4dedcc9fa7181669		かげじつ！せかんど	かげじつ！せかんど	
@@ -109,20 +109,20 @@ new	TVA	AN-c140a267b28b1d74d1	희망의 힘 ~어른 프리큐어'23~	キボウ�
 continuing	TVA	AN-c242c3cd297f26db31		お嬢と番犬くん	お嬢と番犬くん	
 new	극장판	AN-c8490f40b849fa9274		死が美しいなんて誰が言った	死が美しいなんて誰が言った	
 new	TVA	AN-c85681548464a79cf7		鴨乃橋ロンの禁断推理 第1期	鴨乃橋ロンの禁断推理 第1期	
-new	TVA	AN-c9e40bf492f2a30d1e		陰の実力者になりたくて！ 2nd season	陰の実力者になりたくて！ 1st season	
+new	TVA	AN-c9e40bf492f2a30d1e	어둠의 실력자가 되고 싶어서!2	陰の実力者になりたくて！ 2nd season	어둠의 실력자가 되고 싶어서!	
 continuing	TVA	AN-caf6424fcce987db84	포켓몬스터	ポケットモンスター	포켓몬스터	포켓몬스터 | 포켓몬 | Pokemon | Pokémon
 new	TVA	AN-cbafbe47c357661d87		忍ばない！クリプトニンジャ咲耶	忍ばない！クリプトニンジャ咲耶	
 new	TVA	AN-ccc1009809263e9bdd		とあるおっさんのVRMMO活動記	とあるおっさんのVRMMO活動記	
 new	ONA	AN-cf1a08fe2a21cd7e6b		ガンダムビルドメタバース	기동전사 건담	기동전사 건담 | 건담 | Gundam
-new	TVA	AN-d2cffc2fbb867b60d7		でこぼこ魔女の親子事情	でこぼこ魔女の親子事情	
+new	TVA	AN-d2cffc2fbb867b60d7	울퉁불퉁 마녀 모녀의 사정	でこぼこ魔女の親子事情	울퉁불퉁 마녀 모녀의 사정	
 new	TVA	AN-d5fbb618bd940be616		ポーション頼みで生き延びます！	ポーション頼みで生き延びます！	
-continuing	TVA	AN-d7ef148ff5b2f3bec2		ゾン100〜ゾンビになるまでにしたい100のこと〜	ゾン100〜ゾンビになるまでにしたい100のこと〜	
+continuing	TVA	AN-d7ef148ff5b2f3bec2	좀100 ~좀비가 되기 전에 하고 싶은 100가지~	ゾン100〜ゾンビになるまでにしたい100のこと〜	좀100 ~좀비가 되기 전에 하고 싶은 100가지~	
 new	TVA	AN-dae10b3c63fc17f9cc		SHY 第1期	SHY	SHY
 new	TVA	AN-dc7087ede6720055ac		ブルバスター	ブルバスター	
 estimated	TVA	AN-e15a0e706721a04421		呪術廻戦 第2期	주술회전	주술회전 | 주회 | JJK | Jujutsu Kaisen
 new	TVA	AN-e3ba439f4dca47ef8e		トランスフォーマー アーススパーク	トランスフォーマー アーススパーク	
-new	TVA	AN-e7474db579333b5683		シャングリラ・フロンティア〜クソゲーハンター、神ゲーに挑まんとす〜 第1期	シャングリラ・フロンティア〜クソゲーハンター、神ゲーに挑まんとす〜 第1期	
-new	TVA	AN-e80ab3c3ead7d1d229		カノジョも彼女 Season2	カノジョも彼女 第1期	
+new	TVA	AN-e7474db579333b5683	샹그릴라 프론티어 -망겜 헌터,갓겜에 도전하다-	シャングリラ・フロンティア〜クソゲーハンター、神ゲーに挑まんとす〜 第1期	샹그릴라 프론티어 -망겜 헌터,갓겜에 도전하다-	
+new	TVA	AN-e80ab3c3ead7d1d229	그녀도 여친2	カノジョも彼女 Season2	그녀도 여친	
 new	ONA	AN-f1ff7b4305422e58de	음양사	陰陽師	음양사	
 new	TVA	AN-f24b88b43e37ce3100		ビックリメン	ビックリメン	
 new	ONA	AN-f255d72982386bd3a7		機甲英雄 機鬥勇者 第2季	機甲英雄 機鬥勇者 第2季	

@@ -1,5 +1,9 @@
 # a.a.f 출처와 이용 조건
 
+2.1의 [필드별 보강 근거](rules/fields.json)는 해당 판본의 확인 경로를 담고 있습니다. 한국어 서비스 표기는 [왓챠](https://watcha.com/ko/contents/tRN7gzz), [티빙](https://www.tving.com/contents/P001781702), [애니맥스](https://www.animaxtv.co.kr/content/687), [라프텔](https://help.laftel.net/hc/ko/articles/14746767807247) 등에서 개별 대조했습니다. 제작사 이력에는 [CloverWorks](https://en.cloverworks.co.jp/works/spy-family2/)와 [MAPPA](https://www.mappa.co.jp/works/)를 사용했습니다. aaf-review는 자체 추천 글의 표기와 명시 장르입니다.
+
+한국어·일본어·영어 위키백과 기여자들의 문서와 애니메이션 분류에서 명칭, 역할, 분류 등 개별 사실을 선별해 판본과 연결하고 표기를 정규화했습니다. 각 oldid 링크에서 해당 판본과 문서 역사의 기여자를 확인할 수 있습니다. 분류는 수집 당시 기준이며 나중에 달라질 수 있습니다. 원문은 [위키미디어 이용 약관](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/en)과 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 등 각 문서의 고지를 확인하세요. 문서 본문, 줄거리, 리뷰 및 이미지는 수록하지 않습니다.
+
 2.0에서는 일본 미디어예술 데이터베이스의 상위 작품과 방영 기간, Anilogia의 시작·종료일, Wikidata 대체 표기와 작품군 관계를 [연결 근거](rules/lookup.json)에 추가했습니다. しょぼいカレンダー의 [TitleLookup](https://cal.syoboi.jp/db?Command=TitleLookup&TID=2911&Fields=TID,FirstYear,FirstMonth,FirstEndYear,FirstEndMonth)에서 기존 TV 항목의 초방·종영 연월을 조회해 재사용합니다. SY 뒤의 번호는 해당 사이트의 프로그램 ID입니다. 예시로 [SY 2911](https://cal.syoboi.jp/tid/2911)은 내청코 1기입니다.
 
 [개별 대조](rules/reviewed.json)에는 [TBS](https://www.tbs.co.jp/anime/oregairu/1st/story/), [MAGES.](https://oregairu.mages.co.jp/), [애니맥스](https://www.animaxtv.co.kr/content/75), [2013년 봄 편성 자료](https://www.animatetimes.com/tag/details.php?id=3158) 등의 사실과 링크를 사용했습니다. [한국어 검색 사전](rules/names.txt)은 편집한 검색어입니다. 판본별 공식명으로 인용하지 마세요.

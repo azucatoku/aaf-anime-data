@@ -1,5 +1,9 @@
 # a.a.f | 다른 AI에서 작품 조사와 글쓰기
 
+## 2.1 필드별 출처 확인
+
+먼저 [수록 현황](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/data/coverage.json)에서 연도별·형식별 빈칸과 등급을 확인할 수 있습니다. 한 판본을 인용할 때는 상세 JSON의 `grades.ko`, `grades.studios`, `grades.genres`를 따로 읽으세요. 새로 보강한 값의 판본별 링크는 `edition.supplement` 아래에 있습니다. A는 해당 근거에서 개별 확인한 값입니다. C는 후보이므로 정식 배급명이나 확정 크레딧으로 단정하지 마세요. 제작사 등급이 없는 이전 기록은 `sources.credits`를 직접 확인하세요. 관련사 등급으로 대체할 수 없습니다.
+
 ## 2.0 약칭과 시리즈·분기 조회
 
 > a.a.f에서 내청코 시리즈를 발매 순서대로 정리하고, 1기의 첫 방송 분기에 시작한 TVA와 계속 방영된 TVA를 따로 집계해 줘. OVA와 분할 방영을 구분하고 제목과 날짜의 근거도 보여 줘.

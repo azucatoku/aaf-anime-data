@@ -99,15 +99,17 @@ def article_brief(id):
     if '필요' in r['country_status'] or 'WD' in r['country_status']:checks.append('제작국과 공동제작 여부 확인')
     if '필요' in r['release_status']:checks.append('실제 공개 여부 및 최초 공개일 확인. 기준일자를 확정일로 쓰지 않기')
     if not r['studios']:checks.append('애니메이션 제작 크레딧 확인. 제작위원회와 관련사로 대체 금지')
+    elif r['grades'].get('studios')=='C':checks.append('자동 대조한 애니메이션 제작사를 본편 크레딧으로 확인')
     if r['grades']['genres'] not in ('A','개별 대조'):checks.append('장르 공식 표기 확인')
     if r['grades']['format'] not in ('A','개별 대조'):checks.append('판본과 배포 형식 확인')
     evidence=[]
     for field,link,grade in [('original','work',None),('ko','ko','ko'),('format','work','format'),
-                              ('date','work',None),('studios','credits',None),('committee','credits',None),
+                              ('date','work',None),('studios','credits','studios'),('committee','credits',None),
                               ('genres','genres','genres'),('subgenres','genres','genres')]:
         if r[field]:
             evidence.append(dict(field=field,value=r[field],grade=r['grades'].get(grade),
-                                 urls=src[link],source_key=src['date'] if field=='date' else None))
+                                 urls=r['edition'].get('supplement',{}).get(field,{}).get('urls',src[link]),
+                                 source_key=src['date'] if field=='date' else None))
     return dict(id=id,citation=f'a.a.f {id} · {RAW}/index/works/{id[3:6]}.json',
                 year=r['year'],country_status=r['country_status'],release_status=r['release_status'],
                 series_id=r['series_id'],series_name=r['series_name'],edition=r['edition'],broadcast_day=r['broadcast_day'],
