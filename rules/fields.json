@@ -700,6 +700,15 @@
       "축구"
      ]
     },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%ED%83%80%EC%BC%80%EC%9A%B0%EC%B9%98%20%EC%A4%80%EC%BD%94/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "유토군이 간다"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -1407,6 +1416,25 @@
     2005,
     "TVA",
     "2005-04-07"
+   ]
+  },
+  "AN-0271d2ead485367eb9": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%82%AC%EC%9D%B4%ED%86%A0%20%EC%86%8C%EB%A7%88/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "도쿄 소녀 레스토랑"
+    }
+   },
+   "identity": [
+    "東京乙女 レストラン 乙レス SD[サイドディシュ][第1期]",
+    2015,
+    "TVA",
+    "2015-04-01"
    ]
   },
   "AN-027d749f10082f602c": {
@@ -2380,6 +2408,25 @@
     "2017-01-07"
    ]
   },
+  "AN-042843ba596f40d8ac": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2014/%EC%84%B8%EC%83%81_%EB%B0%94%EB%B3%B4_%EB%89%B4%EC%8A%A4"
+     ],
+     "value": "월드 풀 뉴스 2기"
+    }
+   },
+   "identity": [
+    "ワールドフールニュース PARTII",
+    2017,
+    "TVA",
+    "2017-04-03"
+   ]
+  },
   "AN-04362d5ad6f0e8b53f": {
    "fields": {
     "ko": {
@@ -2495,6 +2542,25 @@
     2026,
     "TVA",
     "2026-01-07"
+   ]
+  },
+  "AN-0455a8b894c75e9158": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98/2023%EB%85%84%201%EC%9B%94"
+     ],
+     "value": "Call Star -난 정말 글러먹은 별?"
+    }
+   },
+   "identity": [
+    "Call Star -ボクは本当にダメな星？-",
+    2023,
+    "TVA",
+    "2023-01-10"
    ]
   },
   "AN-046a1f81d6bc9af3cb": {
@@ -2712,6 +2778,25 @@
     2003,
     "TVA",
     "2003-07-06"
+   ]
+  },
+  "AN-04b6473793ec502b76": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%EC%B9%B4%EC%99%80%EC%8A%A4%EB%AF%B8%20%EC%95%84%EC%95%BC%EC%BD%94/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "쵸로 Q덱 시스템 Q파이터즈!"
+    }
+   },
+   "identity": [
+    "Qファイターズ!チョロQデッキシステム",
+    2008,
+    "TVA",
+    "2008-07-07"
    ]
   },
   "AN-04b852fd27e93780f6": {
@@ -3145,6 +3230,25 @@
     "2003-01-06"
    ]
   },
+  "AN-05b886b5f4396bbfef": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://yasuna.tistory.com/3922"
+     ],
+     "value": "거짓말 탐정 토만토"
+    }
+   },
+   "identity": [
+    "ZIP!アニメ劇場 うそ探偵トマント",
+    2026,
+    "TVA",
+    "2026-03-30"
+   ]
+  },
   "AN-05c3be9bec5fa5ae2f": {
    "fields": {
     "ko": {
@@ -3205,6 +3309,25 @@
     2013,
     "TVA",
     null
+   ]
+  },
+  "AN-05d14fc121aae21c39": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/w/%EB%AC%B8%EC%84%9C%3A%EC%95%84%EC%BC%80%EC%82%AC%EC%B9%B4%20%EC%82%AC%ED%86%A0%EB%AF%B8"
+     ],
+     "value": "키스덤 R"
+    }
+   },
+   "identity": [
+    "キスダム[R] ENGAGE planet",
+    2008,
+    "TVA",
+    "2008-04-27"
    ]
   },
   "AN-05d20eeff9aaa0a225": {
@@ -3343,6 +3466,44 @@
     2023,
     "TVA",
     "2023-01-14"
+   ]
+  },
+  "AN-0617a43ac9815489c9": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://www.gaonwiki.com/w/%EC%BF%A0%EB%85%B8_%EB%AF%B8%EC%82%AC%ED%82%A4"
+     ],
+     "value": "실내화 쿠크"
+    }
+   },
+   "identity": [
+    "うわばき クック",
+    2015,
+    "TVA",
+    "2015-01-05"
+   ]
+  },
+  "AN-061d27bf8df381aea2": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EB%8F%84%ED%98%B8%EC%BF%A0%20%EC%A6%8C%EC%BD%94"
+     ],
+     "value": "즌다 호라이즌"
+    }
+   },
+   "identity": [
+    "ずんだホライずん［あにめたまご2017］",
+    2017,
+    "TVA",
+    "2017-04-16"
    ]
   },
   "AN-06302e5f3c0ab6c0fd": {
@@ -3693,6 +3854,25 @@
     2011,
     "TVA",
     "2011-01-07"
+   ]
+  },
+  "AN-069b760101d8dca890": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://choi-company.tistory.com/69"
+     ],
+     "value": "우주 머시기 코테츠 군"
+    }
+   },
+   "identity": [
+    "宇宙なんちゃら こてつくん",
+    2021,
+    "TVA",
+    "2021-04-07"
    ]
   },
   "AN-06a849fd838e1b5dbf": {
@@ -4157,6 +4337,26 @@
     2025,
     "TVA",
     "2025-10-04"
+   ]
+  },
+  "AN-07365b163b3dd8ef4e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/ribbon-chan"
+     ],
+     "value": "리본짱 2기"
+    }
+   },
+   "identity": [
+    "リボンちゃん（第2期）",
+    2013,
+    "TVA",
+    "2013-04-03"
    ]
   },
   "AN-074ae384b13d9da3bf": {
@@ -5351,6 +5551,15 @@
   },
   "AN-09888e1479c0666e9d": {
    "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%ED%9E%88%EB%85%B8%20%EC%82%AC%ED%86%A0%EC%8B%9C/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "성인여성의 애니메 타임 어딘가가 아닌 여기"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -6530,6 +6739,25 @@
     "2010-07-06"
    ]
   },
+  "AN-0b71c57edec41334ba": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2004-10"
+     ],
+     "value": "톤톤 앗타토 니이가타의 옛이야기"
+    }
+   },
+   "identity": [
+    "トントンあったとにいがたの昔ばなし",
+    2006,
+    "TVA",
+    "2006-12-03"
+   ]
+  },
   "AN-0b73098da308c01fa2": {
    "fields": {
     "ko": {
@@ -6745,6 +6973,25 @@
     "2006-04-02"
    ]
   },
+  "AN-0bbbe00de052328192": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://everynamu.tistory.com/542"
+     ],
+     "value": "RWBY Volume 1-3: The Beginning"
+    }
+   },
+   "identity": [
+    "RWBY VOLUME1-3: The Beginning",
+    2017,
+    "TVA",
+    "2017-07-08"
+   ]
+  },
   "AN-0bc5406b33635ba16f": {
    "fields": {
     "ko": {
@@ -6764,6 +7011,25 @@
     2009,
     "TVA",
     "2009-07-07"
+   ]
+  },
+  "AN-0bcc59d5d544a6499e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/studio/kachidoki-studio"
+     ],
+     "value": "켓케로케"
+    }
+   },
+   "identity": [
+    "ケッケロケー",
+    2018,
+    "TVA",
+    "2018-04-05"
    ]
   },
   "AN-0bce4711e3ca62db82": {
@@ -6861,6 +7127,25 @@
     2000,
     "TVA",
     "2000-10-07"
+   ]
+  },
+  "AN-0c0b58ec3e42defca2": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2010-10"
+     ],
+     "value": "유메미루, 애니메 온짱 시즌 2"
+    }
+   },
+   "identity": [
+    "onちゃん[第2期]",
+    2010,
+    "TVA",
+    "2010-11-09"
    ]
   },
   "AN-0c0ca2e1318b845134": {
@@ -7309,6 +7594,25 @@
     "1983-07-11"
    ]
   },
+  "AN-0ca36725dd1439a717": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%A0%9C%EC%9E%91%EC%82%AC/%EB%94%94_%EC%95%A4%EC%84%9C_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4"
+     ],
+     "value": "네포스 나포스"
+    }
+   },
+   "identity": [
+    "NePoS NaPoS",
+    2005,
+    "TVA",
+    "2005-01-31"
+   ]
+  },
   "AN-0cb0168b61ebd49891": {
    "fields": {
     "ko": {
@@ -7345,6 +7649,26 @@
     2023,
     "TVA",
     "2023-04-20"
+   ]
+  },
+  "AN-0ccc21a23d72388f61": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/Pie%20in%20the%20sky"
+     ],
+     "value": "퐁코츠 퀘스트 ~마왕과 파견의 마물들~ 4기"
+    }
+   },
+   "identity": [
+    "ポンコツクエスト-魔王と派遣の魔物たち-[第4期]",
+    2017,
+    "TVA",
+    "2017-04-19"
    ]
   },
   "AN-0cd4c1a465585b4264": {
@@ -8305,6 +8629,25 @@
     "2019-07-02"
    ]
   },
+  "AN-0e2b4bad4b1baad51f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%8B%9D%EA%B7%B9%EC%9D%98%20%EC%86%8C%EB%A7%88%20%EB%91%90%20%EB%B2%88%EC%A7%B8%20%EC%A0%91%EC%8B%9C"
+     ],
+     "value": "식극의 소마 두 번째 접시"
+    }
+   },
+   "identity": [
+    "弍ノ皿",
+    2016,
+    "TVA",
+    "2016-07-03"
+   ]
+  },
   "AN-0e4251be349cb0bc2e": {
    "fields": {
     "ko": {
@@ -8485,6 +8828,25 @@
     2014,
     "TVA",
     "2014-07-08"
+   ]
+  },
+  "AN-0e63636474a27deacb": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.lego.com/ko-kr/themes/ninjago"
+     ],
+     "value": "레고 닌자고 스핀짓주 마스터"
+    }
+   },
+   "identity": [
+    "レゴニンジャゴー",
+    2017,
+    "TVA",
+    "2017-10-01"
    ]
   },
   "AN-0e6425f938c8860f4d": {
@@ -8719,6 +9081,25 @@
     "2007-04-03"
    ]
   },
+  "AN-0ec195b084fe574c1e": {
+   "fields": {
+    "ko": {
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-local",
+     "urls": [
+      "https://watcha.com/ko/contents/tl9g24j"
+     ],
+     "value": "펭귄의 문제 POW"
+    }
+   },
+   "identity": [
+    "ペンギン の問題 PoW[パワフル]",
+    2012,
+    "TVA",
+    "2012-04-07"
+   ]
+  },
   "AN-0ecdcde01d858af8ce": {
    "fields": {
     "ko": {
@@ -8823,6 +9204,25 @@
     2016,
     "TVA",
     "2016-01-07"
+   ]
+  },
+  "AN-0ee11defcf2c06bead": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%ED%9E%88%EB%9D%BC%EC%95%BC%EB%A7%88%20%EC%97%90%EB%AF%B8"
+     ],
+     "value": "팬더 타푸타푸"
+    }
+   },
+   "identity": [
+    "パンダの たぷたぷ",
+    2012,
+    "TVA",
+    "2012-04-02"
    ]
   },
   "AN-0eee64f36acbdb3390": {
@@ -9282,6 +9682,25 @@
     "2015-10-04"
    ]
   },
+  "AN-0fd8742deb7e305886": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://seiyuu.fandom.com/ko/wiki/%EC%82%AC%EC%99%80%EC%8B%9C%EB%A1%9C_%EB%AF%B8%EC%9C%A0%ED%82%A4"
+     ],
+     "value": "넬리와 세자르"
+    }
+   },
+   "identity": [
+    "ネリーとセザール",
+    2010,
+    "TVA",
+    "2010-11-10"
+   ]
+  },
   "AN-0fd9e8f0ab90a84580": {
    "fields": {
     "ko": {
@@ -9669,6 +10088,25 @@
     2005,
     "TVA",
     "2005-12-26"
+   ]
+  },
+  "AN-104cd1a95c15ecb58f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/2486"
+     ],
+     "value": "속・어선조찬강"
+    }
+   },
+   "identity": [
+    "続･御先祖賛江",
+    2000,
+    "TVA",
+    "2000-10-25"
    ]
   },
   "AN-104d7acab42ef7d12b": {
@@ -10343,6 +10781,25 @@
     "2019-10-05"
    ]
   },
+  "AN-113f4d01b965fee6ad": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%A0%9C%EC%9E%91%EC%82%AC/%EC%BD%94%EB%A9%94%ED%8A%B8"
+     ],
+     "value": "차란포 랜드의 모험"
+    }
+   },
+   "identity": [
+    "ちゃらんぽ島の冒険［あにめたまご2017］",
+    2017,
+    "TVA",
+    "2017-04-23"
+   ]
+  },
   "AN-113f7f476cbe1471fc": {
    "fields": {
     "ko": {
@@ -10570,6 +11027,27 @@
     2024,
     "TVA",
     "2024-10-04"
+   ]
+  },
+  "AN-119a7a78f437f25d72": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗! 16기"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ![第16期]",
+    2011,
+    "TVA",
+    "2011-03-28"
    ]
   },
   "AN-11a2b7184a53556e8f": {
@@ -11314,6 +11792,25 @@
     "2004-10-09"
    ]
   },
+  "AN-12ecfb352b21a57663": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://www.gaonwiki.com/w/%EC%9A%94%EC%8B%9C%EB%8B%A4_%EB%A7%88%EB%A6%AC"
+     ],
+     "value": "스이스이! 피지!"
+    }
+   },
+   "identity": [
+    "スイスイ! フィジー!",
+    2007,
+    "TVA",
+    "2007-10-04"
+   ]
+  },
   "AN-1310c885598dd2c9e9": {
    "fields": {
     "ko": {
@@ -11597,6 +12094,25 @@
     "2009-04-03"
    ]
   },
+  "AN-1379fdc74cd1836267": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/mim-mam-mint"
+     ],
+     "value": "밈 맘 민트"
+    }
+   },
+   "identity": [
+    "ミム マム ミント",
+    2015,
+    "TVA",
+    "2015-12-24"
+   ]
+  },
   "AN-13914023c7a5895a18": {
    "fields": {
     "genres": {
@@ -11772,6 +12288,25 @@
     "2013-07-07"
    ]
   },
+  "AN-13cdf1a36c14db3555": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EC%95%84%EC%9D%B4%EC%B9%B4%EC%B8%A0%20%EC%8A%A4%ED%83%80%EC%A6%88%21"
+     ],
+     "value": "아이카츠 스타즈! 별의 날개"
+    }
+   },
+   "identity": [
+    "アイカツスターズ! 2年目",
+    2017,
+    "TVA",
+    "2017-04-06"
+   ]
+  },
   "AN-13d72510eeb2871025": {
    "fields": {
     "ko": {
@@ -11894,6 +12429,26 @@
     2024,
     "TVA",
     "2024-01-14"
+   ]
+  },
+  "AN-13e91c167b7d853465": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/Pie%20in%20the%20sky"
+     ],
+     "value": "퐁코츠 퀘스트 ~마왕과 파견의 마물들~ 3기"
+    }
+   },
+   "identity": [
+    "ポンコツクエスト〜魔王と派遣の魔物たち〜 シーズン3",
+    2016,
+    "TVA",
+    "2016-01-25"
    ]
   },
   "AN-13fdb8d13c60006ded": {
@@ -12251,6 +12806,26 @@
     2020,
     "TVA",
     "2020-01-11"
+   ]
+  },
+  "AN-14af9f6f690d69e352": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EC%9A%94%EB%82%98%EC%9D%B4%20%EC%9C%A0%EC%9A%B0%ED%82%A4"
+     ],
+     "value": "수수께끼 신문 미라이타임즈 1기"
+    }
+   },
+   "identity": [
+    "謎*新聞 ミライタイムズ [第1期]",
+    2015,
+    "TVA",
+    "2015-04-01"
    ]
   },
   "AN-14d07a9f64bbcda5b9": {
@@ -12661,6 +13236,26 @@
     2019,
     "TVA",
     "2019-07-07"
+   ]
+  },
+  "AN-15a3c2c219088712fb": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://muzium.kr/voice/animation/%EB%8C%80%EB%A1%B1%EB%8C%80%EB%A1%B1-%EC%9A%94%EA%B4%B4%EC%A7%80%EB%A1%B1"
+     ],
+     "value": "대롱대롱 요괴지롱 2기"
+    }
+   },
+   "identity": [
+    "くつだる。[第2期]",
+    2015,
+    "TVA",
+    "2015-04-01"
    ]
   },
   "AN-15a8f4c3c53fce6ecc": {
@@ -13442,6 +14037,25 @@
     "2013-10-07"
    ]
   },
+  "AN-1768a29ed882239a0b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2014/%EA%BD%83%EC%9D%80_%ED%94%BC%EC%96%B4%EB%82%98%EB%A6%AC%3A_%EB%8F%84%ED%98%B8%EC%BF%A0%EC%97%90_%ED%94%BC%EC%96%B4%EB%82%98%EB%8B%A4"
+     ],
+     "value": "꽃은 피어나리: 도호쿠에 피어나다"
+    }
+   },
+   "identity": [
+    "花は咲く 東北に 咲く",
+    2014,
+    "TVA",
+    "2014-09-08"
+   ]
+  },
   "AN-17753b4ba69b3ecf56": {
    "fields": {
     "studios": {
@@ -14147,6 +14761,25 @@
     "2013-07-13"
    ]
   },
+  "AN-1878dc852cb8a698ca": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%A0%9C%EC%9E%91%EC%82%AC/%EC%B9%B4%ED%94%84"
+     ],
+     "value": "도차몬 주니어"
+    }
+   },
+   "identity": [
+    "どちゃもん じゅにあ",
+    2015,
+    "TVA",
+    "2015-10-05"
+   ]
+  },
   "AN-187ff52b9ee1f4c95f": {
    "fields": {
     "ko": {
@@ -14413,6 +15046,25 @@
     2012,
     "TVA",
     "2012-10-05"
+   ]
+  },
+  "AN-18d7b2787b3c8f4aab": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/4867"
+     ],
+     "value": "성소녀완구 아리스 돌"
+    }
+   },
+   "identity": [
+    "ＡＬＩＣＥ  ＤＯＬＬ  聖少・女玩具",
+    2000,
+    "TVA",
+    "2000-08-18"
    ]
   },
   "AN-18de14253b1c636436": {
@@ -14828,6 +15480,26 @@
     2014,
     "극장판",
     "2014-08-30"
+   ]
+  },
+  "AN-199a9ccccb560bfe0e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://ko.wikipedia.org/wiki/%ED%83%9C%EA%B3%A0%EC%9D%98_%EB%8B%AC%EC%9D%B8"
+     ],
+     "value": "태고의 달인 클레이메이션 2기"
+    }
+   },
+   "identity": [
+    "クレイアニメ 太鼓の達人[第2期]",
+    2005,
+    "TVA",
+    "2005-12-26"
    ]
   },
   "AN-199c1dc398f65e7ee2": {
@@ -15344,6 +16016,26 @@
     2011,
     "TVA",
     "2011-08-01"
+   ]
+  },
+  "AN-1acf635124235aff95": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%9D%B8%EB%AC%BC/%EC%93%B0%EC%B9%98%EB%8B%A4_%EB%A0%88%EC%98%A4",
+      "https://animeeon.com/ko/apps/search/series"
+     ],
+     "value": "아게오와 팀"
+    }
+   },
+   "identity": [
+    "あげおとティム",
+    2024,
+    "TVA",
+    null
    ]
   },
   "AN-1ad5ae0906730d95b0": {
@@ -16454,6 +17146,25 @@
     2003,
     "TVA",
     "2003-10-07"
+   ]
+  },
+  "AN-1c7fa6185c0c5416ab": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://jako.sapzil.org/wiki/%EB%A7%8C%EC%A1%B0"
+     ],
+     "value": "전뇌전사 토관군"
+    }
+   },
+   "identity": [
+    "電脳戦士 土管くん",
+    2007,
+    "TVA",
+    "2007-01-15"
    ]
   },
   "AN-1c88bb3b266646da07": {
@@ -17747,6 +18458,25 @@
     "2014-07-11"
    ]
   },
+  "AN-1ea00369ed0bfddd90": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EB%8B%9B%ED%8F%B0%20%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98"
+     ],
+     "value": "겐바노조"
+    }
+   },
+   "identity": [
+    "げんばのじょう 玄蕃之丞［あにめたまご2017］",
+    2017,
+    "TVA",
+    "2017-04-30"
+   ]
+  },
   "AN-1ec2edd4df7ee7e517": {
    "fields": {
     "ko": {
@@ -17974,6 +18704,25 @@
     2018,
     "TVA",
     "2018-07-07"
+   ]
+  },
+  "AN-1ee8a8224c2b69edd3": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/DLE"
+     ],
+     "value": "카요에! 중학교"
+    }
+   },
+   "identity": [
+    "かよえ! チュー学",
+    2011,
+    "TVA",
+    "2011-12-01"
    ]
   },
   "AN-1eeae77925d081e4c0": {
@@ -18377,6 +19126,25 @@
     "2002-12-13"
    ]
   },
+  "AN-1f99af93465af1b684": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%ED%85%90%ED%86%A0%EB%AC%B4Chu%21%EC%9D%98%20%EC%84%B8%EA%B3%84%EB%A5%BC%20%EB%AC%B4%EC%B8%84%EC%8B%9C%ED%82%B5%EB%8B%88%EB%8B%A4%20%EC%84%A0%EC%96%B8%21"
+     ],
+     "value": "곤충 이야기 텐토무Chu!와 꿀벌 핫 Chu!"
+    }
+   },
+   "identity": [
+    "昆虫物語 てんとうむChu! と みつばちハッChu!",
+    2014,
+    "TVA",
+    "2014-04-29"
+   ]
+  },
   "AN-1f9cb754ff36fcfc07": {
    "fields": {
     "ko": {
@@ -18654,6 +19422,25 @@
     2015,
     "TVA",
     "2015-10-03"
+   ]
+  },
+  "AN-2037608cf9f6e86d8b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2010-7"
+     ],
+     "value": "학교의 무서운 소문 신·하나코 씨가 왔다!!"
+    }
+   },
+   "identity": [
+    "学校の コワイ うわさ 新 花子さんがきた!!",
+    2011,
+    "TVA",
+    "2011-03-24"
    ]
   },
   "AN-203e831d1142174196": {
@@ -19211,6 +19998,25 @@
     "2002-10-05"
    ]
   },
+  "AN-21254115387b173415": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/DLE"
+     ],
+     "value": "애니×파라"
+    }
+   },
+   "identity": [
+    "パラスポーツ×アニメ「アニ×パラ」",
+    2018,
+    "TVA",
+    "2018-12-29"
+   ]
+  },
   "AN-2127eb6799e43f376f": {
    "fields": {
     "ko": {
@@ -19264,6 +20070,25 @@
     2001,
     "TVA",
     "2001-12-11"
+   ]
+  },
+  "AN-213d3e024121e9f554": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2009-4"
+     ],
+     "value": "응코 씨 운 좋은 사람에게만 보이는 요정"
+    }
+   },
+   "identity": [
+    "うんこさん",
+    2009,
+    "TVA",
+    "2009-04-27"
    ]
   },
   "AN-21413782d7f521b8e9": {
@@ -19342,6 +20167,25 @@
     2016,
     "TVA",
     "2016-07-10"
+   ]
+  },
+  "AN-21532be1446fb8db67": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.random.gg/lists/japan-anime"
+     ],
+     "value": "흑갸루가 되어버려서 친구와 해버렸다"
+    }
+   },
+   "identity": [
+    "黒ギャルになったから親友とヤってみた。",
+    2021,
+    "TVA",
+    "2021-04-05"
    ]
   },
   "AN-217178087dd540a6ec": {
@@ -19566,6 +20410,26 @@
     2014,
     "TVA",
     "2014-04-26"
+   ]
+  },
+  "AN-21c226ac551d6e91aa": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime/lBEaD/%EB%94%94%EC%A7%80%ED%84%B8-%ED%86%A0%EC%BD%94%EB%A1%9C-%EC%94%A8"
+     ],
+     "value": "디지털 토코로 씨 2기"
+    }
+   },
+   "identity": [
+    "Mr.Digital TOKORO the comical cartoon [第2期]",
+    2001,
+    "TVA",
+    "2001-04-17"
    ]
   },
   "AN-21d0a6c2009edafc2c": {
@@ -20197,6 +21061,25 @@
     "2000-12-02"
    ]
   },
+  "AN-22ef46deb3b040454b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%EB%B9%84%EB%B0%80%EA%B2%B0%EC%82%AC%20%EB%A7%A4%EB%B0%9C%ED%86%B1%EB%8B%A8/%ED%9A%8C%EC%B0%A8%20%EB%AA%A9%EB%A1%9D"
+     ],
+     "value": "비밀결사 매발톱단 DO"
+    }
+   },
+   "identity": [
+    "鷹の爪 DO",
+    2014,
+    "TVA",
+    "2014-04-03"
+   ]
+  },
   "AN-23029de18aae93f068": {
    "fields": {
     "ko": {
@@ -20424,6 +21307,25 @@
     2022,
     "TVA",
     "2022-04-10"
+   ]
+  },
+  "AN-236e3f869b95fb2a11": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2011-4"
+     ],
+     "value": "푸~네코"
+    }
+   },
+   "identity": [
+    "プ～ ねこ",
+    2011,
+    "TVA",
+    "2011-04-13"
    ]
   },
   "AN-2371f08bfbbb992027": {
@@ -20878,6 +21780,25 @@
     "2000-02-06"
    ]
   },
+  "AN-23fcc7411a1460b0a1": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ja/anime/4ZQ71/%E3%82%AC%E3%83%AB%E5%AD%A6%E3%80%82II%EF%BD%9ELucky-Stars%EF%BD%9E"
+     ],
+     "value": "걸즈학. II ~Lucky Stars~"
+    }
+   },
+   "identity": [
+    "ガル学。II～Lucky Stars～",
+    2022,
+    "TVA",
+    "2022-01-10"
+   ]
+  },
   "AN-23fed7d5970be199b2": {
    "fields": {
     "genres": {
@@ -20927,6 +21848,27 @@
     2008,
     "TVA",
     "2008-07-09"
+   ]
+  },
+  "AN-24232f715d190503bc": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EB%AA%A8%EB%A6%AC%EC%B9%B4%EC%99%80%20%ED%86%A0%EC%8B%9C%EC%9C%A0%ED%82%A4/%EC%B6%9C%EC%97%B0%EC%9E%91/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98",
+      "https://www.yes24.com/product/goods/36832527"
+     ],
+     "value": "시마 코사쿠의 아시아 입지전 2기"
+    }
+   },
+   "identity": [
+    "島耕作の アジア立志伝[第2期]",
+    2013,
+    "TVA",
+    "2013-11-13"
    ]
   },
   "AN-2426380f9132564c70": {
@@ -22193,6 +23135,25 @@
     "2014-10-06"
    ]
   },
+  "AN-2638e538220bf0f8d6": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2010/%EB%8F%99%EB%AC%BC_%ED%99%98%EA%B2%BD_%ED%9A%8C%EC%9D%98"
+     ],
+     "value": "동물 환경 회의"
+    }
+   },
+   "identity": [
+    "動物かんきょう会議",
+    2010,
+    "TVA",
+    "2010-03-20"
+   ]
+  },
   "AN-263fa399e1591cc130": {
    "fields": {
     "ko": {
@@ -22210,6 +23171,25 @@
     2007,
     "OVA",
     "2007-08-24"
+   ]
+  },
+  "AN-2643041600cd1f65bd": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/studio/kachidoki-studio"
+     ],
+     "value": "바리 씨의 제국 만유기"
+    }
+   },
+   "identity": [
+    "バリィさんの 諸国漫遊記",
+    2015,
+    "TVA",
+    "2015-12-23"
    ]
   },
   "AN-2646ab90e57546fe62": {
@@ -23034,6 +24014,25 @@
     "2004-08-07"
    ]
   },
+  "AN-27bf0f0b5258f887c5": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2016/%EC%98%81%EA%B5%AD_%EA%B0%80%EC%A1%B1%2C_%EC%9D%BC%EB%B3%B8_%EC%84%A4%EB%82%A0%EC%9D%84_%EB%A7%9B%EB%B3%B4%EB%8B%A4"
+     ],
+     "value": "영국 가족, 일본 설날을 맛보다"
+    }
+   },
+   "identity": [
+    "英国一家、 正月を食べる Sushi and Beyond",
+    2016,
+    "TVA",
+    "2016-01-01"
+   ]
+  },
   "AN-27d7b12fc143c6c684": {
    "fields": {
     "studios": {
@@ -23412,6 +24411,26 @@
     "2019-04-11"
    ]
   },
+  "AN-286de9350af282c6de": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%EC%95%A8%EB%B9%88%EA%B3%BC%20%EC%8A%88%ED%8D%BC%EB%B0%B4%EB%93%9C",
+      "https://www.allcinema.net/cinema/240132"
+     ],
+     "value": "앨빈과 늑대인간"
+    }
+   },
+   "identity": [
+    "アルビンとチップマンクス わんぱく3人組の受難",
+    2002,
+    "TVA",
+    "2002-12-27"
+   ]
+  },
   "AN-28785da2628981cbe7": {
    "fields": {
     "ko": {
@@ -23618,6 +24637,25 @@
     2025,
     "TVA",
     "2025-04-04"
+   ]
+  },
+  "AN-28b87b303700320a3c": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/people/staff-works/4x3j1"
+     ],
+     "value": "네코 라멘 ~내 간장 맛~"
+    }
+   },
+   "identity": [
+    "猫ラーメン~俺の醤油味~",
+    2008,
+    "TVA",
+    "2008-11-05"
    ]
   },
   "AN-28cd483e807e78824c": {
@@ -25348,6 +26386,25 @@
     "2020-07-12"
    ]
   },
+  "AN-2b02b8e73c6bcc9352": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2010/%EC%88%B2%EC%9D%98_%EB%A0%88%EC%8B%9C%EC%98%A4?tab=cast"
+     ],
+     "value": "숲의 레시오"
+    }
+   },
+   "identity": [
+    "森のレシオ",
+    2010,
+    "TVA",
+    "2010-03-26"
+   ]
+  },
   "AN-2b05a9ed22e88e8704": {
    "fields": {
     "ko": {
@@ -25434,6 +26491,25 @@
     2011,
     "TVA",
     "2011-04-17"
+   ]
+  },
+  "AN-2b1156e5273cfb7dd5": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://seiyuu.fandom.com/ko/wiki/%EC%84%B1%EC%9A%B0%EC%9C%84%ED%82%A4%EC%95%84%3A%EC%9D%BC%EB%B3%B8%EC%9E%91%ED%92%88_%EC%A0%9C%EB%AA%A9_%EB%B2%88%EC%97%AD/TVA/2000%EB%85%84%EB%8C%80_%ED%9B%84%EB%B0%98"
+     ],
+     "value": "케이힌 가족"
+    }
+   },
+   "identity": [
+    "京浜家族THE STORY OF A COMMON FAMILY",
+    2009,
+    "TVA",
+    "2009-01-24"
    ]
   },
   "AN-2b1353bc3269085ecd": {
@@ -26983,6 +28059,15 @@
   },
   "AN-2d12cc564b8060a3b3": {
    "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EC%B9%B4%EB%AF%B8%EC%95%BC%20%ED%9E%88%EB%A1%9C%EC%8B%9C/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "인생 베스트 텐"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -27360,6 +28445,26 @@
     "2018-07-12"
    ]
   },
+  "AN-2dba939c0998ecc44c": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%ED%9E%88%EB%8B%A4%EC%B9%B4%20%EB%85%B8%EB%A6%AC%EC%BD%94/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "간간 간코짱 2기"
+    }
+   },
+   "identity": [
+    "がん がん がんこちゃん(第2シリーズ)",
+    2018,
+    "TVA",
+    "2018-02-04"
+   ]
+  },
   "AN-2dbeab605ad30d15c5": {
    "fields": {
     "ko": {
@@ -27667,6 +28772,25 @@
     "2019-12-14"
    ]
   },
+  "AN-2e224787cacaabfd7d": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/gdgd%EC%9A%94%EC%A0%95s"
+     ],
+     "value": "gdgd요정s"
+    }
+   },
+   "identity": [
+    "gdgd 妖精s ぐだぐだフェアリーーズ",
+    2012,
+    "TVA",
+    "2012-12-28"
+   ]
+  },
   "AN-2e22d426477abd9d23": {
    "fields": {
     "ko": {
@@ -27778,6 +28902,26 @@
     2005,
     "TVA",
     "2005-01-07"
+   ]
+  },
+  "AN-2e5e87e951e6bb3580": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://www.namu.moe/w/100%EB%B6%84%EC%9C%BC%EB%A1%9C%20%EB%AA%85%EC%A0%80%20%EC%9D%BD%EA%B8%B0"
+     ],
+     "value": "100분으로 명저 읽기"
+    }
+   },
+   "identity": [
+    "100分 de 名著",
+    2011,
+    "TVA",
+    "2011-03-30"
    ]
   },
   "AN-2e5e9cf7eca90253db": {
@@ -28463,6 +29607,25 @@
     "2007-07-03"
    ]
   },
+  "AN-2fa4cc74648a9bf51c": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://whitealbum64.tistory.com/115"
+     ],
+     "value": "창궁의 파프너 THE BEYOND"
+    }
+   },
+   "identity": [
+    "蒼穹のファフナー THE BEYOND（TV Edition）",
+    2023,
+    "TVA",
+    "2023-07-05"
+   ]
+  },
   "AN-2fa78f047e61946689": {
    "fields": {
     "ko": {
@@ -28503,6 +29666,25 @@
     1991,
     "TVA",
     "1991-11-25"
+   ]
+  },
+  "AN-2fc59e475ccd647a49": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://creephypkr.tistory.com/1"
+     ],
+     "value": "하이퍼 포지티브 요고레몬"
+    }
+   },
+   "identity": [
+    "ハイパーポジティブよごれモン",
+    2021,
+    "TVA",
+    null
    ]
   },
   "AN-2fc7327bfc1e3f8201": {
@@ -29187,6 +30369,25 @@
     "2007-04-02"
    ]
   },
+  "AN-3060e26291d0525335": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/DLE"
+     ],
+     "value": "캐치군의 나이스 캐치!"
+    }
+   },
+   "identity": [
+    "キャッチーくんの ナイス キャッチ!",
+    2017,
+    "TVA",
+    "2017-07-07"
+   ]
+  },
   "AN-30659495a79b4ba0be": {
    "fields": {
     "ko": {
@@ -29317,6 +30518,26 @@
     2002,
     "TVA",
     "2002-10-05"
+   ]
+  },
+  "AN-30b952ba030ff38ff6": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "edition",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%9C%A0%EC%9A%B0%ED%82%A4%20%EC%9C%A0%EC%9A%B0%EB%82%98%EB%8A%94%20%EC%9A%A9%EC%82%AC%EB%8B%A4%3A%20%EC%99%80%EC%8B%9C%EC%98%A4%20%EC%8A%A4%EB%AF%B8%EC%9D%98%20%EC%9E%A5/%EC%9A%A9%EC%82%AC%EC%9D%98%20%EC%9E%A5"
+     ],
+     "value": "유우키 유우나는 용사다 2기 총집편"
+    }
+   },
+   "identity": [
+    "結城友奈は勇者である２特別編「ひだまり」",
+    2017,
+    "TVA",
+    "2017-11-17"
    ]
   },
   "AN-30c2cea2d9c9b4aff2": {
@@ -29830,6 +31051,15 @@
       "코미디"
      ]
     },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://theqoo.net/japan/1237072691?listStyle=viewer"
+     ],
+     "value": "종이토끼 로페 웃는 아침에는 복이 온다니 정말인가요!?"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -29948,6 +31178,16 @@
   },
   "AN-319c9f35bd4c0cc2ed": {
    "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://pedia.watcha.com/ko/contents/tRp4vAG"
+     ],
+     "value": "안타까운 동물사전 2기"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -30095,6 +31335,25 @@
     2022,
     "TVA",
     "2022-01-08"
+   ]
+  },
+  "AN-31cb53e4d823b9c329": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/w/%EB%AC%B8%EC%84%9C%3A%EC%8B%9C%ED%83%80%EC%95%BC%20%EB%85%B8%EB%A6%AC%EC%BD%94"
+     ],
+     "value": "미라클 크레용의 크레용마루"
+    }
+   },
+   "identity": [
+    "クレヨンまる",
+    2001,
+    "TVA",
+    "2001-10-03"
    ]
   },
   "AN-31cc37debaa7538ffc": {
@@ -30360,6 +31619,15 @@
       "코미디"
      ]
     },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%95%84%EB%9D%BC%EC%B9%B4%EC%99%80%20%EC%9A%94%EC%8B%9C%EC%9A%94%EC%8B%9C"
+     ],
+     "value": "안녕 재채기 대마왕"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -30443,6 +31711,27 @@
     2005,
     "극장판",
     "2005-03-12"
+   ]
+  },
+  "AN-3264f74629e6a8810f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/work-series/lY004",
+      "https://namu.moe/w/%EA%B3%A0%EB%8D%B4%20%EC%B8%A0%EB%B0%94%EC%82%AC"
+     ],
+     "value": "네코네코 일본사 2기"
+    }
+   },
+   "identity": [
+    "ねこねこ日本史(第2シリーズ)",
+    2017,
+    "TVA",
+    "2017-04-05"
    ]
   },
   "AN-326bc5bfb616f8c16f": {
@@ -30625,6 +31914,25 @@
     2019,
     "극장판",
     "2019-04-05"
+   ]
+  },
+  "AN-329bee6712579c65b2": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EC%97%90%EB%AA%A8%ED%86%A0%20%EC%95%84%ED%82%A4%EB%9D%BC"
+     ],
+     "value": "고향 순례 일본의 옛날 이야기"
+    }
+   },
+   "identity": [
+    "ふるさとめぐり 日本の昔ばなし",
+    2017,
+    "TVA",
+    "2017-04-02"
    ]
   },
   "AN-329cf528c71220a10b": {
@@ -30836,6 +32144,47 @@
     "2007-01-19"
    ]
   },
+  "AN-32e3e1cc12c0c0637f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/235"
+     ],
+     "value": "레고 프렌즈 시즌 2"
+    }
+   },
+   "identity": [
+    "レゴ フレンズ(シーズン2)",
+    2021,
+    "TVA",
+    "2021-06-05"
+   ]
+  },
+  "AN-32e61ee6a60cf4b791": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EB%AA%A8%EB%A6%AC%EC%B9%B4%EC%99%80%20%ED%86%A0%EC%8B%9C%EC%9C%A0%ED%82%A4/%EC%B6%9C%EC%97%B0%EC%9E%91/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98",
+      "https://www.yes24.com/product/goods/36832527"
+     ],
+     "value": "시마 코사쿠의 아시아 입지전 4기"
+    }
+   },
+   "identity": [
+    "島耕作のアジア立志伝　[第4期]",
+    2014,
+    "TVA",
+    "2014-11-07"
+   ]
+  },
   "AN-32e7e8a65476068dc3": {
    "fields": {
     "ko": {
@@ -30947,6 +32296,25 @@
     "2012-04-06"
    ]
   },
+  "AN-332218029730d53b63": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%A0%9C%EC%9E%91%EC%82%AC/%EB%A1%9C%EB%B4%87"
+     ],
+     "value": "나나미 짱 6기"
+    }
+   },
+   "identity": [
+    "ななみちゃん",
+    2009,
+    "TVA",
+    "2009-06-14"
+   ]
+  },
   "AN-3331af6cc1b38ccdce": {
    "fields": {
     "ko": {
@@ -31041,6 +32409,25 @@
     2010,
     "TVA",
     "2010-08-09"
+   ]
+  },
+  "AN-334c4f4afda622a0f4": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%A0%84%EC%9B%90%20%EC%98%A5%EC%87%84%ED%95%98%EB%9D%BC%21?from=%EC%A0%84%EC%9B%90+%EC%98%A5%EC%87%84%ED%95%98%EB%9D%BC"
+     ],
+     "value": "키타로가 본 옥쇄 ~미즈키 시게루의 전쟁~"
+    }
+   },
+   "identity": [
+    "鬼太郎が見た玉砕 ～水木しげるの戦争～",
+    2007,
+    "TVA",
+    "2007-08-12"
    ]
   },
   "AN-33572ce176c5398404": {
@@ -31721,6 +33108,27 @@
     "2015-10-02"
    ]
   },
+  "AN-343150481c0f1df456": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗! 12기"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ! [第12期]",
+    2007,
+    "TVA",
+    "2007-04-02"
+   ]
+  },
   "AN-343194fd1368c29bc6": {
    "fields": {
     "ko": {
@@ -32289,6 +33697,25 @@
     "2024-04-07"
    ]
   },
+  "AN-35b4f04d81868be4da": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2010-10"
+     ],
+     "value": "유메미루, 애니메 온짱 시즌 2"
+    }
+   },
+   "identity": [
+    "ユメミル、アニメ「onちゃん」",
+    2010,
+    "TVA",
+    "2010-11-09"
+   ]
+  },
   "AN-35c1bbeeee65703653": {
    "fields": {
     "ko": {
@@ -32718,6 +34145,25 @@
     2010,
     "TVA",
     "2010-04-04"
+   ]
+  },
+  "AN-367161078ec318c057": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%EC%86%90%EB%81%9D%EC%97%90%EC%84%9C%20%EC%A7%84%EC%8B%AC%EC%9D%98%20%EC%97%B4%EC%A0%95%20-%EC%86%8C%EA%BF%89%EC%B9%9C%EA%B5%AC%EB%8A%94%20%EC%86%8C%EB%B0%A9%EB%8C%80%EC%9B%90-"
+     ],
+     "value": "손끝에서 진심의 열정 2 -연인은 소방대원-"
+    }
+   },
+   "identity": [
+    "指先から本気の熱情2-恋人は消防士-",
+    2021,
+    "TVA",
+    "2021-07-05"
    ]
   },
   "AN-3678421a624230e13f": {
@@ -33593,6 +35039,25 @@
     "2003-10-05"
    ]
   },
+  "AN-3787b8f7c64a81cc1a": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/raw/%EB%AC%B8%EC%84%9C%3A%EC%9E%87%ED%81%90%EC%94%A8?rev=8"
+     ],
+     "value": "어른의 잇큐씨"
+    }
+   },
+   "identity": [
+    "オトナの一休さん",
+    2016,
+    "TVA",
+    "2016-06-06"
+   ]
+  },
   "AN-378d7b1d5a06c880d8": {
    "fields": {
     "ko": {
@@ -33785,6 +35250,26 @@
     "2011-10-01"
    ]
   },
+  "AN-37b8f8419de9203943": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/Pie%20in%20the%20sky"
+     ],
+     "value": "퐁코츠 퀘스트 ~마왕과 파견의 마물들~ 8기"
+    }
+   },
+   "identity": [
+    "ポンコツクエスト～魔王と派遣の魔物たち～シーズン8",
+    2024,
+    "TVA",
+    "2024-04-25"
+   ]
+  },
   "AN-37bc5d025f63bbc51d": {
    "fields": {
     "ko": {
@@ -33803,6 +35288,25 @@
     2016,
     "TVA",
     "2016-07-06"
+   ]
+  },
+  "AN-37bf90896014c05032": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9A%94%EC%8B%9C%EC%98%A4%EC%B9%B4%20%EB%A7%88%EC%95%BC"
+     ],
+     "value": "UHO 퓨처 레스큐 2061"
+    }
+   },
+   "identity": [
+    "U.H.O. フューチャーレスキュー2061",
+    2004,
+    "TVA",
+    "2004-06-22"
    ]
   },
   "AN-37d21518663501e057": {
@@ -34036,6 +35540,25 @@
     2004,
     "TVA",
     "2004-10-01"
+   ]
+  },
+  "AN-38380dc48365c6094b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%EC%B9%B4%EA%B0%80%ED%83%80%20%EC%9C%A0%EC%BD%94"
+     ],
+     "value": "로봇 파르타"
+    }
+   },
+   "identity": [
+    "ロボットパルタ",
+    2017,
+    "TVA",
+    "2017-10-03"
    ]
   },
   "AN-38391c467240f4d5e7": {
@@ -35193,6 +36716,25 @@
     "2024-04-10"
    ]
   },
+  "AN-3a372e82cb188e70d5": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://yeongam.bujadongne.com/news/view/1065623750489657"
+     ],
+     "value": "그날 우리는 전장에서, 소년병의 고백"
+    }
+   },
+   "identity": [
+    "アニメドキュメント あの日、僕らは戦場で ―少年兵の告白―",
+    2015,
+    "TVA",
+    "2015-08-11"
+   ]
+  },
   "AN-3a3c6b2b70ffd9f5bc": {
    "fields": {
     "ko": {
@@ -35589,6 +37131,25 @@
     2025,
     "TVA",
     "2025-04-06"
+   ]
+  },
+  "AN-3ab4b2cc65afde2491": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/747"
+     ],
+     "value": "취작 ~리플레이~"
+    }
+   },
+   "identity": [
+    "臭作  ～Replay～",
+    2000,
+    "TVA",
+    "2000-09-22"
    ]
   },
   "AN-3ab6c700433390233d": {
@@ -35993,6 +37554,25 @@
     "2015-04-09"
    ]
   },
+  "AN-3b8ea4778a27b50ac0": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://zetawiki.com/wiki/%EC%A0%9C%ED%83%80%EC%9C%84%ED%82%A4%3ATV_%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98_%EC%A0%9C%EB%AA%A9/2000%EB%85%84%EB%8C%80_%ED%9B%84%EB%B0%98"
+     ],
+     "value": "코이시구레 ~요시타카 유리코와 6개의 사랑~"
+    }
+   },
+   "identity": [
+    "恋時雨",
+    2009,
+    "TVA",
+    "2009-09-17"
+   ]
+  },
   "AN-3b9c8e930fdd57c4e2": {
    "fields": {
     "ko": {
@@ -36326,6 +37906,25 @@
     "2005-10-08"
    ]
   },
+  "AN-3bf7d644e52ab90eff": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/2574"
+     ],
+     "value": "경비원"
+    }
+   },
+   "identity": [
+    "警備員",
+    2000,
+    "TVA",
+    "2000-11-24"
+   ]
+  },
   "AN-3bffb46aad231b2792": {
    "fields": {
     "ko": {
@@ -36605,6 +38204,25 @@
     2016,
     "TVA",
     "2016-07-08"
+   ]
+  },
+  "AN-3c65afadcb183970dd": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/15855"
+     ],
+     "value": "지미헨!! ~수수한 자를 바꾸어 버리는 순수 이성 교제~"
+    }
+   },
+   "identity": [
+    "じみへんっ!!～地味子を変えちゃう純異性交遊～",
+    2021,
+    "TVA",
+    "2021-01-04"
    ]
   },
   "AN-3c70f733ec042c84d5": {
@@ -37165,6 +38783,25 @@
     "2026-07-24"
    ]
   },
+  "AN-3d33f084d7429b83d4": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/monster-special-edition"
+     ],
+     "value": "몬스터 스페셜 버전"
+    }
+   },
+   "identity": [
+    "MONSTER[特別編]",
+    2005,
+    "TVA",
+    "2005-12-28"
+   ]
+  },
   "AN-3d3d803b19436af03d": {
    "fields": {
     "ko": {
@@ -37290,6 +38927,26 @@
     2016,
     "TVA",
     "2016-10-04"
+   ]
+  },
+  "AN-3d7560f8f90641c8d3": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2014/%ED%9E%98%EB%82%B4%EB%9D%BC%21_%EB%A3%A8%EB%A3%A8%EB%A1%9C%EB%A1%9C_2%EA%B8%B0",
+      "https://aniluv.com/2013/%ED%9E%98%EB%82%B4%EB%9D%BC%21_%EB%A3%A8%EB%A3%A8%EB%A1%9C%EB%A1%9C"
+     ],
+     "value": "힘내라! 루루로로 2기"
+    }
+   },
+   "identity": [
+    "がんばれ! ルル ロロ TINY★TWIN★BEARS[第2期]",
+    2014,
+    "TVA",
+    "2014-09-25"
    ]
   },
   "AN-3d7b23b661e9b2bb90": {
@@ -37494,6 +39151,25 @@
     2015,
     "TVA",
     "2015-04-04"
+   ]
+  },
+  "AN-3dba7a347d463b6ab8": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/kimoshiba-anime"
+     ],
+     "value": "키모시바"
+    }
+   },
+   "identity": [
+    "きもしば[第1期]",
+    2016,
+    "TVA",
+    "2016-10-02"
    ]
   },
   "AN-3dcae9e05ac8a40b42": {
@@ -38661,6 +40337,15 @@
   },
   "AN-3f5d6badee055a3cbd": {
    "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%EA%B8%80%EB%A3%A8%EB%AF%B8"
+     ],
+     "value": "장난꾸러기 곰 글루미"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -39047,6 +40732,25 @@
     2008,
     "TVA",
     "2008-07-05"
+   ]
+  },
+  "AN-3fdb9cec46a0f8c35b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9C%84%ED%97%98%20%EC%B5%9C%EA%B0%95%20%EB%8B%A8%EA%B1%B0%20%ED%95%A0%EC%95%84%EB%B2%84%EC%A7%80"
+     ],
+     "value": "절체절명 데인저러스 할아버지"
+    }
+   },
+   "identity": [
+    "絶体絶命 でんぢゃらすじ～さん",
+    2004,
+    "TVA",
+    "2004-04-04"
    ]
   },
   "AN-3ffd9641ba6c8a65fb": {
@@ -39738,6 +41442,26 @@
     "2021-04-05"
    ]
   },
+  "AN-411ac0570841dea9ea": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%95%84%EB%9D%BC%EC%B9%B4%EC%99%80%20%EC%9A%94%EC%8B%9C%EC%9A%94%EC%8B%9C",
+      "https://namu.wiki/w/NHK%20%EA%B5%90%EC%9C%A1%20%ED%85%94%EB%A0%88%EB%B9%84%EC%A0%84"
+     ],
+     "value": "고! 고! 주방전대 쿡룬"
+    }
+   },
+   "identity": [
+    "ゴー!ゴー! キッチン戦隊 クックルン",
+    2015,
+    "TVA",
+    "2015-03-30"
+   ]
+  },
   "AN-411e9225b072d0c606": {
    "fields": {
     "ko": {
@@ -40223,6 +41947,27 @@
     "2004-01-04"
    ]
   },
+  "AN-421e7cfd0f4f8cb5b1": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://ko.wikipedia.org/w/index.php?oldid=42804335",
+      "https://d.namu.moe/w/%ED%8A%B8%EB%9E%9C%EC%8A%A4%ED%8F%AC%EB%A8%B8%20%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B2%98"
+     ],
+     "value": "트랜스포머 어드벤처 2기"
+    }
+   },
+   "identity": [
+    "トランスフォーマー アドベンチャー[第2期]",
+    2015,
+    "TVA",
+    "2015-09-20"
+   ]
+  },
   "AN-4220cba6839915b37c": {
    "fields": {
     "ko": {
@@ -40240,6 +41985,25 @@
     2017,
     "TVA",
     "2017-10-04"
+   ]
+  },
+  "AN-422108dccda5237317": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/659"
+     ],
+     "value": "이웃집 누나"
+    }
+   },
+   "identity": [
+    "となりの  お姉さん",
+    2000,
+    "TVA",
+    "2000-10-06"
    ]
   },
   "AN-424000be11f25a001c": {
@@ -40648,6 +42412,25 @@
     "2016-10-06"
    ]
   },
+  "AN-42dfc70b33b35d4146": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%9D%B8%EB%AC%BC/%EC%95%BC%ED%83%80%ED%85%8C_%EC%BF%84"
+     ],
+     "value": "코코 앤 니코"
+    }
+   },
+   "identity": [
+    "CoCO & NiCO",
+    2016,
+    "TVA",
+    "2016-04-09"
+   ]
+  },
   "AN-42e06744713e41b62f": {
    "fields": {
     "genres": {
@@ -40683,6 +42466,25 @@
     "2023-04-06"
    ]
   },
+  "AN-42ef6614097805ecd0": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/DLE"
+     ],
+     "value": "타에코의 일상 2기"
+    }
+   },
+   "identity": [
+    "耐え子の日常(第二期)",
+    2020,
+    "TVA",
+    "2020-07-01"
+   ]
+  },
   "AN-42f15b10b4205d9e10": {
    "fields": {
     "ko": {
@@ -40700,6 +42502,27 @@
     2013,
     "TVA",
     "2013-07-13"
+   ]
+  },
+  "AN-42f4bc0428927ded77": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "edition",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://librewiki.net/wiki/%EC%93%B0%EB%A6%AC%EB%AA%AC_%28%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%29",
+      "https://namu.wiki/w/%EC%93%B0%EB%A6%AC%EB%AA%AC/%EB%B6%80%EC%A0%9C%EB%AA%A9%20%EC%9D%BC%EB%9E%8C"
+     ],
+     "value": "쓰리몬 특별편"
+    }
+   },
+   "identity": [
+    "みつ どもえ 特別編",
+    2011,
+    "TVA",
+    "2011-03-07"
    ]
   },
   "AN-42f84d1a0bd805816c": {
@@ -42037,6 +43860,25 @@
     null
    ]
   },
+  "AN-454ef79c5243720638": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9A%B0%EC%82%AC%EB%B9%84%EC%B9%98"
+     ],
+     "value": "우사비치 시즌 5"
+    }
+   },
+   "identity": [
+    "ウサビッチ[第5期]",
+    2013,
+    "TVA",
+    "2013-02-15"
+   ]
+  },
   "AN-4556ba8fd648a20bcb": {
    "fields": {
     "ko": {
@@ -42240,6 +44082,25 @@
     2018,
     "TVA",
     "2018-12-31"
+   ]
+  },
+  "AN-457ea0f9afd11dd6cc": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9A%B0%EB%8F%99%EB%82%98%EB%9D%BC%EC%9D%98%20%ED%99%A9%EA%B8%88%EC%83%89%20%ED%84%B8%EB%AD%89%EC%B9%98/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98"
+     ],
+     "value": "가오가오와 푸른 하늘"
+    }
+   },
+   "identity": [
+    "ガオガオ ちゃんと 青い空[うどんの国の 金色毛鞠]",
+    2016,
+    "TVA",
+    "2016-10-09"
    ]
   },
   "AN-458ed22a4087b8387a": {
@@ -43079,6 +44940,44 @@
     2012,
     "TVA",
     "2012-07-05"
+   ]
+  },
+  "AN-46f6ab5f527912ab9e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2005-4"
+     ],
+     "value": "바퀴벌레 짱"
+    }
+   },
+   "identity": [
+    "ゴキブリちゃん",
+    2006,
+    "TVA",
+    "2006-05-14"
+   ]
+  },
+  "AN-46fd4b7d1f73adbe07": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://pedia.watcha.com/ko/contents/tlxkvOn"
+     ],
+     "value": "다자이 오사무 단편 소설집"
+    }
+   },
+   "identity": [
+    "太宰 治 短編小説集",
+    2010,
+    "TVA",
+    "2010-09-27"
    ]
   },
   "AN-471133bd2961083694": {
@@ -43980,6 +45879,25 @@
     "2019-04-05"
    ]
   },
+  "AN-48d2d10a70a78d1902": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/DLE"
+     ],
+     "value": "금요일밤, 아베 레이지 ~평범한 직장인의 이상한 일상~"
+    }
+   },
+   "identity": [
+    "金夜、安部礼司～平均的なサラリーマンの異常な日常～",
+    2015,
+    "TVA",
+    "2015-07-05"
+   ]
+  },
   "AN-48d862af2ef5a457b8": {
    "fields": {
     "ko": {
@@ -44779,6 +46697,25 @@
     "2012-07-08"
    ]
   },
+  "AN-4a77e83157013cbb33": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://pedia.watcha.com/ko/contents/tlxkvOn"
+     ],
+     "value": "다자이 오사무 단편 소설집 축견담"
+    }
+   },
+   "identity": [
+    "太宰 治 短編小説集[第2期] 畜犬談",
+    2010,
+    "TVA",
+    "2010-03-24"
+   ]
+  },
   "AN-4a7cd2ae2c485aaecd": {
    "fields": {
     "ko": {
@@ -44951,6 +46888,25 @@
     2017,
     "TVA",
     "2017-04-04"
+   ]
+  },
+  "AN-4abb326ba1a2b52c58": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EB%A7%88%EC%97%90%EB%8B%A4%20%EC%B9%98%EC%95%84%ED%82%A4"
+     ],
+     "value": "초록나라의 코에다짱"
+    }
+   },
+   "identity": [
+    "みどりのくにの こえだちゃん",
+    2004,
+    "TVA",
+    "2004-10-04"
    ]
   },
   "AN-4abe742815cd930847": {
@@ -46002,6 +47958,27 @@
     null
    ]
   },
+  "AN-4c6c01ebe68b4b2615": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime/lV7gB/%EC%98%A4%EB%8E%85%EA%B5%B0",
+      "https://aniluv.com/%EC%A0%9C%EC%9E%91%EC%82%AC/%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4_%EC%97%90%EA%B7%B8"
+     ],
+     "value": "오뎅군 4기"
+    }
+   },
+   "identity": [
+    "おでんくんThe Adventure of Oden-kun[第4期]",
+    2008,
+    "TVA",
+    "2008-04-04"
+   ]
+  },
   "AN-4c6cad986ea5153985": {
    "fields": {
     "studios": {
@@ -46494,6 +48471,25 @@
     2003,
     "TVA",
     "2003-04-05"
+   ]
+  },
+  "AN-4d26cc0edbf3f0a7c5": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2006-1"
+     ],
+     "value": "네코라멘"
+    }
+   },
+   "identity": [
+    "猫ラーメン",
+    2007,
+    "TVA",
+    "2007-06-23"
    ]
   },
   "AN-4d30b1e6266ea1d15d": {
@@ -48585,6 +50581,26 @@
     "2022-07-08"
    ]
   },
+  "AN-4fc789574b85f088a2": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/raw/%EC%9A%94%EC%8B%9C%EC%98%A4%EC%B9%B4%20%EB%A7%88%EC%95%BC"
+     ],
+     "value": "UHO 퓨처 레스큐 2061 6기"
+    }
+   },
+   "identity": [
+    "U.H.O.　フューチャーレスキュー2061　[第6期]",
+    2009,
+    "TVA",
+    "2009-12-10"
+   ]
+  },
   "AN-4fdbd00bc150b07545": {
    "fields": {
     "ko": {
@@ -50628,6 +52644,25 @@
     "2017-10-04"
    ]
   },
+  "AN-531f83f28a31cf30b3": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/DLE"
+     ],
+     "value": "일곱 명의 요괴 - 아기자기한 망량!! 현대 이야기 -"
+    }
+   },
+   "identity": [
+    "ななにんのあやかし ‐ ちみちみ魍魎 !! 現代物語 ‐",
+    2016,
+    "TVA",
+    "2016-12-05"
+   ]
+  },
   "AN-532b5cbdfeb3aa59e2": {
    "fields": {
     "ko": {
@@ -50798,6 +52833,25 @@
     2015,
     "TVA",
     "2015-04-06"
+   ]
+  },
+  "AN-537451de7ae4325a7a": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%9D%B8%EB%AC%BC/%EC%95%BC%ED%83%80%ED%85%8C_%EC%BF%84"
+     ],
+     "value": "유튜브냥 2기"
+    }
+   },
+   "identity": [
+    "ユーチューニャー 新作アニメシリーズ",
+    2024,
+    "TVA",
+    "2024-04-02"
    ]
   },
   "AN-53769dc0f2c787e009": {
@@ -51074,6 +53128,25 @@
     2019,
     "TVA",
     "2019-01-06"
+   ]
+  },
+  "AN-53edd91e4e19f1f9ab": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%B9%98%EC%BF%A0%ED%83%80%20%EC%9D%B4%EC%BF%A0%EC%BD%94"
+     ],
+     "value": "1914 환상의 도쿄 ~되살아나는 모던 도시!"
+    }
+   },
+   "identity": [
+    "1914 幻の東京 よみがえるモダン都市",
+    2014,
+    "TVA",
+    "2014-01-01"
    ]
   },
   "AN-53f0bd6149c17b2a71": {
@@ -51539,6 +53612,25 @@
     2005,
     "TVA",
     "2005-08-28"
+   ]
+  },
+  "AN-5532bba41d31921d26": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/DLE"
+     ],
+     "value": "야사무라 야사시의 따뜻한 세계"
+    }
+   },
+   "identity": [
+    "やさ村やさしのやさしい世界",
+    2016,
+    "TVA",
+    "2016-09-02"
    ]
   },
   "AN-5536240a5c7d054c81": {
@@ -52039,6 +54131,27 @@
     "2025-03-14"
    ]
   },
+  "AN-5614cacc9056d9b3fb": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗! 7기"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ!［第7期］",
+    2002,
+    "TVA",
+    "2002-04-01"
+   ]
+  },
   "AN-5625ffd71a98ab5862": {
    "fields": {
     "studios": {
@@ -52154,6 +54267,25 @@
     2007,
     "TVA",
     "2007-02-04"
+   ]
+  },
+  "AN-5660b26aeae228a0a8": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2001/%EB%B9%99%EA%B8%80%EB%B9%99%EA%B8%80_%EC%95%84%EB%AF%B8"
+     ],
+     "value": "빙글빙글 아미"
+    }
+   },
+   "identity": [
+    "くるくるアミー",
+    2001,
+    "TVA",
+    "2001-10-01"
    ]
   },
   "AN-56693331c1415d8c96": {
@@ -53256,6 +55388,25 @@
     2015,
     "TVA",
     "2015-07-07"
+   ]
+  },
+  "AN-58017a6e1c61c2b261": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%9D%B8%EB%AC%BC/%EC%8B%9C%EB%AA%A8%EC%95%BC%EB%A7%88_%EC%8B%A0%EA%B3%A0"
+     ],
+     "value": "애완괴수"
+    }
+   },
+   "identity": [
+    "愛玩怪獣",
+    2018,
+    "TVA",
+    "2018-10-07"
    ]
   },
   "AN-5806f67b5c57ebcba2": {
@@ -55460,6 +57611,26 @@
     2025,
     "영화(개봉 확인)",
     null
+   ]
+  },
+  "AN-5bdf7397706f391628": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2014/%ED%9E%98%EB%82%B4%EB%9D%BC%21_%EB%A3%A8%EB%A3%A8%EB%A1%9C%EB%A1%9C_2%EA%B8%B0",
+      "https://aniluv.com/2013/%ED%9E%98%EB%82%B4%EB%9D%BC%21_%EB%A3%A8%EB%A3%A8%EB%A1%9C%EB%A1%9C"
+     ],
+     "value": "힘내라! 루루로로 2기"
+    }
+   },
+   "identity": [
+    "がんばれ！ルルロロ(第2シリーズ)",
+    2014,
+    "TVA",
+    "2014-09-25"
    ]
   },
   "AN-5be61c6f6128ad7942": {
@@ -57704,6 +59875,25 @@
     "2009-10-13"
    ]
   },
+  "AN-5fb9d619e474eb5827": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%A0%9C%EC%9E%91%EC%82%AC/%EC%95%84%EC%82%AC%ED%9E%88_%ED%94%84%EB%A1%9C%EB%8D%95%EC%85%98"
+     ],
+     "value": "히어로즈: 배틀 디스크 전설"
+    }
+   },
+   "identity": [
+    "Heroes: Legend of the Battle Disks",
+    2015,
+    "TVA",
+    "2015-07-15"
+   ]
+  },
   "AN-5fc624f1a8bd528c59": {
    "fields": {
     "ko": {
@@ -58311,6 +60501,25 @@
     "2014-07-08"
    ]
   },
+  "AN-6117e97fad7b845d77": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/studio/tyo-animations"
+     ],
+     "value": "오나가와 중학교 농구부 5인의 여름"
+    }
+   },
+   "identity": [
+    "女川中バスケ部　5人の夏",
+    2017,
+    "TVA",
+    "2017-08-27"
+   ]
+  },
   "AN-612d2005738232de26": {
    "fields": {
     "ko": {
@@ -58341,6 +60550,45 @@
     2004,
     "TVA",
     "2004-10-11"
+   ]
+  },
+  "AN-612e2db85247980133": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%A0%9C%EC%9E%91%EC%82%AC/%EC%9A%B0%EC%82%AC%EA%B8%B0_%EC%98%A4"
+     ],
+     "value": "라라라 라라짱 미니"
+    }
+   },
+   "identity": [
+    "ラララ ララちゃん ミニ",
+    2016,
+    "TVA",
+    "2016-05-13"
+   ]
+  },
+  "AN-613737108ed94f4bef": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/people/staff-works/4dA8B"
+     ],
+     "value": "모리조와 킥콜로 2기"
+    }
+   },
+   "identity": [
+    "モリゾーとキッコロ ［第2期］",
+    2005,
+    "TVA",
+    "2005-01-08"
    ]
   },
   "AN-614562e2e55deab277": {
@@ -59401,6 +61649,26 @@
     "2006-07-15"
    ]
   },
+  "AN-63526ab46fc45e1c89": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98",
+      "https://librewiki.net/wiki/%ED%98%B8%EC%8B%9C_%EC%86%8C%EC%9D%B4%EC%B9%98%EB%A1%9C"
+     ],
+     "value": "키티즈 파라다이스 GOLD"
+    }
+   },
+   "identity": [
+    "キティズパラダイスGold",
+    2001,
+    "TVA",
+    "2001-04-03"
+   ]
+  },
   "AN-6353fe6a5be4da62dd": {
    "fields": {
     "genres": {
@@ -59511,6 +61779,25 @@
     2026,
     "극장판",
     "2026-05-08"
+   ]
+  },
+  "AN-63836f4071692e949d": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/1368"
+     ],
+     "value": "음몽~산제물의 연회~"
+    }
+   },
+   "identity": [
+    "淫夢  ～生贄の宴～",
+    2000,
+    "TVA",
+    "2000-03-24"
    ]
   },
   "AN-63840885b22b7582ee": {
@@ -59695,6 +61982,25 @@
     2018,
     "TVA",
     "2018-04-08"
+   ]
+  },
+  "AN-63c72927d4c65b96f0": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EB%8B%88%EC%8B%9C%EC%9E%90%EC%99%80%20%EC%8A%A4%EC%8A%A4%EB%AC%B4"
+     ],
+     "value": "지금, 두 사람의 길"
+    }
+   },
+   "identity": [
+    "今、ふたりの道",
+    2015,
+    "TVA",
+    "2015-03-08"
    ]
   },
   "AN-63ca44209c971feb57": {
@@ -61422,6 +63728,25 @@
     "2017-01-09"
    ]
   },
+  "AN-669ed4a2045718a0d3": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://jako.sapzil.org/wiki/%EB%A7%8C%EC%A1%B0"
+     ],
+     "value": "날아올라라! 토관군"
+    }
+   },
+   "identity": [
+    "とびだせ! 土管 くん",
+    2011,
+    "TVA",
+    "2011-10-12"
+   ]
+  },
   "AN-669fa0bece844d33c8": {
    "fields": {
     "ko": {
@@ -61742,6 +64067,25 @@
     "2022-10-03"
    ]
   },
+  "AN-670faaff4667caf2fe": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://gaonwiki.com/w/%EA%B0%80%EC%98%A8_%EC%9C%84%ED%82%A4:TV_%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98_%EC%A0%9C%EB%AA%A9/2000%EB%85%84%EB%8C%80_%ED%9B%84%EB%B0%98"
+     ],
+     "value": "신닌자옥환"
+    }
+   },
+   "identity": [
+    "新忍者玉丸",
+    2008,
+    "TVA",
+    "2008-12-27"
+   ]
+  },
   "AN-671b8e2affd48666b4": {
    "fields": {
     "ko": {
@@ -61954,6 +64298,26 @@
     "2022-01-09"
    ]
   },
+  "AN-6760c14c33332d3475": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%20%EB%94%98"
+     ],
+     "value": "와시모 -WASIMO- 9기"
+    }
+   },
+   "identity": [
+    "わしも-wasimo-(第9シリーズ)",
+    2021,
+    "TVA",
+    "2021-03-30"
+   ]
+  },
   "AN-676887c8a3d9b07220": {
    "fields": {
     "ko": {
@@ -61971,6 +64335,25 @@
     2019,
     "TVA",
     "2019-10-05"
+   ]
+  },
+  "AN-677227c505c6559e7a": {
+   "fields": {
+    "ko": {
+     "grade": "B",
+     "rank": 2,
+     "source": "ko-institution",
+     "urls": [
+      "https://welcon.kocca.kr/cmm/fms/crawling/%EC%9C%A0%EB%9F%BD%20%EC%BD%98%ED%85%90%EC%B8%A0%EC%82%B0%EC%97%85%EB%8F%99%ED%96%A5%282018%EB%85%84%2015%ED%98%B8%29_%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0?atchFileId=FILE_1741931b-6170-44a9-8b9e-3617dc211ba9&fileSn=1#page=7"
+     ],
+     "value": "리볼팅 라임"
+    }
+   },
+   "identity": [
+    "アニメへそまがり昔話",
+    2018,
+    "TVA",
+    "2018-03-24"
    ]
   },
   "AN-67725bd0d76f5c28ac": {
@@ -62009,6 +64392,26 @@
     2012,
     "TVA",
     "2012-11-09"
+   ]
+  },
+  "AN-678bfa6c241c1bcd11": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98/2006%EB%85%84%201%EC%9B%94"
+     ],
+     "value": "남쪽섬의 작은 비행기 버디 3기"
+    }
+   },
+   "identity": [
+    "南の島の小さな飛行機バーディー（第3期）",
+    2007,
+    "TVA",
+    "2007-04-02"
    ]
   },
   "AN-679043ce73f70385e3": {
@@ -62492,6 +64895,26 @@
     2023,
     "TVA",
     "2023-01-08"
+   ]
+  },
+  "AN-6861187cffedfd3b73": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "edition",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%95%84%EC%9D%B4%EB%8F%8C%20%EB%A7%88%EC%8A%A4%ED%84%B0%20SideM/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98/%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C%20%EA%B0%80%EC%9D%B4%EB%93%9C?from=%EC%82%AC%EC%9D%B4%EC%95%A0%EB%8B%88%2F%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C+%EA%B0%80%EC%9D%B4%EB%93%9C"
+     ],
+     "value": "아이돌 마스터 SideM 0화 : Episode of Jupiter"
+    }
+   },
+   "identity": [
+    "THE IDOLM＠STER Prologue SideM -Episode of Jupiter-",
+    2017,
+    "TVA",
+    "2017-10-01"
    ]
   },
   "AN-68783c8ed61b63f6f4": {
@@ -63408,6 +65831,26 @@
     "2008-07-07"
    ]
   },
+  "AN-697b04a5b7413dcdf9": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%82%AC%EC%B9%B4%EA%B5%AC%EC%B9%98%20%EB%8B%A4%EC%9D%B4%EC%8A%A4%EC%BC%80/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "미궁가족 2기"
+    }
+   },
+   "identity": [
+    "迷宮家族Ⅱ",
+    2014,
+    "TVA",
+    "2014-04-01"
+   ]
+  },
   "AN-6987cb3edd2ec3dc24": {
    "fields": {
     "ko": {
@@ -63564,6 +66007,25 @@
     2019,
     "극장판",
     "2019-02-01"
+   ]
+  },
+  "AN-69c3700133cc3bb68a": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.yna.co.kr/amp/view/AKR20180618118800005"
+     ],
+     "value": "피그:더 댐키퍼 포엠즈"
+    }
+   },
+   "identity": [
+    "アニメピッグ丘の上のダム・キーパー",
+    2017,
+    "TVA",
+    "2017-11-03"
    ]
   },
   "AN-69cc98e74561a3831a": {
@@ -65287,6 +67749,28 @@
     "2011-12-24"
    ]
   },
+  "AN-6c77d794987d375d63": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%BF%A0%ED%82%B9%20%EC%95%84%EC%9D%B4%EB%8F%8C%20%EC%95%84%EC%9D%B4%21%20%EB%A7%88%EC%9D%B4%21%20%EB%A7%88%EC%9D%B8%21",
+      "https://namu.wiki/w/%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%20%EB%94%98",
+      "https://namu.moe/w/%EC%BF%A0%ED%82%B9%20%EC%95%84%EC%9D%B4%EB%8F%8C%20%EC%95%84%EC%9D%B4%21%20%EB%A7%88%EC%9D%B4%21%20%EB%A7%88%EC%9D%B8%21"
+     ],
+     "value": "쿠킹 아이돌 아이! 마이! 마인! 2기"
+    }
+   },
+   "identity": [
+    "クッキンアイドル アイ!マイ! まいん![第2期]",
+    2010,
+    "TVA",
+    "2010-05-24"
+   ]
+  },
   "AN-6c7d964a2ded574c5d": {
    "fields": {
     "ko": {
@@ -65460,6 +67944,25 @@
     2025,
     "TVA",
     "2025-01-04"
+   ]
+  },
+  "AN-6cb94dc372a90b3809": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%EB%82%98%EC%B8%A0%ED%82%A4%20%EB%A7%88%EB%A6%AC"
+     ],
+     "value": "SHADOW OF LAFFANDOR 라판도르국 이야기"
+    }
+   },
+   "identity": [
+    "SHADOW OF LAFFANDOR ラファンドール国物語",
+    2017,
+    "TVA",
+    "2017-07-12"
    ]
   },
   "AN-6cd3e09a49bdaca0c3": {
@@ -65641,6 +68144,26 @@
     2021,
     "TVA",
     "2021-01-08"
+   ]
+  },
+  "AN-6d24eceefdf035c4f9": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9C%84%ED%97%98%20%EC%B5%9C%EA%B0%95%20%EB%8B%A8%EA%B1%B0%20%ED%95%A0%EC%95%84%EB%B2%84%EC%A7%80"
+     ],
+     "value": "절체절명 데인저러스 할아버지 3기"
+    }
+   },
+   "identity": [
+    "絶体絶命 でんぢゃらす じーさん [第3期]",
+    2005,
+    "TVA",
+    "2005-04-18"
    ]
   },
   "AN-6d252747b8ab91849a": {
@@ -66055,6 +68578,25 @@
     2011,
     "TVA",
     "2011-04-14"
+   ]
+  },
+  "AN-6dc0636c1940ccdbe0": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2016/%ED%9E%98%EB%82%B4%EB%9D%BC%21_%EB%A3%A8%EB%A3%A8_%EB%A1%9C%EB%A1%9C_3%EA%B8%B0"
+     ],
+     "value": "힘내라! 루루 로로 3기"
+    }
+   },
+   "identity": [
+    "がんばれ! ルル ロロ TINY★TWIN★BEARS[第3期]",
+    2016,
+    "TVA",
+    "2016-01-21"
    ]
   },
   "AN-6de11726a05bee64ce": {
@@ -66536,6 +69078,26 @@
     2015,
     "TVA",
     "2015-04-05"
+   ]
+  },
+  "AN-6ea3903f3854bfd80a": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.tving.com/contents/P001757857"
+     ],
+     "value": "모피와 친구들 3기"
+    }
+   },
+   "identity": [
+    "うさぎのモフィ[第3期]",
+    2016,
+    "TVA",
+    "2016-01-18"
    ]
   },
   "AN-6ea9c35b1b824ec26a": {
@@ -67635,6 +70197,26 @@
     "2012-04-06"
    ]
   },
+  "AN-6ffc45c56b3c0bd49a": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/Pie%20in%20the%20sky"
+     ],
+     "value": "퐁코츠 퀘스트 ~마왕과 파견의 마물들~ 3기"
+    }
+   },
+   "identity": [
+    "ポンコツクエスト -魔王と派遣の魔物たち- [第3期]",
+    2016,
+    "TVA",
+    "2016-01-25"
+   ]
+  },
   "AN-6ffe81ee082111c310": {
    "fields": {
     "studios": {
@@ -68198,6 +70780,25 @@
     "2023-07-01"
    ]
   },
+  "AN-70ecd88489a4bbf9ae": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://azunyaa.tistory.com/523"
+     ],
+     "value": "메가톤급 무사시 시즌1 특별편"
+    }
+   },
+   "identity": [
+    "メガトン級ムサシ シーズン1特別篇",
+    2022,
+    "TVA",
+    "2022-07-08"
+   ]
+  },
   "AN-70fd59608718ec0aef": {
    "fields": {
     "genres": {
@@ -68317,6 +70918,26 @@
     "2013-04-13"
    ]
   },
+  "AN-711feb435d37d4cc04": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/raw/%EB%AC%B8%EC%84%9C%3A%EC%9E%87%ED%81%90%EC%94%A8?rev=8"
+     ],
+     "value": "어른의 잇큐씨 2기"
+    }
+   },
+   "identity": [
+    "オトナの一休さん[第2期]",
+    2017,
+    "TVA",
+    "2017-04-04"
+   ]
+  },
   "AN-71212e9da7b115542e": {
    "fields": {
     "ko": {
@@ -68351,6 +70972,15 @@
       "판타지",
       "모험"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2018/%EC%B9%B4%EB%9D%BC%EC%99%80_%EC%98%AC%EC%B1%99%EC%9D%B4_%EC%84%AC?tab=info"
+     ],
+     "value": "카라와 올챙이 섬"
     }
    },
    "identity": [
@@ -68453,6 +71083,25 @@
     "2023-10-09"
    ]
   },
+  "AN-7144ffcc4a1c7c5283": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%BF%A0%EC%99%80%EC%BD%94%20%EB%A7%88%ED%98%B8"
+     ],
+     "value": "와랏챠오!"
+    }
+   },
+   "identity": [
+    "ワラッチャオ!",
+    2013,
+    "TVA",
+    "2013-10-06"
+   ]
+  },
   "AN-7146283b8b9a260e29": {
    "fields": {
     "genres": {
@@ -68485,6 +71134,25 @@
     2017,
     "TVA",
     "2017-10-06"
+   ]
+  },
+  "AN-714b5b2105da2d2437": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%9D%B8%EB%AC%BC/%EC%95%BC%ED%83%80%ED%85%8C_%EC%BF%84"
+     ],
+     "value": "코코 앤 니코"
+    }
+   },
+   "identity": [
+    "CoCO ＆ NiCO ココ と ニコ",
+    2016,
+    "TVA",
+    "2016-04-09"
    ]
   },
   "AN-714d0ad1ee06779e25": {
@@ -69361,6 +72029,25 @@
     "2008-10-07"
    ]
   },
+  "AN-72835e291679de456e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EB%AF%B8%EC%9D%B4%EC%AF%94%EC%BC%80%EB%94%B0%21?from=%EB%AF%B8%EC%9D%B4%EC%B8%A0%EC%BC%80%ED%83%80"
+     ],
+     "value": "의자 마을의 코시"
+    }
+   },
+   "identity": [
+    "いすのまちのコッシー",
+    2009,
+    "TVA",
+    "2009-03-31"
+   ]
+  },
   "AN-7286383f143e551068": {
    "fields": {
     "ko": {
@@ -69723,6 +72410,25 @@
     2023,
     "TVA",
     "2023-10-02"
+   ]
+  },
+  "AN-72f005cb282db44bf1": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%ED%8C%8C%EB%9E%8F%ED%8C%8C%20%EB%8D%94%20%EB%9E%98%ED%8D%BC%20%EC%8B%9C%EB%A6%AC%EC%A6%88"
+     ],
+     "value": "PJ 베리의 우물우물 중얼중얼"
+    }
+   },
+   "identity": [
+    "PJベリーの もぐもぐむにゃむにゃ[パイロット版]",
+    2016,
+    "TVA",
+    "2016-08-19"
    ]
   },
   "AN-72f33196a1da76d7a8": {
@@ -70440,6 +73146,16 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EB%8B%8C%EC%9E%90%20%ED%95%AB%ED%86%A0%EB%A6%AC%EA%B5%B0"
+     ],
+     "value": "닌자 핫토리군 인도판 3기"
     }
    },
    "identity": [
@@ -70917,6 +73633,25 @@
     2007,
     "TVA",
     "2007-04-07"
+   ]
+  },
+  "AN-74b7366a5cabc2a95b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://jako.sapzil.org/wiki/%EB%A7%8C%EC%A1%B0"
+     ],
+     "value": "싸워라!! 토관군"
+    }
+   },
+   "identity": [
+    "たたかえ! 土管くん",
+    2008,
+    "TVA",
+    "2008-04-05"
    ]
   },
   "AN-74b888355bc9a7b78d": {
@@ -71753,6 +74488,25 @@
     "2024-04-06"
    ]
   },
+  "AN-76098d3c539ef838c1": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://m.chuing.net/zboard/zboard.php?best=&db_sel=anime&divpage=1&id=infochu1&no=140&num=&page=22&r_type=&sn1=2"
+     ],
+     "value": "오나라 고로"
+    }
+   },
+   "identity": [
+    "おなら吾郎",
+    2016,
+    "TVA",
+    "2016-07-03"
+   ]
+  },
   "AN-7611cc07e1aa9f5ccd": {
    "fields": {
     "ko": {
@@ -72449,6 +75203,25 @@
     2018,
     "TVA",
     "2018-10-05"
+   ]
+  },
+  "AN-773b3bbab18f1840fb": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.iwafu.com/kr/events/1037817"
+     ],
+     "value": "비주튠!"
+    }
+   },
+   "identity": [
+    "びじゅチューン!",
+    2013,
+    "TVA",
+    "2013-08-11"
    ]
   },
   "AN-774544fdc2a901347d": {
@@ -73637,6 +76410,26 @@
     "2012-05-19"
    ]
   },
+  "AN-798197d9599e29a308": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗!"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ!",
+    2006,
+    "TVA",
+    "2006-04-03"
+   ]
+  },
   "AN-79860729c2f8893768": {
    "fields": {
     "ko": {
@@ -73907,6 +76700,26 @@
     2020,
     "극장판",
     "2020-01-19"
+   ]
+  },
+  "AN-7a1e62aa1884b269b1": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "edition",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%97%AC%EA%B8%B0%EB%8A%94%20%EA%B3%B5%EC%9B%90%20%EC%95%9E%20%ED%8C%8C%EC%B6%9C%EC%86%8C"
+     ],
+     "value": "여기는 공원 앞 파출소 2016년 스페셜"
+    }
+   },
+   "identity": [
+    "こちら葛*飾区 亀有公園前 派出所［2016年スペシャル］",
+    2016,
+    "TVA",
+    "2016-09-18"
    ]
   },
   "AN-7a22db4794ba352f8a": {
@@ -74213,6 +77026,26 @@
     1995,
     "TVA",
     "1995-04-20"
+   ]
+  },
+  "AN-7aab4f6d43a84886d6": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "edition",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%EC%98%86%EC%9E%90%EB%A6%AC%20%EC%84%B8%ED%82%A4%EA%B5%B0/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98"
+     ],
+     "value": "옆자리 세키군 미방영 에피소드"
+    }
+   },
+   "identity": [
+    "となりの関くん［地上波未放映版］",
+    2014,
+    "TVA",
+    "2014-05-02"
    ]
   },
   "AN-7ab0c009f95c2ac937": {
@@ -75156,6 +77989,25 @@
     2011,
     "TVA",
     "2011-04-02"
+   ]
+  },
+  "AN-7c844dfcdbf213aa40": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9C%84%ED%97%98%20%EC%B5%9C%EA%B0%95%20%EB%8B%A8%EA%B1%B0%20%ED%95%A0%EC%95%84%EB%B2%84%EC%A7%80"
+     ],
+     "value": "절체절명 데인저러스 할아버지"
+    }
+   },
+   "identity": [
+    "絶体絶命でんぢゃらすじーさん",
+    2004,
+    "TVA",
+    null
    ]
   },
   "AN-7c91408036b33a27c0": {
@@ -76143,6 +78995,28 @@
     "2014-12-31"
    ]
   },
+  "AN-7e2b7d252526507978": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98/2013%EB%85%84%204%EC%9B%94",
+      "https://azunyaa.tistory.com/20",
+      "https://nipanipa.com/ko/anime/danchi-tomoo"
+     ],
+     "value": "단지 토모오 2기"
+    }
+   },
+   "identity": [
+    "団地 ともお［第2期］",
+    2014,
+    "TVA",
+    "2014-04-12"
+   ]
+  },
   "AN-7e3d4638b85ee12f58": {
    "fields": {
     "ko": {
@@ -76756,6 +79630,25 @@
     "2008-08-02"
    ]
   },
+  "AN-7f0b6d5c09574f5667": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/w/%EB%AC%B8%EC%84%9C%3A%ED%94%BC%ED%83%80%EA%B3%A0%EB%9D%BC%EC%8A%A4%EC%9C%84%EC%B9%98"
+     ],
+     "value": "10가락 애니"
+    }
+   },
+   "identity": [
+    "10本アニメ",
+    2003,
+    "TVA",
+    "2003-04-08"
+   ]
+  },
   "AN-7f0eb867de3f4a596d": {
    "fields": {
     "ko": {
@@ -76824,6 +79717,26 @@
     2012,
     "OVA",
     "2012-09-26"
+   ]
+  },
+  "AN-7f1f30603eb3a993e4": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/Pie%20in%20the%20sky"
+     ],
+     "value": "퐁코츠 퀘스트 ~마왕과 파견의 마물들~ 6기"
+    }
+   },
+   "identity": [
+    "ポンコツクエスト～魔王と派遣の魔物たち～ シーズン6",
+    2019,
+    "TVA",
+    "2019-10-09"
    ]
   },
   "AN-7f230ec2fe2f888091": {
@@ -77290,6 +80203,45 @@
     2015,
     "TVA",
     "2015-07-09"
+   ]
+  },
+  "AN-7fe77f4afebad7feaf": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "edition",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%B2%AD%EC%B6%98%C3%97%EA%B8%B0%EA%B4%80%EC%B4%9D"
+     ],
+     "value": "청춘×기관총 특별편"
+    }
+   },
+   "identity": [
+    "青春[アオハル]×機関銃[特別編]",
+    2015,
+    "TVA",
+    "2015-12-25"
+   ]
+  },
+  "AN-7fee6d5195374e31aa": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%ED%9E%88%EB%9D%BC%EC%B9%B4%EC%99%80%20%EB%8B%A4%EC%9D%B4%EC%8A%A4%EC%BC%80/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "트랜스포머 어드벤쳐 - 마이크론의 장"
+    }
+   },
+   "identity": [
+    "トランスフォーマーアドベンチャー -マイクロンの章-",
+    2016,
+    "TVA",
+    "2016-07-03"
    ]
   },
   "AN-7ff1bc61913c1f9b57": {
@@ -78009,6 +80961,25 @@
     "2020-09-18"
    ]
   },
+  "AN-812728a4b1b992c6a1": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%B9%98%EC%A6%88%20%EC%8A%A4%EC%9C%84%ED%8A%B8%20%ED%99%88?from=%EC%B9%98%EC%A6%88%EC%8A%A4%EC%9C%84%ED%8A%B8%ED%99%88"
+     ],
+     "value": "아기 고양이 치이 폰폰라 대여행"
+    }
+   },
+   "identity": [
+    "こねこのチーポンポンらー大旅行",
+    2018,
+    "TVA",
+    "2018-04-08"
+   ]
+  },
   "AN-81303f0cf025e31794": {
    "fields": {
     "genres": {
@@ -78342,6 +81313,27 @@
     2004,
     "TVA",
     "2004-09-30"
+   ]
+  },
+  "AN-81afe8f92866943529": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://dark.namu.moe/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8"
+     ],
+     "value": "오늘의 요리 비기너즈 3기"
+    }
+   },
+   "identity": [
+    "きょうの料理 ビギナーズ[第3期]",
+    2009,
+    "TVA",
+    "2009-03-30"
    ]
   },
   "AN-81bd2ef8617f4a01b3": {
@@ -78748,6 +81740,25 @@
     "2007-01-08"
    ]
   },
+  "AN-823cf669ce459f8dc5": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%ED%82%A4%EB%A6%AC%ED%83%80%EB%8B%88%20%EC%B4%88%EC%B4%88"
+     ],
+     "value": "소키즈 프론티어 퀘스트"
+    }
+   },
+   "identity": [
+    "ソッキ～ズ フロンティアクエスト",
+    2011,
+    "TVA",
+    "2011-04-15"
+   ]
+  },
   "AN-82597495af8abe3fef": {
    "fields": {
     "genres": {
@@ -78879,6 +81890,25 @@
     "2012-01-07"
    ]
   },
+  "AN-827bf7f00e7ea47aeb": {
+   "fields": {
+    "ko": {
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-local",
+     "urls": [
+      "https://about.ebs.co.kr/board/bbs?boardId=31&boardTypeId=1&cmd=view&no=2&option=respond&pageNo=11&postId=1225897&searchCondition=title&searchKeyword="
+     ],
+     "value": "다시 찾은 내 친구"
+    }
+   },
+   "identity": [
+    "きみのおうちへ（ＬＯＳＴＡＮＤＦＯＵＮＤ）",
+    2019,
+    "TVA",
+    "2019-03-21"
+   ]
+  },
   "AN-827c449ae428da5930": {
    "fields": {
     "ko": {
@@ -78937,6 +81967,26 @@
     2016,
     "TVA",
     "2016-04-10"
+   ]
+  },
+  "AN-82aba0d6ee257be752": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/Pie%20in%20the%20sky"
+     ],
+     "value": "퐁코츠 퀘스트 ~마왕과 파견의 마물들~ 5기"
+    }
+   },
+   "identity": [
+    "ポンコツクエスト〜魔王と派遣の魔物たち〜 シーズン5",
+    2018,
+    "TVA",
+    "2018-04-11"
    ]
   },
   "AN-82b01ae177f10c07c1": {
@@ -80199,6 +83249,25 @@
     "2002-10-21"
    ]
   },
+  "AN-846109e0197b77db03": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://m.namu.moe/w/%EC%82%AC%EC%B9%B4%EA%B5%AC%EC%B9%98%20%EB%8B%A4%EC%9D%B4%EC%8A%A4%EC%BC%80/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "미궁가족"
+    }
+   },
+   "identity": [
+    "迷宮家族",
+    2013,
+    "TVA",
+    "2013-04-02"
+   ]
+  },
   "AN-846636aee8c64a15f3": {
    "fields": {
     "ko": {
@@ -80435,6 +83504,25 @@
     2003,
     "TVA",
     "2003-08-15"
+   ]
+  },
+  "AN-84a6c4906a4cdd34cf": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/studio/kachidoki-studio"
+     ],
+     "value": "고양이 다얀 일본에 가다"
+    }
+   },
+   "identity": [
+    "猫のダヤン日本へ行く",
+    2015,
+    "TVA",
+    "2015-10-17"
    ]
   },
   "AN-84acfb50331a50dc51": {
@@ -81727,6 +84815,46 @@
     2025,
     "TVA",
     "2025-07-03"
+   ]
+  },
+  "AN-869f1fabc54ec06adf": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98/2003%EB%85%84%204%EC%9B%94",
+      "https://seore.org/w/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98/2003%EB%85%84%204%EC%9B%94"
+     ],
+     "value": "고로케! 2기"
+    }
+   },
+   "identity": [
+    "コロッケ!［第2期］",
+    2004,
+    "TVA",
+    "2004-04-11"
+   ]
+  },
+  "AN-86a7058687a475fe2b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%95%A0%EB%8B%88%EC%86%A1%20%EC%98%A4%EB%A6%AC%EC%BD%98%20%EC%B0%A8%ED%8A%B8%201%EC%9C%84%20%EB%A7%8C%EB%93%A4%EA%B8%B0%20%EC%9A%B4%EB%8F%99"
+     ],
+     "value": "시트러스 타운"
+    }
+   },
+   "identity": [
+    "CITRUS TOWN",
+    2004,
+    "TVA",
+    "2004-11-06"
    ]
   },
   "AN-86a98ff7d8a79c11d4": {
@@ -83232,6 +86360,27 @@
     "2024-04-06"
    ]
   },
+  "AN-88b9d287d3e7177a7e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://dark.namu.moe/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8"
+     ],
+     "value": "오늘의 요리 비기너즈 5기"
+    }
+   },
+   "identity": [
+    "きょうの料理 ビギナーズ[第5期]",
+    2011,
+    "TVA",
+    "2011-03-28"
+   ]
+  },
   "AN-88d2aed216679f192b": {
    "fields": {
     "ko": {
@@ -83401,6 +86550,25 @@
     "2018-07-01"
    ]
   },
+  "AN-88f6793a2ae11bdb23": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2009-7"
+     ],
+     "value": "우츄레이!"
+    }
+   },
+   "identity": [
+    "ウチュレイ!",
+    2010,
+    "TVA",
+    "2010-08-03"
+   ]
+  },
   "AN-88fc76de5d65d02afd": {
    "fields": {
     "ko": {
@@ -83456,6 +86624,25 @@
     2013,
     "TVA",
     "2013-10-06"
+   ]
+  },
+  "AN-89127ed05947bffe1f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://readonly.wiki/w/%EB%82%98%EC%B9%B4%EB%AC%B4%EB%9D%BC%20%ED%86%A0%EB%AA%A8%EC%95%BC"
+     ],
+     "value": "호시 신이치 쇼트쇼트"
+    }
+   },
+   "identity": [
+    "星新一ショートショート",
+    2008,
+    "TVA",
+    "2008-03-31"
    ]
   },
   "AN-8914ca20cf3ba8c4b7": {
@@ -83627,6 +86814,25 @@
     2022,
     "OVA",
     "2022-04-27"
+   ]
+  },
+  "AN-896929f4079c64b641": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://m.kinolights.com/season/91941"
+     ],
+     "value": "에그엔젤 코코밍 2기"
+    }
+   },
+   "identity": [
+    "かみさまみならい ヒミツのここたま 第2シリーズ",
+    2017,
+    "TVA",
+    "2017-04-06"
    ]
   },
   "AN-896e50b6b753863129": {
@@ -84273,6 +87479,45 @@
     "2010-02-12"
    ]
   },
+  "AN-8a72d918a714a41a96": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/DLE"
+     ],
+     "value": "Go!Go! 가전남자 2기"
+    }
+   },
+   "identity": [
+    "Go!Go! 家電男子[第2期]",
+    2014,
+    "TVA",
+    "2014-04-29"
+   ]
+  },
+  "AN-8a813ccf27b4bd3503": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://ko.wikipedia.org/wiki/%EB%9F%AD_%EC%95%A4_%EB%A1%9C%EC%A7%81"
+     ],
+     "value": "우리들, 라쿠로지부!"
+    }
+   },
+   "identity": [
+    "私たち、らくろじ部！",
+    2016,
+    "TVA",
+    "2016-01-09"
+   ]
+  },
   "AN-8a880c8c02d74116ca": {
    "fields": {
     "ko": {
@@ -84459,6 +87704,26 @@
     2021,
     "TVA",
     "2021-01-12"
+   ]
+  },
+  "AN-8ac69b77dce52e9427": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://pedia.watcha.com/ko/contents/tRp4vAG"
+     ],
+     "value": "안타까운 동물사전 4기"
+    }
+   },
+   "identity": [
+    "ざんねんないきもの事典(第4シリーズ)",
+    2022,
+    "TVA",
+    "2022-02-13"
    ]
   },
   "AN-8ace693699462b7eb7": {
@@ -85393,6 +88658,25 @@
     "2015-10-07"
    ]
   },
+  "AN-8bf55b5697e65eb23c": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EB%AF%B8%EC%A6%88%EC%8B%9C%EB%A7%88%20%EB%8B%A4%EC%9D%B4%EC%B8%84/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "엘팅빌 클럽"
+    }
+   },
+   "identity": [
+    "エルティングビル・ クラブ",
+    2003,
+    "TVA",
+    "2003-08-03"
+   ]
+  },
   "AN-8bff6bd0bbce582983": {
    "fields": {
     "ko": {
@@ -85519,6 +88803,44 @@
     2025,
     "TVA",
     "2025-07-04"
+   ]
+  },
+  "AN-8c214d0e7c695584db": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/studio/three-d"
+     ],
+     "value": "팟코로린"
+    }
+   },
+   "identity": [
+    "パッコロリン",
+    2011,
+    "TVA",
+    "2011-03-28"
+   ]
+  },
+  "AN-8c21dd574f213fcc71": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/yu-gi-oh-anime/order"
+     ],
+     "value": "유희왕 듀얼 몬스터즈 ALEX"
+    }
+   },
+   "identity": [
+    "遊☆戯☆王デュエルモンスターズALEX",
+    2006,
+    "TVA",
+    null
    ]
   },
   "AN-8c227b553d0ba8beba": {
@@ -86029,6 +89351,44 @@
     "2017-04-03"
    ]
   },
+  "AN-8cad80fc9844657ae3": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%8A%A4%ED%84%B0%20%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%20%EC%8B%9C%EB%A6%AC%EC%A6%88/TV%20%EC%8A%A4%ED%8E%98%EC%85%9C"
+     ],
+     "value": "광산국의 공주 디안시"
+    }
+   },
+   "identity": [
+    "鉱国のプリンセス ディアンシー",
+    2014,
+    "TVA",
+    "2014-07-17"
+   ]
+  },
+  "AN-8cb17f7474deb5f1ff": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://gaonwiki.com/w/%EA%B0%80%EC%98%A8_%EC%9C%84%ED%82%A4:TV_%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98_%EC%A0%9C%EB%AA%A9/2010%EB%85%84%EB%8C%80_%EC%A0%84%EB%B0%98"
+     ],
+     "value": "무심코 페넬로페 제3기"
+    }
+   },
+   "identity": [
+    "うっかりペネロペ",
+    2013,
+    "TVA",
+    "2013-07-02"
+   ]
+  },
   "AN-8cb8642facd7131308": {
    "fields": {
     "ko": {
@@ -86239,6 +89599,25 @@
     1999,
     "TVA",
     "1999-04-09"
+   ]
+  },
+  "AN-8d05167658a1bec5b3": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://letterboxd.com/film/gravity-rush-the-animation-overture/details/"
+     ],
+     "value": "그래비티 러시 the Animation: Ouverture"
+    }
+   },
+   "identity": [
+    "GRAVITY DAZE The Animation ～Ouverture～",
+    2016,
+    "TVA",
+    "2016-12-26"
    ]
   },
   "AN-8d0c3d911e12ba0a43": {
@@ -86464,6 +89843,25 @@
     2009,
     "TVA",
     "2009-04-04"
+   ]
+  },
+  "AN-8d3566fd042146e687": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://m.namu.moe/w/%EC%84%B8%ED%82%A4%20%ED%83%80%ED%82%A4%EC%95%84%ED%82%A4"
+     ],
+     "value": "간바레부 NEXT"
+    }
+   },
+   "identity": [
+    "ガンバレー部 NEXT!",
+    2015,
+    "TVA",
+    "2015-06-08"
    ]
   },
   "AN-8d3acb9ec6e39e6aa8": {
@@ -87340,6 +90738,25 @@
     "2006-10-15"
    ]
   },
+  "AN-8ed4fbb48ebd95e29a": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%ED%8C%90%ED%8C%8C%EC%B9%B4%ED%8C%90%EC%B8%A0"
+     ],
+     "value": "판파카판츠"
+    }
+   },
+   "identity": [
+    "パンパカパンツ",
+    2008,
+    "TVA",
+    "2008-10-01"
+   ]
+  },
   "AN-8ed5cf38a67d9f9d36": {
    "fields": {
     "genres": {
@@ -87571,6 +90988,26 @@
     2025,
     "TVA",
     "2025-10-04"
+   ]
+  },
+  "AN-8f1d7911ff4159c9c2": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "edition",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://manggazip.tistory.com/3744"
+     ],
+     "value": "카오스 차일드 사일런트 스카이 TV 방영판"
+    }
+   },
+   "identity": [
+    "妄想科学ADV CHAOS;CHILD SILENTSKY[TV放映版]",
+    2017,
+    "TVA",
+    "2017-09-30"
    ]
   },
   "AN-8f2880f492a49199d8": {
@@ -88793,6 +92230,25 @@
     "2004-10-02"
    ]
   },
+  "AN-90532a3e7ad6b60a19": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%95%84%EB%86%80%EB%93%9C%EC%99%80%20%EA%B7%B8%EC%9D%98%20%EA%B7%80%EC%97%AC%EC%9A%B4%20%EB%AA%A9%EA%B0%81%EC%9D%B8%ED%98%95%EB%93%A4"
+     ],
+     "value": "아놀드와 그의 귀여운 목각인형들"
+    }
+   },
+   "identity": [
+    "ARNOLD & PUPPETS",
+    2024,
+    "TVA",
+    "2024-04-03"
+   ]
+  },
   "AN-9057047d70070f11f2": {
    "fields": {
     "ko": {
@@ -89058,6 +92514,25 @@
     2008,
     "TVA",
     "2008-01-06"
+   ]
+  },
+  "AN-90dbb2a072eb717fc8": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2013/%EA%BD%83%EC%9D%80_%ED%94%BC%EC%96%B4%EB%82%98%EB%A6%AC%EB%9D%BC"
+     ],
+     "value": "꽃은 피어나리라"
+    }
+   },
+   "identity": [
+    "花は咲く",
+    2013,
+    "TVA",
+    "2013-03-20"
    ]
   },
   "AN-90e6e8502a89c02dba": {
@@ -89614,6 +93089,27 @@
     2020,
     "판정 보류",
     null
+   ]
+  },
+  "AN-919b0b1c7ad5a211fb": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98/2006%EB%85%84%204%EC%9B%94",
+      "https://readonly.wiki/w/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98/2006%EB%85%84%204%EC%9B%94"
+     ],
+     "value": "미라클! 미미카 3기"
+    }
+   },
+   "identity": [
+    "味楽る!ミミカ[第3期]",
+    2008,
+    "TVA",
+    "2008-04-04"
    ]
   },
   "AN-91ba0088263990ecf2": {
@@ -90664,6 +94160,25 @@
     "2025-09-05"
    ]
   },
+  "AN-93480b70c8123d802a": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EB%8C%80%EA%B4%B4%EC%88%98%20%EB%B0%B0%ED%8B%80%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%20%ED%94%84%EB%A1%A0%ED%8B%B0%EC%96%B4"
+     ],
+     "value": "대괴수 배틀 울트라 프론티어"
+    }
+   },
+   "identity": [
+    "大怪獣ラッシュ ULTRA FRONTIER",
+    2013,
+    "TVA",
+    "2013-09-18"
+   ]
+  },
   "AN-934c65c80116b57c76": {
    "fields": {
     "ko": {
@@ -90684,6 +94199,27 @@
     "2012-08-08"
    ]
   },
+  "AN-934f27849689a59cca": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗! 10기"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ!［第10期］",
+    2005,
+    "TVA",
+    "2005-04-04"
+   ]
+  },
   "AN-9351663e9d7eea68ca": {
    "fields": {
     "ko": {
@@ -90702,6 +94238,25 @@
     2007,
     "TVA",
     "2007-04-07"
+   ]
+  },
+  "AN-936b3e72ea0922445f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%B4%88%EB%B3%80%EC%8B%A0%20%EC%BD%94%EC%8A%A4%E2%88%9E%ED%94%84%EB%A0%88%EC%9D%B4%EC%96%B4"
+     ],
+     "value": "변신 3부작"
+    }
+   },
+   "identity": [
+    "変身3部作",
+    2004,
+    "TVA",
+    "2004-01-13"
    ]
   },
   "AN-9375e4f26e28ebe407": {
@@ -92038,6 +95593,27 @@
     "2022-04-08"
    ]
   },
+  "AN-9609ad73c996837b9f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗! 15기"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ![第15期]",
+    2010,
+    "TVA",
+    "2010-03-29"
+   ]
+  },
   "AN-96176f8aec29fbf9a5": {
    "fields": {
     "ko": {
@@ -92617,6 +96193,25 @@
     "2006-04-03"
    ]
   },
+  "AN-972d81d09376fce66b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2012/%EA%B3%A0%EC%96%91%EC%9D%B4%EA%B0%80_%EC%82%AC%EB%8A%94_%EC%84%AC"
+     ],
+     "value": "고양이가 사는 섬"
+    }
+   },
+   "identity": [
+    "猫の棲む島",
+    2012,
+    "TVA",
+    "2012-03-21"
+   ]
+  },
   "AN-9730827affe0cde44b": {
    "fields": {
     "ko": {
@@ -93023,6 +96618,25 @@
     2024,
     "극장판",
     "2024-09-27"
+   ]
+  },
+  "AN-97d1299352d43521ed": {
+   "fields": {
+    "ko": {
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-local",
+     "urls": [
+      "https://tv.apple.com/kr/show/1%E1%84%87%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A5%E1%86%AB%E1%84%83%E1%85%B3%E1%84%85%E1%85%A7%E1%84%83%E1%85%A9-%E1%84%83%E1%85%AB--%E1%84%89%E1%85%A8%E1%84%8B%E1%85%A5%E1%84%92%E1%85%A1%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%87%E1%85%B5%E1%84%86%E1%85%B5%E1%86%AF-%E1%84%80%E1%85%B2%E1%84%8E%E1%85%B5%E1%86%A8/umc.cmc.34fyhwassjw0hts1hm87fdqli"
+     ],
+     "value": "1분간 건드려도 돼... 셰어하우스의 비밀 규칙."
+    }
+   },
+   "identity": [
+    "「1分間だけ挿れてもいいよ…」シェアハウスの秘密ルール。",
+    2025,
+    "TVA",
+    "2025-01-06"
    ]
   },
   "AN-97e7f14e43e53f4ea1": {
@@ -94388,6 +98002,25 @@
     "2014-07-12"
    ]
   },
+  "AN-9a215d377f49b4578a": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/300"
+     ],
+     "value": "코트 위의 천사들"
+    }
+   },
+   "identity": [
+    "コートの中の天使達",
+    2000,
+    "TVA",
+    "2000-10-27"
+   ]
+  },
   "AN-9a31737fcb2a54f38b": {
    "fields": {
     "studios": {
@@ -94504,6 +98137,25 @@
     2002,
     "TVA",
     "2002-12-03"
+   ]
+  },
+  "AN-9a65a2c69b963d6b80": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EB%84%A4%EB%AA%A8%ED%86%A0%20%EB%A3%A8%EC%B9%B4"
+     ],
+     "value": "겨울의 마죠모리"
+    }
+   },
+   "identity": [
+    "冬のマジョモリ",
+    2014,
+    "TVA",
+    "2014-02-26"
    ]
   },
   "AN-9a723f319eca749ef8": {
@@ -95267,6 +98919,25 @@
     "2021-06-25"
    ]
   },
+  "AN-9bf8e0b268eb695cf8": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://gaonwiki.com/w/%EC%9D%B4%EC%9E%90%EC%99%80_%EC%8B%9C%EC%98%A4%EB%A6%AC"
+     ],
+     "value": "여자아이란."
+    }
+   },
+   "identity": [
+    "女の子って。",
+    2015,
+    "TVA",
+    null
+   ]
+  },
   "AN-9c1f9b26bf1ac38e4c": {
    "fields": {
     "ko": {
@@ -95592,6 +99263,25 @@
     "2017-04-07"
    ]
   },
+  "AN-9c997b92c075665d9e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/DLE"
+     ],
+     "value": "부-부- 보이"
+    }
+   },
+   "identity": [
+    "ブーブーボーイ",
+    2015,
+    "TVA",
+    "2015-07-04"
+   ]
+  },
   "AN-9c9b8c8a19e2e255ce": {
    "fields": {
     "ko": {
@@ -95721,6 +99411,25 @@
     2024,
     "극장판",
     "2024-11-08"
+   ]
+  },
+  "AN-9ccf95f476b4dc5b47": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://o-museum.or.jp/ko/pages/22?b_id=418&block418%5Bpage%5D=3&block418_limit=20&detail=1&url=pages%2F22&view=list"
+     ],
+     "value": "세븐 보이스 뮤지엄~명화와 7명의 거장들~"
+    }
+   },
+   "identity": [
+    "セブンボイスミュージアム 名画と7人の巨匠たち",
+    2023,
+    "TVA",
+    "2023-01-09"
    ]
   },
   "AN-9cd2ca8faf716a4738": {
@@ -96467,6 +100176,25 @@
     2014,
     "TVA",
     "2014-10-10"
+   ]
+  },
+  "AN-9e7c8db906126c63b6": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://ko.wikipedia.org/wiki/%ED%83%9C%EA%B3%A0%EC%9D%98_%EB%8B%AC%EC%9D%B8"
+     ],
+     "value": "태고의 달인 클레이메이션"
+    }
+   },
+   "identity": [
+    "クレイアニメ 太鼓の達人",
+    2005,
+    "TVA",
+    "2005-04-04"
    ]
   },
   "AN-9e7dd08570e672d286": {
@@ -98140,6 +101868,25 @@
     "2003-10-05"
    ]
   },
+  "AN-a0d94e2460f6eecdb8": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%BA%90%EB%A6%AD%ED%84%B0/%ED%9B%84%EC%A7%80%EB%A7%88%EB%A3%A8_%EB%A6%AC%EC%B8%A0%EC%B9%B4_%28%ED%8E%98%EC%9D%B4%ED%8A%B8%EA%B7%B8%EB%9E%9C%EB%93%9C_%EC%98%A4%EB%8D%94%3A_%ED%8D%BC%EC%8A%A4%ED%8A%B8_%EC%98%A4%EB%8D%94%29"
+     ],
+     "value": "연말 구다구다 오더 2016"
+    }
+   },
+   "identity": [
+    "[ぐだぐだオーダー]",
+    2016,
+    "TVA",
+    "2016-12-31"
+   ]
+  },
   "AN-a0e41d6c986a9dbadd": {
    "fields": {
     "ko": {
@@ -98457,6 +102204,26 @@
     "2015-07-03"
    ]
   },
+  "AN-a142e1324403aa4e1f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗!"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ!",
+    2003,
+    "TVA",
+    "2003-04-07"
+   ]
+  },
   "AN-a144a5246488671c47": {
    "fields": {
     "ko": {
@@ -98553,6 +102320,26 @@
     2002,
     "TVA",
     "2002-11-29"
+   ]
+  },
+  "AN-a182d99920071e9dd8": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2003/%EC%98%A8%EC%A7%B1%2C_%EA%BF%88_%ED%8C%8C%EC%9B%8C_%EB%8C%80%EB%AA%A8%ED%97%98%21"
+     ],
+     "value": "꿈꾸는 애니 온짱 1기"
+    }
+   },
+   "identity": [
+    "onちゃん[第1期]",
+    2008,
+    "TVA",
+    "2008-01-18"
    ]
   },
   "AN-a195db4accbca808a3": {
@@ -98700,6 +102487,16 @@
      "value": [
       "서스펜스"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/en/anime/4MQNV/Osiris-no-Tenbin"
+     ],
+     "value": "오시리스의 저울 2기"
     }
    },
    "identity": [
@@ -99648,6 +103445,25 @@
     "2004-01-01"
    ]
   },
+  "AN-a35705855ea59b1107": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://m.namu.moe/w/%EB%AF%B8%EB%84%A4%ED%83%80%20%ED%9E%88%EB%A1%9C%EB%AC%B4"
+     ],
+     "value": "전국조수희화 ~을~"
+    }
+   },
+   "identity": [
+    "戦国鳥獣戯画 ～乙～",
+    2017,
+    "TVA",
+    "2017-01-15"
+   ]
+  },
   "AN-a35a8315875b2bdf96": {
    "fields": {
     "ko": {
@@ -99665,6 +103481,25 @@
     2022,
     "극장판",
     "2022-01-28"
+   ]
+  },
+  "AN-a369d255ecaf1d1062": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EB%8D%B0%EB%B9%84%EB%8F%8C%21"
+     ],
+     "value": "코친파!"
+    }
+   },
+   "identity": [
+    "コチンPa!",
+    2015,
+    "TVA",
+    "2015-12-22"
    ]
   },
   "AN-a36bfb1d6ee5fc8199": {
@@ -100827,6 +104662,26 @@
     "2026-06-26"
    ]
   },
+  "AN-a559e87482e1bee47d": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/NHK%20%EA%B5%90%EC%9C%A1%20%ED%85%94%EB%A0%88%EB%B9%84%EC%A0%84",
+      "https://nipanipa.com/ko/anime/otoppe/order"
+     ],
+     "value": "오톳페"
+    }
+   },
+   "identity": [
+    "オトッペ",
+    2017,
+    "TVA",
+    "2017-10-01"
+   ]
+  },
   "AN-a55f9a903b6c5d39ea": {
    "fields": {
     "ko": {
@@ -100959,6 +104814,25 @@
     2009,
     "TVA",
     "2009-10-03"
+   ]
+  },
+  "AN-a58c95f97d0605e659": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EC%B8%A0%EC%9A%B0%EC%B9%B4%EC%95%84?from=%EC%B8%A0%EC%B9%B4"
+     ],
+     "value": "츠우카아"
+    }
+   },
+   "identity": [
+    "つうかあ",
+    2017,
+    "TVA",
+    "2017-10-10"
    ]
   },
   "AN-a590db0b795b0ced46": {
@@ -101338,6 +105212,15 @@
      "value": [
       "로맨스"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://pillnaro.tistory.com/2856"
+     ],
+     "value": "이터니티 ～심야의 누레코이 채널♡"
     }
    },
    "identity": [
@@ -103815,6 +107698,25 @@
     null
    ]
   },
+  "AN-aadd3e386e75514aac": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://dark.namu.moe/w/%ED%83%80%EB%AC%B4%EB%9D%BC%20%EC%BC%84%EC%A7%80"
+     ],
+     "value": "미즈노 킹덤♥파워퍼프걸"
+    }
+   },
+   "identity": [
+    "水野キングダム❤パワーパフガールズ",
+    2007,
+    "TVA",
+    "2007-04-21"
+   ]
+  },
   "AN-aae7b1f8b08977e76c": {
    "fields": {
     "ko": {
@@ -103923,6 +107825,25 @@
     2019,
     "TVA",
     "2019-10-05"
+   ]
+  },
+  "AN-ab053d1305cd373ce7": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/studio/kachidoki-studio"
+     ],
+     "value": "고양이 다얀 신기한 극장"
+    }
+   },
+   "identity": [
+    "猫のダヤン ふしぎ劇場",
+    2016,
+    "TVA",
+    "2016-10-01"
    ]
   },
   "AN-ab08cf57620cd27b47": {
@@ -104267,6 +108188,25 @@
     2023,
     "ONA",
     "2023-10-18"
+   ]
+  },
+  "AN-ab8c1ef8c4e5259a8f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://librewiki.net/wiki/%EC%95%BC%EC%8B%9C%EB%A7%88_%EB%85%B8%EB%A6%AC%ED%86%A0"
+     ],
+     "value": "친구 8명"
+    }
+   },
+   "identity": [
+    "ともだち8にん",
+    2011,
+    "TVA",
+    "2011-03-28"
    ]
   },
   "AN-aba13635b92f739020": {
@@ -104955,6 +108895,27 @@
     2009,
     "TVA",
     "2009-03-30"
+   ]
+  },
+  "AN-acf1df52b14822c683": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗! 5기"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ![第5期]",
+    2000,
+    "TVA",
+    "2000-04-03"
    ]
   },
   "AN-acfbf1735b8e724d84": {
@@ -105709,6 +109670,15 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/people/mjVav/%ED%9B%84%EB%A3%A8%EC%9A%B0%EC%B9%98-%EB%A6%AC%EC%B9%B4-%ED%9B%84%EB%A3%A8%ED%95%98%EB%9D%BC-%EB%82%98%EB%82%98"
+     ],
+     "value": "꼬마 형사 메메탄"
     }
    },
    "identity": [
@@ -106235,6 +110205,26 @@
     "2018-10-06"
    ]
   },
+  "AN-af0fd3a9d4b43a2c48": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EB%8C%80%EA%B4%B4%EC%88%98%20%EB%B0%B0%ED%8B%80%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%20%ED%94%84%EB%A1%A0%ED%8B%B0%EC%96%B4"
+     ],
+     "value": "대괴수 배틀 울트라 프론티어 2기"
+    }
+   },
+   "identity": [
+    "大怪獣ラッシュ ULTRA FRONTIER[第2期]",
+    2014,
+    "TVA",
+    "2014-06-24"
+   ]
+  },
   "AN-af18e8a8719ea91d14": {
    "fields": {
     "genres": {
@@ -106251,6 +110241,15 @@
      "value": [
       "미스터리"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EB%AF%B8%EC%95%BC%EC%BC%80%20%EC%BC%84%ED%83%80/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "명탐정 라스칼"
     }
    },
    "identity": [
@@ -106527,6 +110526,25 @@
     2022,
     "TVA",
     "2022-07-09"
+   ]
+  },
+  "AN-af6c7128b1d8f99619": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://enhawiki.kr/wiki/%EC%BD%94%EB%B0%94%EC%95%BC%EC%8B%9C_%EC%9C%A0%EC%9A%B0"
+     ],
+     "value": "카레의 나라 코바르"
+    }
+   },
+   "identity": [
+    "カレーの国のコバ～ル",
+    2004,
+    "TVA",
+    "2004-09-20"
    ]
   },
   "AN-af704ccf8624f40ff2": {
@@ -106949,6 +110967,26 @@
     2007,
     "TVA",
     "2007-07-06"
+   ]
+  },
+  "AN-afcdaa5c4b375b7443": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://ko.wikipedia.org/wiki/%EB%9F%AD_%EC%95%A4_%EB%A1%9C%EC%A7%81"
+     ],
+     "value": "우리들, 라쿠로지부! 1기"
+    }
+   },
+   "identity": [
+    "[わたしたち、らくろじ部!][第1期]",
+    2016,
+    "TVA",
+    "2016-01-09"
    ]
   },
   "AN-afcf6feffb22b3999f": {
@@ -108441,6 +112479,25 @@
     "2021-10-02"
    ]
   },
+  "AN-b291a325007b07fc78": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/en/anime/462L4/ABCiee-Working-Diary"
+     ],
+     "value": "에비시 수업일기"
+    }
+   },
+   "identity": [
+    "エビシー修業日記",
+    2021,
+    "TVA",
+    "2021-01-07"
+   ]
+  },
   "AN-b29cecf220bbe49529": {
    "fields": {
     "ko": {
@@ -108556,6 +112613,15 @@
   },
   "AN-b2bc91f8b7ed2bed59": {
    "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%A0%9C%EC%9E%91%EC%82%AC/%EC%B9%B4%ED%94%84"
+     ],
+     "value": "도차몬 주니어 2기"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -108896,6 +112962,15 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://m.namu.moe/w/%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B3%BC%28%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%29"
+     ],
+     "value": "파이어볼 유머러스"
     },
     "studios": {
      "grade": "C",
@@ -109328,6 +113403,25 @@
     2006,
     "TVA",
     "2006-10-06"
+   ]
+  },
+  "AN-b40df29e2c9f7ce8ce": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2016/%ED%9E%98%EB%82%B4%EB%9D%BC%21_%EB%A3%A8%EB%A3%A8_%EB%A1%9C%EB%A1%9C_3%EA%B8%B0"
+     ],
+     "value": "힘내라! 루루 로로 3기"
+    }
+   },
+   "identity": [
+    "がんばれ！ルルロロ(第3シリーズ)",
+    2016,
+    "TVA",
+    "2016-01-21"
    ]
   },
   "AN-b423da7d3e924aa792": {
@@ -110779,6 +114873,25 @@
     "2005-04-03"
    ]
   },
+  "AN-b65470b9d9a2572df9": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://zetawiki.com/wiki/%EC%A0%9C%ED%83%80%EC%9C%84%ED%82%A4%3ATV_%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98_%EC%A0%9C%EB%AA%A9/2010%EB%85%84%EB%8C%80_%EC%A0%84%EB%B0%98"
+     ],
+     "value": "푸~네코 소극장"
+    }
+   },
+   "identity": [
+    "プ～　ねこ　小劇場　SHOW TIME",
+    2011,
+    "TVA",
+    "2011-06-29"
+   ]
+  },
   "AN-b661be625564204b7d": {
    "fields": {
     "ko": {
@@ -111923,6 +116036,25 @@
     "2005-01-10"
    ]
   },
+  "AN-b86dd3653364fd20e7": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2008-7"
+     ],
+     "value": "리틀 빌리지 피플"
+    }
+   },
+   "identity": [
+    "Little Village People",
+    2008,
+    "TVA",
+    "2008-09-06"
+   ]
+  },
   "AN-b88158bb53a7bd00e5": {
    "fields": {
     "ko": {
@@ -111940,6 +116072,26 @@
     2024,
     "TVA",
     "2024-01-07"
+   ]
+  },
+  "AN-b883eda5d9ab89f7d1": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/Pie%20in%20the%20sky"
+     ],
+     "value": "퐁코츠 퀘스트 ~마왕과 파견의 마물들~ 4기"
+    }
+   },
+   "identity": [
+    "ポンコツクエスト〜魔王と派遣の魔物たち〜 シーズン4",
+    2017,
+    "TVA",
+    "2017-04-19"
    ]
   },
   "AN-b88c37e70d18650b06": {
@@ -113287,6 +117439,44 @@
     "2014-03-31"
    ]
   },
+  "AN-baacfa5d40a7830d08": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%82%AC%EC%B9%B4%EB%A7%88%ED%82%A4%20%EB%A3%8C%EC%8A%A4%EC%BC%80"
+     ],
+     "value": "GO!GO! 카트군"
+    }
+   },
+   "identity": [
+    "GO!GO! カートくん",
+    2003,
+    "TVA",
+    "2003-04-01"
+   ]
+  },
+  "AN-bab0eec3cc7c62d5dc": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8"
+     ],
+     "value": "오늘의 요리 비기너즈"
+    }
+   },
+   "identity": [
+    "きょうの料理ビギナーズ",
+    2007,
+    "TVA",
+    "2007-04-02"
+   ]
+  },
   "AN-bab28f072d1173db0c": {
    "fields": {
     "ko": {
@@ -113552,6 +117742,25 @@
     "2015-07-18"
    ]
   },
+  "AN-bb1e6018bbc42e6f25": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EB%B6%80%ED%99%9C%ED%95%98%EB%8A%94%20%EA%B4%B4%EB%8F%84"
+     ],
+     "value": "괴도 키드 탄생의 비밀"
+    }
+   },
+   "identity": [
+    "まじっく快斗 KID THE PHANTOM THIEF 第1話 「蘇る怪盗」",
+    2010,
+    "TVA",
+    "2010-04-17"
+   ]
+  },
   "AN-bb24c329a0620f511f": {
    "fields": {
     "ko": {
@@ -113569,6 +117778,25 @@
     2004,
     "극장판",
     "2004-01-16"
+   ]
+  },
+  "AN-bb2517625e2fcbcca1": {
+   "fields": {
+    "ko": {
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-local",
+     "urls": [
+      "https://new.pokemonkorea.co.kr/animation/30"
+     ],
+     "value": "포켓몬스터 XY 특별편 「MEGA EVOLUTION -최강 메가진화-」 Act3"
+    }
+   },
+   "identity": [
+    "ポケットモンスター XY特別編 最強メガシンカ～ActIII～",
+    2014,
+    "TVA",
+    "2014-04-04"
    ]
   },
   "AN-bb2bac7a975555e1a3": {
@@ -113809,6 +118037,26 @@
     "2010-01-08"
    ]
   },
+  "AN-bb8734c7f0effa6e2c": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime/lV7gB/%EC%98%A4%EB%8E%85%EA%B5%B0"
+     ],
+     "value": "오뎅군 2기"
+    }
+   },
+   "identity": [
+    "おでんくん The Adventure of Oden-kun [第2期]",
+    2006,
+    "TVA",
+    "2006-04-07"
+   ]
+  },
   "AN-bba1c806df0f140bd7": {
    "fields": {
     "ko": {
@@ -114016,6 +118264,26 @@
     2012,
     "TVA",
     "2012-04-11"
+   ]
+  },
+  "AN-bc1a6b4e5891e3a7f6": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://muzium.kr/voice/animation/The-World-of-GOLDEN-EGGS"
+     ],
+     "value": "The World of GOLDEN EGGS 2기"
+    }
+   },
+   "identity": [
+    "The World ofGOLDENEGGS[第2期]",
+    2006,
+    "TVA",
+    "2006-08-05"
    ]
   },
   "AN-bc22423991807089a0": {
@@ -114451,6 +118719,15 @@
       "코미디"
      ]
     },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/w/%EB%AC%B8%EC%84%9C%3A%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98/2006%EB%85%84%204%EC%9B%94"
+     ],
+     "value": "방가방가 햄토리 3기"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -114541,6 +118818,26 @@
     2007,
     "TVA",
     "2007-04-04"
+   ]
+  },
+  "AN-bcd3548a244a7f21fe": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://zetawiki.com/w/index.php?title=%EC%A0%9C%ED%83%80%EC%9C%84%ED%82%A4:TV_%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98_%EC%A0%9C%EB%AA%A9/2000%EB%85%84%EB%8C%80_%ED%9B%84%EB%B0%98&oldid=672739"
+     ],
+     "value": "Attacked kuma3 2기"
+    }
+   },
+   "identity": [
+    "attacked kuma3[第2期]",
+    2008,
+    "TVA",
+    "2008-04-05"
    ]
   },
   "AN-bcfbcf31a13838570f": {
@@ -115016,6 +119313,25 @@
     2011,
     "극장판",
     "2011-11-20"
+   ]
+  },
+  "AN-bdbfd2880326af0794": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://zetawiki.com/wiki/%EC%97%B0%EC%8A%B5%EC%9E%A5%3A%EC%B9%B4%ED%8E%98%EC%9D%B8%EB%9F%AC%EB%B8%8C"
+     ],
+     "value": "아킨도별의 리틀 페소"
+    }
+   },
+   "identity": [
+    "アキンド星の リトル・ペソ",
+    2017,
+    "TVA",
+    "2017-04-03"
    ]
   },
   "AN-bdc8fe9e4fdfe97836": {
@@ -115978,6 +120294,25 @@
     "2024-10-06"
    ]
   },
+  "AN-bf6e1f0a18bf790e96": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2013/%ED%9E%98%EB%82%B4%EB%9D%BC%21_%EB%A3%A8%EB%A3%A8%EB%A1%9C%EB%A1%9C"
+     ],
+     "value": "힘내라! 루루로로"
+    }
+   },
+   "identity": [
+    "がんばれ！ルルロロ",
+    2013,
+    "TVA",
+    "2013-01-17"
+   ]
+  },
   "AN-bf6fc541fade0c96d4": {
    "fields": {
     "ko": {
@@ -116124,6 +120459,25 @@
     2023,
     "극장판",
     "2023-07-21"
+   ]
+  },
+  "AN-bf901ab2ba66c51b63": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.inven.co.kr/board/ff14/4336/517297"
+     ],
+     "value": "스트레이 쉽 - 포의 조그마한 대모험"
+    }
+   },
+   "identity": [
+    "ストレイシープ ポーのちっちゃな大冒険",
+    2001,
+    "TVA",
+    "2001-10-06"
    ]
   },
   "AN-bfa75ad04ad4b7c8f1": {
@@ -116474,6 +120828,25 @@
     2016,
     "극장판",
     "2016-05-21"
+   ]
+  },
+  "AN-c060f2e5fda648636b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://weekly.donga.com/culture/article/all/11/72049/1"
+     ],
+     "value": "전설의 악어 제이크"
+    }
+   },
+   "identity": [
+    "伝説のワニ ジェイク",
+    2001,
+    "TVA",
+    "2001-07-01"
    ]
   },
   "AN-c06c098a46fb92809d": {
@@ -117490,6 +121863,26 @@
     "2003-04-09"
    ]
   },
+  "AN-c193bb2a512cd01b76": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/Pie%20in%20the%20sky"
+     ],
+     "value": "퐁코츠 퀘스트 ~마왕과 파견의 마물들~ 7기"
+    }
+   },
+   "identity": [
+    "ポンコツクエスト～魔王と派遣の魔物たち～ シーズン7",
+    2021,
+    "TVA",
+    "2021-10-13"
+   ]
+  },
   "AN-c1a90317264b9677b2": {
    "fields": {
     "ko": {
@@ -118263,6 +122656,26 @@
     "2016-10-07"
    ]
   },
+  "AN-c344c6bdda21fb644f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2023/%ED%95%98%ED%8A%B8_%EC%B9%B5%ED%85%8C%EC%9D%BC_%EC%BB%AC%EB%9F%AC%ED%92%80%3A_%EA%B2%A8%EC%9A%B8%ED%8E%B8",
+      "https://aniluv.com/2023/%ED%95%98%ED%8A%B8_%EC%B9%B5%ED%85%8C%EC%9D%BC_%EC%BB%AC%EB%9F%AC%ED%92%80%3A_%ED%95%98%EB%A3%A8_%ED%8E%B8"
+     ],
+     "value": "하트 칵테일 컬러풀"
+    }
+   },
+   "identity": [
+    "ハートカクテル カラフル",
+    2023,
+    "TVA",
+    "2023-03-28"
+   ]
+  },
   "AN-c3532adcfef2025f6b": {
    "fields": {
     "ko": {
@@ -118302,6 +122715,25 @@
     "2012-10-04"
    ]
   },
+  "AN-c35fa63440968dbd13": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/DLE"
+     ],
+     "value": "치카스기 아이돌 아카에짱"
+    }
+   },
+   "identity": [
+    "地下すぎアイドル あかえ ちゃん",
+    2014,
+    "TVA",
+    "2014-01-07"
+   ]
+  },
   "AN-c3640742e3ddefea0c": {
    "fields": {
     "ko": {
@@ -118339,6 +122771,25 @@
     2006,
     "TVA",
     "2006-07-25"
+   ]
+  },
+  "AN-c37130608c152e9aad": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/w/FLOW"
+     ],
+     "value": "나루토 소년편"
+    }
+   },
+   "identity": [
+    "NARUTO-ナルト-少年篇",
+    2009,
+    "TVA",
+    "2009-04-29"
    ]
   },
   "AN-c38029529f3184e669": {
@@ -118758,6 +123209,25 @@
     2013,
     "TVA",
     "2013-10-06"
+   ]
+  },
+  "AN-c41b178f73d35385e8": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/1136"
+     ],
+     "value": "토레스 마리아스: 세명의 성처녀"
+    }
+   },
+   "identity": [
+    "トレス･マリアス  三人の聖処女",
+    2000,
+    "TVA",
+    "2000-04-01"
    ]
   },
   "AN-c41c7c14650abe88a4": {
@@ -119248,6 +123718,25 @@
     "2020-10-04"
    ]
   },
+  "AN-c4ea18b60bdc10c209": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.random.gg/lists/japan-anime"
+     ],
+     "value": "흑갸루가 되어버려서 친구와 해버렸다"
+    }
+   },
+   "identity": [
+    "黒ギャルになったから親友としてみた。",
+    2021,
+    "TVA",
+    null
+   ]
+  },
   "AN-c4fa30e4b7da8eca16": {
    "fields": {
     "genres": {
@@ -119280,6 +123769,27 @@
     2000,
     "TVA",
     "2000-10-07"
+   ]
+  },
+  "AN-c5061ac8900441d887": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EB%AA%A8%EB%A6%AC%EC%B9%B4%EC%99%80%20%ED%86%A0%EC%8B%9C%EC%9C%A0%ED%82%A4/%EC%B6%9C%EC%97%B0%EC%9E%91/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98",
+      "https://www.yes24.com/product/goods/36832527"
+     ],
+     "value": "시마 코사쿠의 아시아 입지전 3기"
+    }
+   },
+   "identity": [
+    "島耕作の アジア立志伝 [第3期]",
+    2014,
+    "TVA",
+    "2014-08-17"
    ]
   },
   "AN-c51ac85501d391645e": {
@@ -119331,6 +123841,25 @@
     2026,
     "영화(개봉 확인)",
     null
+   ]
+  },
+  "AN-c525e3d9432e40a1bd": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EB%8B%A8%EB%AA%85%ED%97%A4%EC%96%B4"
+     ],
+     "value": "부부교환~돌아갈 수 없는 밤~"
+    }
+   },
+   "identity": [
+    "夫婦交歓～戻れない夜～",
+    2023,
+    "TVA",
+    "2023-07-03"
    ]
   },
   "AN-c5288c8eb0c1112a52": {
@@ -120806,6 +125335,25 @@
     "2001-05-08"
    ]
   },
+  "AN-c77b4bb38d0718dd40": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%ED%9E%88%EB%9D%BC%EC%9D%B4%EC%99%80%20%EC%B9%B4%EB%AF%B8"
+     ],
+     "value": "겡키!! 에코다쨩"
+    }
+   },
+   "identity": [
+    "元気!! 江古田ちゃん",
+    2011,
+    "TVA",
+    "2011-04-13"
+   ]
+  },
   "AN-c77bb84dad362210c9": {
    "fields": {
     "studios": {
@@ -121730,6 +126278,15 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/STUDIO4%E2%84%83"
+     ],
+     "value": "전대 히어로 스키야키포스-군마의 평화를 바라는 시즌"
     }
    },
    "identity": [
@@ -122052,6 +126609,25 @@
     2007,
     "극장판",
     "2007-03-17"
+   ]
+  },
+  "AN-c960f25b8bb3aa6fad": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%ED%9E%88%EB%8B%A4%EC%B9%B4%20%EB%85%B8%EB%A6%AC%EC%BD%94/%EC%B6%9C%EC%97%B0%EC%9E%91"
+     ],
+     "value": "간간 간코짱"
+    }
+   },
+   "identity": [
+    "がんがん がんこちゃん",
+    2017,
+    "TVA",
+    "2017-01-23"
    ]
   },
   "AN-c9751ef41c25ecdf84": {
@@ -122541,6 +127117,25 @@
     2019,
     "OVA",
     "2019-07-10"
+   ]
+  },
+  "AN-ca46d0af9beb90ed6f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2016/%EC%98%81%EA%B5%AD_%EA%B0%80%EC%A1%B1%2C_%EC%9D%BC%EB%B3%B8_%EC%84%A4%EB%82%A0%EC%9D%84_%EB%A7%9B%EB%B3%B4%EB%8B%A4"
+     ],
+     "value": "영국 가족, 일본 설날을 맛보다"
+    }
+   },
+   "identity": [
+    "英国一家、日本を食べる-正月スペシャル「英国一家、正月を食べる」-",
+    2016,
+    "TVA",
+    "2016-01-01"
    ]
   },
   "AN-ca4b14e8e861731086": {
@@ -124826,6 +129421,25 @@
     "2004-04-13"
    ]
   },
+  "AN-ce15c854967b9c8a64": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8"
+     ],
+     "value": "오늘의 요리 비기너즈"
+    }
+   },
+   "identity": [
+    "きょうの料理 ビギナーズ",
+    2008,
+    "TVA",
+    "2008-03-31"
+   ]
+  },
   "AN-ce3228898c80c18869": {
    "fields": {
     "genres": {
@@ -125352,6 +129966,25 @@
     "2003-04-08"
    ]
   },
+  "AN-cf1d8dc03f4f6b6842": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime/4MQpR/%EC%8A%A4%EB%AF%B8%EC%BD%94"
+     ],
+     "value": "스미코"
+    }
+   },
+   "identity": [
+    "スミ子",
+    2014,
+    "TVA",
+    "2014-07-04"
+   ]
+  },
   "AN-cf4d27e12e30c2a8dc": {
    "fields": {
     "ko": {
@@ -125639,6 +130272,26 @@
     2008,
     "TVA",
     "2008-04-07"
+   ]
+  },
+  "AN-cff2206d621261665e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime/lV7gB/%EC%98%A4%EB%8E%85%EA%B5%B0"
+     ],
+     "value": "오뎅군 3기"
+    }
+   },
+   "identity": [
+    "おでんくん The Adventure of Oden-kun [第3期]",
+    2007,
+    "TVA",
+    "2007-04-06"
    ]
   },
   "AN-cff6e6fe835f1be2fa": {
@@ -126345,6 +130998,44 @@
     "2017-01-08"
    ]
   },
+  "AN-d165d262f20c36c190": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8"
+     ],
+     "value": "오늘의 요리 비기너즈"
+    }
+   },
+   "identity": [
+    "きょうの料理 ビギナーズ",
+    2012,
+    "TVA",
+    "2012-04-02"
+   ]
+  },
+  "AN-d16b20e3340a30ed8b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/studio/kachidoki-studio"
+     ],
+     "value": "고양이 요즘"
+    }
+   },
+   "identity": [
+    "ネコこのゴロ",
+    2016,
+    "TVA",
+    "2016-06-09"
+   ]
+  },
   "AN-d16b58abd3be425e62": {
    "fields": {
     "studios": {
@@ -126676,6 +131367,25 @@
     2012,
     "OVA",
     "2012-12-18"
+   ]
+  },
+  "AN-d1f10a547bd7766fac": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/studio/gaina"
+     ],
+     "value": "마음의 조각"
+    }
+   },
+   "identity": [
+    "想いのかけら[25分版]",
+    2016,
+    "TVA",
+    "2016-03-24"
    ]
   },
   "AN-d1f86114552376a0d4": {
@@ -127571,6 +132281,25 @@
     "2025-07-07"
    ]
   },
+  "AN-d38409fe3dc3472aa3": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://gaonwiki.com/w/%EC%9D%B4%EC%9E%90%EC%99%80_%EC%8B%9C%EC%98%A4%EB%A6%AC"
+     ],
+     "value": "여자아이란."
+    }
+   },
+   "identity": [
+    "小学生女子のおなやみ ぶっちゃけトーク★ 女の子って。』",
+    2015,
+    "TVA",
+    "2015-02-05"
+   ]
+  },
   "AN-d38da52056254462aa": {
    "fields": {
     "ko": {
@@ -127628,6 +132357,25 @@
     2006,
     "TVA",
     "2006-06-21"
+   ]
+  },
+  "AN-d3ab8bf88131846a6f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime/lBEaD/%EB%94%94%EC%A7%80%ED%84%B8-%ED%86%A0%EC%BD%94%EB%A1%9C-%EC%94%A8"
+     ],
+     "value": "디지털 토코로 씨"
+    }
+   },
+   "identity": [
+    "Dr.Digital TOKORO the comical cartoon",
+    2001,
+    "TVA",
+    "2001-04-17"
    ]
   },
   "AN-d3afe14716ad8c5b80": {
@@ -127701,6 +132449,25 @@
     2026,
     "TVA",
     "2026-04-12"
+   ]
+  },
+  "AN-d3c599b71225dee583": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%99%80%ED%83%80%EB%82%98%EB%B2%A0%20%EC%95%84%EC%9C%A0%EB%AC%B4"
+     ],
+     "value": "코토리삼바"
+    }
+   },
+   "identity": [
+    "コトリ サンバ",
+    2015,
+    "TVA",
+    "2015-04-06"
    ]
   },
   "AN-d3ce37be63e2e59853": {
@@ -127928,6 +132695,25 @@
     2018,
     "극장판",
     "2018-05-06"
+   ]
+  },
+  "AN-d4368daafbf5928f94": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://www.gaonwiki.com/w/%ED%83%80%EC%B9%B4%EA%B0%80%ED%82%A4_%EC%95%84%EC%95%BC%ED%9E%88"
+     ],
+     "value": "로빈군과 100명의 친구들"
+    }
+   },
+   "identity": [
+    "Robin with his 100 friends",
+    2010,
+    "TVA",
+    "2010-10-11"
    ]
   },
   "AN-d43c9c9919f1fb8fbb": {
@@ -128181,6 +132967,26 @@
     2003,
     "TVA",
     "2003-10-03"
+   ]
+  },
+  "AN-d470895dff8c64e970": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/en/anime/4MQNV/Osiris-no-Tenbin"
+     ],
+     "value": "오시리스의 저울 2기"
+    }
+   },
+   "identity": [
+    "オシリスの天秤 2",
+    2016,
+    "TVA",
+    "2016-04-22"
    ]
   },
   "AN-d48577414d0ca618d1": {
@@ -128440,6 +133246,25 @@
     "2023-01-07"
    ]
   },
+  "AN-d4b5091629fb699ea6": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8"
+     ],
+     "value": "오늘의 요리 비기너즈"
+    }
+   },
+   "identity": [
+    "きょうの料理 ビギナーズ",
+    2010,
+    "TVA",
+    "2010-03-29"
+   ]
+  },
   "AN-d4c1cd3a0af7a93f10": {
    "fields": {
     "ko": {
@@ -128688,6 +133513,25 @@
     2007,
     "TVA",
     "2007-10-03"
+   ]
+  },
+  "AN-d542f0dc5cddbbf719": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://m.blog.naver.com/dokang21c/140072454278"
+     ],
+     "value": "데코보코 프렌즈"
+    }
+   },
+   "identity": [
+    "でこぼこフレンズ",
+    2002,
+    "TVA",
+    "2002-04-01"
    ]
   },
   "AN-d5498791d183cffd35": {
@@ -130329,6 +135173,27 @@
     "2008-08-02"
    ]
   },
+  "AN-d7a2e673f96ffef64b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗! 13기"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ! [第13期]",
+    2008,
+    "TVA",
+    "2008-03-31"
+   ]
+  },
   "AN-d7a3a747bb03bc823e": {
    "fields": {
     "ko": {
@@ -130529,6 +135394,26 @@
     2022,
     "TVA",
     "2022-07-09"
+   ]
+  },
+  "AN-d8080ea122fdf919de": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8"
+     ],
+     "value": "오늘의 요리 비기너즈 10기"
+    }
+   },
+   "identity": [
+    "きょうの料理 ビギナーズ [第10期]",
+    2016,
+    "TVA",
+    "2016-04-04"
    ]
   },
   "AN-d80d5478e4eaa94912": {
@@ -131072,6 +135957,25 @@
     "2026-04-04"
    ]
   },
+  "AN-d8c4426f1ef91093d9": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/w/%EB%AC%B8%EC%84%9C%3A%ED%95%98%EB%A7%88%20%EC%BC%84%ED%86%A0"
+     ],
+     "value": "도스코이 스시즈모"
+    }
+   },
+   "identity": [
+    "どすこい すしずもう",
+    2021,
+    "TVA",
+    "2021-04-03"
+   ]
+  },
   "AN-d8c59c5fb68069a489": {
    "fields": {
     "ko": {
@@ -131501,6 +136405,26 @@
     "2010-03-30"
    ]
   },
+  "AN-d937cfa1d981e53972": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8"
+     ],
+     "value": "오늘의 요리 비기너즈 9기"
+    }
+   },
+   "identity": [
+    "きょうの料理 ビギナーズ [第9期]",
+    2015,
+    "TVA",
+    "2015-03-30"
+   ]
+  },
   "AN-d94110b3ff485f5b63": {
    "fields": {
     "ko": {
@@ -131588,6 +136512,26 @@
     2004,
     "TVA",
     "2004-04-13"
+   ]
+  },
+  "AN-d96ba65ff36f496161": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗!"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ!",
+    2012,
+    "TVA",
+    "2012-12-03"
    ]
   },
   "AN-d972699613d4fa78c6": {
@@ -131857,6 +136801,25 @@
     "2019-07-13"
    ]
   },
+  "AN-d9d2ce72eaf60d4f85": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/244"
+     ],
+     "value": "M.E.M. ~더럽혀진 순결~"
+    }
+   },
+   "identity": [
+    "Ｍ.Ｅ.Ｍ.  ～汚された純潔～",
+    2000,
+    "TVA",
+    "2000-08-25"
+   ]
+  },
   "AN-d9e5515d6e07cc3f12": {
    "fields": {
     "ko": {
@@ -131914,6 +136877,25 @@
     2016,
     "극장판",
     "2016-12-23"
+   ]
+  },
+  "AN-d9f6354084d03c9105": {
+   "fields": {
+    "ko": {
+     "grade": "B",
+     "rank": 2,
+     "source": "ko-institution",
+     "urls": [
+      "https://news.seoul.go.kr/welfare/archives/44652?listPage=376"
+     ],
+     "value": "모르는 척"
+    }
+   },
+   "identity": [
+    "しらんぷり",
+    2012,
+    "TVA",
+    "2012-03-20"
    ]
   },
   "AN-d9f711f384cad21933": {
@@ -132159,6 +137141,28 @@
     "2014-04-08"
    ]
   },
+  "AN-da463ee768120de22c": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%BF%A0%ED%82%B9%20%EC%95%84%EC%9D%B4%EB%8F%8C%20%EC%95%84%EC%9D%B4%21%20%EB%A7%88%EC%9D%B4%21%20%EB%A7%88%EC%9D%B8%21",
+      "https://namu.wiki/w/%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%20%EB%94%98",
+      "https://namu.moe/w/%EC%BF%A0%ED%82%B9%20%EC%95%84%EC%9D%B4%EB%8F%8C%20%EC%95%84%EC%9D%B4%21%20%EB%A7%88%EC%9D%B4%21%20%EB%A7%88%EC%9D%B8%21"
+     ],
+     "value": "쿠킹 아이돌 아이! 마이! 마인! 3기"
+    }
+   },
+   "identity": [
+    "クッキンアイドル アイ!マイ! まいん![第3期]",
+    2011,
+    "TVA",
+    "2011-03-28"
+   ]
+  },
   "AN-da4d043066d686814f": {
    "fields": {
     "ko": {
@@ -132220,6 +137224,27 @@
     "2010-10-05"
    ]
   },
+  "AN-da727634f60fbd176e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗! 9기"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ!［第9期］",
+    2004,
+    "TVA",
+    "2004-04-05"
+   ]
+  },
   "AN-da7ad9b28be524a5c2": {
    "fields": {
     "ko": {
@@ -132256,6 +137281,25 @@
     2006,
     "TVA",
     "2006-04-03"
+   ]
+  },
+  "AN-da8594bcdf2eab8ea7": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime/4kLq5/%EC%9C%A1%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%99%80-%EB%A7%90"
+     ],
+     "value": "육쌍둥이와 말 이야기"
+    }
+   },
+   "identity": [
+    "6つ子とおうまの物語",
+    2016,
+    "TVA",
+    null
    ]
   },
   "AN-da8f8258a5515a0a25": {
@@ -132442,6 +137486,25 @@
     2024,
     "TVA",
     "2024-04-06"
+   ]
+  },
+  "AN-dac7163732c61cac0f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/DLE"
+     ],
+     "value": "금요일밤, 아베 레이지 ~평범한 직장인의 이상한 일상~"
+    }
+   },
+   "identity": [
+    "金 夜 安部 礼司 ～平均的サラリーマンの異常な日常～",
+    2015,
+    "TVA",
+    "2015-07-04"
    ]
   },
   "AN-dace4a58f3cea54ce7": {
@@ -133461,6 +138524,25 @@
     "2021-07-23"
    ]
   },
+  "AN-dcf7ded177cde85573": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/w/%EB%AC%B8%EC%84%9C%3A%ED%94%BC%ED%83%80%EA%B3%A0%EB%9D%BC%EC%8A%A4%EC%9C%84%EC%B9%98"
+     ],
+     "value": "또깍또깍 애니"
+    }
+   },
+   "identity": [
+    "ポキポキ アニメ",
+    2005,
+    "TVA",
+    "2005-04-05"
+   ]
+  },
   "AN-dd08e1b180db442c8e": {
    "fields": {
     "ko": {
@@ -133478,6 +138560,64 @@
     2018,
     "극장판",
     "2018-01-14"
+   ]
+  },
+  "AN-dd0a806c5c24a5a8e9": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8"
+     ],
+     "value": "오늘의 요리 비기너즈 8기"
+    }
+   },
+   "identity": [
+    "きょうの料理 ビギナーズ [第8期]",
+    2014,
+    "TVA",
+    "2014-03-31"
+   ]
+  },
+  "AN-dd0bdb7929e01170bd": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://tcatmon.com/wiki/%ED%83%80%EB%8F%84%EC%BD%94%EB%A1%9C_%EC%95%84%EC%A6%88%EC%82%AC"
+     ],
+     "value": "마루타의 모험 시즌 2"
+    }
+   },
+   "identity": [
+    "マルタの冒険[第2期]",
+    2015,
+    "TVA",
+    "2015-07-17"
+   ]
+  },
+  "AN-dd26537e3d37afbfae": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/w/%EB%AC%B8%EC%84%9C%3A%ED%94%BC%ED%83%80%EA%B3%A0%EB%9D%BC%EC%8A%A4%EC%9C%84%EC%B9%98"
+     ],
+     "value": "포테진"
+    }
+   },
+   "identity": [
+    "ぼてじん",
+    2006,
+    "TVA",
+    "2006-05-31"
    ]
   },
   "AN-dd2a5bf394a63cc24f": {
@@ -133512,6 +138652,25 @@
     2019,
     "TVA",
     "2019-04-02"
+   ]
+  },
+  "AN-dd3112480243cf3bd4": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/w/%EB%AC%B8%EC%84%9C%3A%ED%94%BC%ED%83%80%EA%B3%A0%EB%9D%BC%EC%8A%A4%EC%9C%84%EC%B9%98"
+     ],
+     "value": "프레이미"
+    }
+   },
+   "identity": [
+    "FRAMY",
+    2002,
+    "TVA",
+    "2002-04-09"
    ]
   },
   "AN-dd32869b893ae792b0": {
@@ -134022,6 +139181,28 @@
     "2018-07-11"
    ]
   },
+  "AN-de089cc92aace0161e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%BF%A0%ED%82%B9%20%EC%95%84%EC%9D%B4%EB%8F%8C%20%EC%95%84%EC%9D%B4%21%20%EB%A7%88%EC%9D%B4%21%20%EB%A7%88%EC%9D%B8%21",
+      "https://namu.wiki/w/%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%20%EB%94%98",
+      "https://namu.moe/w/%EC%BF%A0%ED%82%B9%20%EC%95%84%EC%9D%B4%EB%8F%8C%20%EC%95%84%EC%9D%B4%21%20%EB%A7%88%EC%9D%B4%21%20%EB%A7%88%EC%9D%B8%21"
+     ],
+     "value": "쿠킹 아이돌 아이! 마이! 마인! 4기"
+    }
+   },
+   "identity": [
+    "クッキンアイドル　アイ!マイ!　まいん![第4期]",
+    2012,
+    "TVA",
+    "2012-04-02"
+   ]
+  },
   "AN-de0d111bfa91d2ed1e": {
    "fields": {
     "genres": {
@@ -134038,6 +139219,15 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2010/%EC%A7%80%EC%9A%B0%EA%B0%9C_%EB%98%A5_%EA%B5%B0"
+     ],
+     "value": "지우개 똥 군"
     }
    },
    "identity": [
@@ -134809,6 +139999,25 @@
     "2022-01-09"
    ]
   },
+  "AN-decf2a380adf2e2592": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2009/%EA%B0%80%EC%99%80%EC%82%AC%ED%82%A4_%ED%94%84%EB%A1%A0%ED%83%88%EB%A0%88_x_%EC%B2%9C%EC%B2%B4%EC%A0%84%EC%82%AC_%EC%8D%AC%EB%A0%88%EB%93%9C?tab=eps"
+     ],
+     "value": "가와사키 프론탈레 x 천체전사 썬레드"
+    }
+   },
+   "identity": [
+    "KAWASAKI Frontale × 天体 戦士 サンレッド",
+    2009,
+    "TVA",
+    "2009-02-06"
+   ]
+  },
   "AN-dedc74ae749f50394b": {
    "fields": {
     "genres": {
@@ -134976,6 +140185,25 @@
     2022,
     "극장판",
     "2022-06-10"
+   ]
+  },
+  "AN-df25b7763bb20ea866": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%ED%98%BC%EC%A1%B0%20%EC%9C%A0%ED%83%80%EB%A1%9C"
+     ],
+     "value": "러브 롤러코스터"
+    }
+   },
+   "identity": [
+    "LOVE Rollercoaster",
+    2008,
+    "TVA",
+    "2008-12-23"
    ]
   },
   "AN-df29bd5e32754e256c": {
@@ -135268,6 +140496,25 @@
     2020,
     "TVA",
     "2020-10-13"
+   ]
+  },
+  "AN-df9b01728446228d05": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2017/%EC%8B%A4%EB%B0%94%EB%8B%88%EC%95%88_%ED%8C%A8%EB%B0%80%EB%A6%AC%3A_%EB%AF%B8%EB%8B%88_%EC%9D%B4%EC%95%BC%EA%B8%B0?tab=cast"
+     ],
+     "value": "실바니안 패밀리: 미니 이야기"
+    }
+   },
+   "identity": [
+    "シルバニアファミリー　ショートストーリー",
+    2017,
+    "TVA",
+    "2017-10-07"
    ]
   },
   "AN-df9e0a32ab6f1e37cf": {
@@ -135765,6 +141012,25 @@
     "2025-10-06"
    ]
   },
+  "AN-e066ae088336c64e60": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%A0%9C%EC%9E%91%EC%82%AC/%EC%9A%B0%EC%82%AC%EA%B8%B0_%EC%98%A4"
+     ],
+     "value": "라라라 라라짱의 파닥파닥 대소동"
+    }
+   },
+   "identity": [
+    "ラララ. ララちゃん ～パタ パタ だいせんそう～",
+    2016,
+    "TVA",
+    "2016-10-21"
+   ]
+  },
   "AN-e0807b1455ca52b369": {
    "fields": {
     "ko": {
@@ -136148,6 +141414,25 @@
     2025,
     "TVA",
     "2025-04-03"
+   ]
+  },
+  "AN-e144f87b354f1a7025": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://goclassic.co.kr/club/board/viewbody.html?code=news&go=&group=2937&number=3833"
+     ],
+     "value": "나뭇잎 프레디"
+    }
+   },
+   "identity": [
+    "葉っぱのフレディ ― いのちの旅 ―",
+    2001,
+    "TVA",
+    "2001-12-31"
    ]
   },
   "AN-e14686b8a75c8d870e": {
@@ -137823,6 +143108,27 @@
     null
    ]
   },
+  "AN-e49afe08aefa327d9b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EB%A7%88%EA%B0%80%EC%9D%B4%EB%85%B8%20%EC%99%80%EC%B9%B4%EB%82%98",
+      "https://namu.wiki/w/%EC%82%AC%EC%82%AC%ED%82%A4%20%EB%A3%A8%EB%82%98",
+      "https://namu.wiki/w/%EB%A7%88%EC%B8%A0%EB%AA%A8%ED%86%A0%20%EC%BD%94%ED%83%80"
+     ],
+     "value": "고양이 쿠라쨩 ~Ordinary days~"
+    }
+   },
+   "identity": [
+    "ネコのクラちゃん ～Ordinary days～",
+    2025,
+    "TVA",
+    "2025-07-09"
+   ]
+  },
   "AN-e49c6459822652f66d": {
    "fields": {
     "ko": {
@@ -138133,6 +143439,25 @@
     "2004-10-08"
    ]
   },
+  "AN-e5142690c7dd0b9989": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/people/4M8Jk/%EB%A7%8C%ED%81%90%EC%9A%B0"
+     ],
+     "value": "개운! 똥동자"
+    }
+   },
+   "identity": [
+    "開運 大便小僧",
+    2008,
+    "TVA",
+    "2008-10-04"
+   ]
+  },
   "AN-e51a43dc4def68de07": {
    "fields": {
     "ko": {
@@ -138169,6 +143494,25 @@
     2010,
     "TVA",
     "2010-04-03"
+   ]
+  },
+  "AN-e51ce54d0ca87f92d2": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/652"
+     ],
+     "value": "파이브 카드"
+    }
+   },
+   "identity": [
+    "ファイブカード",
+    2000,
+    "TVA",
+    "2000-09-28"
    ]
   },
   "AN-e5391f0a0851bdbdc8": {
@@ -138525,6 +143869,25 @@
     2026,
     "TVA",
     "2026-10-05"
+   ]
+  },
+  "AN-e5a6dd2ca508fbb185": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/studio/kachidoki-studio"
+     ],
+     "value": "조금 도감"
+    }
+   },
+   "identity": [
+    "ちょびっと づかん",
+    2016,
+    "TVA",
+    "2016-07-03"
    ]
   },
   "AN-e5a70ed5d07196a8ee": {
@@ -139382,6 +144745,15 @@
       "판타지",
       "코미디"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2020/%EA%B0%91%EC%9E%90%EA%B8%B0_%EC%9D%B4%EC%A7%91%ED%8A%B8_%EC%8B%A0"
+     ],
+     "value": "신들의 기록"
     }
    },
    "identity": [
@@ -139465,6 +144837,44 @@
     2010,
     "TVA",
     "2010-08-01"
+   ]
+  },
+  "AN-e6fdc3297bfc0f2a27": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2016/%ED%8C%AC%ED%85%80_%EC%98%A4%EB%B8%8C_%ED%82%AC%3A_ZERO%EB%A1%9C%EB%B6%80%ED%84%B0%EC%9D%98_%EB%B0%98%EC%97%AD"
+     ],
+     "value": "팬텀 오브 킬: ZERO로부터의 반역"
+    }
+   },
+   "identity": [
+    "ファントム オブ キル ZEROからの反逆",
+    2016,
+    "TVA",
+    "2016-05-26"
+   ]
+  },
+  "AN-e7049d30e0619f81f5": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2009-7"
+     ],
+     "value": "우츄레이!"
+    }
+   },
+   "identity": [
+    "ウチュレイ![2010夏]",
+    2010,
+    "TVA",
+    "2010-08-03"
    ]
   },
   "AN-e7054617f16baa787e": {
@@ -139637,6 +145047,25 @@
     2014,
     "TVA",
     "2014-04-09"
+   ]
+  },
+  "AN-e73b3c61aecde8c760": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2013/%ED%9E%98%EB%82%B4%EB%9D%BC%21_%EB%A3%A8%EB%A3%A8%EB%A1%9C%EB%A1%9C"
+     ],
+     "value": "힘내라! 루루로로"
+    }
+   },
+   "identity": [
+    "がんばれ！ルルロロ",
+    2017,
+    "TVA",
+    "2017-10-05"
    ]
   },
   "AN-e7474db579333b5683": {
@@ -140264,6 +145693,25 @@
     "2008-01-06"
    ]
   },
+  "AN-e83d995430473dcb9a": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/people/4nexn/%EB%8D%B0%EB%9D%BC%EC%8B%9C%EB%A7%88-%EB%A7%88%ED%82%A4%EC%BD%94"
+     ],
+     "value": "IGPX"
+    }
+   },
+   "identity": [
+    "IGPX",
+    2003,
+    "TVA",
+    null
+   ]
+  },
   "AN-e8483967c8c3fe8921": {
    "fields": {
     "ko": {
@@ -140281,6 +145729,25 @@
     2016,
     "TVA",
     "2016-01-11"
+   ]
+  },
+  "AN-e84a7d0dd2ff3dfcdb": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.yoko-yuki.com/ko"
+     ],
+     "value": "무지카 피콜리노"
+    }
+   },
+   "identity": [
+    "ムジカ　ピッコリーノ",
+    2012,
+    "TVA",
+    "2012-08-25"
    ]
   },
   "AN-e85c093a17cae1dc17": {
@@ -140767,6 +146234,15 @@
      "value": [
       "로맨스"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%ED%83%80%EC%B9%B4%EC%B8%A0%EC%B9%B4%20%ED%86%A0%EB%AA%A8%ED%9E%88%ED%86%A0"
+     ],
+     "value": "왕자의 본명은 악역 영애"
     }
    },
    "identity": [
@@ -142044,6 +147520,46 @@
     "2012-07-07"
    ]
   },
+  "AN-eb2053625c6d2a45fc": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98/2006%EB%85%84%204%EC%9B%94"
+     ],
+     "value": "미라클! 미미카 2기"
+    }
+   },
+   "identity": [
+    "味楽る!ミミカ[第2期]",
+    2007,
+    "TVA",
+    "2007-04-06"
+   ]
+  },
+  "AN-eb2258d3bbc949f1a7": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EC%9A%94%EB%82%98%EC%9D%B4%20%EC%9C%A0%EC%9A%B0%ED%82%A4"
+     ],
+     "value": "수수께끼 신문 미라이타임즈 2기"
+    }
+   },
+   "identity": [
+    "謎新聞 ミライタイムズ The Mirai Times [第2期]",
+    2016,
+    "TVA",
+    "2016-04-06"
+   ]
+  },
   "AN-eb2e3ef851c6aa3696": {
    "fields": {
     "genres": {
@@ -143113,6 +148629,25 @@
     "2020-01-13"
    ]
   },
+  "AN-eceec9b9d70685b3b8": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EC%9A%94%EC%8B%9C%EB%8B%A4%20%EB%A0%88%EC%9D%B4%EC%BD%94"
+     ],
+     "value": "미라클! 판조"
+    }
+   },
+   "identity": [
+    "みらくる! ぱんぞう",
+    2004,
+    "TVA",
+    "2004-04-18"
+   ]
+  },
   "AN-ecf9327b00acb41016": {
    "fields": {
     "ko": {
@@ -143692,6 +149227,15 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/STUDIO4%E2%84%83"
+     ],
+     "value": "전대 히어로 스키야키포스-군마의 평화를 바라는 시즌 에, 또?"
     }
    },
    "identity": [
@@ -143966,6 +149510,25 @@
     2001,
     "TVA",
     null
+   ]
+  },
+  "AN-ee4d68785a53f9a5ea": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/w/%EB%AF%B8%EB%9E%98%EC%9D%BC%EA%B8%B0/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98?rev=9"
+     ],
+     "value": "무루무루 선생님의 미래일기 뒷이야기"
+    }
+   },
+   "identity": [
+    "[ムルムル先生の裏未来日記]",
+    2011,
+    "TVA",
+    "2011-10-10"
    ]
   },
   "AN-ee512340c6938e2d91": {
@@ -144327,6 +149890,25 @@
     "2006-09-07"
    ]
   },
+  "AN-ef2789a9bcc33681e6": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%B4%EC%B9%98%EC%B9%B4%EC%99%80%20%ED%83%80%EC%9D%B4%EC%B9%98"
+     ],
+     "value": "노래하는 축구 판다 미판다"
+    }
+   },
+   "identity": [
+    "歌うサッカーパンダ ミファンダ",
+    2021,
+    "TVA",
+    "2021-04-01"
+   ]
+  },
   "AN-ef2d600f013ac54b5c": {
    "fields": {
     "ko": {
@@ -144584,8 +150166,40 @@
     null
    ]
   },
+  "AN-efaaeffb2487de7d50": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗! 17기"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ![第17期]",
+    2012,
+    "TVA",
+    "2012-04-02"
+   ]
+  },
   "AN-efca43eae5781cef6e": {
    "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%98%A4%EC%9E%90%EB%A3%A8%EB%A7%88%EB%A3%A8",
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%9E%90%EB%A3%A8%EB%A7%88%EB%A3%A8"
+     ],
+     "value": "오자루마루"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -144924,6 +150538,25 @@
     "2009-04-05"
    ]
   },
+  "AN-f05d5d6990625951d8": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EC%9C%A0%ED%9D%AC%EC%99%95%20%EB%93%80%EC%96%BC%EB%AA%AC%EC%8A%A4%ED%84%B0%EC%A6%88"
+     ],
+     "value": "유희왕 듀얼몬스터즈 20th 리마스터"
+    }
+   },
+   "identity": [
+    "遊戯王デュエルモンスターズ２０ｔｈリマスター",
+    2017,
+    "TVA",
+    "2017-10-07"
+   ]
+  },
   "AN-f05f6cb1e47ce4af6d": {
    "fields": {
     "ko": {
@@ -145104,6 +150737,25 @@
     "2000-04-04"
    ]
   },
+  "AN-f0add2e1514d9f6bb3": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://d.namu.moe/w/%EC%97%90%ED%95%98%EB%9D%BC%20%EC%9C%A0%EB%A6%AC"
+     ],
+     "value": "오헨로 ~88 순례기~"
+    }
+   },
+   "identity": [
+    "おへんろ。 - 八十八歩記 - [はちはちあるき]",
+    2014,
+    "TVA",
+    "2014-05-03"
+   ]
+  },
   "AN-f0b14ab5c58608b321": {
    "fields": {
     "ko": {
@@ -145173,6 +150825,25 @@
     2013,
     "TVA",
     "2013-07-06"
+   ]
+  },
+  "AN-f0c6b6a4d054f3196e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://seiyuu.fandom.com/ko/wiki/%EC%84%B1%EC%9A%B0%EC%9C%84%ED%82%A4%EC%95%84%3A%EC%9D%BC%EB%B3%B8%EC%9E%91%ED%92%88_%EC%A0%9C%EB%AA%A9_%EB%B2%88%EC%97%AD/TVA"
+     ],
+     "value": "무퐁"
+    }
+   },
+   "identity": [
+    "ムーぽん",
+    2000,
+    "TVA",
+    "2000-04-01"
    ]
   },
   "AN-f0d3d2753bc883eac0": {
@@ -146500,6 +152171,25 @@
     "2025-10-06"
    ]
   },
+  "AN-f2a218a2a996d318d3": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%EC%8B%9C%EB%B6%80%EC%B9%B4%EC%99%80%20%ED%82%A4%EC%9A%94%ED%9E%88%EC%BD%94"
+     ],
+     "value": "80년 후의 KENJI~미야자와 겐지 21세기 영상동화집~"
+    }
+   },
+   "identity": [
+    "80年後の賢治",
+    2013,
+    "TVA",
+    "2013-02-20"
+   ]
+  },
   "AN-f2a2798846d6999763": {
    "fields": {
     "ko": {
@@ -146563,6 +152253,25 @@
     2026,
     "TVA",
     "2026-04-12"
+   ]
+  },
+  "AN-f2c1cc51828db70848": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://seore.org/w/%EB%AC%B8%EC%84%9C%3A%EB%AC%B8%ED%99%94%EC%B2%AD%20%EB%AF%B8%EB%94%94%EC%96%B4%20%EC%98%88%EC%88%A0%EC%A0%9C?rev=82"
+     ],
+     "value": "냑키!"
+    }
+   },
+   "identity": [
+    "ニャッキ！",
+    2017,
+    "TVA",
+    "2017-10-10"
    ]
   },
   "AN-f2c4de8185c6ebb75c": {
@@ -146736,6 +152445,25 @@
     "2026-10-09"
    ]
   },
+  "AN-f30964a1ef9ad33462": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%EB%82%98%EC%B9%B4%EC%A7%80%EB%A7%88%20%EC%95%84%ED%82%A4"
+     ],
+     "value": "샴푸 왕자"
+    }
+   },
+   "identity": [
+    "シャンプー王子",
+    2007,
+    "TVA",
+    "2007-10-15"
+   ]
+  },
   "AN-f30e9ef3e1cd9abe98": {
    "fields": {
     "ko": {
@@ -146833,6 +152561,25 @@
     2020,
     "극장판",
     "2020-08-07"
+   ]
+  },
+  "AN-f32369db5721985ee6": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://nipanipa.com/ko/anime/studio/kachidoki-studio"
+     ],
+     "value": "흔들흔들 수족관"
+    }
+   },
+   "identity": [
+    "ユラユラすいぞくかん",
+    2017,
+    "TVA",
+    "2017-07-24"
    ]
   },
   "AN-f3279a9eed748821dc": {
@@ -147731,6 +153478,25 @@
     2022,
     "극장판",
     "2022-11-25"
+   ]
+  },
+  "AN-f4e648ea761fb4b311": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%82%B0%EB%A6%AC%EC%98%A4%20%EC%BA%90%EB%A6%AD%ED%84%B0%20%EB%8C%80%EC%83%81"
+     ],
+     "value": "카리바딕스"
+    }
+   },
+   "identity": [
+    "Caribadix",
+    2017,
+    "TVA",
+    "2017-05-08"
    ]
   },
   "AN-f4e8cc93816902c5b5": {
@@ -149058,6 +154824,25 @@
     "2021-01-10"
    ]
   },
+  "AN-f6dcbe8ed1025535c6": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://anidb.net/anime/1152"
+     ],
+     "value": "귀점청"
+    }
+   },
+   "identity": [
+    "鬼  点睛",
+    2000,
+    "TVA",
+    "2000-09-25"
+   ]
+  },
   "AN-f6de3d1367c2d3bdb3": {
    "fields": {
     "ko": {
@@ -149075,6 +154860,25 @@
     2005,
     "TVA",
     "2005-10-21"
+   ]
+  },
+  "AN-f6e2f8576bd644fd6f": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%ED%8A%B8%EB%9E%9C%EC%8A%A4%ED%8F%AC%EB%A8%B8%20%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B2%98"
+     ],
+     "value": "트랜스포머 어드벤처 프라임 오브 마이크론"
+    }
+   },
+   "identity": [
+    "トランスフォーマー アドベンチャー マイクロンの章 PRIME OF MICRON",
+    2016,
+    "TVA",
+    "2016-07-03"
    ]
   },
   "AN-f6e51a4629a2cdced3": {
@@ -149340,6 +155144,25 @@
     "2023-01-04"
    ]
   },
+  "AN-f75ac4bdad386b2a3e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://anibase.net/ko/anime-season/2010-10"
+     ],
+     "value": "농업 무스메!"
+    }
+   },
+   "identity": [
+    "農業ムスメ!",
+    2010,
+    "TVA",
+    "2010-10-10"
+   ]
+  },
   "AN-f76b85026fa6fc81a1": {
    "fields": {
     "ko": {
@@ -149581,6 +155404,25 @@
     2015,
     "TVA",
     "2015-01-09"
+   ]
+  },
+  "AN-f7e6b18ed0f153c789": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://playmark.tv/ko/media/movie/287233"
+     ],
+     "value": "톰과 제리 : 사라진 드래곤"
+    }
+   },
+   "identity": [
+    "アニメトムとジェリーと迷子のドラゴン",
+    2018,
+    "TVA",
+    "2018-03-10"
    ]
   },
   "AN-f7eb8db3d8a0af27e0": {
@@ -150009,6 +155851,27 @@
     "1995-04-06"
    ]
   },
+  "AN-f882c8f6092b481b3b": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://dark.namu.moe/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8"
+     ],
+     "value": "오늘의 요리 비기너즈 7기"
+    }
+   },
+   "identity": [
+    "きょうの料理　ビギナーズ　[第7期]",
+    2013,
+    "TVA",
+    "2013-04-01"
+   ]
+  },
   "AN-f88619609e6d4949fb": {
    "fields": {
     "genres": {
@@ -150025,6 +155888,16 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9C%84%ED%97%98%20%EC%B5%9C%EA%B0%95%20%EB%8B%A8%EA%B1%B0%20%ED%95%A0%EC%95%84%EB%B2%84%EC%A7%80"
+     ],
+     "value": "절체절명 데인저러스 할아버지 2기"
     }
    },
    "identity": [
@@ -150119,6 +155992,27 @@
     2002,
     "TVA",
     "2002-04-02"
+   ]
+  },
+  "AN-f8a0812da11936c11e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%95%84%EB%9D%BC%EC%B9%B4%EC%99%80%20%EC%9A%94%EC%8B%9C%EC%9A%94%EC%8B%9C",
+      "https://namu.wiki/w/NHK%20%EA%B5%90%EC%9C%A1%20%ED%85%94%EB%A0%88%EB%B9%84%EC%A0%84"
+     ],
+     "value": "고! 고! 주방전대 쿡룬 2기"
+    }
+   },
+   "identity": [
+    "ゴー!ゴー! キッチン戦隊 クックルン[第2期]",
+    2016,
+    "TVA",
+    "2016-04-04"
    ]
   },
   "AN-f8a1e7ea1ce7f6b353": {
@@ -151355,6 +157249,16 @@
      "value": [
       "액션"
      ]
+    },
+    "ko": {
+     "grade": "C",
+     "notation": "edition",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%EA%B0%80%EC%9D%B4%EC%8A%A4%ED%8A%B8%20%ED%81%AC%EB%9F%AC%EC%85%94"
+     ],
+     "value": "가이스트 크러셔 갓 편"
     }
    },
    "identity": [
@@ -151362,6 +157266,25 @@
     2014,
     "TVA",
     "2014-06-25"
+   ]
+  },
+  "AN-fa50f169a6c3f4eb25": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2024/%EC%98%A8%EB%9D%BC%EC%9D%B8_%EB%85%BC%EB%9E%80_%EB%B0%95%EB%A9%B8%21_%EB%A7%88%EB%B2%95%EC%86%8C%EB%85%80_%EC%95%84%EC%9D%B4%EC%BD%94"
+     ],
+     "value": "온라인 논란 박멸! 마법소녀 아이코"
+    }
+   },
+   "identity": [
+    "炎上撲滅!魔法少女アイ子",
+    2024,
+    "TVA",
+    "2024-01-11"
    ]
   },
   "AN-fa566bf297ac8090f5": {
@@ -151698,6 +157621,27 @@
     "2005-03-17"
    ]
   },
+  "AN-fab0a4e1558df0b08a": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗! 6기"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ!［第6期］",
+    2001,
+    "TVA",
+    "2001-04-02"
+   ]
+  },
   "AN-fab2a48f855cf936dd": {
    "fields": {
     "genres": {
@@ -151878,6 +157822,46 @@
     2021,
     "TVA",
     "2021-04-02"
+   ]
+  },
+  "AN-fad194203e66fa1952": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/2020/%EC%9A%B0%EB%A6%AC_%EC%A7%91%EC%A3%BC%EC%9D%B8%EA%B3%BC_%EB%82%98?tab=staff"
+     ],
+     "value": "우리 집주인과 나 3기"
+    }
+   },
+   "identity": [
+    "大家さんと僕(第3シリーズ)",
+    2021,
+    "TVA",
+    "2021-03-24"
+   ]
+  },
+  "AN-fae3020937a2739bfa": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-common",
+     "urls": [
+      "https://namu.wiki/w/%EC%9D%BC%EB%B3%B8%EB%B0%A9%EC%86%A1%ED%98%91%ED%9A%8C/%EB%B0%A9%EC%86%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%82%98%EC%9D%B4_%EC%9D%B4%EB%82%98%EC%9D%B4_%EB%B0%94%EC%95%97!"
+     ],
+     "value": "이나이이나이바앗!"
+    }
+   },
+   "identity": [
+    "いない いない ばあっ!",
+    2009,
+    "TVA",
+    "2009-03-30"
    ]
   },
   "AN-fae4df4f7d21f405fc": {
@@ -152333,6 +158317,26 @@
     "2026-01-25"
    ]
   },
+  "AN-fbb4d18b565f85cf54": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "notation": "season",
+     "rank": 3,
+     "source": "ko-lexicon",
+     "urls": [
+      "https://zetawiki.com/w/index.php?title=%EC%A0%9C%ED%83%80%EC%9C%84%ED%82%A4:TV_%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98_%EC%A0%9C%EB%AA%A9/2010%EB%85%84%EB%8C%80_%EC%A0%84%EB%B0%98&oldid=672711"
+     ],
+     "value": "나아가라! 키친 전대 쿳쿠룬 2기"
+    }
+   },
+   "identity": [
+    "すすめ! キッチン戦隊 クックルン[第2期]",
+    2014,
+    "TVA",
+    "2014-03-31"
+   ]
+  },
   "AN-fbc31bc379235c9d3b": {
    "fields": {
     "ko": {
@@ -152408,6 +158412,25 @@
     2015,
     "TVA",
     "2015-10-02"
+   ]
+  },
+  "AN-fbf6cd1ade44b9b821": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://www.namu.moe/w/%EC%A7%B1%EA%B5%AC%EB%8A%94%20%EB%AA%BB%EB%A7%90%EB%A0%A4/%EC%8A%A4%ED%8E%98%EC%85%9C%20%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C?from=%EC%A7%B1%EA%B5%AC%EB%8A%94+%EB%AA%BB%EB%A7%90%EB%A0%A4%28%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%29%2F%EC%8A%A4%ED%8E%98%EC%85%9C+%EC%97%90%ED%94%BC%EC%86%8C%EB%93%9C"
+     ],
+     "value": "짱구는 못말려 외전"
+    }
+   },
+   "identity": [
+    "クレヨンしんちゃん外伝",
+    2016,
+    "TVA",
+    null
    ]
   },
   "AN-fc0f86c3e0a57a8e97": {
@@ -152846,6 +158869,25 @@
     2022,
     "TVA",
     "2022-07-02"
+   ]
+  },
+  "AN-fcdd187300244cbd4e": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://namu.moe/w/%ED%82%A4%EB%A6%AC%ED%83%80%EB%8B%88%20%EC%B4%88%EC%B4%88"
+     ],
+     "value": "소키즈 프론티어 퀘스트"
+    }
+   },
+   "identity": [
+    "ソッキーズ フロンティアクエスト",
+    2011,
+    "TVA",
+    null
    ]
   },
   "AN-fce43da6d24db7550c": {
@@ -153976,6 +160018,25 @@
     "2003-04-05"
    ]
   },
+  "AN-fe66c2fe60021c6e2d": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://pedia.watcha.com/ko/contents/tlxkvOn"
+     ],
+     "value": "다자이 오사무 단편 소설집"
+    }
+   },
+   "identity": [
+    "太宰 治 短編小説集",
+    2010,
+    "TVA",
+    "2010-03-24"
+   ]
+  },
   "AN-fe6700506fa796b8d7": {
    "fields": {
     "ko": {
@@ -154510,6 +160571,25 @@
     2015,
     "TVA",
     "2015-10-09"
+   ]
+  },
+  "AN-ff19110d6cd2d6a1c1": {
+   "fields": {
+    "ko": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ko-usage",
+     "urls": [
+      "https://aniluv.com/%EC%BA%90%EB%A6%AD%ED%84%B0/%EB%B0%94%ED%83%80%EC%A7%B1"
+     ],
+     "value": "식빵 미미"
+    }
+   },
+   "identity": [
+    "食パン ミミー",
+    2010,
+    "TVA",
+    "2010-10-04"
    ]
   },
   "AN-ff28f7d382570d9df0": {

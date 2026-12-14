@@ -261,6 +261,23 @@ class CatalogTests(unittest.TestCase):
                     events.remove((r['id'],f.stem))
         self.assertFalse(events)
 
+    def test_tva_evidence(self):
+        from fields import check_title_evidence
+        byid={r['id']:r for r in self.records}
+        self.assertEqual(byid['AN-bb2517625e2fcbcca1']['date'],'2015-03-19')
+        self.assertEqual(byid['AN-0ec195b084fe574c1e']['grades']['ko'],'A')
+        self.assertIn(byid['AN-d9f6354084d03c9105']['grades']['ko'],('A','B'))
+        self.assertEqual(byid['AN-0bbbe00de052328192']['ko'],'RWBY Volume 1-3: The Beginning')
+        wid='AN-acf1df52b14822c683'
+        checks=call('article_brief',dict(id=wid))['needs_verification']
+        if byid[wid]['edition'].get('supplement',{}).get('ko',{}).get('notation')=='season':
+            self.assertTrue(any('편집명' in check for check in checks))
+        for source,url in [('ko-lexicon','https://anidb.net/search'),
+                           ('ko-institution','https://news.seoul.go.kr/search'),
+                           ('ko-local','https://watcha.com/search')]:
+            with self.assertRaises(ValueError):
+                check_title_evidence(wid,dict(source=source,urls=[url]))
+
     def test_curation(self):
         from curation import automatic,curate
         from aaf import record

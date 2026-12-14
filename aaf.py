@@ -98,6 +98,8 @@ def article_brief(id):
     id=r['id']
     src=r['sources']
     checks=[]
+    if r['edition'].get('supplement',{}).get('ko',{}).get('notation') in ('season','edition'):
+        checks.append('국내 표기와 원판 기수·판본을 조합한 편집명입니다. 국내 유통사의 기수와 부제를 별도로 확인하세요.')
     if r['edition'].get('ko_proposal'):checks.append('ko_proposal은 원제 기반 임시 표기입니다. 인용 전 국내 사용례 확인')
     if r['grades']['ko']!='A':checks.append('해당 판본의 국내 배급명 또는 공식 한국어명 확인')
     if '필요' in r['country_status'] or 'WD' in r['country_status']:checks.append('제작국과 공동제작 여부 확인')

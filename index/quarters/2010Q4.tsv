@@ -2,8 +2,8 @@ status	format	id	ko	original	series_name	search_aliases	ko_proposal
 continuing	TVA	AN-3af9d379ae6988de11	짱구는 못말려	クレヨンしんちゃん	짱구는 못말려	짱구는 못말려 | 짱구 | 크레용 신짱 | Crayon Shin-chan	
 continuing	TVA	AN-d9dfb0060fb60fc325		親子クラブ	親子クラブ		
 continuing	TVA	AN-45d0bfb3755b89d7db		ロボットパルタ	ロボットパルタ		
-continuing	TVA	AN-dd3112480243cf3bd4		FRAMY	FRAMY		프레이미
-continuing	TVA	AN-7f0b6d5c09574f5667		10本アニメ	10本アニメ		열 막대 애니메이션
+continuing	TVA	AN-dd3112480243cf3bd4	프레이미	FRAMY	프레이미		
+continuing	TVA	AN-7f0b6d5c09574f5667	10가락 애니	10本アニメ	10가락 애니		
 continuing	TVA	AN-9458691de2d88c3c5e		てれび絵本	てれび絵本		텔레비전 그림책
 continuing	TVA	AN-1c54d4bab15e792d03	케로로 중사	ケロロ軍曹	케로로 중사	개구리 중사 케로로 | 게로로 중사 | 케로로 애니 | 케로로 애니메이션 | 케로로 중사 애니 | 케로로 중사 애니메이션 | 케로로 파이터	
 continuing	TVA	AN-89658893db4401653e	블리치	BLEACH	블리치	블리치 | Bleach	
@@ -19,7 +19,7 @@ continuing	TVA	AN-25bd2e54dbc53414e1		どうする? しおん君	どうする? �
 continuing	TVA	AN-28d0a023a3d9c8baa7		MEAT OR DIE [YANS! GANS!]	MEAT OR DIE [YANS! GANS!]		미트 오어 다이 얀스! 간스!
 continuing	TVA	AN-5d5de2cf23a29d737c		KEN ＆ The Monster ケンとかいじゅう	KEN ＆ The Monster ケンとかいじゅう		켄과 괴수
 continuing	TVA	AN-71484b70980f8288e9	페어리 테일	FAIRY TAIL	페어리 테일		
-continuing	TVA	AN-72835e291679de456e		いすのまちのコッシー	いすのまちのコッシー		의자 마을의 콧시
+continuing	TVA	AN-72835e291679de456e	의자 마을의 코시	いすのまちのコッシー	의자 마을의 코시		
 continuing	TVA	AN-95481b95bb20127340		EDDIE THE FAST BREAK	EDDIE THE FAST BREAK		에디 더 패스트 브레이크
 continuing	TVA	AN-bdfab75b23a4f71052	다마고치!	たまごっち!	アニメ TVで発見!! たまごっち		
 continuing	TVA	AN-c10eca11f120c6db70		わいもくん きいろいかおしてババンバン	わいもくん きいろいかおしてババンバン		와이모군 노란 얼굴로 바밤방
@@ -28,11 +28,11 @@ continuing	TVA	AN-ff71aa61fb3293e9bd	드래곤볼 改	ドラゴンボール改	�
 new	극장판	AN-025b0b215531f25564		パン種とタマゴ姫	집찾기		
 new	OVA	AN-056170f0cf2e7b9251		機動戦士ガンダム00 総集編Ⅱ	기동전사 건담	기동전사 건담 | 건담 | Gundam	
 new	OVA	AN-05822491422395ee2a		こびと観察入門 モモハナBOX	こびと観察入門 モモハナBOX		
-new	TVA	AN-0c0b58ec3e42defca2		onちゃん[第2期]	onちゃん 夢パワー大冒険!		온짱 2기
+new	TVA	AN-0c0b58ec3e42defca2	유메미루, 애니메 온짱 시즌 2	onちゃん[第2期]	onちゃん 夢パワー大冒険!		
 continuing	TVA	AN-0cb0168b61ebd49891	트랜스포머: 애니메이티드	TRANSFORMERS ANIMATED	戦え!超ロボット生命体 トランスフォーマー		
 new	TVA	AN-0ecdcde01d858af8ce	일기일회 ~너의 말~	一期一会 ～キミノコトバ～	일기일회 사랑바나 친구바나		
 new	TVA	AN-0f0c9f9f15b4442028		Sebatan	Sebatan		세바탄
-new	TVA	AN-0fd8742deb7e305886		ネリーとセザール	ネリーとセザール		넬리와 세자르
+new	TVA	AN-0fd8742deb7e305886	넬리와 세자르	ネリーとセザール	넬리와 세자르		
 new	TVA	AN-10ea54de5ca9dac317	미야니시 타츠야 극장 너 맛있어 보인다	宮西達也劇場 おまえ うまそうだな	미야니시 타츠야 극장 너 맛있어 보인다		
 new	TVA	AN-124b553528c9506df9	슈퍼로봇대전 OG 디 인스펙터	スーパーロボット大戦OG -ジ・インスペクター-	슈퍼로봇대전 OG 디바인 워즈		
 new	TVA	AN-13d9e6010d6147dc5c	MM!	えむ えむっ!	MM!	엠엠!	
@@ -45,13 +45,13 @@ new	OVA	AN-20e0c68e0688e4a79c		オレ様キングダム	オレ様キングダム
 new	OVA	AN-21207f683fa31beb60		メジャー -メッセージ-	メジャー -メッセージ-		
 new	TVA	AN-26b72b36775edc142d	요스가노소라	ヨスガノソラ	요스가노소라		
 new	OVA	AN-2aa3898c320ee5982f		ミニ戦国BASARA 月夜の片倉くん	ミニ戦国BASARA 月夜の片倉くん		
-continuing	TVA	AN-2b02b8e73c6bcc9352		森のレシオ	森のレシオ		숲의 레시오
+continuing	TVA	AN-2b02b8e73c6bcc9352	숲의 레시오	森のレシオ	숲의 레시오		
 new	TVA	AN-2c240d0568c6f4c852	냐루애니 리멤버 마이 러브(크래프트 선생님)	這いよる!　ニャルアニ　リメンバー・マイ・ラブ　（クラフト先生）	기어와라! 냐루코 양	기어와라! 냐루코 양 | 냐루코 | 냐루코양 | Nyaruko	
 new	OVA	AN-2ce04c9a345ebcfb76		夜桜四重奏 〜ホシノウミ〜	夜桜四重奏 〜ホシノウミ〜		
 new	TVA	AN-2d5ed3ddcf8b2f3485	카루루와 이상한 탑	カルルとふしぎな塔	카루루와 이상한 탑		
 estimated	TVA	AN-333fa601640b712da2	스캔2고	ギャラクシーレーサー スキャン2ゴー!	스캔2고		
 new	ONA	AN-34e47897125e6d7316		カッコカワイイ宣言！	カッコカワイイ宣言！		
-new	TVA	AN-35b4f04d81868be4da		ユメミル、アニメ「onちゃん」	꿈꾸는, 애니메 on쨩		꿈꾸는 애니메이션 온짱
+new	TVA	AN-35b4f04d81868be4da	유메미루, 애니메 온짱 시즌 2	ユメミル、アニメ「onちゃん」	꿈꾸는, 애니메 on쨩		
 continuing	TVA	AN-36673cf9e9f1dfa8fb	최강무장전 삼국연의	最強武将伝 三国演義	최강무장전 삼국연의		
 new	TVA	AN-383eeda19dd2c8df91	박앵귀 벽혈록	薄桜鬼 碧血録	박앵귀 ~신선조기담~		
 new	OVA	AN-391511a5d0b6ad7dc6		黒神 The Animation	흑신		
@@ -91,7 +91,7 @@ new	TVA	AN-69b6cc7562dfb5b712	신-맨	SHIN-MEN	신-맨
 new	TVA	AN-6ac3aca905e1191d8c	그래도 마을은 돌아간다	それでも町は 廻っている	그래도 마을은 돌아간다		
 continuing	TVA	AN-6bd6905d7cbfff7e6c	쥬얼펫 트윙클☆	ジュエルペット　てぃんくる☆	쥬얼 펫		
 new	극장판	AN-6bf6c445c4ed1ed8a4	극장판 이나즈마 일레븐 최강군단 오우거의 습격	劇場版 イナズマイレブン 最強軍団 オーガ襲来	이나즈마 일레븐	이나즈마 일레븐 | 썬더 일레븐 | 이나이레 | Inazuma Eleven	
-continuing	TVA	AN-6c77d794987d375d63		クッキンアイドル アイ!マイ! まいん![第2期]	쿠킹 아이돌 아이! 마이! 마인!		쿠킹 아이돌 아이! 마이! 마인! 2기
+continuing	TVA	AN-6c77d794987d375d63	쿠킹 아이돌 아이! 마이! 마인! 2기	クッキンアイドル アイ!マイ! まいん![第2期]	쿠킹 아이돌 아이! 마이! 마인!		
 new	OVA	AN-6cafada8e68bec3502		くるねこ「ニャーロック・ホームズの冒険(1)　消えたねこじゃらし」	くるねこ「ニャーロック・ホームズの冒険(1)　消えたねこじゃらし」		
 new	TVA	AN-6e1e8b3ad2c19b7be0	FORTUNE ARTERIAL : 붉은 약속	FORTUNE ARTERIAL 赤い約束	FORTUNE ARTERIAL : 붉은 약속		
 new	OVA	AN-70414d895f81d18c96		カーズ	カーズ		
@@ -117,7 +117,7 @@ continuing	TVA	AN-8c9c6bb255284250e9	전설의 용자의 전설	伝説の勇者�
 new	극장판	AN-8d04e870ebeea5c692	극장판 하트캐치 프리큐어! 꽃의 도시에서 패션쇼...입니까!?	映画 ハートキャッチプリキュア! 花の都で ファッションショー ・・・ですか!?	프리큐어	극장판 하트캐치 프리큐어! 꽃의 도시에서 패션쇼입니까? | 프리큐어 | Precure | Pretty Cure	
 new	OVA	AN-9381878ee73afcee47		装甲騎兵ボトムズ Case;IRVINE	装甲騎兵ボトムズ Case;IRVINE		
 continuing	TVA	AN-945305e893d1dbf1a8	메탈 파이트 베이블레이드 폭	メタルファイト ベイブレード 爆	탑블레이드		
-continuing	TVA	AN-9609ad73c996837b9f		いない いない ばあっ![第15期]	いないいないばあっ![パイロット版]		까꿍! 15기
+continuing	TVA	AN-9609ad73c996837b9f	이나이이나이바앗! 15기	いない いない ばあっ![第15期]	いないいないばあっ![パイロット版]		
 new	TVA	AN-96a886f3735d6ebbad	내 여동생이 이렇게 귀여울 리가 없어	俺の妹がこんなに 可愛いわけがない	내 여동생이 이렇게 귀여울 리가 없어	내 여동생이 이렇게 귀여울 리가 없어 | 내여귀 | 오레이모 | Oreimo	
 continuing	TVA	AN-974df9ee7f30fda4a5		クノーチェ	クノーチェ		쿠노체
 continuing	TVA	AN-9a83b4f2d0e4553cb8		おかわり3姉妹	우리집 3자매		한 번 더 3자매
@@ -157,8 +157,8 @@ new	OVA	AN-cb2b0ee35ffce76b48	보톰즈 파인더	ボトムズファインダー
 new	TVA	AN-cda725411d99faca97	스타 드라이버 빛의 타쿠토	STAR DRIVER 輝きのタクト	스타 드라이버 빛의 타쿠토	STAR DRIVER 빛의 타쿠토 | 스타 드라이버 빛의 다쿠토	
 new	OVA	AN-cdde152bac296c7589		聖痕のクェイサー	聖痕のクェイサー		
 new	TVA	AN-d4066dba700f8082df	심령탐정 야쿠모	心霊探偵 八雲	심령탐정 야쿠모		
-new	TVA	AN-d4368daafbf5928f94		Robin with his 100 friends	Robin with his 100 friends		로빈과 100명의 친구들
-continuing	TVA	AN-d4b5091629fb699ea6		きょうの料理 ビギナーズ	きょうの料理ビギナーズ		오늘의 요리 초보자편
+new	TVA	AN-d4368daafbf5928f94	로빈군과 100명의 친구들	Robin with his 100 friends	로빈군과 100명의 친구들		
+continuing	TVA	AN-d4b5091629fb699ea6	오늘의 요리 비기너즈	きょうの料理 ビギナーズ	오늘의 요리 비기너즈		
 new	ONA	AN-d6bc1c7b157fcf4cd5	Starry☆Sky	Starry☆Sky	Starry☆Sky		
 new	TVA	AN-d9877e07dbf6fa083e		アニメ じゃん! 「とびだせ !! ヒロイン!」	天才てれびくん外伝 宇宙船 ソフィア号の冒険 なぜ人は人の生命を奪ってはいけないのか		애니메이션이잖아! 뛰어나와라!! 히로인!
 continuing	TVA	AN-d9ed970390fd112154	쿠킹 아이돌 아이! 마이! 마인!	クッキンアイドル アイ!マイ! まいん!	쿠킹 아이돌 아이! 마이! 마인!		
@@ -177,7 +177,7 @@ new	OVA	AN-f1ef02b7e255324e1b		エア・ギア 黒の羽と眠りの森-Break on
 new	극장판	AN-f409718ae7fd8a6cab	마르두크 스크램블 압축	Mardock Scramble 圧 縮 The First Compression	마르두크 스크램블 압축		
 new	극장판	AN-f4d17cd77bb215a664		べるぜバブ　拾った赤ちゃんは　大魔王!?	べるぜバブ　拾った赤ちゃんは　大魔王!?		
 new	극장판	AN-f51f5014586f834144	곰의 학교 ~재키와 케이티~	くまのがっこう～ジャッキーとケイティ～	곰의 학교 ~재키와 케이티~		
-new	TVA	AN-f75ac4bdad386b2a3e		農業ムスメ!	農業ムスメ!		농업소녀!
+new	TVA	AN-f75ac4bdad386b2a3e	농업 무스메!	農業ムスメ!	농업 무스메!		
 continuing	TVA	AN-f9afae68ffeb7ec13b	포켓몬스터 베스트위시	ポケットモンスター ベストウイッシュ	포켓몬스터	포켓몬스터 | 포켓몬 | Pokemon | Pokémon	
 new	OVA	AN-f9d621092a156c1980		こまちゃんショートショート映像	こまちゃんショートショート映像		
 continuing	TVA	AN-fa18915df5cef41d28	리틀 차로 2	リトル・チャロ2 英語に恋する物語	리틀 차로		
@@ -186,4 +186,4 @@ new	OVA	AN-fb4dadec58399c3822		ひよ恋	ひよ恋
 new	OVA	AN-fbcb595f5ed7047f83		”文学少女”メモワール	”文学少女”メモワール		
 new	OVA	AN-fe5ba417e952383fb6		黒執事Ⅱ OVA	黒執事Ⅱ OVA		
 new	OVA	AN-fe879cb8641dfe2d51		ひだまりスケッチ×☆☆☆ 特別編	ひだまりスケッチ 特別編		
-new	TVA	AN-ff19110d6cd2d6a1c1		食パン ミミー	食パン ミミー		식빵 미미
+new	TVA	AN-ff19110d6cd2d6a1c1	식빵 미미	食パン ミミー	식빵 미미		

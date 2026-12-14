@@ -1,5 +1,9 @@
 # a.a.f | 다른 AI에서 작품 조사와 글쓰기
 
+## 2.6 국내 표기를 인용할 때
+
+[TVA 911건 대조표](changes/tva-2.6.csv)는 이번 갱신 당시의 기록입니다. 현재 이름은 작품 ID로 조회하세요. `edition.supplement.ko.notation` 값이 있으면 편집한 이름입니다. `edition`은 회차·특별편·방영판 구분을 조합했다는 뜻입니다. 이 표기를 국내 편성표에 실린 제목으로 인용하지 마세요. `ko`가 영문이어도 국내 사용례가 있으면 그대로 씁니다.
+
 ## 2.5 작품 수와 이전 ID
 
 작품 집계에는 [catalog.jsonl](data/catalog.jsonl)의 각 ID를 한 번만 사용하세요. 원장, 편성 자료, 별칭 ID와 제외 이력을 합산하지 마세요. 상세 JSON에 `redirect`가 있으면 대표 ID를 따라갑니다. `excluded`가 있으면 집계에서 빼고 [이력](data/excluded.tsv)의 사유를 확인하세요. `source_id`가 같은 행은 한 건으로 셉니다. CLI와 MCP는 제외된 작품을 요청하면 사유를 안내합니다. 병합한 판본에서 가져온 근거는 `edition.supplement`의 각 항목에 `via`로 이전 ID가 기록됩니다.

@@ -1,5 +1,15 @@
 # a.a.f 출처와 이용 조건
 
+## 2.6 TVA 국내 표기 추가 조사
+
+[작품별 대조표](changes/tva-2.6.csv)에 채택한 표기, 등급, 편집 여부와 대표 근거를 남겼습니다. [판본별 원장](rules/fields.json)의 `fields.ko.urls`에서 보조 근거도 확인할 수 있습니다.
+
+- A는 [왓챠](https://watcha.com/ko/contents/tl9g24j), [포켓몬코리아](https://new.pokemonkorea.co.kr/animation/30) 등 국내 정식 유통·방송 자료입니다. 포켓몬스터 XY 특별편 Act3의 일본 방송일은 [TV 도쿄 편성 자료](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/22836_201503191900.html)에 따라 2015년 3월 19일로 수정했습니다.
+- B는 [서울시](https://news.seoul.go.kr/welfare/archives/44652?listPage=376) 등 국내 기관의 기록입니다.
+- C는 [나무위키 분기 목록](https://namu.wiki/w/애니메이션/2023년%201월), 제작사·성우 문서, [국내 기사](https://weekly.donga.com/culture/article/all/11/72049/1), 블로그, 한국어 작품 DB와 제목 대조표 등을 포함합니다. 나무위키 원문은 `ko-common`, 미러에서 확인한 표기는 `ko-usage`로 기록합니다. 같은 기여 내역을 공유하는 문서와 미러는 독립 근거로 중복 계산하지 않습니다. AniDB 한국어 제목과 가온 위키의 작품 표기는 `ko-lexicon`입니다. 등급 C는 국내 유통이나 인지도를 보증하지 않습니다.
+
+검색 결과는 후보 탐색에 활용합니다. 검색어 자체, 기계 번역 화면, 원작 만화만의 표기는 채택 근거에서 제외합니다. 개별 문서의 기여자와 이용 조건은 연결된 사이트와 아래 안내를 참고하세요.
+
 ## 2.5 판본 대조
 
 판본 판단과 제외 사유는 [편집 규칙](RULES.md), 개별 결정은 [판본별 기록](rules/curation.json)에 남겼습니다. 아래는 날짜와 편성 형태를 추가로 확인한 자료입니다.

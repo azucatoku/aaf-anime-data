@@ -27,7 +27,7 @@ continuing	TVA	AN-8526762154773c590a		reckless bear	reckless bear		레클리스 
 continuing	TVA	AN-9225f9800fcb16db3b	격투요리전설 비스트로 레시피	格闘料理伝説ビストロレシピ	격투요리전설 비스트로 레시피		
 continuing	TVA	AN-b3e16e124cec81d9b1	고스트 바둑왕	ヒカルの碁	ヒカルの碁 特別編		
 continuing	TVA	AN-b423da7d3e924aa792	노노짱	ののちゃん	노노짱		
-continuing	TVA	AN-bf901ab2ba66c51b63		ストレイシープ ポーのちっちゃな大冒険	STRAY SHEEP ポーのクリスマス［パイロット］		스트레이 시프 포의 작은 대모험
+continuing	TVA	AN-bf901ab2ba66c51b63	스트레이 쉽 - 포의 조그마한 대모험	ストレイシープ ポーのちっちゃな大冒険	STRAY SHEEP ポーのクリスマス［パイロット］		
 continuing	TVA	AN-d7366efa80c99f296e		ビップとバップ “The Adventures of Bip ＆ Bap”	ビップとバップ “The Adventures of Bip ＆ Bap”		빕과 밥 ~빕과 밥의 모험~
 continuing	TVA	AN-ddcc9e2c2db4ad20fd		THE CUCUMBERS!	THE CUCUMBERS!		더 큐컴버스!
 continuing	TVA	AN-e53ce19f82c35f47d2	샤먼킹 (2001년판)	シャーマンキング	샤먼킹 (2001년판)		
@@ -49,7 +49,7 @@ new	TVA	AN-3e430052111b4f2105	.hack//SIGN	.hack// SIGN	.hack//SIGN	닷핵 사인
 new	OVA	AN-42be6acab06bb63d14	나코루루 ~그 사람으로부터의 선물~	ナコルル ~あのひとからのおくりもの~	나코루루 ~그 사람으로부터의 선물~		
 new	극장판	AN-45efbbdb158305f844	엑스 드라이버 the Movie	eX-D エクスドライバー the Movie	エクスドライバーClip		
 new	TVA	AN-50c2fa65cc3fe9b66f		たのしい川べ ヒキガエルの冒険	たのしい川べ ヒキガエルの冒険		즐거운 강가 두꺼비의 모험
-new	TVA	AN-5614cacc9056d9b3fb		いない いない ばあっ!［第7期］	いないいないばあっ![パイロット版]		까꿍! 7기
+new	TVA	AN-5614cacc9056d9b3fb	이나이이나이바앗! 7기	いない いない ばあっ!［第7期］	いないいないばあっ![パイロット版]		
 continuing	TVA	AN-583ca46cd3bae20836	불꽃의 미라주	炎の蜃気楼	불꽃의 미라주		
 new	TVA	AN-5e6592fd699925e62f	아따맘마	あたしンち	아따맘마		
 new	OVA	AN-5eef58f56aaee7b013		アップルシード プレミアム・エディション	アップルシード プレミアム・エディション		
@@ -96,9 +96,9 @@ new	OVA	AN-cabf8ca57783c7e602		.hack//Liminality	.hack//Liminality
 continuing	TVA	AN-cc0595219a3d3c0445	7인의 나나	七人のナナ	7인의 나나	칠인의 나나	
 new	OVA	AN-cd60ccb73caabb8a32		それいけ!アンパンマン アンパンマンとよいこののりもの ～しょうぼうしゃ・バス・タクシー～	それいけ!アンパンマン アンパンマンとよいこののりもの ～しょうぼうしゃ・バス・タクシー～		
 new	TVA	AN-d3579f3d0f7cbd5206	휘슬!	ホイッスル!	휘슬!		
-new	TVA	AN-d542f0dc5cddbbf719		でこぼこフレンズ	でこぼこフレンズ		울퉁불퉁 프렌즈
+new	TVA	AN-d542f0dc5cddbbf719	데코보코 프렌즈	でこぼこフレンズ	데코보코 프렌즈		
 new	TVA	AN-d864f8147d0440ee52	닌자보이 란타로 10기	忍たま乱太郎［第10期］	닌자보이 란타로		
-new	TVA	AN-dd3112480243cf3bd4		FRAMY	FRAMY		프레이미
+new	TVA	AN-dd3112480243cf3bd4	프레이미	FRAMY	프레이미		
 new	OVA	AN-e31a3eab0d97a7685b		それいけ!アンパンマンのひらがなあそび はじめてのあいうえお	それいけ!アンパンマンのひらがなあそび はじめてのあいうえお		
 new	TVA	AN-e41073b716d5a1d5e9		Yum. Yum. Yummy	Yum. Yum. Yummy［第1期］		냠냠 야미
 new	TVA	AN-ec210f6e2b66a545e7	디지몬 프론티어	デジモンフロンティア	디지몬	디지몬 | Digimon	
@@ -111,4 +111,4 @@ new	OVA	AN-f2efe492b382891255		夜が来る! Square of the MOON	夜が来る! Sq
 new	OVA	AN-f62ce0283a26f900af		螺旋回廊	螺旋回廊		
 new	OVA	AN-f64f50841614ab734b		頭文字D Battle Stage	頭文字D Battle Stage		
 new	TVA	AN-f8962942af12c8a3d8	도쿄 언더그라운드	東京アンダーグラウンド	도쿄 언더그라운드		
-new	TVA	AN-ffbf53ebc0e91d86ab		クレヨンまるの ミラクルおえかき	クレヨンまる		크레용마루의 기적의 그림 그리기
+new	TVA	AN-ffbf53ebc0e91d86ab		クレヨンまるの ミラクルおえかき	미라클 크레용의 크레용마루		크레용마루의 기적의 그림 그리기

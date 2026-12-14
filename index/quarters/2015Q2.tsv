@@ -23,7 +23,7 @@ continuing	TVA	AN-c5a394ff1f0782665a	트라이브 쿨 크루	トライブ クル
 continuing	TVA	AN-c6a6b04a4011aca94e	카드파이트!! 뱅가드 G	カードファイト!! ヴァンガードG	카드파이트!! 뱅가드		
 continuing	TVA	AN-cbc9d9e6038dc0b77b	프리파라	プリパラ	프리파라		
 continuing	TVA	AN-f07b5d53ff46d0be53		接続無用	接続無用		접속 불필요
-new	TVA	AN-0271d2ead485367eb9		東京乙女 レストラン 乙レス SD[サイドディシュ][第1期]	東京乙女 レストラン 乙レス SD[サイドディシュ][第1期]		도쿄 소녀 레스토랑 오토레스 사이드 디시 1기
+new	TVA	AN-0271d2ead485367eb9	도쿄 소녀 레스토랑	東京乙女 レストラン 乙レス SD[サイドディシュ][第1期]	도쿄 소녀 레스토랑		
 new	ONA	AN-04779b44ba1b094e44		ニンジャスレイヤー フロムアニメイシヨン	ニンジャスレイヤー フロムアニメイシヨン		
 new	TVA	AN-079acf7ea40c004790	종말의 세라프	終わりのセラフ	종말의 세라프		
 new	TVA	AN-0aa373a36e056c20f0	다마고치! 다마 토모 다이슈 GO	たまごっち! たまともだいしゅーGO	다마고치! 다마 토모 다이슈 GO		
@@ -32,10 +32,10 @@ new	TVA	AN-0d7980801a49d50486	건슬링거 스트라토스	ガンスリンガー
 new	TVA	AN-0e590f0a25535a3382	곤 (GON) 2기	GON -ゴン-(第2期)	GON		
 new	극장판	AN-101fb7665fc874afee		百日紅	百日紅		
 continuing	TVA	AN-1242c2bf26056aeff8	펀키스! 2차원	ぱんきす! 2次元	펀키스! 2차원		
-new	TVA	AN-14af9f6f690d69e352		謎*新聞 ミライタイムズ [第1期]	謎*新聞 ミライタイムズ [第1期]		수수께끼 신문 미래 타임스 1기
+new	TVA	AN-14af9f6f690d69e352	수수께끼 신문 미라이타임즈 1기	謎*新聞 ミライタイムズ [第1期]	수수께끼 신문 미라이타임즈 1기		
 new	TVA	AN-152e239cd228126797		出番ですよ! オニギリズ	出番ですよ!オニギリズ		출동할 시간이에요! 오니기리즈
 continuing	TVA	AN-157cb2b992e4557fcb	아이돌마스터 신데렐라 걸즈	アイドルマスター シンデレラガールズ	아이돌마스터 신데렐라 걸즈		
-new	TVA	AN-15a3c2c219088712fb		くつだる。[第2期]	대롱대롱 요괴지롱		쿠츠다루. 2기
+new	TVA	AN-15a3c2c219088712fb	대롱대롱 요괴지롱 2기	くつだる。[第2期]	대롱대롱 요괴지롱		
 continuing	TVA	AN-1891fc7b8b9bae6ebe	창궁의 파프너 EXODUS	蒼穹のファフナー EXODUS	창궁의 파프너		
 continuing	TVA	AN-190b9db41b479c1a23	부탁해! 미라클 캣츠	おまかせ! みらくるキャット団	부탁해! 미라클 캣츠	맡겨줘! 미라클 캣단	
 new	TVA	AN-1cde7d668d55e03f90	나루도마	ナルどマ	나루도마		
@@ -65,7 +65,7 @@ new	OVA	AN-374a8d0a313a04ff08	Angel Beats!	Angel Beats! Hell's Kitchen	Angel Bea
 new	TVA	AN-3902beca5dd96f088f	은혼°	銀魂゜	은혼	은혼 | Gintama	
 new	TVA	AN-3b80b23f8b50c906a3	내 이야기!!	俺物語!!	내 이야기!!		
 new	극장판	AN-3d042572f4fcc264f2		劇場版　蟲師続章　鈴の雫	劇場版　蟲師続章　鈴の雫		
-continuing	TVA	AN-411ac0570841dea9ea		ゴー!ゴー! キッチン戦隊 クックルン	나아가라! 키친 전대 쿳쿠룬		고! 고! 키친전대 쿡룬
+continuing	TVA	AN-411ac0570841dea9ea	고! 고! 주방전대 쿡룬	ゴー!ゴー! キッチン戦隊 クックルン	나아가라! 키친 전대 쿳쿠룬		
 new	극장판	AN-412e8cfe13a02d78c1		デュラララ!!×2承 ［外伝!? #4.5］	듀라라라!!		
 new	극장판	AN-41850e4ec4ed6dd926		蟲師 特別篇 鈴の雫	蟲師 特別篇 鈴の雫		
 new	극장판	AN-433f98c7586cc40b5a		『たまゆら～卒業写真～』第1部 芽-きざし-	『たまゆら～卒業写真～』第1部 芽-きざし-		
@@ -100,7 +100,7 @@ new	TVA	AN-84ccfd15e15755c951		世にも 奇妙 な物語 25周年スペシャ�
 new	OVA	AN-866c3661aef63c2775		四月は君の嘘 OAD	4월은 너의 거짓말		
 new	TVA	AN-87eb55a11672197a60	시도니아의 기사: 제9행성 전쟁	シドニアの騎士 第九惑星戦役	시도니아의 기사		
 new	TVA	AN-89b1159cca8c192470	아르슬란 전기	アルスラーン戦記	アルスラーン戦記		
-new	TVA	AN-8d3566fd042146e687		ガンバレー部 NEXT!	ガンバレー部 NEXT!		간바레부 NEXT!
+new	TVA	AN-8d3566fd042146e687	간바레부 NEXT	ガンバレー部 NEXT!	간바레부 NEXT		
 new	극장판	AN-8d3f1789b2b7ab8443	드래곤볼 Z: 부활의 F	ドラゴンボールZ 復活の「F」	드래곤볼	드래곤볼 | 드볼 | Dragon Ball	
 new	극장판	AN-8f5676273cc8691a7f		あなたをずっと あいしてる	미야니시 타츠야 극장 너 맛있어 보인다		
 new	ONA	AN-924027f97c9715fac2		シリーズ おともだち	シリーズ おともだち		
@@ -130,14 +130,14 @@ new	극장판	AN-c3e08f4ac42f66c8f6	태풍의 노루다	台風のノルダ	태�
 new	TVA	AN-c61137d9ac40628b54	식극의 소마	食戟 の ソーマ	식극의 소마		
 new	TVA	AN-ce3bb684a417bed1d3	영국 일가 일본을 먹는다	英国一家、日本を食べる	영국 일가 일본을 먹는다		
 new	극장판	AN-cf4eb92388b06be6d6		たまゆら ta ma yu ra ～卒業写真～ 第1部 芽 -きざし-	타마유라 ~히토토세~		
-new	TVA	AN-d3c599b71225dee583		コトリ サンバ	コトリ サンバ		아기새 삼바
+new	TVA	AN-d3c599b71225dee583	코토리삼바	コトリ サンバ	코토리삼바		
 new	TVA	AN-d466304039a59c2a44	영감!	レーカン!	영감!		
 new	TVA	AN-d4996cd4edef88fcc8	혈계전선	血界戦線	혈계전선		
 new	TVA	AN-d4d6f8b38b28cfdb34	그리자이아의 미궁	グリザイアの迷宮	그리자이아의 미궁		
 estimated	TVA	AN-d5956aaff6ff4827d5	굿모닝!!! 도론죠	グッド・モーニング!!!ドロンジョ	얏타맨		
 new	TVA	AN-d70632fe43b1bb0b02	던전에서 만남을 추구하면 안 되는 걸까	ダンジョンに出会いを求めるのは間違っているだろうか	던전에서 만남을 추구하면 안 되는 걸까	던전에서 만남을 추구하면 안 되는 걸까 | 던만추 | 던전만남 | Danmachi	
 new	OVA	AN-d9246236f07e5d277f		オオカミ少女と黒王子 OAD	늑대소녀와 흑왕자		
-continuing	TVA	AN-d937cfa1d981e53972		きょうの料理 ビギナーズ [第9期]	きょうの料理ビギナーズ		오늘의 요리 초보자편 9기
+continuing	TVA	AN-d937cfa1d981e53972	오늘의 요리 비기너즈 9기	きょうの料理 ビギナーズ [第9期]	오늘의 요리 비기너즈		
 new	TVA	AN-d9a19b95a7f2615ea3	역시 내 청춘 러브코미디는 잘못됐다. 속 (続)	やはり俺の青春ラブコメはまちがっている。続	역시 내 청춘 러브코미디는 잘못됐다	역시 내 청춘 러브코미디는 잘못됐다 | 내청코 | 역내청 | 역내청코 | 내청춘 | 오레가이루 | 俺ガイル | OreGairu | My Teen Romantic Comedy SNAFU | 역시 내 청춘의 러브코미디는 잘못됐다 | 역시 내 청춘 러브코메디는 잘못됐다	
 new	TVA	AN-d9e5515d6e07cc3f12	전파교사	電波教師	전파교사		
 new	TVA	AN-dba7707c6298f5427f	하이스쿨 D×D BorN	ハイスクール DXD BorN	하이스쿨 D×D	하이스쿨 D×D | 하이스쿨DXD | 하이스쿨DD	

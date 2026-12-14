@@ -1,6 +1,6 @@
 {
   "additions": 6,
-  "alias_records": 2265,
+  "alias_records": 2267,
   "alias_rules": 112,
   "as_of": "2026-12-14",
   "brand": "a.a.f",
@@ -28,7 +28,7 @@
   "feed_rows": 8922,
   "genres": 4884,
   "guide": "AI.md",
-  "ko": 7185,
+  "ko": 7511,
   "linked": 6220,
   "merged": 2006,
   "needs_review": 4,
@@ -1348,7 +1348,7 @@
     "2014Q2": {
       "continuing": 33,
       "estimated": 1,
-      "new": 126,
+      "new": 125,
       "special": 1
     },
     "2014Q3": {
@@ -1366,7 +1366,7 @@
     "2015Q1": {
       "continuing": 62,
       "estimated": 4,
-      "new": 91
+      "new": 92
     },
     "2015Q2": {
       "continuing": 36,
@@ -1649,26 +1649,26 @@
   },
   "raw": "https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main",
   "rows": 16178,
-  "schema": "2.5",
+  "schema": "2.6",
   "series_index": "index/series/{first_2_hex_after_AS-}.json",
   "sha256": {
     "bangumi/bangumi-ko.json": "e0fe36ae208dfc3d836a947d9aab38c83161d6a3491b7e4c824d33233b986cea",
     "bangumi/ko-overlay.json": "53440b4dfd45a720075ae771cbfba9557cdac89dc67aaa57cf50d0538c93b9cd",
-    "data/catalog.csv": "d037c3c9f94a63ec51e80ea434820d59cdb59c97ea6ce09ecd8031d5f586d040",
-    "data/catalog.jsonl": "4f312abba9eca0b8799300bfc26d0fb3c32bb8dcee766c4f7dce69f7fb1de693",
-    "data/coverage.json": "2ac6e57c640e812e5e4119b3918031d18367cea14feb3fe5a9e3b483c5ac036d",
+    "data/catalog.csv": "f78d39711d4dd17fbd63f0ef888249506fc734aba387c0c84093d269d8eb94f9",
+    "data/catalog.jsonl": "e46b2737413cf03fe5e45c44c8be9a3fb2a09c5b31cb818078e841961be599a8",
+    "data/coverage.json": "ee1e843a45550dc3a9ee044cc33c7a9a484057e068e07f3d400708b616419182",
     "data/excluded.tsv": "ff6d15e27b2da67ffd7e74d5bbf8465a1799d4613d45731332492798e22f543c",
-    "data/ko-review.csv": "8ddcaa0aecfde8b5cc4af9b5077a0068a117458114bac23a287dade49caad236",
+    "data/ko-review.csv": "a314f4f7d332e70d5e9a2e1ddfc33a01a8d58ab8c8cdfba26a304afcf3b3f5ba",
     "data/merges.tsv": "8b7b97de6adf9f5b8a6e31550729861422e77b408ae5efacfa5fc14183596c4d",
     "data/redirects.json": "3ba244c22312df4b8293b4a776e7cd94a2e6145c595ae64bf9612ce26b2f3b89",
     "data/review.tsv": "5db410f99a42050157f3e302fb0b1cbe17d6c49a3eecdd0e73accb9da7130113",
     "data/source.jsonl": "accdee9a144cdaa13e27bbbd5f3ddcf294b21cfb5df6d451b1dd11c0df67e64b",
-    "index/aliases.tsv": "9ceb4b5ee935486dd9da7820175a0540490219208135ac0b21bfc6d79c7b5533",
-    "rules/curation.json": "c4619f6eb30136f6bc23bba631ce5398da7856a159a311a603e0f587f1ba475c",
-    "rules/fields.json": "9b7e21fedd712304281b636215796d44398a3595d73121d422329e38b108756a",
+    "index/aliases.tsv": "43051b2939a98530c5a00309251c0c969952729ccca0e4b1b85912635dfe6f14",
+    "rules/curation.json": "a2bbdb5a345760b5d316cb692491722ff956c63d36f4ea58616589ad39d80198",
+    "rules/fields.json": "c60afd7d98afa18a7d8d2ce210dcdb780b7c983077fd76d0bc65722e151bf9f9",
     "rules/genre-aliases.csv": "5fdae1f2d83b2c6ae2fedbb868d70129568304ba75ed433aa1d68381aaabce19",
     "rules/ko-preferences.json": "2ca5ac8432128ee0f2656db964779137792b2d5daae27272167ed5824da4298a",
-    "rules/ko-proposals.json": "33faccd896c5873a5b9bae6f467dcdd37d36bfca2eabd4a2bd47b6521002fd31",
+    "rules/ko-proposals.json": "5a9db8c15e41ea6e247e44d4e16c6f6d68992b49d90413bba10b0d5a009c67fe",
     "rules/lookup.json": "158c5b87a4edcbb063153aee29556bda3e92b4e6c16777eae3d9032f7af35b19",
     "rules/names.txt": "a29e0144417614b5849841d4da59559d202a764b47ee2e63a9e8d1a63bde3684",
     "rules/parts.json": "0755d2e436a5a255c903109682cf51a56d70061dfd82afa87297871cba791cfa",
@@ -1680,7 +1680,7 @@
   "studios": 6183,
   "tv_periods": {
     "conflict": 219,
-    "record": 6388,
+    "record": 6389,
     "schedule": 306
   },
   "upstream": "v0.3.240",
@@ -1783,8 +1783,8 @@
     "2011": 470,
     "2012": 485,
     "2013": 516,
-    "2014": 520,
-    "2015": 489,
+    "2014": 519,
+    "2015": 490,
     "2016": 545,
     "2017": 435,
     "2018": 431,

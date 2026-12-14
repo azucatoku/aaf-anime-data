@@ -22,8 +22,8 @@ LOCAL_SITES={
     'www.skbroadband.com':'/newsroom/', 'pokemonkorea.co.kr':'/animation/',
     'www.pokemonkorea.co.kr':'/animation/', 'new.pokemonkorea.co.kr':'/animation/',
 }
-INSTITUTIONS={'welcon.kocca.kr','www.kocca.kr','www.fbc.or.kr','world.kbs.co.kr'}
-LEXICONS={'zetawiki.com','seiyuu.fandom.com'}
+INSTITUTIONS={'welcon.kocca.kr','www.kocca.kr','www.fbc.or.kr','world.kbs.co.kr','news.seoul.go.kr'}
+LEXICONS={'zetawiki.com','seiyuu.fandom.com','anidb.net','gaonwiki.com','www.gaonwiki.com'}
 
 def check_title_evidence(wid,e):
     """Check the primary citation and distinguish normalized labels from quoted titles."""
@@ -33,9 +33,11 @@ def check_title_evidence(wid,e):
     if (not host or (url.path in ('','/') and not url.query) or
         (name=='ko-local' and (host not in LOCAL_SITES or not url.path.startswith(LOCAL_SITES[host]))) or
         (name=='ko-institution' and host not in INSTITUTIONS) or
+        (host=='news.seoul.go.kr' and not url.path.startswith('/welfare/archives/')) or
+        (host=='anidb.net' and not re.fullmatch(r'/anime/[1-9][0-9]*',url.path)) or
         (name=='ko-lexicon' and host not in LEXICONS)):
         raise ValueError('Check Korean title citation '+wid)
-    if 'notation' in e and (e['grade']!='C' or e['notation'] not in ('season','song')):
+    if 'notation' in e and (e['grade']!='C' or e['notation'] not in ('season','song','edition')):
         raise ValueError('Check editorial notation '+wid)
 
 def genre_values(tokens):

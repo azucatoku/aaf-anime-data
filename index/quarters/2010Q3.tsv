@@ -2,8 +2,8 @@ status	format	id	ko	original	series_name	search_aliases	ko_proposal
 continuing	TVA	AN-3af9d379ae6988de11	짱구는 못말려	クレヨンしんちゃん	짱구는 못말려	짱구는 못말려 | 짱구 | 크레용 신짱 | Crayon Shin-chan	
 continuing	TVA	AN-d9dfb0060fb60fc325		親子クラブ	親子クラブ		
 continuing	TVA	AN-45d0bfb3755b89d7db		ロボットパルタ	ロボットパルタ		
-continuing	TVA	AN-dd3112480243cf3bd4		FRAMY	FRAMY		프레이미
-continuing	TVA	AN-7f0b6d5c09574f5667		10本アニメ	10本アニメ		열 막대 애니메이션
+continuing	TVA	AN-dd3112480243cf3bd4	프레이미	FRAMY	프레이미		
+continuing	TVA	AN-7f0b6d5c09574f5667	10가락 애니	10本アニメ	10가락 애니		
 continuing	TVA	AN-9458691de2d88c3c5e		てれび絵本	てれび絵本		텔레비전 그림책
 continuing	TVA	AN-1c54d4bab15e792d03	케로로 중사	ケロロ軍曹	케로로 중사	개구리 중사 케로로 | 게로로 중사 | 케로로 애니 | 케로로 애니메이션 | 케로로 중사 애니 | 케로로 중사 애니메이션 | 케로로 파이터	
 continuing	TVA	AN-89658893db4401653e	블리치	BLEACH	블리치	블리치 | Bleach	
@@ -25,7 +25,7 @@ continuing	TVA	AN-489ea11c206f193599	배틀 스피리츠 소년격패 단	バト
 continuing	TVA	AN-4cb1b6aefa5b9a1f92	꿈빛 파티시엘	夢色 パティシエール	꿈빛 파티시엘		
 continuing	TVA	AN-5d5de2cf23a29d737c		KEN ＆ The Monster ケンとかいじゅう	KEN ＆ The Monster ケンとかいじゅう		켄과 괴수
 continuing	TVA	AN-71484b70980f8288e9	페어리 테일	FAIRY TAIL	페어리 테일		
-continuing	TVA	AN-72835e291679de456e		いすのまちのコッシー	いすのまちのコッシー		의자 마을의 콧시
+continuing	TVA	AN-72835e291679de456e	의자 마을의 코시	いすのまちのコッシー	의자 마을의 코시		
 continuing	TVA	AN-95481b95bb20127340		EDDIE THE FAST BREAK	EDDIE THE FAST BREAK		에디 더 패스트 브레이크
 continuing	TVA	AN-bdfab75b23a4f71052	다마고치!	たまごっち!	アニメ TVで発見!! たまごっち		
 continuing	TVA	AN-c10eca11f120c6db70		わいもくん きいろいかおしてババンバン	わいもくん きいろいかおしてババンバン		와이모군 노란 얼굴로 바밤방
@@ -44,8 +44,8 @@ continuing	TVA	AN-20763c1b7ba4d068d5	닌자보이 란타로 18기	忍たま 乱�
 new	극장판	AN-209c5ba478abfe0cf3		はしれ! わくわく アンパンマングランプリ	날아라 호빵맨		
 new	OVA	AN-2182e3f1f6889f4f5b		紅 kure-nai OVA	쿠레나이		
 continuing	TVA	AN-2371f08bfbbb992027	납치사 고요	さらい屋 五葉	납치사 고요		
-continuing	TVA	AN-2638e538220bf0f8d6		動物かんきょう会議	動物かんきょう会議		동물 환경 회의
-continuing	TVA	AN-2b02b8e73c6bcc9352		森のレシオ	森のレシオ		숲의 레시오
+continuing	TVA	AN-2638e538220bf0f8d6	동물 환경 회의	動物かんきょう会議	동물 환경 회의		
+continuing	TVA	AN-2b02b8e73c6bcc9352	숲의 레시오	森のレシオ	숲의 레시오		
 new	OVA	AN-2b82b48eff856c5f06		To Heart2 adnext ショートストーリー	To Heart2 adnext ショートストーリー		
 new	극장판	AN-2b8da9fe2a14a0b722	빨강머리 앤 : 그린 게이블즈로의 길	赤毛のアン グリーンゲーブルズへの道	빨강머리 앤 : 그린 게이블즈로의 길		
 new	OVA	AN-2bbd7f637b0bc47609		うらおん!!	うらおん!		
@@ -66,7 +66,7 @@ new	TVA	AN-3e0b05fc0bb699a290	누라리횬의 손자	ぬらりひょんの孫	�
 continuing	TVA	AN-3e17be6612690e9c39	치스이마루	ちーすい丸	치스이마루		
 continuing	TVA	AN-456f4b94837f95e73e		[ストロー びゅるる]	[ストロー びゅるる]		빨대 뷰루루
 new	OVA	AN-46c9e59d5b48a5e8ab		デュラララ!!	デュラララ!!		
-new	TVA	AN-46fd4b7d1f73adbe07		太宰 治 短編小説集	太宰 治生誕百年短編小説集		다자이 오사무 단편소설집
+new	TVA	AN-46fd4b7d1f73adbe07	다자이 오사무 단편 소설집	太宰 治 短編小説集	太宰 治生誕百年短編小説集		
 new	TVA	AN-4a526abfc3c13fddd9		HARD★TALK★CAFE	HARD★TALK★CAFE		하드★토크★카페
 new	ONA	AN-4d5e5005eaefb3c81e		Cat Shit One -THE ANIMATED SERIES-	Cat Shit One -THE ANIMATED SERIES-		
 continuing	TVA	AN-4dd9fada22e7fc577c	오자루마루 13기	おじゃる丸[第13期]	おじゃる丸[第2期]		
@@ -89,7 +89,7 @@ new	TVA	AN-6a8a7a5ec09ac28a97		漂流家族　昭和パンダ物語[第2期]	漂
 continuing	TVA	AN-6ad0b7b08f5c02955f		J.ブンガク　世界が愛した ニホンの感性　[第2期]	J.ブンガク　世界が愛した ニホンの感性　[第2期]		J 문학 세계가 사랑한 일본의 감성 2기
 continuing	TVA	AN-6bd6905d7cbfff7e6c	쥬얼펫 트윙클☆	ジュエルペット　てぃんくる☆	쥬얼 펫		
 new	OVA	AN-6be0a887a1e3acbfc8		ブラック★ロックシューター	ブラック★ロックシューター		
-continuing	TVA	AN-6c77d794987d375d63		クッキンアイドル アイ!マイ! まいん![第2期]	쿠킹 아이돌 아이! 마이! 마인!		쿠킹 아이돌 아이! 마이! 마인! 2기
+continuing	TVA	AN-6c77d794987d375d63	쿠킹 아이돌 아이! 마이! 마인! 2기	クッキンアイドル アイ!マイ! まいん![第2期]	쿠킹 아이돌 아이! 마이! 마인!		
 new	OVA	AN-6da6791b0b4fc70e3b		ラブライブ! School idol project	러브 라이브!	러브 라이브! | 럽라 | 러브라이브 | Love Live	
 new	OVA	AN-6ed6f8fb6c06a0c457		家庭教師ヒットマンREBORN！ボンゴレ式修学旅行、来る！	家庭教師ヒットマンREBORN！ボンゴレ式修学旅行、来る！		
 new	OVA	AN-70e5f7539cbdb62569		模型戦士ガンプラビルダーズ ビギニングG	模型戦士ガンプラビルダーズ ビギニングG		
@@ -106,13 +106,13 @@ new	OVA	AN-819e2e71880b29a770		祝福のカンパネラ 特典映像 いっし�
 new	TVA	AN-81f78a877988ae536b	스티치! 언제나 최고의 친구	スティッチ! ～ずっと最高のトモダチ～	스티치		
 new	TVA	AN-82c68b32e95cfe6481	쿠루네코	くるねこ	쿠루네코		
 new	극장판	AN-865ad186dafd773e2a	Young Alive! ~iPS 세포가 여는 미래~	Young Alive!～iPS細胞がひらく未来～	Young Alive! ~iPS 세포가 여는 미래~		
-new	TVA	AN-88f6793a2ae11bdb23		ウチュレイ!	ウチュレイ!		우츄레이!
+new	TVA	AN-88f6793a2ae11bdb23	우츄레이!	ウチュレイ!	우츄레이!		
 new	TVA	AN-8c9c6bb255284250e9	전설의 용자의 전설	伝説の勇者の伝説	전설의 용자의 전설		
 new	TVA	AN-8f4447f567e56a40a0	세키레이 ~Pure Engagement~	セキレイ〜Pure Engagement〜	세키레이		
 new	OVA	AN-93a3ff37b0d1864e36		神のみぞ知るセカイ	神のみぞ知るセカイ		
 continuing	TVA	AN-945305e893d1dbf1a8	메탈 파이트 베이블레이드 폭	メタルファイト ベイブレード 爆	탑블레이드		
 new	극장판	AN-95a57d7f0692a94589	컬러풀	カラフル	컬러풀		
-continuing	TVA	AN-9609ad73c996837b9f		いない いない ばあっ![第15期]	いないいないばあっ![パイロット版]		까꿍! 15기
+continuing	TVA	AN-9609ad73c996837b9f	이나이이나이바앗! 15기	いない いない ばあっ![第15期]	いないいないばあっ![パイロット版]		
 new	극장판	AN-96bd6891a08af4ac67		劇場版 NARUTO -ナルト- そよかぜ伝 ナルトと魔神と3つのお願いだってばよ!!	나루토	나루토 | 나루토질풍전 | 보루토 | Naruto | Boruto	
 new	ONA	AN-96e2e2ba56bdb92db6		あぐかる	あぐかる		
 new	극장판	AN-971e0a63dd030c51c3		それいけ! アンパンマン はしれ! わくわく アンパンマングランプリ	それいけ! アンパンマン はしれ! わくわく アンパンマングランプリ		
@@ -151,7 +151,7 @@ new	극장판	AN-ca4fd6ace2e5e410e4		こわれかけのオルゴール	[こわ�
 continuing	TVA	AN-ca6b0c3e0da0e2e5fd	SD 건담 삼국전	SD ガンダム 三国伝 Brave Battle Warriors	機動戦士SDガンダム		
 new	TVA	AN-cc5765605de7e62da7		空のとびかた	空のとびかた		하늘을 나는 법
 new	OVA	AN-d4a373d680752d129d		BLACK LAGOON Roberta’s Blood Trail	BLACK LAGOON Roberta’s Blood Trail		
-continuing	TVA	AN-d4b5091629fb699ea6		きょうの料理 ビギナーズ	きょうの料理ビギナーズ		오늘의 요리 초보자편
+continuing	TVA	AN-d4b5091629fb699ea6	오늘의 요리 비기너즈	きょうの料理 ビギナーズ	오늘의 요리 비기너즈		
 new	TVA	AN-d5a18d8ab583168a81		Sebatan	Sebatan		세바탄
 continuing	TVA	AN-d9ed970390fd112154	쿠킹 아이돌 아이! 마이! 마인!	クッキンアイドル アイ!マイ! まいん!	쿠킹 아이돌 아이! 마이! 마인!		
 new	OVA	AN-da1d8c193d6fca1476		メカ☆アフロくん パイロット版	メカ☆アフロくん パイロット版		
@@ -162,7 +162,7 @@ new	TVA	AN-e3599dd3763244cac1	놀러갈게!	あそびに いくヨ!	놀러갈게
 continuing	TVA	AN-e3b5d4b52d40e967d0		株式会社ZOO	株式会社ZOO		주식회사 ZOO
 new	TVA	AN-e49eb17882117470ee	학원묵시록	学園黙示録 HIGH SCHOOL OF THE DEAD	학원묵시록		
 new	TVA	AN-e6fda78899b96b7b9b	두부자매	豆腐姉妹	두부자매		
-new	TVA	AN-e7049d30e0619f81f5		ウチュレイ![2010夏]	우츄레이!		우츄레이! 2010 여름
+new	TVA	AN-e7049d30e0619f81f5	우츄레이!	ウチュレイ![2010夏]	우츄레이!		
 continuing	TVA	AN-e7a8ff00b8c97d0134	리루프릿	リルぷりっ	리루프릿	공주로 변신! 동화틱 아이돌 리루프리 | 공주체인지! 동화틱 아이돌 리루프리 | 공주체인지! 동화틱 아이돌 리루프릿 | 마법변신! 아이돌 프린세스 리틀프릿	
 new	극장판	AN-e7ee8743fe123d08e9		OROKA	OROKA		
 new	OVA	AN-eae62882f790e7aa02		ToHeart2 adnext	ToHeart2 adnext		

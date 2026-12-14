@@ -23,7 +23,7 @@ continuing	TVA	AN-68243a51e3754b98fb	뱀파이얀 키즈	バンパイヤン・�
 continuing	TVA	AN-735aa33f2e15bc8af8	테니스의 왕자	テニスの王子様	테니스의 왕자		
 continuing	TVA	AN-b3e16e124cec81d9b1	고스트 바둑왕	ヒカルの碁	ヒカルの碁 特別編		
 continuing	TVA	AN-b423da7d3e924aa792	노노짱	ののちゃん	노노짱		
-continuing	TVA	AN-bf901ab2ba66c51b63		ストレイシープ ポーのちっちゃな大冒険	STRAY SHEEP ポーのクリスマス［パイロット］		스트레이 시프 포의 작은 대모험
+continuing	TVA	AN-bf901ab2ba66c51b63	스트레이 쉽 - 포의 조그마한 대모험	ストレイシープ ポーのちっちゃな大冒険	STRAY SHEEP ポーのクリスマス［パイロット］		
 continuing	TVA	AN-d7366efa80c99f296e		ビップとバップ “The Adventures of Bip ＆ Bap”	ビップとバップ “The Adventures of Bip ＆ Bap”		빕과 밥 ~빕과 밥의 모험~
 continuing	TVA	AN-e53ce19f82c35f47d2	샤먼킹 (2001년판)	シャーマンキング	샤먼킹 (2001년판)		
 continuing	TVA	AN-f0369c4500184256ba	크러시기어	激闘!クラッシュギアTURBO	크러시기어		
@@ -64,7 +64,7 @@ new	TVA	AN-513c9f6b4e6d450899	꼬마공주 유시	ぷちぷり* ユーシィ	꼬
 new	TVA	AN-51e9bbafc637b60b3d	드래건 드라이브	ドラゴンドライブ	드래건 드라이브		
 new	극장판	AN-51fdc484c79d31e729		6 ANGELS	6 ANGELS		
 new	극장판	AN-5335303fb253d0af0e		XEVIOUS 知られざる過去	XEVIOUS 知られざる過去		
-continuing	TVA	AN-5614cacc9056d9b3fb		いない いない ばあっ!［第7期］	いないいないばあっ![パイロット版]		까꿍! 7기
+continuing	TVA	AN-5614cacc9056d9b3fb	이나이이나이바앗! 7기	いない いない ばあっ!［第7期］	いないいないばあっ![パイロット版]		
 new	OVA	AN-5625ebe64673886895		SPACE PIRATE CAPTAIN HERLOCK ～The Endless Odyssey～	SPACE PIRATE CAPTAIN HERLOCK ～The Endless Odyssey～		
 new	극장판	AN-59ac373d435779dbe2		劇場版ポケットモンスター ピカ★ピカ星空キャンプ	포켓몬스터	포켓몬스터 | 포켓몬 | Pokemon | Pokémon	
 new	TVA	AN-5a20fe5d369263cf54		リリパット王国	リリパット王国		릴리퍼트 왕국
@@ -116,10 +116,10 @@ new	극장판	AN-c6e59f8b3b90141e82		鉄火のマキちゃん と 金のかま�
 continuing	TVA	AN-c9ecff569c989f1c0b		Popin［第2期］	Popin		포핀 2기
 new	극장판	AN-cc208de4bb576a1dc9	천년여우	千年女優	천년여우		
 continuing	TVA	AN-d3579f3d0f7cbd5206	휘슬!	ホイッスル!	휘슬!		
-continuing	TVA	AN-d542f0dc5cddbbf719		でこぼこフレンズ	でこぼこフレンズ		울퉁불퉁 프렌즈
+continuing	TVA	AN-d542f0dc5cddbbf719	데코보코 프렌즈	でこぼこフレンズ	데코보코 프렌즈		
 new	극장판	AN-d70cba712f62fe8e14	극장판 사루겟츄 황금의 삐뽀헤루 우끼 배틀	劇場版 サルゲッチュ 金のピポヘル・ウッキーバトル	렛츄 겟츄 사루겟츄		
 continuing	TVA	AN-d864f8147d0440ee52	닌자보이 란타로 10기	忍たま乱太郎［第10期］	닌자보이 란타로		
-continuing	TVA	AN-dd3112480243cf3bd4		FRAMY	FRAMY		프레이미
+continuing	TVA	AN-dd3112480243cf3bd4	프레이미	FRAMY	프레이미		
 new	극장판	AN-debc7fc25e3808dfa8	메이와 아기고양이 버스	めいとこねこバス	이웃집 토토로		
 continuing	TVA	AN-e41073b716d5a1d5e9		Yum. Yum. Yummy	Yum. Yum. Yummy［第1期］		냠냠 야미
 new	극장판	AN-e590b5ef7661dc2dd0	극장판 포켓몬스터: 물의 도시의 수호신 라티아스와 라티오스	劇場版 ポケットモンスター 水の都の護神 ラティアスとラティオス	포켓몬스터	포켓몬스터 | 포켓몬 | Pokemon | Pokémon	
@@ -133,4 +133,4 @@ new	극장판	AN-f3f30e71a5793ae445	폭전슛 베이블레이드 THE MOVIE 격�
 continuing	TVA	AN-f8962942af12c8a3d8	도쿄 언더그라운드	東京アンダーグラウンド	도쿄 언더그라운드		
 new	TVA	AN-fc95b3bbffee3e7262	반드레드 격투편	ヴァンドレッド 激闘篇	반드레드 격투편		
 new	OVA	AN-fd07065c075983ec1f	정글은 언제나 맑음 뒤 흐림 디럭스	ジャングルはいつもハレのちグゥ デラックス	정글은 언제나 맑음 뒤 흐림 디럭스		
-continuing	TVA	AN-ffbf53ebc0e91d86ab		クレヨンまるの ミラクルおえかき	クレヨンまる		크레용마루의 기적의 그림 그리기
+continuing	TVA	AN-ffbf53ebc0e91d86ab		クレヨンまるの ミラクルおえかき	미라클 크레용의 크레용마루		크레용마루의 기적의 그림 그리기

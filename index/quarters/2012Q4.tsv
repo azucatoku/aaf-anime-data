@@ -2,8 +2,8 @@ status	format	id	ko	original	series_name	search_aliases	ko_proposal
 continuing	TVA	AN-3af9d379ae6988de11	짱구는 못말려	クレヨンしんちゃん	짱구는 못말려	짱구는 못말려 | 짱구 | 크레용 신짱 | Crayon Shin-chan	
 continuing	TVA	AN-d9dfb0060fb60fc325		親子クラブ	親子クラブ		
 continuing	TVA	AN-45d0bfb3755b89d7db		ロボットパルタ	ロボットパルタ		
-continuing	TVA	AN-dd3112480243cf3bd4		FRAMY	FRAMY		프레이미
-continuing	TVA	AN-7f0b6d5c09574f5667		10本アニメ	10本アニメ		열 막대 애니메이션
+continuing	TVA	AN-dd3112480243cf3bd4	프레이미	FRAMY	프레이미		
+continuing	TVA	AN-7f0b6d5c09574f5667	10가락 애니	10本アニメ	10가락 애니		
 continuing	TVA	AN-5648de69720845e7d9	도라에몽	ドラえもん	도라에몽	도라에몽 2005년판 | 도라에몽 | Doraemon	
 continuing	TVA	AN-dc48877247358e3c69		ももんがぁモン	ももんがぁモン		모몽가몬
 continuing	TVA	AN-27734505e6fc1f9060		王さまものがたり	王さまものがたり		임금님 이야기
@@ -11,21 +11,21 @@ continuing	TVA	AN-3b7a9a5447273c99a8		白い本	白い本		하얀 책
 continuing	TVA	AN-cc17f0c1e5f2c43e77	나루토 질풍전	NARUTO -ナルト- 疾風伝	나루토	나루토 질풍전 | 나루토 | 나루토질풍전 | 보루토 | Naruto | Boruto	
 continuing	TVA	AN-5d5de2cf23a29d737c		KEN ＆ The Monster ケンとかいじゅう	KEN ＆ The Monster ケンとかいじゅう		켄과 괴수
 continuing	TVA	AN-71484b70980f8288e9	페어리 테일	FAIRY TAIL	페어리 테일		
-continuing	TVA	AN-72835e291679de456e		いすのまちのコッシー	いすのまちのコッシー		의자 마을의 콧시
+continuing	TVA	AN-72835e291679de456e	의자 마을의 코시	いすのまちのコッシー	의자 마을의 코시		
 continuing	TVA	AN-95481b95bb20127340		EDDIE THE FAST BREAK	EDDIE THE FAST BREAK		에디 더 패스트 브레이크
-continuing	TVA	AN-2b02b8e73c6bcc9352		森のレシオ	森のレシオ		숲의 레시오
+continuing	TVA	AN-2b02b8e73c6bcc9352	숲의 레시오	森のレシオ	숲의 레시오		
 continuing	TVA	AN-456f4b94837f95e73e		[ストロー びゅるる]	[ストロー びゅるる]		빨대 뷰루루
 continuing	TVA	AN-c085631ab4eac88149		新しい生物	とうめい人間X		새로운 생물
 continuing	TVA	AN-07914222fc17d80ad3	애드리브 애니메이션 연구소	アドリブアニメ研究所	애드리브 애니메이션 연구소		
 continuing	TVA	AN-0d97c1438990d8b260	치비데비!	ちび★デビ!	치비데비!	베베데빌	
-continuing	TVA	AN-1ee8a8224c2b69edd3		かよえ! チュー学	かよえ! チュー学	다녀라! 츄가쿠	다녀라! 중학교
-continuing	TVA	AN-2e5e87e951e6bb3580		100分 de 名著	100分 de 名著		100분으로 읽는 명저
+continuing	TVA	AN-1ee8a8224c2b69edd3	카요에! 중학교	かよえ! チュー学	카요에! 중학교	다녀라! 츄가쿠	
+continuing	TVA	AN-2e5e87e951e6bb3580	100분으로 명저 읽기	100分 de 名著	100분으로 명저 읽기		
 continuing	TVA	AN-3dd474eae9e0793a1a		エんエんニコリ	エんエんニコリ		엉엉 방긋
 estimated	TVA	AN-6c6a5997428b7e95d3	기동전사 건담 SEED HD 리마스터	機動戦士ガンダムSEED HDリマスター	기동전사 건담	기동전사 건담 | 건담 | Gundam	
 continuing	TVA	AN-7e2bfcf182e6382de2		だじゃれ パラパラ	だじゃれ パラパラ		말장난 파라파라
 continuing	TVA	AN-7f230ec2fe2f888091	토리코	トリコ	토리코 3D 개막! 구르메 어드벤처	토리코	
-continuing	TVA	AN-8c214d0e7c695584db		パッコロリン	パッコロリン		팟코로린
-continuing	TVA	AN-ab8c1ef8c4e5259a8f		ともだち8にん	ともだち8にん		친구 8명
+continuing	TVA	AN-8c214d0e7c695584db	팟코로린	パッコロリン	팟코로린		
+continuing	TVA	AN-ab8c1ef8c4e5259a8f	친구 8명	ともだち8にん	친구 8명		
 continuing	TVA	AN-b9ebcacfd945e99622	헌터 × 헌터	HUNTER×HUNTER	헌터×헌터	헌터×헌터 2011년판 | 헌터×헌터 | 헌헌 | 헌터헌터 | Hunter x Hunter	
 continuing	TVA	AN-c9eb9895e444ac15fd	안녕 닌자 부대 갓챠맨	おはよう忍者隊 ガッチャマン	독수리 오형제		
 continuing	TVA	AN-d1a246fdd47792e494		Teach	Teach		티치
@@ -37,7 +37,7 @@ new	TVA	AN-07dafe1d400a73a2fd	크로스파이트 비드맨 eS	クロスファイ
 new	OVA	AN-09fb3da1fe8a3e2cf0		ドグラ・マグラ	ドグラ・マグラ		
 new	극장판	AN-0b5ae9340779e6ad06	꽃의 시녀 고딕메이드	花の詩女 ゴティックメード	ファイブスター物語（ストーリーズ）		
 new	OVA	AN-0b8e5a04c07254d26d		アニメミライ	アニメミライ		
-continuing	TVA	AN-0ec195b084fe574c1e		ペンギン の問題 PoW[パワフル]	펭귄의 문제		펭귄의 문제 PoW
+continuing	TVA	AN-0ec195b084fe574c1e	펭귄의 문제 POW	ペンギン の問題 PoW[パワフル]	펭귄의 문제		
 new	TVA	AN-0f625d22a58d8373bb	Robotics;Notes	Robotics;Notes	Robotics;Notes	로보틱스 노츠	
 new	극장판	AN-10cbe4a1ca3e447ced	청의 엑소시스트 극장판	青の祓魔師 ―劇場版―	청의 엑소시스트 극장판		
 continuing	TVA	AN-10f7834ec5ac450431	GON	ゴン	GON	곤	
@@ -66,11 +66,11 @@ continuing	TVA	AN-2c28d83caeae5459b1	비색의 조각 시즌 2	緋色の欠片 �
 continuing	TVA	AN-2c32e2fbbbbd1de753	마기 1기	マギ The labyrinth of magic	마기 1기		
 new	ONA	AN-2cc17fcbe151d12d9b	학생회의 일존 Lv.2	生徒会の一存 Lv.2	학생회의 일존 Lv.2		
 continuing	TVA	AN-2e1266f01b06d55637	프리티 리듬: 디어 마이 퓨처	プリティーリズム・ディアマイフューチャー	프리티 리듬: 오로라 드림		
-new	TVA	AN-2e224787cacaabfd7d		gdgd 妖精s ぐだぐだフェアリーーズ	gdgd 페어리s		gdgd 페어리즈
+new	TVA	AN-2e224787cacaabfd7d	gdgd요정s	gdgd 妖精s ぐだぐだフェアリーーズ	gdgd 페어리s		
 new	TVA	AN-2f6c5b3502fe3b3e5b	익시온 사가 DT	イクシオン サーガ DT	익시온 사가 DT	익시온 사가 DT	
 new	OVA	AN-305b41fa2cbdb3bc1c		ガールズ＆パンツァー OVA 第1話「ウォーター・ウォー！」	걸즈 앤 판처	걸즈 앤 판처 | 걸판 | 걸즈앤판처 | GuP	
 continuing	TVA	AN-31519a1c7c734e1beb	탐험 도리랜드	探検 ドリランド	탐험 도리랜드		
-new	TVA	AN-317b5d9b1d688e3ecb		紙兎 ロペ 笑う朝には福来たるって マジっすか!?	紙兎 ロペ [TOHOシネマズ幕間映像]	종이토끼 로페	종이토끼 로페 아침에 웃으면 복이 온다는 게 진짜예요!?
+new	TVA	AN-317b5d9b1d688e3ecb	종이토끼 로페 웃는 아침에는 복이 온다니 정말인가요!?	紙兎 ロペ 笑う朝には福来たるって マジっすか!?	紙兎 ロペ [TOHOシネマズ幕間映像]	종이토끼 로페	
 continuing	TVA	AN-38a5dc1006c31b5f39		おべとも学園	おべとも学園[第1期]		오베토모 학원
 new	극장판	AN-3a05c23679723d609b	마크로스 FB7 은하유혼 내 노래를 들어!	マクロスFB7 銀河流魂 オレノウタヲキケ!	초시공요새 마크로스		
 continuing	TVA	AN-3d9b7051b7fc5c6aec	고향재생 일본의 옛날 이야기	ふるさと 再生 日本の昔ばなし	고향재생 일본의 옛날 이야기	고향 재생 일본 옛날이야기	
@@ -171,12 +171,12 @@ new	OVA	AN-d1e504598084e37cff	소년탐정 김전일	金田一少年の事件簿
 new	극장판	AN-d4306a0415d39f2061	극장판 이나즈마 일레븐 GO VS 골판지 전기 W	劇場版 イナズマイレブンGo VS ダンボール戦機	이나즈마 일레븐	이나즈마 일레븐 | 썬더 일레븐 | 이나이레 | Inazuma Eleven	
 special	TV 스페셜	AN-d85eb361faf0ab05a0	원피스: 에피소드 오브 루피 ~핸드아일랜드의 모험~	ONE PIECE エピソードオブルフィ 〜ハンドアイランドの冒険〜	원피스	원피스 | One Piece	
 new	TVA	AN-d8ffc84165a30b0ce9	탐정 오페라 밀키 홈즈 Alternative TWO ~코바야시 오페라와 허공의 큰까마귀~	探偵オペラ ミルキィホームズ Alternative TWO 小林オペラと虚空の大鴉	탐정 오페라 밀키 홈즈		
-new	TVA	AN-d96ba65ff36f496161		いない いない ばあっ!	いないいないばあっ![パイロット版]		까꿍!
+new	TVA	AN-d96ba65ff36f496161	이나이이나이바앗!	いない いない ばあっ!	いないいないばあっ![パイロット版]		
 new	TVA	AN-d9ff53c41926f897b5		総合メディア開発　コンテンツ警備隊	総合メディア開発　コンテンツ警備隊		종합미디어개발 콘텐츠 경비대
 special	TV 스페셜	AN-da90725f4076b9e8c5		俺の妹がこんなに可愛いわけがない	내 여동생이 이렇게 귀여울 리가 없어	내 여동생이 이렇게 귀여울 리가 없어 | 내여귀 | 오레이모 | Oreimo	
 new	극장판	AN-db6bbccff0c9300d82	폭풍우 치는 밤에 ~비밀친구~ 시어터 셀렉션	あらしのよるに ひみつのともだち シアターセレクション ～出会い編～	폭풍우 치는 밤에		
 new	OVA	AN-dd6c5fabe542eaed76		この男子、人魚ひろいました。	この男子、人魚ひろいました。		
-continuing	TVA	AN-de089cc92aace0161e		クッキンアイドル　アイ!マイ!　まいん![第4期]	쿠킹 아이돌 아이! 마이! 마인!		쿠킹 아이돌 아이! 마이! 마인! 4기
+continuing	TVA	AN-de089cc92aace0161e	쿠킹 아이돌 아이! 마이! 마인! 4기	クッキンアイドル　アイ!マイ!　まいん![第4期]	쿠킹 아이돌 아이! 마이! 마인!		
 new	극장판	AN-dec2b26f2beaf8c5eb	바이오하자드 댐네이션	biohazard DAMNATION	바이오하자드 디제네레이션		
 new	TVA	AN-dfbef438840b4ba8da	라이치☆히카리 클럽	ライチDE光クラブ	라이치☆히카리 클럽		
 new	TVA	AN-dfce12aa62dd37f4d9	하야테처럼 CAN`T TAKE MY EYES OFF YOU	ハヤテのごとく! CAN'T TAKE MY EYES OFF YOU	하야테처럼!	하야테처럼! | 하야테 | Hayate the Combat Butler	
