@@ -34,7 +34,7 @@ AN-230b7b47627ee3d086	OVA		超神伝説うろつき童子				AS-183ce959a393ac29
 AN-233634007d13da6af5	극장판		ダーティペア				AS-5eb122345b66d83c1f	ダーティペア ノーランディアの謎			
 AN-241277b1c82f69790e	OVA		メタルスキンパニック MADOX-01				AS-2554467df10043ac47	メタルスキンパニック MADOX-01			
 AN-24a784f14ad567387e	극장판		勝利投手				AS-a3fea12ace7a622c4a	勝利投手			
-AN-252e261abfec080b1f	OVA		重戦機エルガイムⅢ フルメタルソルジャー				AS-4afbd05b9e2509518d	重戦機エルガイムⅢ フルメタルソルジャー			
+AN-252e261abfec080b1f	OVA		重戦機エルガイムⅢ フルメタルソルジャー				AS-cef0228b4c15607dc9	重戦機エルガイム	重戦機エルガイム		
 AN-255c558f8a3f103760	OVA		ブラックマジック M-66				AS-05b071ed42e78d203c	ブラックマジック M-66			
 AN-276279bb93c3a15d3e	OVA		スペースファンタジア 2001夜物語				AS-9273ed96802931eb34	スペースファンタジア 2001夜物語		スペース・ファンタジア 2001夜物語	
 AN-279bb9e1b48fd363b3	OVA	초시공요새 마크로스 Flash Back 2012	超時空要塞マクロス Flash Back 2012			The Super Dimension Fortress Macross: Flash Back 2012	AS-090ee1c6949fd784f5	초시공요새 마크로스 Flash Back 2012			
@@ -47,7 +47,7 @@ AN-2ddc30d1898754bd9c	OVA		火の鳥 ヤマト編				AS-8623789d1bed77c1aa	火�
 AN-2ec3cf0180fd15cef4	OVA		HELL TARGET				AS-74b0d3296b63be2d6a	HELL TARGET			
 AN-32a85cc20c5efb82e6	TVA		ディズニー劇場　ガミーベアの冒険				AS-030ce092205c835c11	ディズニー劇場　ガミーベアの冒険			
 AN-32ea4826e2f81d6d70	극장판		デジタル・デビル物語 女神転生				AS-c294d40b457fabfc1b	デジタル・デビル物語 女神転生			
-AN-382e613487edf87359	극장판		聖闘士星矢				AS-76c0dfc77e55f73b0b	聖闘士星矢			
+AN-382e613487edf87359	극장판		聖闘士星矢				AS-76c0dfc77e55f73b0b	聖闘士星矢	聖闘士星矢		
 AN-3936379ce0cbadb84a	TVA		The Transformers: The Rebirth				AS-225e3893c968c2bafc	The Transformers: The Rebirth			
 AN-3caf910782160cecb2	극장판		オバケのQ太郎 とびだせ!1/100大作戦				AS-058310244605f7247d	オバケのQ太郎			
 AN-3d0686d32160ab413b	OVA		DEAD HEAT				AS-f31cc2259f011f8a0a	DEAD HEAT			
@@ -77,12 +77,12 @@ AN-542dee95cba7957777	극장판		湘南爆走族Ⅲ 10オンスの絆				AS-4ae9
 AN-55b80db00b5a9060ef	OVA		Good Morning アルテア				AS-48a71edf0c8cce4895	Good Morning アルテア			
 AN-58be22cf64818ac428	TVA		マシンロボ ぶっちぎりボトルハッカーズ				AS-6bfc7f26a836bf1930	マシンロボ クロノスの大逆襲			
 AN-61b9ea35499bfded3a	OVA		Robotech II: The Sentinels			Robotech II: The Sentinels	AS-591178036b7c0d0a16	Robotech II: The Sentinels			
-AN-665417c617b78c69ca	극장판		ほえろブンブン			Hoero Bunbun (Movie)	AS-7015a25312d4e02495	ほえろ ブンブン			
+AN-665417c617b78c69ca	극장판		ほえろブンブン			Hoero Bunbun (Movie)	AS-7015a25312d4e02495	ほえろ ブンブン	ほえろ ブンブン		
 AN-66ebe45d8eb4f3c921	TVA		藤子不二雄のキテレツ大百科				AS-ee0468caddf3cc8746	藤子不二雄のキテレツ大百科			
 AN-684a3cdf44a599057d	OVA		スクーパーズ				AS-8e4053b9336be6e580	スクーパーズ			
 AN-6a9027756b5f00c1ea	OVA		夢幻紳士 冒険活劇編				AS-68b33517b84f61a04a	夢幻紳士 冒険活劇編			
 AN-6c2d68f83b2846c7b7	OVA		ヘル・ターゲット				AS-a6ed2f3cbe83e3f710	ヘル・ターゲット			
-AN-6f12c6b11ab5932c27	TVA		北斗の拳2				AS-d2906a15ada7e8d415	北斗の拳2			
+AN-6f12c6b11ab5932c27	TVA		北斗の拳2				AS-a70bbc4a0ea8e97348	북두의 권	북두의 권		
 AN-6fb8415bcf967be8ab	OVA	로보트 카니발	ロボットカーニバル				AS-e091a5c481c7446dfa	로보트 카니발			
 AN-704190f27ee68bacfe	OVA		プロジェクトA子2 大徳寺財閥の陰謀				AS-8bfea93c2c676723ed	プロジェクトA子2 大徳寺財閥の陰謀			
 AN-706a4ff0d6b6817711	OVA		パンツの穴				AS-4c88fb51c0fe1c40b7	パンツの穴			
@@ -94,7 +94,6 @@ AN-78e0af93ddadf07ee8	극장판	왕립우주군~오네아미스의 날개~	王�
 AN-790a4167070d460193	극장판		あいつとララバイ				AS-ceb944ecc71c7f83d7	あいつとララバイ			
 AN-79165b5d9b163c3a05	OVA		バブルガムクライシス				AS-9305f6c26231501be5	バブルガムクライシス			
 AN-79cb44e05964e74281	TVA		おらぁグズラだど				AS-8061c520a1e91a8e99	おらぁグズラだど			
-AN-7a216ec1a376109d50	판정 보류	달타냥의 모험	アニメ三銃士	아니메 삼총사			AS-2cbbb26595d328e0e9	アニメ三銃士	아니메 삼총사		
 AN-835d96bf5e0933a609	OVA		マシンロボ クロノスの大逆襲 戦場の記憶				AS-73e6248ebb35fcca99	マシンロボ クロノスの大逆襲 戦場の記憶			
 AN-83dba20b3b4cb1b9e8	TVA		機甲戦記ドラグナー				AS-5cdb951d250f544e3b	機甲戦記ドラグナー			
 AN-84f5c8211702a11439	TV 스페셜		青春アニメ全集				AS-4b771b83273c79e0db	青春アニメ全集			
@@ -105,12 +104,12 @@ AN-8da7e663286f1fc672	TVA		SLIPPY DANDY				AS-a5b682fc1d1b071596	SLIPPY DANDY
 AN-8db8121dea1a41cd63	영화(개봉 확인)	릴리 캣	LILY-C.A.T.				AS-3a7a4be3de7ec1216f	LILY-C.A.T.			
 AN-8e27a5f2166be38bc6	기타 확인		村正				AS-8f811c0d7b4480cb02	村正			
 AN-91d1670b3b0af2f3a4	TVA	그림명작동화	グリム名作劇場				AS-1d174a6af45edc2968	그림명작동화			
-AN-940dd98168ab923d42	극장판		タッチ3 君が通り過ぎたあとに -DON`T PASS ME BY-			Touch 3: Kimi ga Toorisugita Ato Ni -Don't Pass Me By- | Touch 3: After You Passed By	AS-0e22432c53b86750b0	タッチ3 君が通り過ぎたあとに -DON`T PASS ME BY-			
+AN-940dd98168ab923d42	극장판		タッチ3 君が通り過ぎたあとに -DON`T PASS ME BY-			Touch 3: Kimi ga Toorisugita Ato Ni -Don't Pass Me By- | Touch 3: After You Passed By	AS-cd0571c59b4e2f65e8	터치		タッチ3 君が通り過ぎたあとに	
 AN-956e84a9354d88ff2a	극장판		紫式部 源氏物語				AS-9791661b2afcf002d0	紫式部 源氏物語			
 AN-96cdedf54c6802f6a5	TVA		マシンロボ ぶっちぎりバトルハッカーズ				AS-b026a9a0d39388745b	マシンロボ ぶっちぎりバトルハッカーズ			
 AN-97b77a275c0dbb3b65	OVA		破邪大星ダンガイオー				AS-8193beebac54be2e16	破邪大星ダンガイオー			
 AN-98dc00224a3389d0f4	OVA		夢から、さめない。				AS-95128d065dbd9562a1	夢から、さめない。			
-AN-996978131a6eefac49	TVA		きまぐれオレンジ☆ロード		새콤달콤 오렌지 로드		AS-e428f6abe9017e5a5c	きまぐれオレンジ★ロード[少年ジャンプまつり]			
+AN-996978131a6eefac49	TVA		きまぐれオレンジ☆ロード		새콤달콤 오렌지 로드		AS-e428f6abe9017e5a5c	변덕쟁이 오렌지 로드	변덕쟁이 오렌지 로드		
 AN-9d330a791beb53fa8d	OVA		THE FULL MOON TRADITION INDRA［パイロット］				AS-141967bd9aafb31fb9	THE FULL MOON TRADITION INDRA［パイロット］			
 AN-9e894c91b26b76e562	극장판		ブンナよ, 木からおりてこい				AS-14af8d5681b74172f1	ブンナよ, 木からおりてこい			
 AN-9f0901461ea440d57d	OVA		SINGLES OF BOØWY				AS-7535cf8c0552b38c7d	SINGLES OF BOØWY			
@@ -124,7 +123,7 @@ AN-a95ca1312345d5c4a1	OVA		THE INCREDIBLE GYOKAI VIDEO JUNK BOY				AS-4af4dc52e3
 AN-ac68857e96a935198d	TVA		ミスター味っ子				AS-85e0f0c0133b3a31aa	ミスター味っ子			
 AN-aceb0e8e4f5727897f	OVA		LEGACIAM				AS-e7b19281540f8ef228	LEGACIAM			
 AN-ae29d632a2d5b96f4b	OVA		セントエルモ 光の来訪者				AS-77b0959c514f3154b2	セントエルモ 光の来訪者			
-AN-af2dd8f793796e1f7c	극장판		うる星やつら 夢の仕掛人、因幡くん登場! ラムの未来はどうなるっちゃ!?				AS-d1c3cbad1bba0939a8	시끌별 녀석들			
+AN-af2dd8f793796e1f7c	극장판		うる星やつら 夢の仕掛人、因幡くん登場! ラムの未来はどうなるっちゃ!?				AS-d1c3cbad1bba0939a8	시끌별 녀석들	시끌별 녀석들		
 AN-b0870f2c5900652d5a	OVA		王立宇宙軍［パイロット］				AS-6998ac94289bee567b	王立宇宙軍［パイロット］			
 AN-b094ba13c8c6f85962	극장판		チロヌップのきつね				AS-0e458665786b021bbe	チロヌップのきつね			
 AN-b137751266cc4c2c04	TVA		シティーハンター		시티헌터	CITY HUNTER	AS-b4c330e896d6cbf087	シティーハンター		ＣＩＴＹ ＨＵＮＴＥＲ	
@@ -133,12 +132,11 @@ AN-b450cabaa8443e1cc0	OVA		魔法のプリンセス ミンキーモモ・ソン�
 AN-b456ab87f0672ba4bd	OVA		トワイライトQ 第1話 時の結び目 リフレクション				AS-3922a3aad26672065a	トワイライトQ 第1話 時の結び目 リフレクション			
 AN-b53001751e499aa7e6	OVA		魔人形［madol］				AS-356f2a1d7ea1ae0714	魔人形［madol］			
 AN-b79c6f5c272e48545d	극장판		プロゴルファー猿 甲賀秘境! 影の忍法ゴルファー参上!				AS-8591fd339d49b07c0a	プロゴルファー猿			
-AN-b8707280ef56565523	극장판		タッチ3 君が通り過ぎたあとに				AS-cd0571c59b4e2f65e8	터치			
 AN-b8b6c16d942d20b3e7	OVA		MEGA TOKYO 2032 THE STORY OF KNIGHT SABERS BUBBLE GUM CRISIS				AS-90ce2c0117867e68f3	MEGA TOKYO 2032 THE STORY OF KNIGHT SABERS BUBBLE GUM CRISIS			
 AN-babdf37531fa124287	극장판		DRAGON BALL 魔神城のねむり姫				AS-a278349e4169fae642	드래곤볼	드래곤볼 | 드볼 | Dragon Ball		
 AN-bb2d52e67f7b9d1a31	OVA	초신탄생편	超神伝説 うろつき童子 1				AS-1a813c3cb606ce8f1e	초신탄생편			
 AN-bb70c7a7fa5c7aa148	TVA		瞳のなかの少年 15少年漂流記				AS-ba57ae3e1130f21a3c	瞳のなかの少年 15少年漂流記			
-AN-bcbcd1935f60b271da	TVA		アニメ三銃士				AS-2cbbb26595d328e0e9	アニメ三銃士		アニメ三銃士	
+AN-bcbcd1935f60b271da	TVA	달타냥의 모험	アニメ三銃士	아니메 삼총사			AS-2cbbb26595d328e0e9	달타냥의 모험	아니메 삼총사	アニメ三銃士	
 AN-bdfab6e224fbd74d80	OVA		タッチ とびだしはアウトだよ!				AS-466af3b7c71516c508	タッチ とびだしはアウトだよ!			
 AN-be3580bb18be00c05c	극장판		ケンタウロスの伝説				AS-6fc60e68ec948f2eea	ケンタウロスの伝説			
 AN-bf8179bb0db46f12fd	OVA		GALL FORCE 2 DESTRUCTION				AS-a161d8db3a9df9c173	GALL FORCE 2 DESTRUCTION			
@@ -160,7 +158,7 @@ AN-d65327a89b0cb30315	OVA		がんばれ! キッカーズ ぼくたちの伝説		
 AN-d68f97eb9668b156f7	극장판		大造じいさんと がん				AS-4c45afe2ce508deb34	大造じいさんと がん			
 AN-d6cee20943ed7b573a	OVA		僕のオールディーズはオールカラー				AS-98d4a621e17997409e	僕のオールディーズはオールカラー			
 AN-d93dfdc2627bac68de	극장판		マップス 伝説のさまよえる星人たち				AS-ecf34a108782ce564a	マップス 伝説のさまよえる星人たち			
-AN-d99ae6e6729b32ad09	극장판	루팡 3세: 풍마 일족의 음모	ルパン三世 風魔一族の陰謀				AS-f7c763c53beef2d6be	ルパン三世			
+AN-d99ae6e6729b32ad09	극장판	루팡 3세: 풍마 일족의 음모	ルパン三世 風魔一族の陰謀				AS-f7c763c53beef2d6be	ルパン三世 1stシリーズ			
 AN-dc1f4d193d83071568	OVA		スケバン刑事				AS-1cf10f360a54c66482	スケバン刑事			
 AN-e360a67fbf659a0255	TVA	작은 아씨들	愛の若草物語				AS-170d09c704cafc6610	작은 아씨들			
 AN-e36d2eb5a5ba1757d9	극장판		大造じいさんとガン				AS-54660b6f607b338c42	大造じいさんとガン			
@@ -169,7 +167,7 @@ AN-e5c332f27581c0910d	OVA		魔龍戦紀				AS-f07c5822386cad255e	魔龍戦紀
 AN-e6bebd3b26d1e32f93	극장판	도라에몽 노비타와 용의기사	ドラえもん のび太と竜の騎士				AS-d895f8ca26da577ea1	도라에몽	도라에몽 | Doraemon		
 AN-e7fef7e792915bd2c6	OVA		妖刀伝				AS-9ccecf25b0717f25bb	妖刀伝			
 AN-e990394a8a034b783b	극장판		PROJECT A-KO 2 大徳寺財閥の陰謀				AS-c39c2b67588e8bc66c	프로젝트 A코			
-AN-eb7efadf58cf462e8c	TVA		世紀末救世主伝説　北斗の拳２				AS-938157832c9e39735a	世紀末救世主伝説 北斗の拳			
+AN-eb7efadf58cf462e8c	TVA		世紀末救世主伝説　北斗の拳２				AS-938157832c9e39735a	世紀末救世主伝説 北斗の拳	世紀末救世主伝説 北斗の拳		
 AN-eb9ba9939f6ebcc834	OVA		メイプルタウンの交通安全				AS-04bb80c15c37d13e88	メイプルタウンの交通安全			
 AN-ebeaa59eb8809c9b51	OVA		魔法の妖精ペルシャ 回転木馬				AS-685982700967bd5a93	魔法の妖精ペルシャ 回転木馬			
 AN-ebfdb3b3a069be00f8	OVA		e・tude ～雪の鼓動～				AS-fa7785a9424cf3b436	e・tude ～雪の鼓動～			

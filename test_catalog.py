@@ -3,6 +3,7 @@ import csv, json, re, subprocess, sys, unittest
 from collections import Counter
 from build import ROOT, BG, DATA, sha, read, rows, dump, merge
 from aaf import call
+from test_studios import StudioTests
 
 class CatalogTests(unittest.TestCase):
     @classmethod
@@ -299,7 +300,8 @@ class CatalogTests(unittest.TestCase):
                 via=proof.get('via',r['id'])
                 self.assertIn(via,[r['id'],*r['merged_ids']])
                 source=self.before[via]
-                self.assertEqual(source[field],r[field])
+                actual=r['edition'].get('studio_credits',r[field]) if field=='studios' else r[field]
+                self.assertEqual(source[field],actual)
                 self.assertEqual(source['grades'][field],r['grades'][field])
                 self.assertEqual(source['edition']['supplement'][field]['urls'],proof['urls'])
         for w,code in [('AN-dc5484bf2cf66a52a2','repeat'),('AN-ab519a2afdc7e56e15','joint')]:
@@ -389,6 +391,74 @@ class CatalogTests(unittest.TestCase):
         self.assertFalse(side['items'][0]['ko'])
         self.assertNotIn('ko',result['items'][0]['titleTranslate'])
         self.assertIn([old['key'],'identity-review',new['title']],changes)
+
+    def test_reviewed_editions(self):
+        from aaf import record
+        plan=read(ROOT/'rules/editions.json')
+        links=read(ROOT/'data/redirects.json')
+        for target,group in plan['merges'].items():
+            for old in group['ids']:
+                self.assertEqual(links[old],target)
+                self.assertEqual(record(old)['id'],target)
+            self.assertNotIn(target,links)
+        for a,b in [('AN-5e0709add417981178','AN-ee4d68785a53f9a5ea'),
+                    ('AN-0315b0a0cbd564eef6','AN-9d7e2b25a02bf7f7e3'),
+                    ('AN-7d3f081821a472b5d8','AN-de65a48402aac81d70'),
+                    ('AN-2e50d656fc8867a7db','AN-bdbd86b0e01e047dcd')]:
+            self.assertNotEqual(record(a)['id'],record(b)['id'])
+        for old,day in [('AN-749bb3129d9e302b43','2008-05-24'),('AN-a21177f4b9f49b8307','2008-08-16'),
+                        ('AN-6cd16648080884ce50','2009-08-08'),('AN-e6a58db426d456a625','2009-08-08')]:
+            self.assertEqual(record(old)['date'],day)
+        self.assertEqual(record('AN-0f1a1221589f32faed')['id'],'AN-22c146e8b148824fdf')
+        self.assertEqual(record('AN-b4f971f76e60569ae9')['format'],'극장판')
+        self.assertEqual(record('AN-92068e27b631f98ee3')['id'],'AN-72a090d8faaacda14b')
+        self.assertEqual(record('AN-da90725f4076b9e8c5')['listing'],'special')
+        self.assertEqual(record('AN-d0ab11aada59b899ea')['year'],2016)
+        self.assertNotIn('시즌 2',record('AN-d0ab11aada59b899ea')['ko'])
+        self.assertNotIn('얼터너터브',record('AN-bfdfe5f1d377e66f18')['ko'])
+        ep=record('AN-d60143c1dea78fa99a')
+        self.assertEqual(ep['id'],'AN-d4996cd4edef88fcc8')
+        self.assertNotIn('12화',ep['ko'])
+        self.assertIn('2015Q4',ep['continuing'])
+        self.assertIn('2009Q3',record('AN-f9fe3ff6f1439e1dc5')['continuing'])
+        season=record('AN-1406e76884ffbd574b')
+        self.assertEqual(len([c for c in season['edition']['components'] if c['role']=='chapter']),5)
+        self.assertIn({'name':'SHAFT','ko':'샤프트'},
+                      call('article_brief',dict(id=season['id']))['studio_spellings'])
+
+    def test_reviewed_families(self):
+        from aaf import record,get_series
+        with (ROOT/'rules/families.tsv').open(encoding='utf8',newline='') as f:
+            for link in csv.DictReader(f,delimiter='\t'):
+                a,b=map(record,(link['anchor'],link['member']))
+                self.assertNotEqual(a['id'],b['id'])
+                self.assertEqual(a['series_id'],b['series_id'],link)
+        for a,b in [('AN-e039fc3eac73e91d8d','AN-525895ab680882e8f7'),
+                    ('AN-653e448319447f7110','AN-2e21deaad5d0124564'),
+                    ('AN-3bf19cf04ca3314458','AN-f30e9ef3e1cd9abe98')]:
+            self.assertNotEqual(record(a)['series_id'],record(b)['series_id'])
+        for old,work in [('AS-4f97f769cbbce638a4','AN-b1331ce2b947f24c99'),
+                         ('AS-698bcaa5563261499a','AN-b1331ce2b947f24c99'),
+                         ('AS-0ecc632d0ca112c9e3','AN-9878c2b650367df748')]:
+            self.assertEqual(get_series(old),get_series(work))
+        for w in ('AN-0e2b4bad4b1baad51f','AN-08705db2bcd1afb6df','AN-d5a4df837eef610a0a','AN-283a6516e0a6e3e3e7'):
+            self.assertTrue(record(w)['original'].startswith('食戟のソーマ '))
+            self.assertEqual(record(w)['series_id'],record('AN-c61137d9ac40628b54')['series_id'])
+
+    def test_future_season_match(self):
+        from families import season_root,link_families
+        from unittest.mock import patch
+        from io import StringIO
+        titles=['未知の物語 第1期','未知の物語（第三期）','未知の物語 Season 4','未知の物語2',
+                '未知の物語ファンタジー','未知の物語（OVA）','別の作品名','別の作品名','別の作品名 第2期']
+        records={str(i):dict(id=str(i),original=t,format='TVA',year=2025,date=None,ko=None)
+                 for i,t in enumerate(titles)}
+        assigned={'0':('madb/A','madb'),'1':('wd/B','wd')}
+        with patch('pathlib.Path.open',return_value=StringIO('anchor\tmember\n')):
+            link_families(records,assigned,{})
+        for i in ['1','2']:self.assertEqual(assigned[i][0],assigned['0'][0])
+        for i in ['3','4','5','8']:self.assertNotIn(i,assigned)
+        self.assertNotEqual(season_root('ABC+ 第2期')[0],season_root('ABC 第1期')[0])
 
     def test_titles(self):
         from edit import titles

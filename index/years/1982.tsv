@@ -1,6 +1,6 @@
 id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles	ko_proposal
 AN-0396cede97c3c19909	극장판		トビウオのぼうやはびょうきです				AS-e8d99a24b608d672bc	トビウオのぼうやはびょうきです			
-AN-0867c0f377a06ce411	TVA		十五少年漂流記				AS-37c85adfd25eddc0f3	十五少年漂流記			
+AN-0867c0f377a06ce411	TVA		十五少年漂流記		15소년 표류기		AS-37c85adfd25eddc0f3	十五少年漂流記		十五少年漂流記	
 AN-0a0e49a38fdfe1a9d2	TVA		とんでモン・ペ				AS-cc47a03b14d6d74024	とんでモン・ペ			
 AN-105f0e6f5f9205d039	극장판	도라에몽 노비타의 대마경	ドラえもん のび太の大魔境				AS-d895f8ca26da577ea1	도라에몽	도라에몽 | Doraemon		
 AN-10b0c9da58f5e60568	TVA		二死満塁				AS-6ba83355f0e08c4243	二死満塁		二死満塁[ツーダンフルベース]	
@@ -9,7 +9,7 @@ AN-11f37317fcb44b50ef	TV 스페셜		少年宮本武蔵 わんぱく二刀流				
 AN-1407d1f9a387b61077	TV 스페셜		白い牙ホワイトファング物語				AS-37e6f4a4e0799e1b5d	白い牙ホワイトファング物語			
 AN-16d19554f042489695	TVA		ぽっぺん先生と帰らずの沼				AS-d6442de3006789d268	ぽっぺん先生と帰らずの沼			
 AN-18c92faf81178c0024	TVA		機甲艦隊ダイラガー〔XV〕				AS-ec0020f873c0d22dd1	機甲艦隊ダイラガー〔XV〕		機甲艦隊ダイラガーXV	
-AN-1a95ce133b0cb1fe4c	TVA		アンドロメダストーリーズ				AS-74e9b1b484a41b5194	アンドロメダストーリーズ			
+AN-1a95ce133b0cb1fe4c	TVA		アンドロメダストーリーズ				AS-74e9b1b484a41b5194	アンドロメダストーリーズ		アンドロメダ・ストーリーズ	
 AN-1e3ae715b49bfeb5b4	극장판		怪物くん デーモンの剣				AS-3ddff0f8d7cd8eca50	怪物くん			
 AN-20dc36b5e497f8a793	TVA		新みつばちマーヤの冒険				AS-c9c42b9d6175662837	마야 붕붕			
 AN-26887678a663f9a0aa	극장판		伝説巨神イデオン 発動篇				AS-157ad5533e81286856	전설거신 이데온			
@@ -22,7 +22,6 @@ AN-46ce697164124183ae	TVA		魔境伝説アクロバンチ				AS-88699d23bfe14d40
 AN-4757871a3c6f8b31ed	극장판		泣くな三吉				AS-e2bc8eaf8583abcd09	泣くな三吉			
 AN-477df0e040850a4e92	극장판		伝説巨神イデオン 接触篇				AS-157ad5533e81286856	전설거신 이데온			
 AN-4a1f458e07ef762f2e	극장판		忍者 ハットリくん ニンニン忍法絵日記の巻				AS-a7ba07ff442ef26c32	꾸러기 닌자 토리 (제1작)			
-AN-4a38c17639302f1504	영화(개봉 확인)		十五少年漂流記		15소년 표류기		AS-37c85adfd25eddc0f3	十五少年漂流記			
 AN-4b99a60055d071a03b	영화(개봉 확인)		怪物くん (カラーアニメ)				AS-29f161f39d8a3ea93d	怪物くん (カラーアニメ)			
 AN-4c2497917eea8102da	극장판		象のいない動物園				AS-f1b91f4030a3ed4f3b	象のいない動物園			
 AN-4d75d9f2c4a836a76c	극장판		対馬丸 ～さようなら沖縄～				AS-01845b8498ab7c1471	対馬丸 ～さようなら沖縄～			
@@ -50,7 +49,7 @@ AN-9b947f85279b0c603d	영화(개봉 확인)		オズの魔法使い (1982年の�
 AN-9e4644ce086aeb71b5	기타 확인		Dr.スランプ アラレちゃんの交通安全				AS-675676da03e0c1d8c3	Dr.スランプ アラレちゃんの交通安全			
 AN-9fea9ef3feb0b058b0	TVA		サイボットロボッチ				AS-220d6cee4b4ea870b5	サイボットロボッチ			
 AN-a008342a04a6351cc5	TVA	말괄량이 루시	南の虹のルーシー				AS-5e0d1a22008e8bef54	말괄량이 루시			
-AN-a61d24d360040fb2d2	TVA	초시공요새 마크로스	超時空要塞マクロス	마크로스 | 초 시공 요새 마크로스 | 초시공 요새 마크로스		The Super Dimension Fortress Macross	AS-50e65a94fb37027234	초시공요새 마크로스	초 시공 요새 마크로스 | 초시공 요새 마크로스 | 마크로스		
+AN-a61d24d360040fb2d2	TVA	초시공요새 마크로스	超時空要塞マクロス	마크로스 | 초 시공 요새 마크로스 | 초시공 요새 마크로스		The Super Dimension Fortress Macross	AS-50e65a94fb37027234	초시공요새 마크로스	초 시공 요새 마크로스 | 초시공 요새 마크로스 | 마크로스 | 초시공요새 마크로스		
 AN-a97f1e60d6a1911304	TVA		おちゃめ神物語コロコロポロン				AS-907c17dd324caf6fc1	おちゃめ神物語コロコロポロン			
 AN-ab3dab753e026bc8d9	TVA		レインボーマン				AS-63383d2a2d0bf7ecc5	レインボーマン			
 AN-ae5d8152caed1fbd44	극장판		浮浪雲				AS-7fb13b51e4fdeb04c8	浮浪雲			
@@ -66,7 +65,6 @@ AN-bcb90b43df77ff291f	TVA		銀河烈風バクシンガー				AS-98760cce191bdc54
 AN-c1a2f60fdc93db06d5	TVA		トンデラハウスの大冒険				AS-9a905b65ef57e625da	トンデラハウスの大冒険			
 AN-c3d01fcdaca0e62f54	극장판		Dr.SLUMP “ほよよ!”宇宙大冒険				AS-5351c3f9c317582785	Dr.SLUMP “ほよよ!”宇宙大冒険			
 AN-c866ae01cca308485d	TVA		スペースコブラ				AS-95bd7daa0721d8ab6d	SPACE・ADVENTURE コブラ			
-AN-c939a91a3ea517d000	영화(개봉 확인)		アンドロメダ・ストーリーズ				AS-74e9b1b484a41b5194	アンドロメダストーリーズ			
 AN-c9cc5939d1781a0982	극장판		1000年女王				AS-866450a083e408a023	新竹取物語1000年女王			
 AN-cd0fa0777f2a3fa254	TVA		わが青春のアルカディア 無限軌道SSX				AS-f19c5b02eaec3104bb	宇宙海賊 キャプテンハーロック			
 AN-ceda4b7b176380125f	TVA		一ッ星家のウルトラ婆さん				AS-1e68be4c80783a92a7	一ッ星家のウルトラ婆さん			

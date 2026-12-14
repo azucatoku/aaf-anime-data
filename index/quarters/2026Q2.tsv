@@ -2,16 +2,16 @@ status	format	id	ko	original	series_name	search_aliases	ko_proposal
 continuing	TVA	AN-887996e62b97179f18	퍼즐드라	パズドラ	퍼즐드라		
 continuing	TVA	AN-046cf5404b39334f83	BEYBLADE X	BEYBLADE X	BEYBLADE X		
 continuing	TVA	AN-caf6424fcce987db84	포켓몬스터	ポケットモンスター	포켓몬스터	포켓몬스터 | 포켓몬 | Pokemon | Pokémon	
-continuing	TVA	AN-6be0c50392d579bb25	오소마츠 6쌍둥이 4기	おそ松さん(第4期)	오소마츠 6쌍둥이 2기		
+continuing	TVA	AN-6be0c50392d579bb25	오소마츠 6쌍둥이 4기	おそ松さん(第4期)	오소마츠	오소마츠	
 continuing	TVA	AN-7a4f111c2fdd2dd2d3	디지몬 비트브레이크	DIGIMON BEATBREAK	디지몬 비트브레이크		
-resumed	TVA	AN-9b22f52f8f72f940e2	Dr.STONE 4기	Dr.STONE SCIENCE FUTURE	닥터 스톤	닥터 스톤 | Dr.STONE	
+resumed	TVA	AN-9b22f52f8f72f940e2	Dr.STONE 4기	Dr.STONE SCIENCE FUTURE	닥터스톤	닥터스톤 | Dr.STONE | 닥터 스톤	
 continuing	TVA	AN-b6f6e012c51dd28ffa	불꽃 소방대 3장	炎炎ノ消防隊 参ノ章	불꽃 소방대	불꽃 소방대 | 炎炎ノ消防隊	
 new	TVA	AN-01c2535047dbe3a450	신의 물방울	神の雫	신의 물방울		
 new	TVA	AN-03c8997ecb08217647	라이어 게임	LIAR GAME	라이어 게임		
 new	TVA	AN-0ad786db128534ce94	허당 선도부원과 스커트 길이가 부적절한 여고생의 이야기	ポンコツ風紀委員とスカート丈が不適切なJKの話	허당 선도부원과 스커트 길이가 부적절한 여고생의 이야기		
 new	TVA	AN-0e6425f938c8860f4d	스노우볼 어스	スノウボールアース 第1期	스노우볼 어스		
 new	TVA	AN-11f6aefa7aa57fb499	놓친 물고기는 컸지만 잡은 물고기가 너무 컸던 건	逃がした魚は大きかったが釣りあげた魚が大きすぎた件	놓친 물고기는 컸지만 잡은 물고기가 너무 컸던 건		
-new	기타 상영	AN-1365b5da37437f2b27		ガールズ＆パンツァー リボンの武者 パイロット版	걸즈 앤 판처	걸즈 앤 판처 | 걸판 | 걸즈앤판처 | GuP	
+new	기타 상영	AN-1365b5da37437f2b27		ガールズ＆パンツァー リボンの武者 パイロット版	걸즈 앤 판처	걸즈 앤 판처 | 걸판 | 걸즈앤판처 | GuP | GIRLS und PANZER | 걸즈 & 판처	
 new	기타 상영	AN-16c80075a75a07dcc5		Unanswered//butterfly	Unanswered//butterfly		
 new	극장판	AN-1b5b8a9d1d2f51c9fc	날아라! 호빵맨 판탄과 약속의 별	それいけ！アンパンマン パンタンと約束の星	날아라! 호빵맨 판탄과 약속의 별		
 continuing	TVA	AN-1c9073b35e0c0960df	카드파이트!! 뱅가드 Divinez: 환진성전 편	カードファイト!! ヴァンガード Divinez 幻真星戦編	카드파이트!! 뱅가드 Divinez: 환진성전 편		
@@ -65,27 +65,27 @@ new	극장판	AN-a5581f186c458fedee	야마토여 영원히 REBEL 3199 제6장 �
 new	극장판	AN-a5c3941856139fc4a1	우리는 외계인	我々は宇宙人	우리는 외계인		
 new	TVA	AN-a724b770545989e283	마물을 먹는 모험가 ~나만 마물을 먹고 강해진다~	魔物喰らいの冒険者	마물을 먹는 모험가 ~나만 마물을 먹고 강해진다~		
 new	TVA	AN-a73af76818e9151fd4	또 죽고 말았나요, 탐정님	また殺されてしまったのですね、探偵様	또 죽고 말았나요, 탐정님		
-new	TVA	AN-a7e76c3f6a5ad854c4	쿠마르바 시즌 3	クマーバ シーズン3	쿠마르바 시즌 3		
+new	TVA	AN-a7e76c3f6a5ad854c4	쿠마르바 시즌 3	クマーバ シーズン3	쿠마바	쿠마바	
 continuing	TVA	AN-a906595a14ae7b4401	화식조 우슈보로토비구미	火喰鳥	화식조 우슈보로토비구미		
 new	TVA	AN-ab369fa15d17779b32	최강 직업은 용사도 현자도 아닌 감정사(가칭)인 것 같은데요?	最強の職業は勇者でも賢者でもなく鑑定士（仮）らしいですよ？	최강 직업은 용사도 현자도 아닌 감정사(가칭)인 것 같은데요?		
 new	TVA	AN-abd2ed177958e05eda	비극의 원흉이 되는 최강악역 최종보스 여왕은 국민을 위해 헌신합니다 Season2	悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 第2期	비극의 원흉이 되는 최강악역 최종보스 여왕은 국민을 위해 헌신합니다		
 new	TVA	AN-af79dd995a1ef58e64	쿠지마 노래하면 집이 파다닥	クジマ歌えば家ほろろ	쿠지마 노래하면 집이 파다닥		
 new	TVA	AN-b0d4a30a391dbec3b3	레플리카도, 사랑을 한다.	レプリカだって、恋をする。	레플리카도, 사랑을 한다.		
-new	TVA	AN-b2117c9828c6bc795c	꼬마 고질라의 역습 시즌 4	ちびゴジラの逆襲 シーズン4	꼬마 고질라의 역습 시즌 4		
+new	TVA	AN-b2117c9828c6bc795c	꼬마 고질라의 역습 시즌 4	ちびゴジラの逆襲 シーズン4	치비 고지라의 역습	치비 고지라의 역습 | 꼬마 고질라의 역습	
 new	TVA	AN-b2e80920934287fe7f	고스트 콘서트: missing Songs	ゴーストコンサート: missing Songs	고스트 콘서트: missing Songs		
 new	OVA	AN-b6f036408bacd94c2c	전생 악녀의 흑역사 OAD	転生悪女の黒歴史 第18巻 オリジナルアニメ	전생 악녀의 흑역사 OAD		
 new	TVA	AN-b6f60ee47130e26fd7	메이드 양은 먹기만 할 뿐	メイドさんは食べるだけ	메이드 양은 먹기만 할 뿐		
 new	TVA	AN-b7000af162f212529f	엉덩이 탐정 10기	おしりたんてい(第10シリーズ)	엉덩이 탐정		
 new	TVA	AN-c10e910ea49b8866a3	키리오 팬클럽	霧尾ファンクラブ	키리오 팬클럽		
 new	TVA	AN-c11047dd5965b09197	카난 님은 초보 악마	カナン様はあくまでチョロい 第1期	카난 님은 초보 악마		
-new	극장판	AN-c3532adcfef2025f6b	걸즈 앤 판처 좀 더 러브러브 작전입니다! 제4막	ガールズ＆パンツァー もっとらぶらぶ作戦です！ 第4幕	걸즈 앤 판처	걸즈 앤 판처 | 걸판 | 걸즈앤판처 | GuP	
+new	극장판	AN-c3532adcfef2025f6b	걸즈 앤 판처 좀 더 러브러브 작전입니다! 제4막	ガールズ＆パンツァー もっとらぶらぶ作戦です！ 第4幕	걸즈 앤 판처	걸즈 앤 판처 | 걸판 | 걸즈앤판처 | GuP | GIRLS und PANZER | 걸즈 & 판처	
 new	TVA	AN-c65aae507b951d8f30	오타쿠에게 상냥한 갸루는 없다?!	オタクに優しいギャルはいない！？	오타쿠에게 상냥한 갸루는 없다?!		
 continuing	TVA	AN-c9be80b870c52c90e1	야미시바이 16기	闇芝居 十六期	야미시바이	야미시바이 | 闇芝居	
 new	ONA	AN-caff95f9c00a26c38f		不死身な僕の日常 シーズン3	不死身な僕の日常 シーズン3		
 new	TVA	AN-cc7de7cced6f88a513	초3 아시베 QQ 고마짱	小3アシベ QQゴマちゃん	초3 아시베 QQ 고마짱		
 new	극장판	AN-ccb74b0fafeac27bbc	신 극장판 개구리 중사 케로로: 부활하고 바로 퍼렁별 멸망의 위기입니다!	新劇場版☆ケロロ軍曹 復活して速攻地球滅亡の危機であります！	신 극장판 개구리 중사 케로로: 부활하고 바로 퍼렁별 멸망의 위기입니다!		
 new	TVA	AN-ccf0c0e87ebe2bfbdf	아카네 이야기	あかね噺 第1期	아카네 이야기		
-new	극장판	AN-ccf7682b58543f9e36	극장판 모노노케: 뱀의 저주	劇場版 モノノ怪 蛇神	극장판 모노노케: 뱀의 저주		
+new	극장판	AN-ccf7682b58543f9e36	극장판 모노노케: 뱀의 저주	劇場版 モノノ怪 蛇神	모노노케	모노노케	
 new	극장판	AN-cd3d1830562943e7ae	러브 라이브! 하스노소라 여학원 스쿨 아이돌 클럽 Bloom Garden Party	ラブライブ！蓮ノ空女学院スクールアイドルクラブ Bloom Garden Party	러브 라이브!	러브 라이브! | 럽라 | 러브라이브 | Love Live	
 new	TVA	AN-d1251bad3a0035544a	자동판매기로 다시 태어난 나는 미궁을 방랑한다 3rd Season	自動販売機に生まれ変わった俺は迷宮を彷徨う3rd season	자동판매기로 다시 태어난 나는 미궁을 방랑한다		
 new	TVA	AN-d20c9e44c9b0828711	황천의 츠가이	黄泉のツガイ 第1期	황천의 츠가이		

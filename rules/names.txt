@@ -91,7 +91,7 @@ PSYCHO-PASS|PSYCHO-PASS,サイコパス|사이코패스,사패,Psycho Pass
 나만이 없는 거리|僕だけがいない街|나없거,Erased
 나 혼자만 레벨업|俺だけレベルアップな件|나혼렙,Solo Leveling
 카우보이 비밥|カウボーイビバップ|비밥,Cowboy Bebop
-걸즈 앤 판처|ガールズ&パンツァー|걸판,걸즈앤판처,GuP
+걸즈 앤 판처|ガールズ&パンツァー|걸판,걸즈앤판처,GuP,GIRLS und PANZER,걸즈 & 판처
 빙과|氷菓|빙과,Hyouka
 치하야후루|ちはやふる|치하야후루,Chihayafuru
 킹덤|キングダム|킹덤,Kingdom
