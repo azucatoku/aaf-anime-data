@@ -1,85 +1,58 @@
 # a.a.f · 일본 애니메이션 카탈로그
 
-일본 애니메이션을 연도와 판본별로 찾고 한국어 글에 쓸 이름·날짜·제작 크레딧의 근거를 확인하는 공개 데이터입니다. 2000년 이후 작품을 우선 검토하며 이전 작품도 수록합니다.
+일본 애니메이션의 한국어 제목, 원제, 공개일, 제작사, 장르를 근거 링크와 함께 정리한 공개 목록입니다. 2000년 이후 작품을 먼저 다듬고 있고 그 이전 작품도 있습니다. 지금 몇 편인지는 [manifest.json](manifest.json)의 `rows`, 빈칸이 얼마나 남았는지는 [coverage.json](data/coverage.json)에 있습니다.
 
-**[AI 연결 및 글쓰기](AI.md) · [전체 CSV](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/data/catalog.csv) · [최신 집계](manifest.json) · [출처와 이용 조건](SOURCES.md)**
+**[AI에게 시키기](AI.md) · [전체 CSV](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/data/catalog.csv) · [규칙](RULES.md) · [출처와 이용 조건](SOURCES.md) · [버전별 기록](HISTORY.md)**
 
-## 2.6 TVA 국내 표기 대조
+## 찾기
 
-2026년 12월 14일 기준 **16,178개 판본**을 수록했습니다. [2.5](HISTORY.md)에서 국내 표기가 비어 있던 2000년 이후 TVA 911건 중 **326건**에 이름을 추가했습니다. 이전과 같은 5,991건을 대상으로 계산했습니다.
-
-| 범위 | 판본 수 | 국내 표기 | 수록률 | 임시안만 있음 |
-|---|---:|---:|---:|---:|
-| 2000년 이후 TVA | 5,991 | 5,406 | 90.24% | 585 |
-| 2015년 이후 TVA | 3,124 | 2,986 | 95.58% | 138 |
-| 2020년 이후 TVA | 1,730 | 1,699 | 98.21% | 31 |
-| 2025년 이후 TVA | 572 | 569 | 99.48% | 3 |
-| 2000년 이후 모든 형식 | 10,766 | 7,035 | 65.34% | 585 |
-| 전 연대 | 16,178 | 7,511 | 46.43% | 585 |
-
-이번 추가분은 정식 유통·방송 A 4건, 기관 자료 B 2건, 통칭·한국어 자료 C 320건입니다. 자료 표기 248건과 기수 70건·판본 8건을 편집한 이름을 [911건 대조표](changes/tva-2.6.csv)에서 구분합니다. 편집한 이름은 모두 C입니다.
-
-시작 연도를 포함하며, 공개 여부나 제작국이 미확인인 후보도 집계합니다. 2000년 이후 TVA 전체의 국내 표기는 A 410건, B 8건, C 4,988건입니다. 국내에서 쓰는 영문명은 보존합니다. [임시안](data/ko-review.csv)은 수록률에서 제외합니다. [형식별 집계](data/coverage.json)에서 등급과 편집 표기를 확인할 수 있습니다.
-
-누적된 기수·판본 편집명 165건을 제외하면 2000년 이후 TVA의 국내 표기는 **5,241건(87.48%)**입니다. 2015년 이후 집계는 포켓몬스터 XY 특별편 Act3의 [방송일 정정](SOURCES.md)으로 1건 늘었습니다.
-
-## 판본과 시리즈 검색
-
-**[한국어 약칭·영문명 찾기](index/aliases.tsv) · [분기별 목록](index/quarters/) · [시리즈·중복·편성 규칙](RULES.md)**
-
-원장과 추가 판본의 전체 ID 18,823개를 검색 대상 16,178개, [대표 ID로 연결한 기록](data/merges.tsv) 2,006개, [제외·보류 이력](data/excluded.tsv) 639개로 구분합니다. 이력에는 기존 별칭 ID 2개가 있어 실제로 제외한 판본 수는 637건입니다. 사유별 집계는 [manifest.json](manifest.json)의 `excluded_works`를 확인하세요.
-
-| 예시 | 조회 방법 |
-|---|---|
-| 내청코 TV 3기와 OVA 3편 | [시리즈 AS-9ecbbe624ad4aac8cc](index/series/9e.json) 또는 `python aaf.py series 내청코` |
-| 2013년 2분기 TV 신작 | [2013Q2 색인](index/quarters/2013Q2.tsv)에서 new와 TVA로 필터 |
-| 같은 분기에 계속 방영된 TV 작품 | 같은 파일에서 continuing과 TVA로 필터 |
-| 이전 ID로 대표 판본 찾기 | [이전 ID 색인](data/redirects.json) 또는 기존 get 명령 |
-
-## 원하는 자료 고르기
-
-| 용도 | 파일 | 읽는 법 |
-|---|---|---|
-| 작품 목록, 표 계산 | [catalog.csv](data/catalog.csv) | 한글 열 이름, UTF-8 BOM. 복수값은 ` | `로 구분 |
-| AI 검색·가공 | [catalog.jsonl](data/catalog.jsonl) | 한 줄에 판본 하나. 정확한 문자열과 출처는 이 파일을 기준으로 사용 |
-| 작은 파일만 조회 | [연도별 색인](index/years/) | 연도 TSV에서 ID를 찾고 ID의 첫 세 자리로 상세 JSON 조회 |
-| 기존 bangumi-data 연동 | [한국어 추가판과 별도 색인](bangumi/) | 일본어 원제 행에 한국어명과 근거를 연결한 별도 편성 자료. 작품 목록과 합산 금지 |
-| 편집 규칙 | [출처 우선순위](rules/source-priority.csv) · [장르 표기](rules/genre-aliases.csv) · [외부 분류](rules/genre-map.csv) | 표기 충돌과 복합 장르 처리 |
-
-연도나 원제가 없는 자료는 별도 관리합니다. 제작국, 실제 공개 여부와 시리즈 연결에는 검토 중인 후보가 있습니다. 원장 발췌와 편성 원본은 중복을 포함하므로 일반 검색과 집계는 catalog 파일을 사용하세요.
-
-## 검색해 보기
-
-Python 3.11 이상으로 실행합니다. 별도 패키지나 API 키는 필요 없습니다.
+Python 3.11 이상만 있으면 됩니다.
 
 ```sh
-git clone https://github.com/azucatoku/aaf-anime-data.git
-cd aaf-anime-data
-python aaf.py search "장송의 프리렌" --year 2023
+python aaf.py search "장송의 프리렌"
+python aaf.py search --quarter 2025Q4 --format TVA --all
 python aaf.py series 내청코 --all
-python aaf.py search --quarter 2013Q2 --format TVA --status new --all
-python aaf.py search --quarter 2013Q2 --format TVA --status continuing --all
-python aaf.py search --year 2024 --format TVA --genre 코미디 --limit 5
-python aaf.py get AN-0681a4ed1eab16e3d3
 python aaf.py brief AN-0681a4ed1eab16e3d3
 ```
 
-## 작품과 근거를 읽는 법
+## 새 작품 추가
 
-- `id`는 판본을 연결하는 키입니다. 재방송과 동일 판본의 온라인 재공개는 새 작품으로 세지 않습니다. 리메이크와 시즌은 원제·매체·회차 범위를 함께 대조합니다. 날짜는 연도, 연월, 일자 중 알려진 정밀도까지 기록합니다. `quarter`는 달력 기준 분기 후보입니다. 영화제 최초 상영 근거와 일본 일반 개봉은 각각 `premiere`, `japan_theatrical`에서 확인하세요.
-- `format`은 TVA, OVA, ONA, 극장판, TV 스페셜, 행사, 기타 상영, MV, CM 등을 구별합니다. `detail`에는 세부 유형이 들어갑니다. 상충하는 자료는 판정 보류로 남깁니다.
-- `ko`는 대표명 하나, `aliases`는 다른 한국어 표기, `original`은 원제, `english`는 영어 표기입니다. `related_ko`는 원작·관련작 검색에만 사용합니다. 중국어 번역 필드는 배포하지 않습니다.
-- `grades`의 A는 같은 판본의 공식·직접 근거, B는 기관 등 보조 근거, C는 자동 연결·통칭 후보입니다. 개별 대조는 수동으로 대조한 값입니다. 등급은 필드별로만 적용합니다. 미확인·보류 또는 빈 값은 부재가 입증됐다는 의미가 없습니다.
-- `studios`는 애니메이션 제작, `committee`는 제작위원회, `companies`는 역할을 한정하지 않은 제작 관련사입니다. `grades.companies`는 관련사에 적용됩니다. 제작 역할은 `sources.credits`에서 대조하세요.
-- `genres`와 `genre_codes`는 표준 장르와 코드입니다. 코메디는 **코미디**로 통일합니다. 러브 코미디가 명시되면 기본 장르는 로맨스와 코미디, `subgenres`는 러브 코미디로 기록합니다. 두 장르가 각각 있으면 세부 장르를 추론하지 않습니다. 범죄 스릴러도 이 규칙을 따릅니다. 청춘 코미디의 청춘은 `themes`로 분리합니다.
-- `sources.records`는 원본 키, `work`는 작품 참고 링크, `ko`, `credits`, `genres`는 항목별 근거입니다. `sources.date`는 출처 코드나 URL입니다. [출처표](SOURCES.md)와 대조하세요. 표에서 수식처럼 읽힐 문자열은 앞에 작은따옴표를 붙일 수 있습니다.
+TV 작품은 방영을 시작하면 자동으로 들어옵니다. 빠진 극장판, OVA 같은 작품만 넣습니다.
 
-## 관리와 갱신
+```sh
+git pull
+python aaf.py add "일본어 원제" --date 2026-11-20 --format OVA --link "공식 사이트 주소" --ko "한국어 제목" --ko-link "한국어 제목을 확인한 주소"
+```
 
-[GitHub Actions](https://github.com/azucatoku/aaf-anime-data/actions/workflows/refresh.yml)가 매월 4일 한국 시간 오전 11시 37분에 최신 배포 및 라이선스 표시를 점검합니다. 1·4·7·10월에는 편성과 새 작품 후보도 반영합니다. 수동 실행은 어느 달이든 전체 갱신을 시도합니다. 결과는 [점검 기록](upstream.json)과 [변경 목록](changes/)에 남습니다.
+- `--format`은 TVA, 극장판, OVA, ONA, "TV 스페셜" 가운데 하나입니다.
+- 한국어 제목을 모르면 `--ko`와 `--ko-link`를 뺍니다. 지어내지 않습니다.
 
-기존 판본의 검토 결과를 유지하고, 새 편성은 기준일이 지난 뒤 후보로 추가합니다. 원본 수정·누락과 유사 제목은 검토 대상으로 남깁니다. 한국어 정식명·장르·제작사와 타 출처 보강은 별도로 대조해 반영합니다. 단일 편성 자료에는 미수록 작품이 있을 수 있습니다. 스키마·라이선스 이상과 대량 변동, 테스트 실패 시 자동 배포하지 않습니다.
+## 한국어 제목 고치기
 
-로컬에서 `python build.py health`로 원본을 확인하고 `python build.py update`로 갱신합니다. 편집 규칙을 수정한 뒤에는 `python build.py index --as-of YYYY-MM-DD`와 `python test_catalog.py`를 실행합니다. 기존 ID와 근거는 보존하고 수정 내용은 Git 이력에 남겨 주세요.
+```sh
+git pull
+python aaf.py title AN-0681a4ed1eab16e3d3 "새 제목" --link "제목을 확인한 주소"
+```
 
-원자료에 **bangumi-data** ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), Wikidata, 미디어예술 데이터베이스, Anilogia, しょぼいカレンダー 등을 사용했습니다. 재배포 시 [출처와 변경 내역](SOURCES.md) 및 해당 고지를 함께 확인하세요.
+두 명령 모두 검색 파일을 다시 만들고 검사까지 합니다. 문제가 있으면 이유를 알려 주고 원래대로 되돌립니다. 성공하면 올립니다.
+
+```sh
+git add -A
+git commit -m "무엇을 고쳤는지"
+git push
+```
+
+## 자동 갱신
+
+[GitHub Actions](https://github.com/azucatoku/aaf-anime-data/actions/workflows/refresh.yml)가 매월 4일에 새로 방영을 시작한 작품을 넣고 검사한 뒤 올립니다. 실패하면 목록은 그대로 두고 이 저장소의 Issues에 알립니다. 원자료에서 제목이나 날짜가 바뀐 작품은 자동으로 고치지 않고 [변경 목록](changes/)에 적습니다.
+
+## 파일
+
+| 폴더 | 내용 |
+|---|---|
+| `data/` | 전체 목록(CSV, JSONL), 합치거나 제외한 기록 |
+| `index/` | 연도, 분기, 시리즈, 작품별로 나눈 작은 파일 |
+| `rules/` | 사람이 정한 제목과 판본, 필드별 근거 |
+| `bangumi/` | 원자료 bangumi-data에 한국어를 더한 판 |
+
+`data/`, `index/`, `bangumi/`는 만들어진 파일이라 직접 고치면 사라집니다.

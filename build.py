@@ -138,7 +138,7 @@ def index(asof):
     write(ROOT/'data/coverage.json',json.dumps(coverage(records,asof),indent=2,ensure_ascii=False,sort_keys=True)+'\n')
     files+=['rules/ko-proposals.json','rules/ko-preferences.json','data/coverage.json','rules/fields.json','rules/genre-aliases.csv','rules/source-priority.csv']
     files+=['rules/curation.json','rules/titles.tsv','data/excluded.tsv']
-    report=dict(schema='2.6',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
+    report=dict(schema='2.7',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
         source_rows=len(raw),additions=len(records)+len(redirects)+len(excluded)-len(raw),
         excluded=len(excluded),excluded_works=dict(Counter(r['reason'] for w,r in excluded.items() if w==r['source_id'])),
         merged=len(redirects),needs_review=len(review),

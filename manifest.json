@@ -1649,7 +1649,7 @@
   },
   "raw": "https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main",
   "rows": 16178,
-  "schema": "2.6",
+  "schema": "2.7",
   "series_index": "index/series/{first_2_hex_after_AS-}.json",
   "sha256": {
     "bangumi/bangumi-ko.json": "e0fe36ae208dfc3d836a947d9aab38c83161d6a3491b7e4c824d33233b986cea",
