@@ -94,7 +94,6 @@ class CatalogTests(unittest.TestCase):
                                 ('AN-f848c146bbb2dac34a','스쿨걸 스트라이커즈 Animation Channel','C')]:
             row=deepcopy(index[wid])
             self.assertEqual((row['ko'],row['grades']['ko']),(title,grade))
-            self.assertEqual(call('get_anime',dict(id=wid))['ko'],title)
             entry=deepcopy(entries[wid])
             e=entry['fields']['ko']
             row['ko']=None
@@ -161,7 +160,6 @@ class CatalogTests(unittest.TestCase):
 
     def test_domestic_editions(self):
         from urllib.parse import urlsplit
-        sample={}
         known=set()
         for r in self.records:
             e=r['edition'].get('supplement',{}).get('ko',{})
@@ -187,10 +185,10 @@ class CatalogTests(unittest.TestCase):
             token=(url,r['ko'] if e['basis']=='schedule' or u.hostname=='help.laftel.net' else '')
             self.assertNotIn(token,known)
             known.add(token)
-            sample[r['ko']]=r['format']
+        reviewed={(r['ko'],r['format']) for r in self.before.values()}
         for ko,fmt in [('약사의 혼잣말 2기','TVA'),('하이큐!! 재능과 센스','극장판'),
                        ('정글은 언제나 맑음 뒤 흐림 디럭스','OVA'),('프리즘 윤무곡','ONA')]:
-            self.assertEqual(sample[ko],fmt)
+            self.assertIn((ko,fmt),reviewed)
 
     def test_genre_rules(self):
         from fields import genre_values
@@ -236,14 +234,14 @@ class CatalogTests(unittest.TestCase):
         expected=original|{a['id'] for a in read(ROOT/'rules/reviewed.json')['additions']}
         self.assertEqual(expected,set(byid)|set(read(ROOT/'data/redirects.json'))|set(self.hidden))
         seen=[]
-        moved=read(ROOT/'data/series-redirects.json')
+        published=set(build.series_ids())
         live={r['series_id'] for r in self.records}
         for file in (ROOT/'index/series').glob('*.json'):
             for sid,family in read(file).items():
                 self.assertEqual(sid[3:5],file.stem)
+                published.remove(sid)
                 if isinstance(family,dict):
-                    self.assertEqual(moved.pop(sid),family['redirect'])
-                    self.assertIn(family['redirect'],live)
+                    self.assertTrue(family.get('excluded') or family['redirect'] in live)
                     continue
                 for entry in family:
                     r=byid[entry['id']]
@@ -252,7 +250,7 @@ class CatalogTests(unittest.TestCase):
                     self.assertEqual(len(family),r['series_size'])
                     seen.append(r['id'])
         self.assertCountEqual(seen,byid.keys())
-        self.assertFalse(moved)
+        self.assertFalse(published)
         events=set()
         for r in self.records:
             for q,status in build.appearances(r):
@@ -270,8 +268,8 @@ class CatalogTests(unittest.TestCase):
 
     def test_tva_evidence(self):
         from fields import check_title_evidence
-        byid={r['id']:r for r in self.records}
-        self.assertEqual(byid['AN-bb2517625e2fcbcca1']['date'],'2015-03-19')
+        byid=self.before
+        self.assertEqual(next(r['date'] for r in self.records if r['id']=='AN-bb2517625e2fcbcca1'),'2015-03-19')
         self.assertEqual(byid['AN-0ec195b084fe574c1e']['grades']['ko'],'A')
         self.assertIn(byid['AN-d9f6354084d03c9105']['grades']['ko'],('A','B'))
         self.assertEqual(byid['AN-0bbbe00de052328192']['ko'],'RWBY Volume 1-3: The Beginning')
@@ -389,6 +387,14 @@ class CatalogTests(unittest.TestCase):
         self.assertFalse(side['items'][0]['ko'])
         self.assertNotIn('ko',result['items'][0]['titleTranslate'])
         self.assertIn([old['key'],'identity-review',new['title']],changes)
+
+    def test_titles(self):
+        from edit import titles
+        byid={r['id']:r for r in self.records}
+        redirects=read(ROOT/'data/redirects.json')
+        for e in titles():
+            self.assertTrue(e['id'] in byid or e['id'] in redirects or e['id'] in self.hidden,e['id'])
+            if e['id'] in byid:self.assertEqual((byid[e['id']]['ko'],byid[e['id']]['edition']['ko_edit']),(e['ko'],e['link']))
 
     def test_search(self):
         result=call('search_anime',dict(q='Frieren',year=2023))

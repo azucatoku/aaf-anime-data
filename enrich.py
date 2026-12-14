@@ -106,7 +106,16 @@ def duplicates(rows,manual):
             rows[current]['merged_ids'].append(old)
     return {w:r for w,r in rows.items() if w not in redirects},redirects,reason,review
 
-def series(records,facts,known={}):
+def series(records,facts,anchors=None,redirects={},known={}):
+    """Group editions. anchors maps every published series ID to one work that keeps it."""
+    anchors={} if anchors is None else anchors
+    now=lambda w:redirects.get(w,w)
+    holder={}
+    for n,(sid,w) in enumerate(anchors.items()):
+        if now(w) not in records:
+            # That work was excluded, so another work of the series takes over.
+            w=anchors[sid]=next((x for x,s in known.items() if s==sid and now(x) in records),w)
+        holder.setdefault(now(w),(n,sid))
     rules={}
     for line in (RULE/'names.txt').read_text(encoding='utf8').splitlines():
         if not line or line.startswith('#'):continue
@@ -151,18 +160,13 @@ def series(records,facts,known={}):
                 token=min(keys,key=lambda t:(-len(owners[t]),t))
                 assigned[w]=(token,token.split('/')[0])
     groups=defaultdict(list)
-    published=set(known.values())
     for w,r in records.items():
         token,method=assigned.get(w,('single/'+w,'single'))
         groups[token].append(r)
-    used=set()
     for token,items in groups.items():
         items.sort(key=first)
-        # Keep the published ID when a sequel or a new rule changes the evidence behind a group.
-        votes=Counter(known[w] for r in items for w in (r['id'],*r['merged_ids']) if w in known)
-        sid=next((s for s,_ in votes.most_common() if s not in used),None) or 'AS-'+digest(token)
-        if sid in used or sid in published and sid not in votes:sid='AS-'+digest(token+'/'+items[0]['id'])
-        used.add(sid)
+        sid=min((holder[r['id']] for r in items if r['id'] in holder),default=(0,'AS-'+digest('single/'+items[0]['id'])))[1]
+        anchors.setdefault(sid,items[0]['id'])
         label,aliases=labels.get(token,(items[0]['ko'] or items[0]['original'],[]))
         common=seq([label,*aliases]) if token in labels else []
         for r in items:
@@ -272,7 +276,8 @@ def prepare(raw):
 def apply_titles(records,redirects):
     """Titles the editor decided. They come last, so no automatic source can replace them."""
     from edit import titles
-    for e in titles():
+    # After a merge the current work's own title wins over the one kept under an old ID.
+    for e in sorted(titles(),key=lambda e:e['id'] not in redirects):
         r=records.get(redirects.get(e['id'],e['id']))
         if not r:continue
         r['aliases']=seq(a for a in [r['ko'],*r['aliases']] if a!=e['ko'])
@@ -283,12 +288,12 @@ def apply_titles(records,redirects):
             if not r['edition']['supplement']:del r['edition']['supplement']
         r['edition']['ko_edit']=e['link']
 
-def enrich(raw,feed,sides,asof,known={}):
+def enrich(raw,feed,sides,asof,anchors=None,known={}):
     from curation import curate
     lookup=read(RULE/'lookup.json')
     records,redirects,reason,review=prepare(raw)
     excluded,review=curate(records,redirects,reason,review,read(RULE/'curation.json'))
     apply_titles(records,redirects)
-    groups=series(records,lookup['records'],known)
+    groups=series(records,lookup['records'],anchors,redirects,known)
     broadcast(records,lookup,feed,sides,read(RULE/'parts.json'),redirects,asof)
     return sorted(records.values(),key=lambda r:(r['year'],r['id'])),redirects,reason,review,groups,excluded

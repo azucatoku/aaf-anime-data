@@ -84,7 +84,9 @@ def get_series(id,limit=20,offset=0):
     if id.startswith('AN-'):id=record(id)['series_id']
     if not re.fullmatch('AS-[0-9a-f]{18}',id):raise ValueError('Expected AN or AS ID')
     members=read(ROOT/f'index/series/{id[3:5]}.json').get(id)
-    if isinstance(members,dict):return get_series(members['redirect'],limit,offset)
+    if isinstance(members,dict):
+        if 'excluded' in members:raise ValueError(f"Excluded {id} ({members['excluded']}) — see data/excluded.tsv")
+        return get_series(members['redirect'],limit,offset)
     if not members:raise ValueError('Unknown series')
     results=[]
     for member in members[offset:offset+limit]:

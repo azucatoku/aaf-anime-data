@@ -8,6 +8,7 @@ from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parent
 DATA=ROOT/'data/catalog.jsonl'
 SOURCE=ROOT/'data/source.jsonl'
+SERIES=ROOT/'data/series-ids.tsv'
 BG=ROOT/'bangumi'
 REPO='https://github.com/bangumi-data/bangumi-data'
 RAW='https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main'
@@ -56,31 +57,22 @@ def appearances(r):
 def summary(r):
     return {k:r[k] for k in ('id','year','date','format','ko','original','series_id','series_name','listing')}
 
-def series_redirects(known,records,redirects):
-    """Every published series ID keeps leading to the group that now holds its works."""
-    path=ROOT/'data/series-redirects.json'
-    old=read(path) if path.exists() else {}
-    current={r['id']:r['series_id'] for r in records}
-    votes=defaultdict(Counter)
-    for w,sid in known.items():
-        target=current.get(redirects.get(w,w))
-        if target:votes[sid][target]+=1
-    live=set(current.values())
-    moved={sid:c.most_common(1)[0][0] for sid,c in votes.items() if sid not in live}
-    return {sid:moved.get(t,t) for sid,t in {**old,**moved}.items() if sid not in live}
+def series_ids():
+    """Every series ID ever published and the work that keeps it. Rows are only added."""
+    with SERIES.open(encoding='utf8',newline='') as f:return {r['id']:r['work'] for r in csv.DictReader(f,delimiter='\t')}
 
 def index(asof):
     date.fromisoformat(asof)
     from enrich import enrich
     raw=list(rows(SOURCE))
-    known={w:r['series_id'] for r in rows() for w in (r['id'],*r['merged_ids'])}
-    records,redirects,why,review,groups,excluded=enrich(raw,read(BG/'bangumi-ko.json'),read(BG/'ko-overlay.json'),asof,known)
+    known={r['id']:r['series_id'] for r in rows()}
+    anchors=series_ids()
+    records,redirects,why,review,groups,excluded=enrich(raw,read(BG/'bangumi-ko.json'),read(BG/'ko-overlay.json'),asof,anchors,known)
     columns='id reason source_id year date format original ko refs'.split()
     table(ROOT/'data/excluded.tsv',columns,([excluded[w][k] for k in columns] for w in sorted(excluded)),'\t')
     write(DATA,''.join(dump(r)+'\n' for r in records))
     write(ROOT/'data/redirects.json',dump(redirects)+'\n')
-    moved=series_redirects(known,records,redirects)
-    write(ROOT/'data/series-redirects.json',dump(moved)+'\n')
+    table(SERIES,['id','work'],anchors.items(),'\t')
     table(ROOT/'data/merges.tsv',['old_id','canonical_id','basis'],([a,b,why[a]] for a,b in sorted(redirects.items())),'\t')
     table(ROOT/'data/review.tsv',['date','format','title','reason','ids'],(v[:4]+[v[4:]] for v in review),'\t')
     quarters=defaultdict(list)
@@ -88,10 +80,14 @@ def index(asof):
     aliases=[]
     for group in groups.values():
         sid=group[0]['series_id']
+        if sid in families[sid[3:5]]:raise ValueError('Two series share '+sid)
         families[sid[3:5]][sid]=[summary(r) for r in group]
         terms=sorted({term for r in group for term in r['search_aliases']})
         if terms:aliases.append([sid,group[0]['series_name'],len(group),terms])
-    for old,sid in moved.items():families[old[3:5]][old]=dict(id=old,redirect=sid)
+    current={r['id']:r['series_id'] for r in records}
+    for sid,w in anchors.items():
+        target=current.get(redirects.get(w,w))
+        if target!=sid:families[sid[3:5]][sid]=dict(id=sid,redirect=target) if target else dict(id=sid,excluded=excluded[w]['reason'])
     table(ROOT/'index/aliases.tsv',['series_id','series_name','works','search_aliases'],sorted(aliases),'\t')
     for prefix in (f'{i:02x}' for i in range(256)):
         write(ROOT/f'index/series/{prefix}.json',dump(families[prefix])+'\n')
@@ -126,7 +122,7 @@ def index(asof):
            +[r['grades'].get('studios'),r['grades'].get('genres'),r['edition'].get('ko_proposal')] for r in records))
     meta=read(BG/'ko-overlay.json')['meta']
     files=['data/catalog.jsonl','data/catalog.csv','bangumi/bangumi-ko.json','bangumi/ko-overlay.json']
-    files+=['data/source.jsonl','data/redirects.json','data/series-redirects.json','data/merges.tsv','data/review.tsv','rules/lookup.json','rules/names.txt','rules/reviewed.json','rules/parts.json','index/aliases.tsv']
+    files+=['data/source.jsonl','data/redirects.json','data/series-ids.tsv','data/merges.tsv','data/review.tsv','rules/lookup.json','rules/names.txt','rules/reviewed.json','rules/parts.json','index/aliases.tsv']
     from fields import coverage
     pending=sorted((r for r in records if r['year']>=2000 and not r['ko']),
                    key=lambda r:(r['format']!='TVA',-r['year'],r['format'],r['date'] or '',r['id']))
@@ -210,13 +206,15 @@ def merge(source,old,previous,records,asof,tag,digest):
     active={r['id']:r for r in records}
     known=defaultdict(set)
     for r in records:known[norm(r['original']),r['year'],r['format']].add(r['id'])
+    manual={}
     for r in read(ROOT/'rules/reviewed.json')['additions']:
         known[norm(r['original']),int(r['date'][:4]),r['format']].add(r['id'])
+        manual[norm(r['original']),r['date'],r['format']]=r['id']
     changes=[[k,'missing',before[k][0]['ja']] for k in sorted(missing)]
     overlay=[];items=[];grades=Counter()
     for n,key,day,it in latest:
         oldrow,olditem=before.get(key,({},{}))
-        w=oldrow.get('work','AN-'+sha(('BG/'+key).encode())[:18])
+        w=oldrow.get('work') or manual.get((norm(it['title']),day,FORMAT[it['type']])) or 'AN-'+sha(('BG/'+key).encode())[:18]
         ko=oldrow.get('ko',[])
         conflict=False
         if olditem:
@@ -229,7 +227,7 @@ def merge(source,old,previous,records,asof,tag,digest):
         else:
             past=None
             changes.append([key,'new',it['title']])
-        if day<=asof and w not in active and (not olditem or past>old['meta'].get('as_of','9999')):
+        if day<=asof and w not in active and w not in manual.values() and (not olditem or past>old['meta'].get('as_of','9999')):
             identity=norm(it['title']),int(day[:4]),FORMAT[it['type']]
             if known[identity] or conflict:
                 changes.append([key,'possible-duplicate',it['title']])
