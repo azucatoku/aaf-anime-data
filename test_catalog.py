@@ -60,7 +60,8 @@ class CatalogTests(unittest.TestCase):
                 if k=='ko':
                     self.assertRegex(row[k],'[가-힣A-Za-z]')
                     if not re.search('[가-힣]',item['value']):
-                        self.assertIn(item['source'],('ko-service','ko-kobis','ko-common','aaf-review'))
+                        self.assertIn(item['source'],('ko-service','ko-kobis','ko-common','aaf-review',
+                                                      'ko-local','ko-institution','ko-lexicon','ko-usage'))
                     if item['value']!=row[k]:
                         self.assertEqual(row['edition']['ko_preference']['previous'],item['value'])
                     self.assertNotRegex(row[k],r'제작위원회|[{}]|\(\)|\(비디오 게임\)')
@@ -76,13 +77,38 @@ class CatalogTests(unittest.TestCase):
         for wid in ('AN-a5dd897ea4742c60de','AN-fd5da18f27801b833c','AN-4c47a3d3e2b8d28f47'):
             self.assertEqual(index[wid]['studios'],['WIT STUDIO','CloverWorks'])
 
+    def test_local_citations(self):
+        from fields import apply_fields
+        from copy import deepcopy
+        index={r['id']:r for r in self.records}
+        entries=read(ROOT/'rules/fields.json')['entries']
+        for wid,title,grade in [('AN-8d1ebfa83ea695345d','오카이모노 판다!','A'),
+                                ('AN-eeb4907ea4d0ec5bc3','무한전기 포트리스','B'),
+                                ('AN-f848c146bbb2dac34a','스쿨걸 스트라이커즈 Animation Channel','C')]:
+            row=deepcopy(index[wid])
+            self.assertEqual((row['ko'],row['grades']['ko']),(title,grade))
+            entry=deepcopy(entries[wid])
+            e=entry['fields']['ko']
+            row['ko']=None
+            e['rank']=4
+            self.assertRaises(ValueError,apply_fields,{wid:row},{wid:entry})
+            e['rank']='ABC'.index(grade)+1
+            e['urls']=['https://www.tving.com.example.org/contents/fake']
+            self.assertRaises(ValueError,apply_fields,{wid:row},{wid:entry})
+        self.assertEqual(index['AN-fb34a99be67b761b5e']['edition']['supplement']['ko']['notation'],'season')
+
     def test_korean_usage_and_readings(self):
         from fields import apply_proposals,apply_fields,apply_preferences
         from copy import deepcopy
         drafts=read(ROOT/'rules/ko-proposals.json')
         index={r['id']:r for r in self.records}
         with (ROOT/'data/ko-review.csv').open(encoding='utf-8-sig',newline='') as f:
-            pending=[r['작품ID'] for r in csv.DictReader(f)]
+            review=list(csv.DictReader(f))
+            self.assertTrue(all(r['확인사항'] for r in review))
+            pending=[r['작품ID'] for r in review]
+            for r in review:
+                if r['원제'].startswith('みんなのうた'):
+                    self.assertEqual(r['확인사항'],'프로그램과 개별 곡명')
         self.assertCountEqual(pending,[w for w,r in index.items() if r['year']>=2000 and not r['ko']])
         self.assertEqual(pending,sorted(pending,key=lambda w:index[w]['format']!='TVA'))
         for w,p in read(ROOT/'rules/ko-preferences.json').items():

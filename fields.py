@@ -2,16 +2,42 @@
 from collections import Counter,defaultdict
 import csv,json,re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 RULE=Path(__file__).resolve().parent/'rules'
 ORDER='ACT ADV ROM COM DRA FAN SF MYS THR HOR CRI SLI SPO HIS WAR MUS MCL SUP SUS PSY DOC WES DIS'.split()
 with (RULE/'genre-aliases.csv').open(encoding='utf-8-sig') as f:
     ALIAS={row['입력']:row for row in csv.DictReader(f)}
 SOURCES={
-    'ko':{'ko-anime','interwiki','aaf-review','ko-service','ko-film','ko-common','ko-kobis'},
+    'ko':{'ko-anime','interwiki','aaf-review','ko-service','ko-film','ko-common','ko-kobis',
+          'ko-local','ko-institution','ko-usage','ko-lexicon'},
     'studios':{'madb','syoboi','ja-credit','en-credit','official-staff'},
     'genres':{'ko-genre','ja-genre','ja-anime-category','aaf-review','en-genre','ko-service'}
 }
+LOCAL_SITES={
+    'programs.sbs.co.kr':'/enter/',
+    'www.tving.com':'/contents/', 'watcha.com':'/ko/contents/', 'www.netflix.com':'/kr/',
+    'tv.apple.com':'/kr/', 'www.disneyplus.com':'/ko-kr/', 'play.google.com':'/store/movies/',
+    'about.ebs.co.kr':'/', 'primary.ebs.co.kr':'/book/', 'www.animaxtv.co.kr':'/content/',
+    'www.skbroadband.com':'/newsroom/', 'pokemonkorea.co.kr':'/animation/',
+    'www.pokemonkorea.co.kr':'/animation/', 'new.pokemonkorea.co.kr':'/animation/',
+}
+INSTITUTIONS={'welcon.kocca.kr','www.kocca.kr','www.fbc.or.kr','world.kbs.co.kr'}
+LEXICONS={'zetawiki.com','seiyuu.fandom.com'}
+
+def check_title_evidence(wid,e):
+    """Check the primary citation and distinguish normalized labels from quoted titles."""
+    name=e['source']
+    url=urlsplit(e['urls'][0])
+    host=url.netloc
+    if (not host or (url.path in ('','/') and not url.query) or
+        (name=='ko-local' and (host not in LOCAL_SITES or not url.path.startswith(LOCAL_SITES[host]))) or
+        (name=='ko-institution' and host not in INSTITUTIONS) or
+        (name=='ko-lexicon' and host not in LEXICONS)):
+        raise ValueError('Check Korean title citation '+wid)
+    if 'notation' in e and (e['grade']!='C' or e['notation'] not in ('season','song')):
+        raise ValueError('Check editorial notation '+wid)
+
 def genre_values(tokens):
     tags={}
     sub=[];themes=[]
@@ -35,8 +61,9 @@ def apply_fields(records,entries=None):
             raise ValueError('Check changed edition '+wid)
         for field,e in entry['fields'].items():
             name=e['source']
-            expected={'ko-service':1 if field=='ko' else 2,'official-staff':2,'ko-kobis':2}.get(name,3)
-            grade='B' if name=='ko-kobis' else ('A' if expected<3 else 'C')
+            expected={'ko-service':1 if field=='ko' else 2,'official-staff':2,'ko-kobis':2,
+                      'ko-local':1,'ko-institution':2}.get(name,3)
+            grade='B' if name in ('ko-kobis','ko-institution') else ('A' if expected<3 else 'C')
             if name not in SOURCES[field] or e['rank']!=expected or e['grade']!=grade:
                 raise ValueError('Check priority '+wid)
             value=e['value']
@@ -44,8 +71,10 @@ def apply_fields(records,entries=None):
                 raise ValueError('Missing evidence '+wid)
             if r[field] and field!='ko':continue
             if field=='ko':
+                check_title_evidence(wid,e)
                 if not re.search('[가-힣]',value):
-                    if name not in {'ko-service','ko-kobis','ko-common','aaf-review'} or not re.search('[a-zA-Z]',value):
+                    if name not in {'ko-service','ko-kobis','ko-common','aaf-review','ko-local','ko-institution',
+                                    'ko-usage','ko-lexicon'} or not re.search('[a-zA-Z]',value):
                         raise ValueError('Need Korean usage evidence '+wid)
                 if name=='ko-common' and not e['urls'][0].startswith('https://namu.wiki/w/'):
                     raise ValueError('Missing Korean community citation '+wid)
@@ -65,7 +94,7 @@ def apply_fields(records,entries=None):
             r['grades'][field]=e['grade']
             link='credits' if field=='studios' else field
             r['sources'][link]=list(dict.fromkeys(e['urls']+r['sources'][link]))
-            evidence={k:e[k] for k in ('source','rank','urls','basis') if k in e}
+            evidence={k:e[k] for k in ('source','rank','urls','basis','notation') if k in e}
             if 'basis' in e:
                 if (field!='ko' or name!='ko-service' or
                     e['basis'] not in ('program','schedule','service')):
@@ -117,6 +146,9 @@ def coverage(records,asof):
         data['ko']['domestic_archive']=dict(Counter(
             proof['basis'] for r in items
             if 'basis' in (proof:=r['edition'].get('supplement',{}).get('ko',{}))))
+        data['ko']['notation']=dict(Counter(
+            proof['notation'] for r in items
+            if 'notation' in (proof:=r['edition'].get('supplement',{}).get('ko',{}))))
         proposals=sum(bool(r['edition'].get('ko_proposal')) for r in items)
         data['ko'].update(proposals=proposals,with_proposals=data['ko']['filled']+proposals,
                           preferred_latin=sum('ko_preference' in r['edition'] for r in items),

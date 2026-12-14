@@ -17,6 +17,16 @@ def read(path):return json.loads(path.read_bytes())
 def dump(x):return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
 def sha(b):return hashlib.sha256(b).hexdigest()
 def norm(t):return re.sub(r'\s+','',unicodedata.normalize('NFKC',t).casefold())
+def review_hint(r):
+    """Research hints based on title tokens, never a format or identity decision."""
+    title=norm(r['original'])
+    if title.startswith('みんなのうた'):return '프로그램과 개별 곡명'
+    if re.search(r'総集|特別|スペシャル|セレクション|ダイジェスト|special|[\[「(]sp\b',title):
+        return '본편과 특별 편성 구분'
+    if re.search(r'第?\d+(?:期|シリーズ|シーズン)|season\d+|シーズン\d+',title):
+        return '원판과 국내 기수 대조'
+    if r['listing']=='review' or not r['date']:return '판본과 공개 시점'
+    return '판본별 국내 사용례'
 def version(t):
     if not re.fullmatch(r'v\d+\.\d+\.\d+',t):raise ValueError('Missing or unexpected upstream version')
     return tuple(map(int,t[1:].split('.')))
@@ -99,13 +109,14 @@ def index(asof):
     from fields import coverage
     pending=sorted((r for r in records if r['year']>=2000 and not r['ko']),
                    key=lambda r:(r['format']!='TVA',-r['year'],r['format'],r['date'] or '',r['id']))
-    table(ROOT/'data/ko-review.csv','작품ID 연도 기준일자 형식 원제 한국어임시안 영문명 원자료ID 원자료 제작국판정 공개상태'.split(),
+    table(ROOT/'data/ko-review.csv','작품ID 연도 기준일자 형식 원제 한국어임시안 영문명 원자료ID 원자료 제작국판정 공개상태 확인사항'.split(),
           ([r['id'],r['year'],r['date'],r['format'],r['original'],r['edition'].get('ko_proposal'),
-            r['english'],r['sources']['records'],r['sources']['work'],r['country_status'],r['release_status']] for r in pending))
+            r['english'],r['sources']['records'],r['sources']['work'],r['country_status'],r['release_status'],
+            review_hint(r)] for r in pending))
     files.append('data/ko-review.csv')
     write(ROOT/'data/coverage.json',json.dumps(coverage(records,asof),indent=2,ensure_ascii=False,sort_keys=True)+'\n')
     files+=['rules/ko-proposals.json','rules/ko-preferences.json','data/coverage.json','rules/fields.json','rules/genre-aliases.csv','rules/source-priority.csv']
-    report=dict(schema='2.3',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
+    report=dict(schema='2.4',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
         source_rows=len(raw),additions=len(records)+len(redirects)-len(raw),merged=len(redirects),needs_review=len(review),
         families=sum(len(g)>1 for g in groups.values()),linked=sum(len(g) for g in groups.values() if len(g)>1),
         alias_rules=sum(bool(x) and not x.startswith('#') for x in (ROOT/'rules/names.txt').read_text(encoding='utf8').splitlines()),
