@@ -1,11 +1,9 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
-continuing	TVA	AN-06decc0cda1cd76ce4		まんが名作劇場 サザエさん（再）	사자에상		
 continuing	TVA	AN-a16f06556e04cf2055		まんが日本昔ばなし	まんが日本昔ばなし		
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
-continuing	TVA	AN-e893239bb6ef3f93c8		ドラえもん［新］	도라에몽	도라에몽 | Doraemon	
 continuing	TVA	AN-a41e8ae8eea8a73029	꾸러기 닌자 토리 (제1작)	忍者ハットリくん	꾸러기 닌자 토리 (제1작)		
 continuing	TVA	AN-13ff278b5419d54de6		パーマン（新）	파만 (제1작)		
-continuing	TVA	AN-3ffc64f6a1848f13ac		ゲゲゲの鬼太郎	게게게의 기타로		
+continuing	TVA	AN-3ffc64f6a1848f13ac		ゲゲゲの鬼太郎	ゲゲゲの鬼太郎		
 continuing	TVA	AN-8ebef64c800bbf5e72		ゲゲゲの鬼太郎 （第3作）	게게게의 기타로 제1시리즈 (60's)		
 continuing	TVA	AN-a079a5a1447627f5d8		プロゴルファー猿 （シリーズ）	プロゴルファー猿		
 continuing	TVA	AN-064abbfaf61d3057e1		聖闘士星矢	聖闘士星矢		
@@ -42,9 +40,8 @@ continuing	TVA	AN-58be22cf64818ac428		マシンロボ ぶっちぎりボトル�
 continuing	TVA	AN-6f12c6b11ab5932c27		北斗の拳2	北斗の拳2		
 new	OVA	AN-6fb8415bcf967be8ab	로보트 카니발	ロボットカーニバル	로보트 카니발		
 new	OVA	AN-706a4ff0d6b6817711		パンツの穴	パンツの穴		
-new	TVA	AN-76358d44110d3226c9		トランスフォーマー ザ☆ヘッドマスターズ	트랜스포머	트랜스포머 | トランスフォーマー	
+new	TVA	AN-76358d44110d3226c9		トランスフォーマー ザ☆ヘッドマスターズ	戦え!超ロボット生命体 トランスフォーマー		
 new	극장판	AN-790a4167070d460193		あいつとララバイ	あいつとララバイ		
-new	TVA	AN-80eea5e82949e49655		トランスフォーマー ザ・ヘッドマスターズ	戦え!超ロボット生命体 トランスフォーマー		
 continuing	TVA	AN-83dba20b3b4cb1b9e8		機甲戦記ドラグナー	機甲戦記ドラグナー		
 new	TVA	AN-8da7e663286f1fc672		SLIPPY DANDY	SLIPPY DANDY		
 continuing	TVA	AN-96cdedf54c6802f6a5		マシンロボ ぶっちぎりバトルハッカーズ	マシンロボ ぶっちぎりバトルハッカーズ		
@@ -52,7 +49,6 @@ new	OVA	AN-97b77a275c0dbb3b65		破邪大星ダンガイオー	破邪大星ダン
 continuing	TVA	AN-996978131a6eefac49		きまぐれオレンジ☆ロード	きまぐれオレンジ★ロード[少年ジャンプまつり]		
 new	극장판	AN-a039e59de12f739c69	미궁 이야기	迷宮物語	미궁 이야기		
 new	OVA	AN-a1fe3e4980bb19b199		TO-Y	TO-Y		
-new	TVA	AN-aa4b7ce9f27393ff62		みんなのうた「いじわる天気」	みんなのうた「いじわる天気」		
 new	극장판	AN-af2dd8f793796e1f7c		うる星やつら 夢の仕掛人、因幡くん登場! ラムの未来はどうなるっちゃ!?	시끌별 녀석들		
 new	극장판	AN-b094ba13c8c6f85962		チロヌップのきつね	チロヌップのきつね		
 continuing	TVA	AN-b137751266cc4c2c04		シティーハンター	シティーハンター		
@@ -61,7 +57,6 @@ new	극장판	AN-c1a4527d937c8aecc4		ドラゴンボール 魔神城のねむり
 new	OVA	AN-c5899b416d19c0ba1d		LILY-C.A.T.	LILY-C.A.T.		
 continuing	TVA	AN-c64820e7b0e64abbd4		陽あたり良好!	陽あたり良好!		
 new	OVA	AN-d65327a89b0cb30315		がんばれ! キッカーズ ぼくたちの伝説	がんばれ! キッカーズ ぼくたちの伝説		
-new	TVA	AN-d7d29bcc6b7a1e7002		みんなのうた「バナナ村に雨がふる」	みんなのうた「バナナ村に雨がふる」		
 new	극장판	AN-d93dfdc2627bac68de		マップス 伝説のさまよえる星人たち	マップス 伝説のさまよえる星人たち		
 continuing	TVA	AN-e360a67fbf659a0255	작은 아씨들	愛の若草物語	작은 아씨들		
 continuing	TVA	AN-e382e88a5900d3ba9c		新メイプルタウン物語 パームタウン編	メイプルタウン物語		

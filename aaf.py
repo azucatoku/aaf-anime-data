@@ -12,6 +12,7 @@ def record(id):
     file=ROOT/f'index/works/{id[3:6]}.json'
     if file.exists() and (r:=read(file).get(id)):
         if 'redirect' in r:return dict(record(r['redirect']),requested_id=id)
+        if 'excluded' in r:raise ValueError(f"Excluded {id} ({r['excluded']}) — see data/excluded.tsv")
         return r
     raise ValueError('Unknown work ID')
 

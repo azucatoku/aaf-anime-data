@@ -1,11 +1,24 @@
 {
   "additions": 6,
-  "alias_records": 2493,
+  "alias_records": 2265,
   "alias_rules": 112,
   "as_of": "2026-12-14",
   "brand": "a.a.f",
   "coverage": "data/coverage.json",
-  "families": 2131,
+  "excluded": 639,
+  "excluded_works": {
+    "conflict": 3,
+    "import-review": 73,
+    "joint": 29,
+    "music": 449,
+    "promo": 7,
+    "recap": 23,
+    "regional": 33,
+    "repeat": 5,
+    "selection": 11,
+    "slot": 4
+  },
+  "families": 1744,
   "feed_grades": {
     "A": 55,
     "B": 6,
@@ -13,12 +26,12 @@
   },
   "feed_ko": 1825,
   "feed_rows": 8922,
-  "genres": 4962,
+  "genres": 4884,
   "guide": "AI.md",
-  "ko": 8313,
-  "linked": 7398,
-  "merged": 472,
-  "needs_review": 201,
+  "ko": 7185,
+  "linked": 6220,
+  "merged": 2006,
+  "needs_review": 4,
   "parts": 33,
   "quarter_index": "index/quarters/{YYYYQn}.tsv",
   "quarters": {
@@ -338,144 +351,142 @@
       "new": 1
     },
     "1961Q2": {
-      "new": 5
+      "new": 1
     },
     "1961Q3": {
       "continuing": 1,
-      "new": 3
+      "new": 1
     },
     "1961Q4": {
       "continuing": 1,
-      "new": 7
+      "new": 1
     },
     "1962Q1": {
+      "continuing": 1
+    },
+    "1962Q2": {
+      "new": 3
+    },
+    "1962Q3": {
+      "continuing": 1,
+      "new": 4
+    },
+    "1962Q4": {
       "continuing": 1,
       "new": 2
     },
-    "1962Q2": {
-      "new": 10
-    },
-    "1962Q3": {
-      "continuing": 3,
-      "new": 7
-    },
-    "1962Q4": {
-      "continuing": 3,
-      "new": 8
-    },
     "1963Q1": {
-      "continuing": 3,
-      "new": 5
+      "continuing": 1,
+      "new": 2
     },
     "1963Q2": {
-      "continuing": 4,
-      "new": 6
+      "continuing": 2,
+      "new": 1
     },
     "1963Q3": {
-      "continuing": 5,
-      "new": 5
+      "continuing": 3,
+      "new": 2
     },
     "1963Q4": {
-      "continuing": 6,
-      "new": 14
+      "continuing": 4,
+      "new": 7
     },
     "1964Q1": {
-      "continuing": 12,
-      "new": 6
+      "continuing": 9,
+      "new": 5
     },
     "1964Q2": {
-      "continuing": 9,
-      "new": 11
+      "continuing": 7,
+      "new": 5
     },
     "1964Q3": {
       "continuing": 7,
-      "new": 12
+      "new": 9
     },
     "1964Q4": {
-      "continuing": 8,
-      "new": 6
+      "continuing": 8
     },
     "1965Q1": {
       "continuing": 6,
-      "new": 10,
+      "new": 5,
       "special": 1
     },
     "1965Q2": {
-      "continuing": 10,
-      "new": 11
+      "continuing": 8,
+      "new": 7
     },
     "1965Q3": {
-      "continuing": 15,
-      "new": 10
+      "continuing": 13,
+      "new": 7
     },
     "1965Q4": {
-      "continuing": 14,
-      "new": 13
+      "continuing": 12,
+      "new": 7
     },
     "1966Q1": {
-      "continuing": 13,
-      "new": 4
+      "continuing": 11,
+      "new": 1
     },
     "1966Q2": {
       "continuing": 10,
-      "new": 10
+      "new": 4
     },
     "1966Q3": {
       "continuing": 9,
-      "new": 7
+      "new": 5
     },
     "1966Q4": {
       "continuing": 10,
-      "new": 12
+      "new": 6
     },
     "1967Q1": {
       "continuing": 12,
-      "new": 8
+      "new": 6
     },
     "1967Q2": {
       "continuing": 8,
-      "new": 12
+      "new": 9
     },
     "1967Q3": {
       "continuing": 15,
-      "new": 11
+      "new": 8
     },
     "1967Q4": {
       "continuing": 17,
-      "new": 8,
+      "new": 3,
       "special": 1
     },
     "1968Q1": {
       "continuing": 15,
-      "new": 10
+      "new": 6
     },
     "1968Q2": {
       "continuing": 12,
-      "new": 12
+      "new": 6
     },
     "1968Q3": {
       "continuing": 15,
-      "new": 7
+      "new": 6
     },
     "1968Q4": {
       "continuing": 10,
-      "new": 14
+      "new": 8
     },
     "1969Q1": {
       "continuing": 13,
-      "new": 13
+      "new": 10
     },
     "1969Q2": {
       "continuing": 7,
-      "new": 13
+      "new": 7
     },
     "1969Q3": {
       "continuing": 13,
-      "new": 12
+      "new": 7
     },
     "1969Q4": {
       "continuing": 8,
-      "new": 14
+      "new": 7
     },
     "1970Q1": {
       "continuing": 11,
@@ -496,35 +507,35 @@
     },
     "1971Q1": {
       "continuing": 14,
-      "new": 13
+      "new": 12
     },
     "1971Q2": {
       "continuing": 12,
-      "new": 5
+      "new": 4
     },
     "1971Q3": {
-      "continuing": 15,
+      "continuing": 14,
       "estimated": 1,
-      "new": 15
+      "new": 14
     },
     "1971Q4": {
       "continuing": 7,
-      "new": 17
+      "new": 14
     },
     "1972Q1": {
-      "continuing": 16,
-      "new": 11
+      "continuing": 14,
+      "new": 9
     },
     "1972Q2": {
-      "continuing": 12,
+      "continuing": 10,
       "new": 4
     },
     "1972Q3": {
-      "continuing": 15,
+      "continuing": 13,
       "new": 8
     },
     "1972Q4": {
-      "continuing": 10,
+      "continuing": 9,
       "new": 10
     },
     "1973Q1": {
@@ -533,7 +544,7 @@
     },
     "1973Q2": {
       "continuing": 10,
-      "new": 8
+      "new": 7
     },
     "1973Q3": {
       "continuing": 15,
@@ -549,14 +560,14 @@
     },
     "1974Q2": {
       "continuing": 9,
-      "new": 13
+      "new": 12
     },
     "1974Q3": {
       "continuing": 18,
-      "new": 10
+      "new": 8
     },
     "1974Q4": {
-      "continuing": 14,
+      "continuing": 13,
       "new": 7
     },
     "1975Q1": {
@@ -565,945 +576,912 @@
     },
     "1975Q2": {
       "continuing": 12,
-      "new": 8,
-      "special": 1
-    },
-    "1975Q3": {
-      "continuing": 16,
       "new": 8
     },
+    "1975Q3": {
+      "continuing": 15,
+      "new": 7
+    },
     "1975Q4": {
-      "continuing": 11,
-      "new": 14
+      "continuing": 10,
+      "new": 13
     },
     "1976Q1": {
-      "continuing": 17,
+      "continuing": 16,
       "estimated": 1,
       "new": 9
     },
     "1976Q2": {
-      "continuing": 13,
+      "continuing": 12,
       "estimated": 1,
       "new": 7
     },
     "1976Q3": {
-      "continuing": 18,
+      "continuing": 17,
       "estimated": 1,
       "new": 8
     },
     "1976Q4": {
-      "continuing": 17,
+      "continuing": 16,
       "new": 21
     },
     "1977Q1": {
-      "continuing": 25,
+      "continuing": 24,
       "new": 13
     },
     "1977Q2": {
-      "continuing": 21,
-      "new": 9
+      "continuing": 20,
+      "new": 8
     },
     "1977Q3": {
-      "continuing": 23,
+      "continuing": 22,
       "new": 10
     },
     "1977Q4": {
-      "continuing": 21,
+      "continuing": 20,
       "new": 18
     },
     "1978Q1": {
-      "continuing": 31,
-      "new": 17
+      "continuing": 30,
+      "new": 16
     },
     "1978Q2": {
-      "continuing": 25,
+      "continuing": 23,
       "new": 9
     },
     "1978Q3": {
-      "continuing": 28,
-      "new": 14,
+      "continuing": 27,
+      "new": 11,
       "special": 2
     },
     "1978Q4": {
-      "continuing": 26,
+      "continuing": 25,
       "new": 9,
       "special": 1
     },
     "1979Q1": {
-      "continuing": 29,
-      "new": 16
+      "continuing": 28,
+      "new": 14
     },
     "1979Q2": {
-      "continuing": 25,
-      "new": 9,
+      "continuing": 23,
+      "new": 8,
       "special": 4
     },
     "1979Q3": {
-      "continuing": 29,
-      "new": 19,
+      "continuing": 26,
+      "new": 17,
       "special": 2
     },
     "1979Q4": {
-      "continuing": 25,
-      "new": 16,
+      "continuing": 22,
+      "new": 14,
       "special": 1
     },
     "1980Q1": {
-      "continuing": 27,
+      "continuing": 24,
       "new": 22,
       "special": 1
     },
     "1980Q2": {
-      "continuing": 27,
+      "continuing": 25,
       "new": 17
     },
     "1980Q3": {
-      "continuing": 30,
+      "continuing": 28,
       "new": 17,
       "special": 1
     },
     "1980Q4": {
-      "continuing": 26,
-      "new": 18,
+      "continuing": 24,
+      "new": 17,
       "special": 1
     },
     "1981Q1": {
-      "continuing": 30,
+      "continuing": 27,
       "estimated": 1,
-      "new": 22
+      "new": 21
     },
     "1981Q2": {
-      "continuing": 29,
-      "estimated": 2,
+      "continuing": 26,
+      "estimated": 1,
       "new": 17,
-      "special": 5
+      "special": 4
     },
     "1981Q3": {
-      "continuing": 36,
-      "estimated": 2,
+      "continuing": 33,
+      "estimated": 1,
       "new": 19,
       "special": 3
     },
     "1981Q4": {
-      "continuing": 30,
-      "estimated": 1,
+      "continuing": 28,
       "new": 18
     },
     "1982Q1": {
-      "continuing": 36,
-      "estimated": 1,
-      "new": 22
+      "continuing": 34,
+      "new": 21
     },
     "1982Q2": {
-      "continuing": 31,
-      "new": 17,
+      "continuing": 29,
+      "new": 16,
       "special": 1
     },
     "1982Q3": {
-      "continuing": 33,
+      "continuing": 31,
       "new": 15
     },
     "1982Q4": {
-      "continuing": 30,
-      "new": 16,
+      "continuing": 28,
+      "new": 15,
       "special": 4
     },
     "1983Q1": {
-      "continuing": 35,
+      "continuing": 33,
       "new": 21
     },
     "1983Q2": {
-      "continuing": 33,
+      "continuing": 31,
       "new": 23
     },
     "1983Q3": {
-      "continuing": 40,
-      "new": 18,
+      "continuing": 38,
+      "new": 17,
       "special": 1
     },
     "1983Q4": {
-      "continuing": 40,
-      "new": 15
+      "continuing": 37,
+      "new": 14
     },
     "1984Q1": {
-      "continuing": 43,
+      "continuing": 40,
       "new": 28
     },
     "1984Q2": {
-      "continuing": 31,
+      "continuing": 29,
       "estimated": 1,
-      "new": 13
+      "new": 12
     },
     "1984Q3": {
-      "continuing": 35,
+      "continuing": 32,
       "estimated": 1,
       "new": 25,
       "special": 1
     },
     "1984Q4": {
-      "continuing": 28,
+      "continuing": 26,
       "new": 25
     },
     "1985Q1": {
-      "continuing": 37,
+      "continuing": 35,
       "new": 29
     },
     "1985Q2": {
-      "continuing": 29,
-      "new": 20
+      "continuing": 27,
+      "new": 19
     },
     "1985Q3": {
-      "continuing": 31,
-      "estimated": 1,
+      "continuing": 29,
       "new": 34
     },
     "1985Q4": {
-      "continuing": 29,
-      "estimated": 1,
-      "new": 38
+      "continuing": 27,
+      "new": 37
     },
     "1986Q1": {
-      "continuing": 29,
+      "continuing": 27,
+      "new": 38
+    },
+    "1986Q2": {
+      "continuing": 26,
+      "new": 27,
+      "special": 1
+    },
+    "1986Q3": {
+      "continuing": 32,
+      "new": 45
+    },
+    "1986Q4": {
+      "continuing": 28,
+      "new": 42
+    },
+    "1987Q1": {
+      "continuing": 31,
+      "new": 40
+    },
+    "1987Q2": {
+      "continuing": 27,
+      "new": 36
+    },
+    "1987Q3": {
+      "continuing": 36,
+      "new": 33
+    },
+    "1987Q4": {
+      "continuing": 31,
+      "new": 49,
+      "special": 1
+    },
+    "1988Q1": {
+      "continuing": 30,
+      "estimated": 1,
+      "new": 41
+    },
+    "1988Q2": {
+      "continuing": 20,
+      "estimated": 1,
+      "new": 41
+    },
+    "1988Q3": {
+      "continuing": 32,
       "estimated": 1,
       "new": 40,
       "special": 1
     },
-    "1986Q2": {
-      "continuing": 29,
-      "new": 28,
-      "special": 1
-    },
-    "1986Q3": {
-      "continuing": 35,
-      "new": 45
-    },
-    "1986Q4": {
-      "continuing": 30,
-      "new": 43
-    },
-    "1987Q1": {
-      "continuing": 33,
-      "new": 43
-    },
-    "1987Q2": {
-      "continuing": 29,
-      "new": 44
-    },
-    "1987Q3": {
-      "continuing": 38,
-      "new": 36
-    },
-    "1987Q4": {
-      "continuing": 33,
-      "estimated": 1,
-      "new": 58,
-      "special": 1
-    },
-    "1988Q1": {
-      "continuing": 32,
-      "estimated": 3,
-      "new": 44
-    },
-    "1988Q2": {
-      "continuing": 22,
-      "estimated": 2,
-      "new": 47
-    },
-    "1988Q3": {
-      "continuing": 34,
-      "estimated": 2,
-      "new": 44,
-      "special": 1
-    },
     "1988Q4": {
-      "continuing": 26,
+      "continuing": 24,
       "estimated": 1,
-      "new": 41
+      "new": 40
     },
     "1989Q1": {
-      "continuing": 23,
+      "continuing": 21,
       "estimated": 1,
-      "new": 53
+      "new": 51
     },
     "1989Q2": {
-      "continuing": 24,
+      "continuing": 21,
       "new": 54,
       "special": 1
     },
     "1989Q3": {
-      "continuing": 34,
-      "new": 69
+      "continuing": 31,
+      "new": 68
     },
     "1989Q4": {
-      "continuing": 31,
-      "new": 84
+      "continuing": 28,
+      "new": 79
     },
     "1990Q1": {
-      "continuing": 47,
-      "estimated": 2,
-      "new": 48
+      "continuing": 44,
+      "estimated": 1,
+      "new": 46
     },
     "1990Q2": {
-      "continuing": 40,
-      "estimated": 2,
-      "new": 58,
+      "continuing": 37,
+      "estimated": 1,
+      "new": 57,
       "special": 1
     },
     "1990Q3": {
-      "continuing": 49,
-      "estimated": 2,
-      "new": 53,
+      "continuing": 46,
+      "estimated": 1,
+      "new": 51,
       "special": 1
     },
     "1990Q4": {
-      "continuing": 44,
-      "estimated": 1,
-      "new": 49,
+      "continuing": 41,
+      "new": 47,
       "special": 1
     },
     "1991Q1": {
-      "continuing": 43,
-      "new": 51
-    },
-    "1991Q2": {
-      "continuing": 45,
-      "new": 64
-    },
-    "1991Q3": {
-      "continuing": 56,
-      "new": 73,
-      "special": 3
-    },
-    "1991Q4": {
-      "continuing": 49,
-      "new": 55,
-      "special": 1
-    },
-    "1992Q1": {
-      "continuing": 50,
-      "estimated": 1,
-      "new": 52
-    },
-    "1992Q2": {
-      "continuing": 42,
-      "estimated": 1,
+      "continuing": 40,
       "new": 49
     },
-    "1992Q3": {
-      "continuing": 59,
+    "1991Q2": {
+      "continuing": 40,
+      "new": 61
+    },
+    "1991Q3": {
+      "continuing": 51,
+      "new": 69,
+      "special": 2
+    },
+    "1991Q4": {
+      "continuing": 44,
+      "new": 54
+    },
+    "1992Q1": {
+      "continuing": 44,
       "estimated": 1,
-      "new": 75,
+      "new": 50
+    },
+    "1992Q2": {
+      "continuing": 37,
+      "estimated": 1,
+      "new": 47
+    },
+    "1992Q3": {
+      "continuing": 55,
+      "estimated": 1,
+      "new": 72,
       "special": 2
     },
     "1992Q4": {
-      "continuing": 43,
-      "new": 69,
+      "continuing": 39,
+      "new": 65,
       "special": 1
     },
     "1993Q1": {
-      "continuing": 53,
-      "new": 49,
-      "special": 1
-    },
-    "1993Q2": {
-      "continuing": 39,
+      "continuing": 47,
       "new": 48,
       "special": 1
     },
+    "1993Q2": {
+      "continuing": 33,
+      "new": 44,
+      "special": 1
+    },
     "1993Q3": {
-      "continuing": 47,
+      "continuing": 41,
       "new": 50,
       "special": 1
     },
     "1993Q4": {
-      "continuing": 45,
-      "new": 75,
+      "continuing": 39,
+      "new": 68,
       "special": 3
     },
     "1994Q1": {
-      "continuing": 45,
-      "new": 55,
+      "continuing": 41,
+      "new": 54,
       "special": 1
     },
     "1994Q2": {
-      "continuing": 32,
+      "continuing": 30,
       "estimated": 1,
-      "new": 73
+      "new": 65
     },
     "1994Q3": {
-      "continuing": 55,
-      "estimated": 2,
-      "new": 66,
-      "special": 4
-    },
-    "1994Q4": {
-      "continuing": 47,
-      "estimated": 1,
-      "new": 84
-    },
-    "1995Q1": {
       "continuing": 51,
       "estimated": 1,
-      "new": 70
+      "new": 63,
+      "special": 3
+    },
+    "1994Q4": {
+      "continuing": 44,
+      "estimated": 1,
+      "new": 79
+    },
+    "1995Q1": {
+      "continuing": 48,
+      "estimated": 1,
+      "new": 62
     },
     "1995Q2": {
-      "continuing": 37,
+      "continuing": 33,
       "estimated": 1,
-      "new": 92
+      "new": 80
     },
     "1995Q3": {
-      "continuing": 71,
+      "continuing": 62,
       "estimated": 2,
-      "new": 56,
+      "new": 51,
       "special": 1
     },
     "1995Q4": {
-      "continuing": 57,
+      "continuing": 50,
       "estimated": 1,
-      "new": 78
+      "new": 70
     },
     "1996Q1": {
-      "continuing": 59,
-      "new": 64,
+      "continuing": 51,
+      "new": 63,
       "special": 1
     },
     "1996Q2": {
-      "continuing": 33,
-      "new": 96,
-      "special": 2
+      "continuing": 27,
+      "new": 77,
+      "special": 1
     },
     "1996Q3": {
-      "continuing": 61,
-      "new": 64,
-      "special": 3
+      "continuing": 47,
+      "new": 58,
+      "special": 2
     },
     "1996Q4": {
-      "continuing": 54,
-      "new": 67
+      "continuing": 42,
+      "new": 59
     },
     "1997Q1": {
-      "continuing": 64,
-      "estimated": 1,
-      "new": 54
+      "continuing": 51,
+      "new": 53
     },
     "1997Q2": {
-      "continuing": 40,
-      "estimated": 1,
-      "new": 80,
-      "special": 2
+      "continuing": 33,
+      "new": 72,
+      "special": 1
     },
     "1997Q3": {
-      "continuing": 62,
-      "estimated": 2,
-      "new": 75,
-      "special": 2
+      "continuing": 53,
+      "estimated": 1,
+      "new": 69,
+      "special": 1
     },
     "1997Q4": {
-      "continuing": 55,
+      "continuing": 47,
       "estimated": 1,
-      "new": 76
+      "new": 67
     },
     "1998Q1": {
-      "continuing": 67,
+      "continuing": 57,
       "estimated": 1,
       "new": 50
     },
     "1998Q2": {
-      "continuing": 47,
-      "new": 112,
-      "special": 1
+      "continuing": 40,
+      "new": 84
     },
     "1998Q3": {
-      "continuing": 87,
+      "continuing": 74,
       "estimated": 2,
-      "new": 72,
+      "new": 67,
       "special": 1
     },
     "1998Q4": {
-      "continuing": 60,
+      "continuing": 55,
       "estimated": 2,
-      "new": 96,
+      "new": 90,
       "special": 2
     },
     "1999Q1": {
-      "continuing": 68,
-      "estimated": 1,
-      "new": 60
+      "continuing": 63,
+      "new": 54
     },
     "1999Q2": {
-      "continuing": 45,
+      "continuing": 42,
       "estimated": 1,
-      "new": 89,
+      "new": 83,
       "special": 1
     },
     "1999Q3": {
-      "continuing": 71,
+      "continuing": 66,
       "estimated": 1,
-      "new": 80,
+      "new": 73,
       "special": 1
     },
     "1999Q4": {
-      "continuing": 61,
-      "estimated": 1,
-      "new": 81
+      "continuing": 55,
+      "new": 74
     },
     "2000Q1": {
-      "continuing": 77,
+      "continuing": 71,
       "estimated": 1,
-      "new": 43
+      "new": 36
     },
     "2000Q2": {
-      "continuing": 49,
-      "estimated": 1,
-      "new": 86
+      "continuing": 44,
+      "new": 71
     },
     "2000Q3": {
-      "continuing": 75,
-      "estimated": 1,
-      "new": 62,
+      "continuing": 62,
+      "new": 52,
       "special": 2
     },
     "2000Q4": {
-      "continuing": 53,
-      "estimated": 1,
-      "new": 88,
-      "special": 4
+      "continuing": 44,
+      "new": 64,
+      "special": 3
     },
     "2001Q1": {
-      "continuing": 64,
-      "new": 38
+      "continuing": 53,
+      "new": 33
     },
     "2001Q2": {
-      "continuing": 38,
-      "new": 90,
+      "continuing": 34,
+      "new": 78,
       "special": 1
     },
     "2001Q3": {
-      "continuing": 74,
-      "estimated": 3,
-      "new": 65,
+      "continuing": 71,
+      "estimated": 1,
+      "new": 56,
       "special": 3
     },
     "2001Q4": {
-      "continuing": 57,
-      "estimated": 2,
-      "new": 92
+      "continuing": 55,
+      "estimated": 1,
+      "new": 75
     },
     "2002Q1": {
-      "continuing": 70,
-      "estimated": 4,
-      "new": 68
+      "continuing": 65,
+      "new": 56
     },
     "2002Q2": {
-      "continuing": 55,
-      "estimated": 3,
-      "new": 83
+      "continuing": 49,
+      "new": 64
     },
     "2002Q3": {
-      "continuing": 80,
-      "estimated": 2,
-      "new": 69,
+      "continuing": 74,
+      "new": 60,
       "special": 1
     },
     "2002Q4": {
-      "continuing": 75,
-      "estimated": 1,
-      "new": 100,
+      "continuing": 70,
+      "new": 72,
       "special": 1
     },
     "2003Q1": {
-      "continuing": 86,
-      "estimated": 3,
-      "new": 63
+      "continuing": 75,
+      "estimated": 1,
+      "new": 50
     },
     "2003Q2": {
-      "continuing": 59,
-      "estimated": 1,
-      "new": 94,
+      "continuing": 51,
+      "new": 80,
       "special": 1
     },
     "2003Q3": {
-      "continuing": 91,
-      "estimated": 3,
-      "new": 69,
+      "continuing": 82,
+      "new": 59,
       "special": 3
     },
     "2003Q4": {
-      "continuing": 67,
-      "new": 92,
-      "special": 3
+      "continuing": 61,
+      "new": 76,
+      "special": 2
     },
     "2004Q1": {
-      "continuing": 82,
-      "new": 91,
-      "special": 1
+      "continuing": 73,
+      "new": 76
     },
     "2004Q2": {
-      "continuing": 60,
-      "new": 110,
+      "continuing": 51,
+      "new": 92,
       "special": 1
     },
     "2004Q3": {
-      "continuing": 102,
-      "estimated": 1,
-      "new": 75,
+      "continuing": 90,
+      "new": 60,
       "special": 1
     },
     "2004Q4": {
-      "continuing": 90,
-      "estimated": 2,
-      "new": 97
+      "continuing": 78,
+      "new": 77
     },
     "2005Q1": {
-      "continuing": 95,
-      "estimated": 2,
-      "new": 79,
+      "continuing": 84,
+      "new": 66,
       "special": 3
     },
     "2005Q2": {
-      "continuing": 72,
-      "estimated": 2,
-      "new": 91
+      "continuing": 65,
+      "new": 78
     },
     "2005Q3": {
-      "continuing": 93,
-      "estimated": 3,
-      "new": 83,
+      "continuing": 82,
+      "estimated": 1,
+      "new": 68,
       "special": 2
     },
     "2005Q4": {
-      "continuing": 84,
+      "continuing": 73,
       "estimated": 1,
-      "new": 107,
+      "new": 86,
       "special": 1
     },
     "2006Q1": {
-      "continuing": 111,
+      "continuing": 89,
       "estimated": 1,
-      "new": 78
+      "new": 69
     },
     "2006Q2": {
-      "continuing": 69,
+      "continuing": 56,
       "estimated": 1,
-      "new": 151,
-      "special": 6
+      "new": 124,
+      "special": 4
     },
     "2006Q3": {
-      "continuing": 136,
-      "estimated": 2,
-      "new": 93,
-      "special": 6
+      "continuing": 110,
+      "new": 75,
+      "special": 5
     },
     "2006Q4": {
-      "continuing": 100,
-      "estimated": 4,
-      "new": 135,
-      "special": 3
+      "continuing": 82,
+      "estimated": 2,
+      "new": 111,
+      "special": 2
     },
     "2007Q1": {
-      "continuing": 122,
+      "continuing": 101,
       "estimated": 1,
-      "new": 96,
+      "new": 89,
       "special": 2
     },
     "2007Q2": {
-      "continuing": 79,
-      "new": 132
+      "continuing": 69,
+      "new": 103
     },
     "2007Q3": {
-      "continuing": 129,
-      "estimated": 4,
-      "new": 94,
+      "continuing": 108,
+      "estimated": 2,
+      "new": 73,
       "special": 3
     },
     "2007Q4": {
-      "continuing": 93,
-      "new": 137,
+      "continuing": 78,
+      "new": 116,
       "special": 2
     },
     "2008Q1": {
-      "continuing": 110,
-      "estimated": 3,
-      "new": 95,
+      "continuing": 94,
+      "estimated": 1,
+      "new": 86,
       "special": 1
     },
     "2008Q2": {
-      "continuing": 71,
-      "new": 132,
+      "continuing": 62,
+      "new": 109,
       "special": 2
     },
     "2008Q3": {
-      "continuing": 119,
-      "estimated": 3,
-      "new": 110,
-      "special": 2
-    },
-    "2008Q4": {
-      "continuing": 91,
-      "estimated": 2,
-      "new": 143,
-      "special": 4
-    },
-    "2009Q1": {
-      "continuing": 107,
-      "estimated": 2,
-      "new": 100,
-      "special": 1
-    },
-    "2009Q2": {
-      "continuing": 65,
-      "estimated": 2,
-      "new": 136,
-      "special": 1
-    },
-    "2009Q3": {
-      "continuing": 93,
-      "estimated": 6,
+      "continuing": 102,
+      "estimated": 1,
       "new": 90,
       "special": 1
     },
-    "2009Q4": {
-      "continuing": 62,
-      "estimated": 2,
-      "new": 136
+    "2008Q4": {
+      "continuing": 78,
+      "estimated": 1,
+      "new": 116,
+      "special": 3
     },
-    "2010Q1": {
-      "continuing": 89,
-      "estimated": 2,
-      "new": 114,
-      "special": 2
-    },
-    "2010Q2": {
-      "continuing": 75,
-      "estimated": 2,
-      "new": 108,
-      "special": 2
-    },
-    "2010Q3": {
+    "2009Q1": {
       "continuing": 84,
       "estimated": 1,
-      "new": 109
-    },
-    "2010Q4": {
-      "continuing": 72,
-      "estimated": 2,
-      "new": 145,
+      "new": 91,
       "special": 1
     },
-    "2011Q1": {
-      "continuing": 65,
-      "estimated": 3,
-      "new": 135,
-      "special": 7
-    },
-    "2011Q2": {
-      "continuing": 64,
-      "estimated": 3,
-      "new": 151
-    },
-    "2011Q3": {
-      "continuing": 95,
-      "estimated": 2,
+    "2009Q2": {
+      "continuing": 57,
       "new": 115,
       "special": 1
     },
-    "2011Q4": {
-      "continuing": 74,
+    "2009Q3": {
+      "continuing": 83,
       "estimated": 1,
-      "new": 114,
+      "new": 77,
+      "special": 1
+    },
+    "2009Q4": {
+      "continuing": 55,
+      "estimated": 1,
+      "new": 115
+    },
+    "2010Q1": {
+      "continuing": 79,
+      "estimated": 1,
+      "new": 94,
+      "special": 2
+    },
+    "2010Q2": {
+      "continuing": 66,
+      "estimated": 1,
+      "new": 88,
+      "special": 2
+    },
+    "2010Q3": {
+      "continuing": 74,
+      "new": 99
+    },
+    "2010Q4": {
+      "continuing": 64,
+      "estimated": 1,
+      "new": 122,
+      "special": 1
+    },
+    "2011Q1": {
+      "continuing": 57,
+      "estimated": 1,
+      "new": 117,
+      "special": 6
+    },
+    "2011Q2": {
+      "continuing": 59,
+      "estimated": 2,
+      "new": 122
+    },
+    "2011Q3": {
+      "continuing": 85,
+      "estimated": 1,
+      "new": 95,
+      "special": 1
+    },
+    "2011Q4": {
+      "continuing": 64,
+      "estimated": 1,
+      "new": 100,
       "special": 2
     },
     "2012Q1": {
-      "continuing": 85,
+      "continuing": 76,
       "estimated": 3,
-      "new": 119
+      "new": 100
     },
     "2012Q2": {
-      "continuing": 56,
-      "estimated": 2,
-      "new": 129,
-      "special": 1
+      "continuing": 51,
+      "estimated": 1,
+      "new": 109
     },
     "2012Q3": {
-      "continuing": 92,
+      "continuing": 79,
       "estimated": 1,
-      "new": 139,
+      "new": 116,
       "special": 2
     },
     "2012Q4": {
-      "continuing": 80,
-      "estimated": 2,
-      "new": 135,
+      "continuing": 68,
+      "estimated": 1,
+      "new": 118,
       "special": 5
     },
     "2013Q1": {
-      "continuing": 83,
+      "continuing": 76,
       "estimated": 2,
-      "new": 123,
-      "special": 2
+      "new": 103,
+      "special": 1
     },
     "2013Q2": {
-      "continuing": 55,
+      "continuing": 54,
       "estimated": 2,
       "new": 106,
-      "review": 16,
-      "special": 19
+      "review": 8,
+      "special": 13
     },
     "2013Q3": {
       "continuing": 64,
       "estimated": 4,
-      "new": 150,
-      "special": 3
+      "new": 126,
+      "special": 2
     },
     "2013Q4": {
-      "continuing": 58,
+      "continuing": 52,
       "estimated": 4,
-      "new": 125,
+      "new": 108,
       "special": 2
     },
     "2014Q1": {
-      "continuing": 55,
+      "continuing": 50,
       "estimated": 4,
-      "new": 147,
-      "special": 5
+      "new": 132,
+      "special": 3
     },
     "2014Q2": {
-      "continuing": 35,
+      "continuing": 33,
       "estimated": 1,
-      "new": 149,
+      "new": 126,
       "special": 1
     },
     "2014Q3": {
-      "continuing": 76,
-      "estimated": 4,
-      "new": 141,
+      "continuing": 69,
+      "estimated": 3,
+      "new": 121,
       "special": 2
     },
     "2014Q4": {
-      "continuing": 53,
-      "estimated": 4,
-      "new": 154,
+      "continuing": 52,
+      "estimated": 3,
+      "new": 114,
       "special": 2
     },
     "2015Q1": {
-      "continuing": 76,
-      "estimated": 5,
-      "new": 111
+      "continuing": 62,
+      "estimated": 4,
+      "new": 91
     },
     "2015Q2": {
-      "continuing": 44,
+      "continuing": 36,
       "estimated": 4,
-      "new": 157
+      "new": 120
     },
     "2015Q3": {
-      "continuing": 63,
-      "estimated": 7,
-      "new": 159,
+      "continuing": 50,
+      "estimated": 5,
+      "new": 127,
       "special": 2
     },
     "2015Q4": {
-      "continuing": 49,
-      "estimated": 6,
-      "new": 181,
+      "continuing": 44,
+      "estimated": 5,
+      "new": 134,
       "special": 1
     },
     "2016Q1": {
-      "continuing": 58,
-      "estimated": 6,
-      "new": 136,
+      "continuing": 48,
+      "estimated": 4,
+      "new": 110,
       "special": 1
     },
     "2016Q2": {
-      "continuing": 28,
-      "estimated": 3,
-      "new": 187,
+      "continuing": 24,
+      "estimated": 1,
+      "new": 152,
       "special": 1
     },
     "2016Q3": {
-      "continuing": 52,
-      "estimated": 6,
-      "new": 153,
-      "special": 3
+      "continuing": 48,
+      "estimated": 4,
+      "new": 122,
+      "special": 2
     },
     "2016Q4": {
-      "continuing": 46,
+      "continuing": 41,
       "estimated": 5,
-      "new": 176
+      "new": 150
     },
     "2017Q1": {
-      "continuing": 56,
-      "estimated": 2,
-      "new": 112
+      "continuing": 49,
+      "estimated": 3,
+      "new": 94
     },
     "2017Q2": {
-      "continuing": 32,
+      "continuing": 24,
       "estimated": 1,
-      "new": 122
+      "new": 110
     },
     "2017Q3": {
-      "continuing": 43,
+      "continuing": 28,
       "estimated": 8,
-      "new": 92
+      "new": 87
     },
     "2017Q4": {
-      "continuing": 23,
+      "continuing": 11,
       "estimated": 6,
-      "new": 145,
+      "new": 126,
       "special": 1
     },
     "2018Q1": {
-      "continuing": 28,
+      "continuing": 20,
       "estimated": 6,
-      "new": 103,
+      "new": 99,
       "special": 7
     },
     "2018Q2": {
-      "continuing": 32,
+      "continuing": 28,
       "estimated": 2,
-      "new": 114,
-      "special": 5
+      "new": 108,
+      "special": 4
     },
     "2018Q3": {
-      "continuing": 48,
+      "continuing": 46,
       "estimated": 5,
-      "new": 99,
+      "new": 96,
       "special": 3
     },
     "2018Q4": {
-      "continuing": 39,
+      "continuing": 37,
       "estimated": 4,
-      "new": 98,
+      "new": 95,
       "special": 2
     },
     "2019Q1": {
-      "continuing": 46,
+      "continuing": 43,
       "estimated": 3,
-      "new": 90,
+      "new": 89,
       "special": 7
     },
     "2019Q2": {
-      "continuing": 26,
+      "continuing": 24,
       "estimated": 2,
-      "new": 109,
+      "new": 99,
       "special": 2
     },
     "2019Q3": {
-      "continuing": 35,
+      "continuing": 32,
       "estimated": 6,
-      "new": 85,
+      "new": 83,
       "special": 5
     },
     "2019Q4": {
-      "continuing": 27,
+      "continuing": 26,
       "estimated": 6,
-      "new": 103,
+      "new": 96,
       "resumed": 1,
-      "special": 8
+      "special": 7
     },
     "2020Q1": {
-      "continuing": 33,
+      "continuing": 32,
       "estimated": 5,
-      "new": 83
+      "new": 80
     },
     "2020Q2": {
       "continuing": 21,
@@ -1525,13 +1503,13 @@
     "2021Q1": {
       "continuing": 30,
       "estimated": 6,
-      "new": 84,
+      "new": 83,
       "resumed": 1
     },
     "2021Q2": {
       "continuing": 29,
       "estimated": 2,
-      "new": 100
+      "new": 98
     },
     "2021Q3": {
       "continuing": 33,
@@ -1542,115 +1520,114 @@
     "2021Q4": {
       "continuing": 30,
       "estimated": 1,
-      "new": 92,
+      "new": 90,
       "resumed": 2,
       "special": 2
     },
     "2022Q1": {
       "continuing": 29,
       "estimated": 4,
-      "new": 68,
+      "new": 67,
       "resumed": 2,
       "special": 1
     },
     "2022Q2": {
       "continuing": 22,
       "estimated": 1,
-      "new": 87,
+      "new": 86,
       "special": 1
     },
     "2022Q3": {
       "continuing": 24,
       "estimated": 1,
-      "new": 94,
+      "new": 91,
       "resumed": 1,
       "special": 1
     },
     "2022Q4": {
       "continuing": 27,
       "estimated": 1,
-      "new": 82,
+      "new": 80,
       "resumed": 3
     },
     "2023Q1": {
-      "continuing": 29,
+      "continuing": 28,
       "estimated": 2,
-      "new": 90,
+      "new": 89,
       "resumed": 1
     },
     "2023Q2": {
       "continuing": 19,
       "estimated": 3,
-      "new": 92
+      "new": 90
     },
     "2023Q3": {
-      "continuing": 21,
+      "continuing": 20,
       "estimated": 5,
-      "new": 75,
+      "new": 74,
       "resumed": 1,
       "special": 1
     },
     "2023Q4": {
       "continuing": 22,
       "estimated": 4,
-      "new": 106,
+      "new": 104,
       "resumed": 4
     },
     "2024Q1": {
       "continuing": 23,
       "estimated": 1,
-      "new": 80,
+      "new": 79,
       "resumed": 1
     },
     "2024Q2": {
       "continuing": 19,
       "estimated": 1,
-      "new": 97,
+      "new": 95,
       "resumed": 1
     },
     "2024Q3": {
       "continuing": 22,
       "estimated": 5,
-      "new": 83,
+      "new": 81,
       "resumed": 1
     },
     "2024Q4": {
       "continuing": 27,
       "estimated": 5,
-      "new": 102,
+      "new": 97,
       "resumed": 1,
       "special": 1
     },
     "2025Q1": {
       "continuing": 32,
       "estimated": 3,
-      "new": 87,
+      "new": 85,
       "resumed": 1,
       "special": 2
     },
     "2025Q2": {
       "continuing": 18,
       "estimated": 1,
-      "new": 102,
+      "new": 100,
       "resumed": 1
     },
     "2025Q3": {
       "continuing": 21,
       "estimated": 1,
-      "new": 97,
+      "new": 95,
       "resumed": 2
     },
     "2025Q4": {
       "continuing": 23,
       "estimated": 1,
-      "new": 103,
+      "new": 99,
       "resumed": 2,
       "special": 1
     },
     "2026Q1": {
       "continuing": 23,
-      "estimated": 2,
-      "new": 101,
+      "new": 99,
       "resumed": 2
     },
     "2026Q2": {
@@ -1661,7 +1638,7 @@
     "2026Q3": {
       "continuing": 15,
       "estimated": 2,
-      "new": 89,
+      "new": 88,
       "resumed": 1
     },
     "2026Q4": {
@@ -1671,21 +1648,23 @@
     }
   },
   "raw": "https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main",
-  "rows": 18351,
-  "schema": "2.4",
+  "rows": 16178,
+  "schema": "2.5",
   "series_index": "index/series/{first_2_hex_after_AS-}.json",
   "sha256": {
     "bangumi/bangumi-ko.json": "e0fe36ae208dfc3d836a947d9aab38c83161d6a3491b7e4c824d33233b986cea",
     "bangumi/ko-overlay.json": "53440b4dfd45a720075ae771cbfba9557cdac89dc67aaa57cf50d0538c93b9cd",
-    "data/catalog.csv": "cdb1a84ff1640ef45da4c36ef80abfa0c5f0a5371a25391215598b6197c84bf0",
-    "data/catalog.jsonl": "823db0783da8d3326b305df9ecf90128a3c3ee2dc63c94031f0da8cbabe2a6ae",
-    "data/coverage.json": "077bcc2a98017364e0f3647d3281ba037fd6bbe0928a742be2c16865a53bc385",
-    "data/ko-review.csv": "1a86b600d040576cecd3e9906dbe3ad4189ce3ee0b504013edb25d0a4770b4dd",
-    "data/merges.tsv": "23a8f7b8611929d0600980a1909356b8fbaa2c1f4507daea90c93f8965216d5a",
-    "data/redirects.json": "02028f7d1d66c672638605052909d3f980e643f0e1ad6955861eb2ec68753799",
-    "data/review.tsv": "4142e214d46f812a7e105fa3e519519f8c57d9a75cda273ab2fa9b2b7838764a",
+    "data/catalog.csv": "d037c3c9f94a63ec51e80ea434820d59cdb59c97ea6ce09ecd8031d5f586d040",
+    "data/catalog.jsonl": "4f312abba9eca0b8799300bfc26d0fb3c32bb8dcee766c4f7dce69f7fb1de693",
+    "data/coverage.json": "2ac6e57c640e812e5e4119b3918031d18367cea14feb3fe5a9e3b483c5ac036d",
+    "data/excluded.tsv": "ff6d15e27b2da67ffd7e74d5bbf8465a1799d4613d45731332492798e22f543c",
+    "data/ko-review.csv": "8ddcaa0aecfde8b5cc4af9b5077a0068a117458114bac23a287dade49caad236",
+    "data/merges.tsv": "8b7b97de6adf9f5b8a6e31550729861422e77b408ae5efacfa5fc14183596c4d",
+    "data/redirects.json": "3ba244c22312df4b8293b4a776e7cd94a2e6145c595ae64bf9612ce26b2f3b89",
+    "data/review.tsv": "5db410f99a42050157f3e302fb0b1cbe17d6c49a3eecdd0e73accb9da7130113",
     "data/source.jsonl": "accdee9a144cdaa13e27bbbd5f3ddcf294b21cfb5df6d451b1dd11c0df67e64b",
-    "index/aliases.tsv": "2971dba40605956f7fa13e3c9d8b5d61a29e26cf06b36bc3c6ff4974b87d9c91",
+    "index/aliases.tsv": "9ceb4b5ee935486dd9da7820175a0540490219208135ac0b21bfc6d79c7b5533",
+    "rules/curation.json": "c4619f6eb30136f6bc23bba631ce5398da7856a159a311a603e0f587f1ba475c",
     "rules/fields.json": "9b7e21fedd712304281b636215796d44398a3595d73121d422329e38b108756a",
     "rules/genre-aliases.csv": "5fdae1f2d83b2c6ae2fedbb868d70129568304ba75ed433aa1d68381aaabce19",
     "rules/ko-preferences.json": "2ca5ac8432128ee0f2656db964779137792b2d5daae27272167ed5824da4298a",
@@ -1696,13 +1675,13 @@
     "rules/reviewed.json": "84e09f8b09b219a387c041627d73c193006ac39a180d0c82d824bf5681be6a90",
     "rules/source-priority.csv": "b5d96f76f988cfc725f48900bc7a39b82545f1273c025bc3fb61b997c6107b03"
   },
-  "since2000": 12450,
+  "since2000": 10766,
   "source_rows": 18817,
-  "studios": 6599,
+  "studios": 6183,
   "tv_periods": {
-    "conflict": 188,
-    "record": 7182,
-    "schedule": 409
+    "conflict": 219,
+    "record": 6388,
+    "schedule": 306
   },
   "upstream": "v0.3.240",
   "work_index": "index/works/{first_3_hex_after_AN-}.json",
@@ -1751,71 +1730,71 @@
     "1958": 30,
     "1959": 12,
     "1960": 4,
-    "1961": 20,
-    "1962": 36,
-    "1963": 37,
-    "1964": 41,
-    "1965": 51,
-    "1966": 38,
-    "1967": 45,
-    "1968": 49,
-    "1969": 54,
+    "1961": 8,
+    "1962": 18,
+    "1963": 19,
+    "1964": 25,
+    "1965": 33,
+    "1966": 21,
+    "1967": 32,
+    "1968": 32,
+    "1969": 33,
     "1970": 46,
-    "1971": 57,
-    "1972": 37,
-    "1973": 46,
-    "1974": 44,
-    "1975": 47,
+    "1971": 51,
+    "1972": 35,
+    "1973": 45,
+    "1974": 41,
+    "1975": 44,
     "1976": 47,
-    "1977": 55,
-    "1978": 57,
-    "1979": 75,
-    "1980": 83,
-    "1981": 91,
-    "1982": 86,
-    "1983": 87,
-    "1984": 99,
-    "1985": 134,
-    "1986": 171,
-    "1987": 213,
-    "1988": 192,
-    "1989": 283,
-    "1990": 231,
-    "1991": 268,
-    "1992": 273,
-    "1993": 254,
-    "1994": 306,
-    "1995": 321,
-    "1996": 317,
-    "1997": 309,
-    "1998": 350,
-    "1999": 338,
-    "2000": 313,
-    "2001": 333,
-    "2002": 382,
-    "2003": 376,
-    "2004": 416,
-    "2005": 393,
-    "2006": 500,
-    "2007": 489,
-    "2008": 527,
-    "2009": 495,
-    "2010": 509,
-    "2011": 561,
-    "2012": 571,
-    "2013": 601,
-    "2014": 628,
-    "2015": 635,
-    "2016": 672,
-    "2017": 500,
-    "2018": 458,
-    "2019": 422,
-    "2020": 311,
-    "2021": 378,
-    "2022": 363,
-    "2023": 380,
-    "2024": 387,
-    "2025": 424,
-    "2026": 426
+    "1977": 54,
+    "1978": 53,
+    "1979": 68,
+    "1980": 82,
+    "1981": 89,
+    "1982": 82,
+    "1983": 84,
+    "1984": 98,
+    "1985": 132,
+    "1986": 165,
+    "1987": 189,
+    "1988": 178,
+    "1989": 274,
+    "1990": 223,
+    "1991": 251,
+    "1992": 260,
+    "1993": 241,
+    "1994": 287,
+    "1995": 283,
+    "1996": 280,
+    "1997": 278,
+    "1998": 308,
+    "1999": 310,
+    "2000": 253,
+    "2001": 284,
+    "2002": 307,
+    "2003": 313,
+    "2004": 339,
+    "2005": 322,
+    "2006": 411,
+    "2007": 404,
+    "2008": 439,
+    "2009": 427,
+    "2010": 431,
+    "2011": 470,
+    "2012": 485,
+    "2013": 516,
+    "2014": 520,
+    "2015": 489,
+    "2016": 545,
+    "2017": 435,
+    "2018": 431,
+    "2019": 396,
+    "2020": 304,
+    "2021": 365,
+    "2022": 346,
+    "2023": 364,
+    "2024": 364,
+    "2025": 401,
+    "2026": 405
   }
 }

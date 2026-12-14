@@ -2,8 +2,8 @@ status	format	id	ko	original	series_name	search_aliases	ko_proposal
 continuing	TVA	AN-8e458683fc6ad56167	사자에상	サザエさん	사자에상	사자에상	
 continuing	TVA	AN-34becdd4b79606e952	날아라 호빵맨	それいけ！アンパンマン	날아라 호빵맨	날아라! 호빵맨	
 continuing	TVA	AN-3af9d379ae6988de11	짱구는 못말려	クレヨンしんちゃん	짱구는 못말려	짱구는 못말려 | 짱구 | 크레용 신짱 | Crayon Shin-chan	
-continuing	TVA	AN-347b6de0d5b1aaa5ca		ちびまる子ちゃん［新］	꼬박 치비 마루코 짱	마루코는 아홉살 2기	
 continuing	TVA	AN-45d0bfb3755b89d7db		ロボットパルタ	ロボットパルタ		
+continuing	TVA	AN-7fa24bb592619631ea		ちびまる子ちゃん	꼬박 치비 마루코 짱	마루코는 아홉살 2기	
 continuing	TVA	AN-facdc20ce56154b21d	명탐정 코난	名探偵コナン	명탐정 코난	명탐정 코난 | 코난 | Detective Conan | Case Closed	
 continuing	TVA	AN-d524166d8dca983870	원피스	ONE PIECE	원피스	원피스 | One Piece	
 continuing	TVA	AN-7f0b6d5c09574f5667		10本アニメ	10本アニメ		열 막대 애니메이션
@@ -49,12 +49,10 @@ continuing	TVA	AN-d9ff53c41926f897b5		総合メディア開発　コンテンツ
 new	TVA	AN-00023f3375669d7283	나아가라! 키친 전대 쿳쿠룬	すすめ! キッチン戦隊 クックルン	나아가라! 키친 전대 쿳쿠룬	나아가라! 키친전대 쿡룬	
 new	TVA	AN-0075d8a815723b128e	무시부교	ムシブギョー	무시부교	상주전진!! 무시부교	
 new	TVA	AN-0164365afb07da2c42		ゆうとくんがいく	ゆうとくんがいく	유우토 군이 간다	유토군이 간다
-new	TVA	AN-021893946ec6839425	닌자보이 란타로 21기	忍たま 乱太郎 [第21期]	忍たま 乱太郎［第1期］	닌자보이 란타로 21기	
+new	TVA	AN-021893946ec6839425	닌자보이 란타로 21기	忍たま 乱太郎 [第21期]	닌자보이 란타로	닌자보이 란타로 21기	
 special	TVA	AN-027f3299a70451d5d6	인도판 꾸러기 닌자 토리 (제2작)	忍者ハットリくん インド版	꾸러기 닌자 토리 (제1작)	닌자 핫토리 군 리턴즈 • 인도판	
 new	OVA	AN-0295b9114050a33335		俺の妹がこんなに可愛いわけがない。 ショートムービー	내 여동생이 이렇게 귀여울 리가 없어	내 여동생이 이렇게 귀여울 리가 없어. 쇼트 무비 | 내 여동생이 이렇게 귀여울 리가 없어 | 내여귀 | 오레이모 | Oreimo	
-review	OVA	AN-02e7b59cb4a7b2609a		夜のとばりの物語-醒めない夢-	夜のとばりの物語-醒めない夢-		
 new	TVA	AN-05391d97373f6eb12c	혈액형에 관한 간단한 고찰	血液型くん!	혈액형에 관한 간단한 고찰	혈액형군!	
-special	TVA	AN-064e98fe86a6c75508		みんなのうた「君へのファンファーレ」	みんなのうた「君へのファンファーレ」	모두의 노래 • 너에게 보내는 팡파르	모두의 노래 〈너를 위한 팡파르〉
 review	OVA	AN-06d7583ba10b039aa3		ゴクジョッ。 ～極楽院女子高寮物語～	고쿠죠 ~극락원여학교 기숙사 이야기~		
 new	TVA	AN-06f87882920e4d8161	카니발	カーニヴァル	카니발	카니발	
 new	TVA	AN-07365b163b3dd8ef4e		リボンちゃん（第2期）	リボンちゃん（第2期）	리본짱 2기	리본짱 2기
@@ -66,7 +64,6 @@ new	OVA	AN-0d043ab74516f25418		ガールズ＆パンツァー OVA 第5話「ス�
 new	TVA	AN-0fd9e8f0ab90a84580	노래의☆왕자님♪ 진심 LOVE 2000%	うたの☆プリンスさまっ♪ マジLOVE2000%	노래하는 왕자님 진심 LOVE 1000%	노래의☆왕자님♪ 진심 LOVE 2000%	
 new	극장판	AN-121ab936cc9fd88ced	짱구는 못말려 극장판: 엄청 맛있어! B급 음식 서바이벌!	映画 クレヨンしんちゃん バカうまっ! B級グルメサバイバル!!	짱구는 못말려	극장판 짱구는 못말려 • 엄청 맛있어! B급 음식 서바이벌! | 짱구는 못말려 | 짱구 | 크레용 신짱 | Crayon Shin-chan	
 new	OVA	AN-15235cf3e320c6c09f		マジカル☆スター かのん100%	マジカル☆スター かのん100%	매지컬☆스타 카논 100%	
-special	TVA	AN-157e2beaa26c92a1f5		みんなのうた「カタツムリ、カタオモイ」	みんなのうた「カタツムリ、カタオモイ」	모두의 노래 • 달팽이, 짝사랑	모두의 노래 〈달팽이, 짝사랑〉
 new	ONA	AN-1a01ba42d20a72b2d7		宮河家の空腹	宮河家の空腹	미야카와가의 공복	
 new	TVA	AN-1e621b7099c013ef8c	듀얼마스터즈 빅토리V3	デュエル・マスターズ ビクトリー V3	듀얼마스터즈	듀얼마스터즈 빅토리 V3	
 special	TVA	AN-2105c9d0524e8a7bb2	트레인 히어로	トレインヒーロー	트레인 히어로	트레인 히어로	
@@ -76,9 +73,7 @@ new	OVA	AN-275cc69b74628b3604		げんきげんきノンタン　おばけむら�
 new	TVA	AN-2801f3ff64af04a93e	물가의 무로미 씨	波打際の むろみさん	물가의 무로미 씨	물가의 무로미 씨	
 new	ONA	AN-2ab7660d83b90b1d4e		ターニングガールズ	ターニングガールズ	터닝 걸즈	
 new	OVA	AN-2b4e0293796e1654da		ガールズ＆パンツァー OVA 第4話「アンコウ・ウォー！」	걸즈 앤 판처	걸즈 앤 판처 OVA 4화 | 걸즈 앤 판처 | 걸판 | 걸즈앤판처 | GuP	
-special	TVA	AN-2ca1b550bb76655564		みんなのうた「タン・タン・タン」	みんなのうた「タン・タン・タン」	모두의 노래 • 탄탄탄	모두의 노래 〈탄 탄 탄〉
 new	TVA	AN-2d098f044f160e31e2	데빌 서바이버 2	DEVIL SURVIVOR2 THE ANIMATION	데빌 서바이버 2	데빌 서바이버 2 THE ANIMATION	
-review	OVA	AN-2dd9a88b51ef1f5a52		フィニアスとファーブ/ペリー・ファイル	フィニアスとファーブ/ペリー・ファイル		
 new	OVA	AN-2f4b259d8311df57f9		げんきげんきノンタン　スプーン たんたんたん	げんきげんきノンタン　スプーン たんたんたん	건강한 논탄 • 숟가락 탄탄탄	
 new	ONA	AN-3162ac065fa5a9a6b5		ぷちっとがるがんてぃあ	ぷちっとがるがんてぃあ	쁘띠 가르간티아	
 new	TVA	AN-3232dfacee002d99ba	RDG 레드 데이터 걸	RDG レッドデータガール	RDG 레드 데이터 걸	RDG 레드 데이터 걸	
@@ -93,15 +88,13 @@ continuing	TVA	AN-3f096388aead2545a1	두근두근! 프리큐어	ドキドキ!プ
 new	TVA	AN-3fcbfb15b98ac568a4	어떤 과학의 초전자포 S	とある科学の超電磁砲S	어떤 과학의 초전자포	어떤 과학의 초전자포 S | 어떤 과학의 초전자포 | 어과초 | 레일건 | Railgun	
 continuing	TVA	AN-4021e1542ad278f9bf	라인 오프라인:샐러리맨	LINE OFFLINE～サラリーマン～	라인 오프라인:샐러리맨	라인 오프라인 샐러리맨	
 new	TVA	AN-41ec9f7e8bd14008d4	미니 뱅가드	みに ヴぁん mini vanguard	카드파이트!! 뱅가드	미니뱅	
-continuing	TVA	AN-454ef79c5243720638		ウサビッチ[第5期]	우사비치		우사비치 5기
+continuing	TVA	AN-454ef79c5243720638		ウサビッチ[第5期]	ウサビッチ[シーズン2]		우사비치 5기
 new	ONA	AN-466b90671aa28a0a2e		恋旅～True Tours Nanto～	恋旅～True Tours Nanto～	코이타비 • True Tours Nanto	
 new	TVA	AN-46a7f8437f1703920c	스패로우즈 호텔	スパロウズ　ホテル　[第1期]	스패로우즈 호텔	스패로우즈 호텔	
 new	TVA	AN-49a3d76901103c5a5a	춤추는 아이 쿠리놋페	踊り子クリノッペ	춤추는 아이 쿠리놋페	춤추는 클리놋페	
 new	OVA	AN-49e87e71c2ffd28f6a	학생회 임원들	生徒会役員共 帰ってきたOVA	학생회 임원들	학생회 임원들 • 돌아온 OVA	
 new	OVA	AN-4bcb03ec20fc813280	아빠 말 좀 들어라!	パパのいうことを聞きなさい! OAD	아빠 말 좀 들어라!	아빠 말 좀 들어라! OAD	
 new	OVA	AN-4c57443ae4ca6939ec		ゆゆ式 特典映像 にゃにゃ式	ゆゆ式 特典映像 にゃにゃ式	유유시키 특전 • 냐냐시키	
-special	TVA	AN-4d4953255067750758		みんなのうた「ふきとひよこ」	みんなのうた「ふきとひよこ」	모두의 노래 • 머위와 병아리	모두의 노래 〈머위와 병아리〉
-review	OVA	AN-4d6b00c6a857408586		フランケンウィニー3D	フランケンウィニー3D		
 continuing	TVA	AN-4d751beddfd8647987	비스트 사가	BEAST SAGA	비스트 사가	비스트 사가	
 review	TVA	AN-4eb60fe4ab308808b3		石田 と あさくら	石田 と あさくら		이시다와 아사쿠라
 new	TVA	AN-523709f0d43abdd448	유리가면입니다만 Z	ガラスの仮面 ですが Z	유리가면	유리가면입니다만 Z	
@@ -111,7 +104,6 @@ new	TVA	AN-57793c082e79b8a3e0	쥬얼펫 해피니스	ジュエルペット ハ�
 special	TV 스페셜	AN-59a0ef21aaf7b9b9bb		妖狐×僕SS 特別編 TVスペシャル ・第13話「御狐神くん変化」「スイッチ」「おままごと」	妖狐×僕SS 特別編 TVスペシャル ・第13話「御狐神くん変化」「スイッチ」「おままごと」	이누×보쿠 SS 특별편 13화	
 new	TVA	AN-59c25ff12d02f54273	리틀 챠로 4: 뉴욕에서 걷다	リトル・チャロ4 New York Again	리틀 차로	리틀 차로 4 • 뉴욕 어게인	
 new	OVA	AN-5ba39121f7f134f0d8		ガールズ＆パンツァー OVA 第6話「エンカイ・ウォー！」	걸즈 앤 판처	걸즈 앤 판처 OVA 6화 | 걸즈 앤 판처 | 걸판 | 걸즈앤판처 | GuP	
-review	TVA	AN-5c7f0459900572d5f5		マイリトルポニー ～トモダチは魔法～	マイリトルポニー ～トモダチは魔法～		마이 리틀 포니 ~우정은 마법~
 new	극장판	AN-5def24c7fe8cf694fa		ONE PIECE　THE PLANETARIUM　麦わらの一味と星空の航海へ!	원피스	원피스 플라네타륨 • 밀짚모자 일당과 별하늘로의 항해 | 원피스 | One Piece	
 special	TVA	AN-617babd1d26bf18a66		古代紀行ドキュメンタリー 古事記の世界 CGアニメでひも解く 日本誕生物語	古代紀行ドキュメンタリー 古事記の世界 CGアニメでひも解く 日本誕生物語	고대기행 다큐멘터리 • 고사기의 세계	고대 기행 다큐멘터리 고사기의 세계 CG 애니메이션으로 풀어보는 일본 탄생 이야기
 new	극장판	AN-64b9825549c7296b11		ガロン　GARON THE GUARDIAN	ガロン　GARON THE GUARDIAN	가론 • GARON THE GUARDIAN	
@@ -139,8 +131,6 @@ new	TVA	AN-8d4c7abf6cbb41d16b	미남 구호대 Nurse Angels	イケメン救護�
 continuing	TVA	AN-8e5e45b5330f846230	전용.	戦勇。 第1期	전용.	전용. 1기	
 new	OVA	AN-900f28146b59f9e4ce		Peeping Life 手塚プロ・タツノコプロ ワンダーランド	Peeping Life 手塚プロ・タツノコプロ ワンダーランド	피핑 라이프 • 데즈카 프로·타츠노코 프로 원더랜드	
 new	TVA	AN-92c799e482a8047e22	단지 토모오	団地 ともお	단지 토모오	단지 토모오	
-continuing	TVA	AN-94b1e85535deea35bf		キングダム[第1期][総集編]	킹덤	킹덤 | Kingdom	킹덤 1기 총집편
-review	OVA	AN-95791ab4c712741607		ピクサー・ショート・フィルムvol. 1&vol. 2 + ピクサー・ストーリー	ピクサー・ショート・フィルムvol. 1&vol. 2 + ピクサー・ストーリー		
 new	TVA	AN-95f9d14cc74caaa39e	하이타이 나나파 2	はいたい七葉(第2期)	하이타이 나나파	하이타이 나나파 2기	
 new	TVA	AN-964604093f05512b9a	악의 꽃	惡の華	악의 꽃	악의 꽃	
 special	TVA	AN-9697fab0657d0a8335	배틀 스피리츠 소드 아이즈 격투전	バトルスピリッツ ソードアイズ 激闘伝	배틀 스피리츠 소년돌파 바신	배틀 스피리츠 소드아이즈 격투전	
@@ -154,13 +144,10 @@ new	TVA	AN-a783f6c37e9c2988e1	바쿠 TECH! 바쿠마루 가치	爆TECH! 爆丸 �
 new	TVA	AN-aeba56602b19143423	골판지 전사 워즈	ダンボール 戦機 WARS[ウォーズ]	골판지전기	골판지 전사 WARS	
 new	극장판	AN-b013d4ccdad5803b0c	AURA ~마류인 코우가 최후의 싸움~	AURA ～魔竜院光牙最後の闘い～	AURA ~마류인 코우가 최후의 싸움~	AURA • 마류인 코우가 최후의 싸움	
 new	TVA	AN-b10e92c296100ceede	폭수합신 지글하젤	爆獣合神　ジグルハゼル	폭수합신 지글하젤	폭수합신 지그루하젤	
-review	OVA	AN-b17f96a31a0d176b35		ムーミンパペット・アニメーション	ムーミンパペット・アニメーション		
 new	TVA	AN-b3017889311382e22a	DD북두의 권	DD 北斗の拳	世紀末救世主伝説 北斗の拳	DD 북두의 권	
 special	TVA	AN-b578cef134aca66409	포켓몬스터 베스트위시2 데코로라 어드벤처	ポケットモンスター ベストウイッシュ シーズン2 デコロラアドベンチャー	포켓몬스터	포켓몬스터 베스트위시 시즌 2 • 데코로라 어드벤처 | 포켓몬스터 | 포켓몬 | Pokemon | Pokémon	
-continuing	TVA	AN-b59da902a267cabe01	힘내라! 오뎅군	がんばれ！おでんくん	힘내라! 오뎅군	힘내라! 오뎅군	
+continuing	TVA	AN-b59da902a267cabe01	힘내라! 오뎅군	がんばれ！おでんくん	오뎅군	힘내라! 오뎅군	
 new	TVA	AN-b96e4b64e9eeeb8f58	꿈의 라이브 프리즘스톤	プリティーリズム・レインボーライブ	프리티 리듬: 오로라 드림	프리티 리듬 레인보우 라이브	
-special	TVA	AN-badf6f4822573cb995		みんなのうた「いのちの記憶」	みんなのうた「いのちの記憶」	모두의 노래 • 생명의 기억	모두의 노래 〈생명의 기억〉
-review	OVA	AN-bb21937ec7b6eb6a33		ゆゆ式 特典映像 にゃにゃ式 予告編 ・予告編/「猫ににゃりました」	ゆゆ式 特典映像 にゃにゃ式 予告編 ・予告編/「猫ににゃりました」		
 new	OVA	AN-c060cf4a58fa0fd730		百花繚乱 サムライブライド 桃色満開 オリジナルアニメーション	百花繚乱 サムライブライド 桃色満開 オリジナルアニメーション	백화요란 사무라이 브라이드 특전 애니메이션	
 new	TVA	AN-c3f088760e4b6c8cc4	오자루마루 16기	おじゃる丸[第16期]	おじゃる丸[第2期]	오자루마루 16기	
 new	TVA	AN-c6d68d456180561f31	데이트 어 라이브	デート・ア・ライブ	데이트 어 라이브	데이트 어 라이브 1기 | 데이트 어 라이브 | 데어라 | 데알 | Date A Live	
@@ -172,13 +159,11 @@ new	TVA	AN-d44f5543495051a584	이나즈마 일레븐 GO 갤럭시	イナズマ�
 new	극장판	AN-d4a4e18c9444ed9840	유리가면입니다만 THE MOVIE	ガラスの仮面 ですが THE MOVIE 女スパイの恋! 紫のバラは危険な香り!?	유리가면	유리가면입니다만 극장판 • 여스파이의 사랑	
 review	OVA	AN-d9afce485720c1d72b		生誕75周年記念石ノ森章太郎大全集	生誕75周年記念石ノ森章太郎大全集		
 new	TVA	AN-dc42107eba693b01d7	유유시키	ゆゆ式	유유시키	유유시키 | Yuyushiki	
-review	OVA	AN-dcac22f9488b6f190e		ヘタリアthe beautiful world	ヘタリア The Beautiful World		
 review	OVA	AN-de1017ba83c1180b9b		宇宙兄弟	우주형제		
 new	TVA	AN-df9e0a32ab6f1e37cf	땅바닥삶 오리의 생활	ぢべたぐらし あひるの生活	땅바닥삶 오리의 생활	땅바닥 생활 • 오리의 생활	
 new	극장판	AN-e2c539b6d098290084	하루	ハル	하루	하루	
 new	TVA	AN-e587545c6b61ab8047	아이우라	あいうら	아이우라	아이우라	
 special	TVA	AN-eae4387172bb063a0b		鷹の爪団の楽しいテレビ	鷹の爪団の楽しいテレビ	매의 발톱단의 즐거운 TV	매발톱단의 즐거운 TV
-special	TVA	AN-eb91e9c8aed277488c		みんなのうた「ふるさと」	みんなのうた「ふるさと」	모두의 노래 • 고향	모두의 노래 〈고향〉
 new	극장판	AN-f17bc96a8a1a2686e7		どーにゃつ	どーにゃつ	도냐츠	
 new	TVA	AN-f21ffeb85bfe9dc6da	나는 임금님	ぼくは王さま	ぼくは王さま	나는 임금님	
 new	TVA	AN-f317605ca70006886a	절대방위 레비아탄	絶対防衛 レヴィアタン	절대방위 레비아탄	절대방위 레비아탄	

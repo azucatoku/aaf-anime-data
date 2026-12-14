@@ -11,6 +11,13 @@ class CatalogTests(unittest.TestCase):
         cls.records=list(rows())
         cls.overlay=read(BG/'ko-overlay.json')
         cls.feed=read(BG/'bangumi-ko.json')
+        from enrich import prepare
+        from build import SOURCE
+        cls.before=prepare(list(rows(SOURCE)))[0]
+        with (ROOT/'data/excluded.tsv').open(encoding='utf8',newline='') as f:
+            hidden=list(csv.DictReader(f,delimiter='\t'))
+        cls.hidden={r['id']:r for r in hidden}
+        if len(hidden)!=len(cls.hidden):raise ValueError('Duplicate exclusion')
 
     def test_integrity(self):
         m=self.m
@@ -44,10 +51,10 @@ class CatalogTests(unittest.TestCase):
         m=self.m
         self.assertEqual(read(ROOT/m['coverage']),coverage(self.records,m['as_of']))
         entries=read(ROOT/'rules/fields.json')['entries']
-        index={r['id']:r for r in self.records}
+        index=self.before
         self.assertTrue(entries.keys()<=index.keys())
         original={r['id']:r for r in rows(ROOT/'data/source.jsonl')}
-        for row in self.records:
+        for row in index.values():
             for k,proof in row['edition'].get('supplement',{}).items():
                 item=entries[row['id']]['fields'][k]
                 self.assertEqual(proof['urls'],item['urls'])
@@ -80,13 +87,14 @@ class CatalogTests(unittest.TestCase):
     def test_local_citations(self):
         from fields import apply_fields
         from copy import deepcopy
-        index={r['id']:r for r in self.records}
+        index=self.before
         entries=read(ROOT/'rules/fields.json')['entries']
         for wid,title,grade in [('AN-8d1ebfa83ea695345d','오카이모노 판다!','A'),
                                 ('AN-eeb4907ea4d0ec5bc3','무한전기 포트리스','B'),
                                 ('AN-f848c146bbb2dac34a','스쿨걸 스트라이커즈 Animation Channel','C')]:
             row=deepcopy(index[wid])
             self.assertEqual((row['ko'],row['grades']['ko']),(title,grade))
+            self.assertEqual(call('get_anime',dict(id=wid))['ko'],title)
             entry=deepcopy(entries[wid])
             e=entry['fields']['ko']
             row['ko']=None
@@ -111,6 +119,7 @@ class CatalogTests(unittest.TestCase):
                     self.assertEqual(r['확인사항'],'프로그램과 개별 곡명')
         self.assertCountEqual(pending,[w for w,r in index.items() if r['year']>=2000 and not r['ko']])
         self.assertEqual(pending,sorted(pending,key=lambda w:index[w]['format']!='TVA'))
+        index=self.before
         for w,p in read(ROOT/'rules/ko-preferences.json').items():
             row=deepcopy(index[w])
             if 'ko_preference' in row['edition']:
@@ -202,12 +211,15 @@ class CatalogTests(unittest.TestCase):
             self.assertTrue(all(k[3:6]==file.stem for k in bucket))
             index.update(bucket)
         redirects=read(ROOT/'data/redirects.json')
+        self.assertEqual(len(self.hidden),self.m['excluded'])
+        for w,r in self.hidden.items():
+            self.assertEqual(index.pop(w),dict(id=w,excluded=r['reason']))
         self.assertEqual(len(index),len(self.records)+len(redirects))
         for old,current in redirects.items():
             self.assertEqual(index.pop(old),dict(id=old,redirect=current))
             self.assertIn(old,index[current]['merged_ids'])
         self.assertEqual(len(redirects),self.m['merged'])
-        self.assertEqual(len(index)+len(redirects),self.m['source_rows']+self.m['additions'])
+        self.assertEqual(len(index)+len(redirects)+len(self.hidden),self.m['source_rows']+self.m['additions'])
         for row in self.records:self.assertEqual(index[row['id']],row)
         seen=[]
         for file in (ROOT/'index/years').glob('*.tsv'):
@@ -222,7 +234,7 @@ class CatalogTests(unittest.TestCase):
         byid={r['id']:r for r in self.records}
         original={r['id'] for r in rows(build.SOURCE)}
         expected=original|{a['id'] for a in read(ROOT/'rules/reviewed.json')['additions']}
-        self.assertEqual(expected,set(byid)|set(read(ROOT/'data/redirects.json')))
+        self.assertEqual(expected,set(byid)|set(read(ROOT/'data/redirects.json'))|set(self.hidden))
         seen=[]
         for file in (ROOT/'index/series').glob('*.json'):
             for sid,family in read(file).items():
@@ -248,6 +260,41 @@ class CatalogTests(unittest.TestCase):
                     self.assertEqual(dict(build.appearances(r))[f.stem],entry['status'])
                     events.remove((r['id'],f.stem))
         self.assertFalse(events)
+
+    def test_curation(self):
+        from curation import automatic,curate
+        from aaf import record
+        plan=read(ROOT/'rules/curation.json')
+        byid={r['id']:r for r in self.records}
+        counts=Counter(r['reason'] for w,r in self.hidden.items() if r['source_id']==w)
+        self.assertEqual(counts,self.m['excluded_works'])
+        for r in self.records:
+            self.assertIsNone(automatic(r))
+            if r['ko']:self.assertNotIn('ko_proposal',r['edition'])
+            for field,proof in r['edition'].get('supplement',{}).items():
+                via=proof.get('via',r['id'])
+                self.assertIn(via,[r['id'],*r['merged_ids']])
+                source=self.before[via]
+                self.assertEqual(source[field],r[field])
+                self.assertEqual(source['grades'][field],r['grades'][field])
+                self.assertEqual(source['edition']['supplement'][field]['urls'],proof['urls'])
+        for w,code in [('AN-dc5484bf2cf66a52a2','repeat'),('AN-ab519a2afdc7e56e15','joint')]:
+            self.assertEqual(self.hidden[w]['reason'],code)
+            with self.assertRaisesRegex(ValueError,'excluded.tsv'):record(w)
+        self.assertEqual(record('AN-d906dc1c947dda8d1a')['id'],'AN-34bd2db019612894b6')
+        self.assertEqual(byid['AN-4493d897698e8b2a30']['format'],'TV 스페셜')
+        self.assertEqual(byid['AN-c06630bfa9a45ebe38']['date'],'2021-01-05')
+        self.assertEqual(byid['AN-fd655b7827e0d64fe4']['format'],'극장판')
+        self.assertEqual(sorted(r['date'] for r in self.records if '黒子のバスケ' in r['original']
+                                and 'ウインターカップ総集編' in r['original']),
+                         ['2016-09-03','2016-10-08','2016-12-03'])
+        for w in ['AN-46b2e3668fb1116f95','AN-eefbb7b090242edb2c','AN-a35a8315875b2bdf96','AN-c4bf746fbfec319138']:
+            self.assertIn(w,byid)
+        for title,expected in [('みんなのうた「曲」','music'),('みんなのうた♪絵本シアター',None),
+                               ('番組（再）','repeat'),('アンコール',None),('新作スペシャル',None)]:
+            self.assertEqual(automatic(dict(original=title,format='TVA')),expected)
+        plan['identity'][next(iter(plan['identity']))][0]='changed'
+        with self.assertRaisesRegex(ValueError,'Recheck edition'):curate(self.before,{},{},[],plan)
 
     def test_series_search(self):
         for term in ['내청코','역내청','Oregairu','俺ガイル','역시 내 청춘 러브코메디는 잘못됐다']:

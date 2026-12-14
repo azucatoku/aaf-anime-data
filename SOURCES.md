@@ -1,5 +1,14 @@
 # a.a.f 출처와 이용 조건
 
+## 2.5 판본 대조
+
+판본 판단과 제외 사유는 [편집 규칙](RULES.md), 개별 결정은 [판본별 기록](rules/curation.json)에 남겼습니다. 아래는 날짜와 편성 형태를 추가로 확인한 자료입니다.
+
+- [Fate/strange Fake 공식 안내](https://fate-strange-fake.com/news/?article_id=66676)에서 제1화 선행 방영을 확인했습니다. [PUI PUI 모루카 공지](https://molcar-anime.com/news/1/)에서 첫 방송일을 확인했습니다.
+- [BS-TBS](https://bs.tbs.co.jp/anime/keion/)와 [토미카 공식 편성 기록](https://www.takaratomy.co.jp/products/tomica/jobraver/anime/archive.html)을 사용해 재방송과 선집을 구분했습니다.
+- 티니의 [2기 재방송](https://cal.syoboi.jp/tid/3908/time)과 [영화 방송일](https://cal.syoboi.jp/tid/5183/time)을 구분하고 [키네마준보](https://www.kinenote.com/main/public/cinema/detail.aspx?cinema_id=88006)의 영화 개봉일을 적용했습니다.
+- [반다이 비주얼](https://www.bandainamco.co.jp/cgi-bin/releases/index.cgi/press/5490?entry_id=5002)의 윈터컵 총집편별 상영 기록과 [도에이 애니메이션](https://www.toei-anim.co.jp/tv/princess_precure/news/)의 프리큐어 개봉 공지를 대조했습니다.
+
 ## 2.4 TVA 국내 표기 대조
 
 2000년 이후 비어 있던 TVA 2,500건 중 1,235건에 표기를 추가했습니다. 근거로 남긴 서로 다른 주소는 790개입니다. [개별 판본](rules/fields.json)의 `fields.ko.urls`에서 선택한 이름의 주된 출처를 첫 번째에 두었습니다. 공개판에서는 `edition.supplement.ko`로 확인할 수 있습니다.

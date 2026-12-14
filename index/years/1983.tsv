@@ -1,8 +1,7 @@
 id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles	ko_proposal
 AN-00b86766cb5375fd4a	극장판	맨발의 겐	はだしのゲン				AS-87284fbd09c0cbbd32	맨발의 겐			
 AN-0331a12b2fa5cb58d3	TVA		タイムボカンシリーズ イタダキマン				AS-ef07bdcb101c37523d	타임 보칸			
-AN-0aff41ee7517687916	TVA	만화 이솝이야기	まんがイソップ物語	이솝 우화 | 이솝우화 | 이솝이야기			AS-14cd36af71936c1331	まんがイソップ物語	이솝 우화 | 이솝우화 | 이솝이야기		
-AN-0ca178a4b43a760162	TVA	캣츠 아이	キャッツ・アイ		캣츠 아이		AS-b8c0f482d208261c5f	캣츠 아이			
+AN-0ca178a4b43a760162	TVA	캣츠 아이	キャッツ・アイ		캣츠 아이		AS-b8c0f482d208261c5f	캣츠 아이		キャッツ・アイ （第一期）	
 AN-13ff278b5419d54de6	TVA		パーマン（新）				AS-faba719d34819ea9ad	파만 (제1작)			
 AN-14a46a24297da67b79	TVA	알프스 소녀 안네트	アルプス物語 わたしのアンネット				AS-d042c2df4b8c49325c	알프스 소녀 안네트			
 AN-15347f91dec596af15	극장판		うる星やつら オンリー・ユー			Urusei Yatsura Movie 1: Only You | Urusei Yatsura: Only You	AS-d1c3cbad1bba0939a8	시끌별 녀석들			
@@ -49,7 +48,7 @@ AN-9365b59cfa5c721b63	OVA		ダロス				AS-1a5b07a3bfd338705f	ダロス
 AN-93b859900b1a46c745	극장판		ドキュメント太陽の牙 ダグラム				AS-04aba9ede68995534f	太陽の牙ダグラム			
 AN-9452afd532078f0aa3	TVA	특장기병 돌박	特装機兵ドルバック	특장기병 돌백			AS-db4c5a70db27663eee	특장기병 돌박	특장기병 돌백		
 AN-95434f833793fd0de4	TVA		サイコアーマーゴーバリアン				AS-3bc7b49c1e912973dc	サイコアーマーゴーバリアン			
-AN-996630aeea5f7288be	TVA		まんがイソップ物語				AS-14cd36af71936c1331	まんがイソップ物語		まんがイソップ物語	
+AN-996630aeea5f7288be	TVA	만화 이솝이야기	まんがイソップ物語	이솝 우화 | 이솝우화 | 이솝이야기			AS-14cd36af71936c1331	まんがイソップ物語	이솝 우화 | 이솝우화 | 이솝이야기	まんがイソップ物語	
 AN-9bdb2f9508e86e5b8a	극장판	고르고 13	ゴルゴ13				AS-af6cddc5cc87ad3c3c	고르고13			
 AN-9ed8a5ec98d0807662	TVA	소년 코나의 모험	セレンディピティ物語 ピュア島の仲間たち				AS-53db108714f73ba347	소년 코나의 모험			
 AN-9f0d9292a76698a890	TVA		まんが日本史				AS-f33e57f08b193564f9	まんが日本史			
@@ -58,8 +57,6 @@ AN-9f7f461fd9a32639e9	TV 스페셜		タイムスリップ10000年 プライム�
 AN-a820a733eddf3db261	OVA		交通安全でござる忍者ハットリくん				AS-852d090d82ac619efd	交通安全でござる忍者ハットリくん			
 AN-a8a8513f04c87768fb	TVA	개구장이 조디	子鹿物語		아기사슴 플래그		AS-7341363fb373dc067e	개구장이 조디			
 AN-aba67d3cce2b9ae264	TVA		ＣＡＴ'Ｓ･ＥＹＥ［第１期］				AS-0568d7650d8cc7176a	ＣＡＴ'Ｓ･ＥＹＥ［第１期］			
-AN-ac2d7de7b1f39d91c9	TVA		キャッツ・アイ （第一期）				AS-dbb5b80901096783ba	キャッツ・アイ （第一期）			
-AN-adf44e52ab89aaaf29	TVA		まんがイソップ物語				AS-14cd36af71936c1331	まんがイソップ物語			
 AN-af4534bbcbdd7a3263	TVA	미미의 컴퓨터 여행	ミームいろいろ夢の旅				AS-cf83766fe92af84383	미미의 컴퓨터 여행			
 AN-b5c7757b3dd58f5c80	TVA		レディジョージィ				AS-c17092c1177a4a756e	レディジョージィ			
 AN-b6c176e22afd14cff2	TVA		キャプテン翼		캡틴 츠바사		AS-d4976db44d70db43ac	キャプテン翼			

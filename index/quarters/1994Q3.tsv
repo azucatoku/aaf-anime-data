@@ -1,8 +1,6 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
-continuing	TVA	AN-06decc0cda1cd76ce4		まんが名作劇場 サザエさん（再）	사자에상		
 continuing	TVA	AN-a16f06556e04cf2055		まんが日本昔ばなし	まんが日本昔ばなし		
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
-continuing	TVA	AN-e893239bb6ef3f93c8		ドラえもん［新］	도라에몽	도라에몽 | Doraemon	
 continuing	TVA	AN-09e5176add5e9b35be		ことわざハウス健康編	ことわざハウス健康編		
 continuing	TVA	AN-c3c8a7d7f3f901f0e8		キテレツ大百科	キテレツ大百科		
 continuing	TVA	AN-c0cbc2fe821f4fa208	드래곤볼 Z	ドラゴンボールZ	드래곤볼	드래곤 볼 Z | 드래곤볼Z | 드래곤볼 | 드볼 | Dragon Ball	
@@ -44,7 +42,7 @@ new	TVA	AN-2cdb421898fc96bef9		とんでぶーりん	とんでぶーりん
 new	극장판	AN-2f67cb135eb9162d84		それいけ!アンパンマン みんな集まれ! アンパンマンワールド	それいけ!アンパンマン みんな集まれ! アンパンマンワールド		
 new	TVA	AN-31e7072d9ea3a1717f		メタルファイター・MIKU	メタルファイター・MIKU		
 new	극장판	AN-377776aef18e50d39f		地下幻燈劇画 少女椿	地下幻燈劇画 少女椿		
-new	TVA	AN-3bd0dc4de70a84f0e7		愛と勇気のピッグガールとんでぶーりん	愛と勇気のピッグガール  とんでぶーりん▽*		
+new	TVA	AN-3bd0dc4de70a84f0e7		愛と勇気のピッグガールとんでぶーりん	愛と勇気のピッグガールとんでぶーりん		
 new	OVA	AN-3cc1837acfc0840673		逮捕しちゃうぞ	逮捕しちゃうぞ		
 new	극장판	AN-3d0dc4f1e3e19185e9	폼포코 너구리 대작전	平成狸合戦ぽんぽこ	폼포코 너구리 대작전		
 new	극장판	AN-3e19574678676e31c2		ドラゴンボールZ 超スーパー戦士撃破!! 勝つのはオレだ	드래곤볼	드래곤볼 | 드볼 | Dragon Ball	
@@ -67,18 +65,15 @@ new	TVA	AN-7afa0e377cca12991a		超世紀末ギャグアニメ ～中崎タツヤ
 new	극장판	AN-7dc590195cd9fda2df		SLAM DUNK 全国制覇だ! 桜木花道	슬램덩크	슬램덩크 | 슬덩 | Slam Dunk	
 new	TVA	AN-82e4fbbdd52c4c0def		LORD of LORDS Ryu KNIGHT  ＡＤＥＵ'Ｓ ＬＥＧＥＮＤ	LORD of LORDS Ryu KNIGHT  ＡＤＥＵ'Ｓ ＬＥＧＥＮＤ		
 continuing	TVA	AN-82fc4dd06aef08bdae		カラオケ戦士 マイク次郎	カラオケ戦士 マイク次郎		
-estimated	TVA	AN-85df66e620a0eb53eb		3丁目のタマ うちのタマ知りませんか? 第2期	3丁目のタマ うちのタマ知りませんか?		
 continuing	TVA	AN-88a0c19d9d999e8e25	몬타나 존스	モンタナ・ジョーンズ	몬타나 존스	몬타나존스	
 new	OVA	AN-8af62433cbecdf03c0		銀河英雄伝説	銀河英雄伝説		
 new	OVA	AN-90855981e62406c932		覇王大系リューナイト アデュー・レジェンド	覇王大系リューナイト アデュー・レジェンド		
 new	TVA	AN-90d113354e27d3dc58		天地無用！  魎皇鬼[りょうおうき]［第２期］	天地無用！  魎皇鬼[りょうおうき]［第１期］		
 new	OVA	AN-9250841f623ea8c824	X사건 미녀탐정	幽幻怪社	X사건 미녀탐정		
 continuing	TVA	AN-94977417449dce83c7		ひとりでできるもん!［第4期］	ひとりでできるもん		
-new	TVA	AN-97834e67391f775729		校のコワイうわさ 花子さんがきた!!	校のコワイうわさ 花子さんがきた!!		
 new	극장판	AN-98cd86467537669dbd		しましまとらのしまじろうの交通安全	모두 착한 아이예요		
 new	OVA	AN-9a76785b22825768e6		美しき性の伝道師 麗々	美しき性の伝道師 麗々		
 continuing	TVA	AN-9ac1b73e55366e4796		覇王大系リューナイト	覇王大系リューナイト		
-continuing	TVA	AN-9b92e17e7d2b02f58a		3丁目のタマ うちのタマ知りませんか?	3丁目のタマ うちのタマ知りませんか?		
 new	극장판	AN-9be4e30129d71c87f8		THE MOTION PICTURE餓狼伝説	餓狼伝説		
 new	TVA	AN-9c79c4d242234010d8		幽★遊★白書  映像白書［新作部分］	幽★遊★白書  映像白書［新作部分］		
 new	극장판	AN-a1eb42788639487398		お勢登場	お勢登場		
@@ -87,21 +82,18 @@ new	극장판	AN-a4a3924f62aedae931		DRAGON BALL Z 超[スーパー]戦士撃破
 continuing	TVA	AN-a4ca401ace14baf367	달의 요정 세일러문 S	美少女戦士セーラームーンS	세일러문	세일러문 | 달의 요정 세일러문 | Sailor Moon	
 new	극장판	AN-a8933f486207ae1354	스트리트 파이터 II 극장판	ストリートファイターII MOVIE	스트리트 파이터 II 극장판		
 new	극장판	AN-acaa774f76656cea98		みんなあつまれ! アンパンマンワールド	날아라 호빵맨		
-special	TV 스페셜	AN-af8cdf8fda531203e8		コボちゃんスペシャル 祭りがいっぱい!	コボちゃん［シリーズ］		
+special	TV 스페셜	AN-af8cdf8fda531203e8		コボちゃんスペシャル 祭りがいっぱい!	コボちゃん		
 new	OVA	AN-b04d16256ad58d16a9		他人の関係	他人の関係		
 continuing	TVA	AN-b21657bdc5ba8c0a9f	기동무투전 G 건담	機動武闘伝Gガンダム	기동무투전 G 건담		
 new	TVA	AN-b23e220ca495f1840d		まみちゃんのふしぎなたび 3	まみちゃんのふしぎな旅2		
 continuing	TVA	AN-b6e1b9ba343939b00d		ジーンダイバー	ジーンダイバー		
-special	TV 스페셜	AN-b98a8caa209e4ccc51		コボちゃんスペシャル 祭りがいっぱい!	コボちゃんスペシャル 祭りがいっぱい!		
 continuing	TVA	AN-bb74b643adb0523411		3丁目のタマ うちのタマ 知りませんか?［シリーズ］	떴다! 방울이		
 continuing	TVA	AN-c07c198dd6f8d8c07b		もんぴー	もんぴー		
 new	OVA	AN-c69d44bb803a52c1df		マップス	マップス		
 continuing	TVA	AN-c87052cb1267da2b93		パクシ	パクシ		
-new	OVA	AN-c96dc5ddee68ef1903		無責任艦長タイラー コンプリートコレクション “MUSIC CLIP”	無責任艦長タイラー コンプリートコレクション “MUSIC CLIP”		
 new	OVA	AN-c9c25e7f65f6fade79		ヒロシマへの旅	ヒロシマへの旅		
 continuing	TVA	AN-caf243d435a8a3069c		サッカーフィーバー	サッカーフィーバー		
 new	OVA	AN-cd08d417337207f7a1		幽☆遊☆白書 映像白書～暗黒武術会の章～	幽☆遊☆白書 映像白書～暗黒武術会の章～		
-continuing	TVA	AN-d172124d391acf2419		ひとりでできるもん!	ひとりでできるもん		
 new	TVA	AN-d27eae1b8f62ebd8a4		ゼロの惑星	ゼロの惑星		
 new	TVA	AN-dacaa956ad16507a40		あそぼトイちゃん［第1期］	あそぼトイちゃん［第1期］		
 new	OVA	AN-e057b933e43cd9662e		天地無用! 魎皇鬼 第二期	天地無用! 魎皇鬼 第二期		
@@ -122,7 +114,6 @@ continuing	TVA	AN-f3ea23c2cf99b31b66		ヤマトタケル	ヤマトタケル
 new	TVA	AN-f751e1c690dc61a27b		パパはグーフィー	パパはグーフィー		
 new	극장판	AN-f9f9e9178ca75ca607		ライヤンツーリーのうた	ライヤンツーリーのうた		
 new	극장판	AN-fab8f8a374bf30f5c0		ドラゴンボールZ 超戦士撃破!!勝つのはオレだ	드래곤볼	드래곤볼 | 드볼 | Dragon Ball	
-new	TVA	AN-fb8cebc685e55324f2		愛と勇気のピッグガール  とんでぶーりん▽*	愛と勇気のピッグガール  とんでぶーりん▽*		
 new	TVA	AN-fb95f15240ff618914		バッドばつ丸のオレのポチは世界一	バッドばつ丸のオレのポチは世界一		
 new	OVA	AN-fe6e5a30f802a7c4e7		BRONZE KOJI KANJO cathexiskeθeksis	BRONZE KOJI KANJO cathexiskeθeksis		
 continuing	TVA	AN-ff9451886b5a0cce8c		だいすき! ねんどママ	だいすき! ねんどママ		

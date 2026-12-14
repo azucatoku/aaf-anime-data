@@ -60,7 +60,9 @@ def index(asof):
     date.fromisoformat(asof)
     from enrich import enrich
     raw=list(rows(SOURCE))
-    records,redirects,why,review,groups=enrich(raw,read(BG/'bangumi-ko.json'),read(BG/'ko-overlay.json'),asof)
+    records,redirects,why,review,groups,excluded=enrich(raw,read(BG/'bangumi-ko.json'),read(BG/'ko-overlay.json'),asof)
+    columns='id reason source_id year date format original ko refs'.split()
+    table(ROOT/'data/excluded.tsv',columns,([excluded[w][k] for k in columns] for w in sorted(excluded)),'\t')
     write(DATA,''.join(dump(r)+'\n' for r in records))
     write(ROOT/'data/redirects.json',dump(redirects)+'\n')
     table(ROOT/'data/merges.tsv',['old_id','canonical_id','basis'],([a,b,why[a]] for a,b in sorted(redirects.items())),'\t')
@@ -89,6 +91,8 @@ def index(asof):
     # One small object per prefix, so an assistant can fetch a work without the whole catalog.
     for old,target in redirects.items():
         buckets[old[3:6]].append(dict(id=old,redirect=target))
+    for w,item in excluded.items():
+        buckets[w[3:6]].append(dict(id=w,excluded=item['reason']))
     for prefix,items in buckets.items():
         write(ROOT/f'index/works/{prefix}.json',dump({r['id']:r for r in items})+'\n')
     for year,items in byyear.items():
@@ -116,8 +120,11 @@ def index(asof):
     files.append('data/ko-review.csv')
     write(ROOT/'data/coverage.json',json.dumps(coverage(records,asof),indent=2,ensure_ascii=False,sort_keys=True)+'\n')
     files+=['rules/ko-proposals.json','rules/ko-preferences.json','data/coverage.json','rules/fields.json','rules/genre-aliases.csv','rules/source-priority.csv']
-    report=dict(schema='2.4',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
-        source_rows=len(raw),additions=len(records)+len(redirects)-len(raw),merged=len(redirects),needs_review=len(review),
+    files+=['rules/curation.json','data/excluded.tsv']
+    report=dict(schema='2.5',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
+        source_rows=len(raw),additions=len(records)+len(redirects)+len(excluded)-len(raw),
+        excluded=len(excluded),excluded_works=dict(Counter(r['reason'] for w,r in excluded.items() if w==r['source_id'])),
+        merged=len(redirects),needs_review=len(review),
         families=sum(len(g)>1 for g in groups.values()),linked=sum(len(g) for g in groups.values() if len(g)>1),
         alias_rules=sum(bool(x) and not x.startswith('#') for x in (ROOT/'rules/names.txt').read_text(encoding='utf8').splitlines()),
         alias_records=sum(bool(r['search_aliases']) for r in records),parts=sum(len(r['parts']) for r in records),

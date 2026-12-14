@@ -1,8 +1,6 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
-continuing	TVA	AN-06decc0cda1cd76ce4		まんが名作劇場 サザエさん（再）	사자에상		
 continuing	TVA	AN-a16f06556e04cf2055		まんが日本昔ばなし	まんが日本昔ばなし		
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
-continuing	TVA	AN-e893239bb6ef3f93c8		ドラえもん［新］	도라에몽	도라에몽 | Doraemon	
 continuing	TVA	AN-09e5176add5e9b35be		ことわざハウス健康編	ことわざハウス健康編		
 continuing	TVA	AN-672b241cc14c8bcdbe		ハーイ　あっこです	ハーイ　あっこです		
 continuing	TVA	AN-c3c8a7d7f3f901f0e8		キテレツ大百科	キテレツ大百科		
@@ -13,7 +11,6 @@ continuing	TVA	AN-4f4a637ccc01cf90ad		ＹＡＷＡＲＡ！  a fashionable judo 
 continuing	TVA	AN-9c9e6648cd0a30bb10		魔法使いサリー［新］	요술공주 샐리		
 continuing	TVA	AN-9fb195a071f9bc9523		らんま1/2 熱闘編	란마 ½ (1989년판)		
 continuing	TVA	AN-c0cbc2fe821f4fa208	드래곤볼 Z	ドラゴンボールZ	드래곤볼	드래곤 볼 Z | 드래곤볼Z | 드래곤볼 | 드볼 | Dragon Ball	
-continuing	TVA	AN-f5b324cdf994bc02a0		魔法使いサリー	魔法使いサリー		
 continuing	TVA	AN-1f0d524df46a97b8a2		滝田ゆう 落語劇場	滝田ゆう 落語劇場		
 continuing	TVA	AN-2290cf1f65cc0bc49c		三つ目がとおる	悪魔島のプリンス 三つ目がとおる		
 continuing	TVA	AN-2bcc84e1b28165a173	RPG전설 헤포이	RPG伝説ヘポイ	RPG전설 헤포이		
@@ -24,7 +21,7 @@ continuing	TVA	AN-b468a82e17b7561145		ロビンフッドの大冒険	ロビン�
 continuing	TVA	AN-b4fd82a1687c37909d		まじかる★タルるートくん	まじかる★タルるートくん		
 continuing	TVA	AN-d0295b311f23ce667a		楽しいムーミン一家	ムーミン		
 continuing	TVA	AN-d84aa3b76aa11c8371	꼬박 치비 마루코 짱	ちびまる子ちゃん	꼬박 치비 마루코 짱		
-continuing	TVA	AN-00282730838adc433d		おばけの…ホーリー	おばけの…ホーリー		
+continuing	TVA	AN-00282730838adc433d	호리	おばけの…ホーリー	호리	도깨비 호리	
 new	극장판	AN-064da14e702f8f0125	추억은 방울방울	おもひでぽろぽろ	추억은 방울방울		
 new	TVA	AN-06827afd28f15201fe		デニス・ザ・メネス	デニス・ザ・メネス		
 new	OVA	AN-089f05b8f04fb19ba9		EXPER ZENON	EXPER ZENON		
@@ -32,7 +29,6 @@ new	극장판	AN-0988b651cf6d53d347		DRAGON BALL Z とびっきりの最強対�
 new	OVA	AN-0c0ac8c51fa89b1c53		MAD★BULL 34	MAD★BULL 34		
 new	OVA	AN-0e239b0f631db0ca07		おざなりダンジョン 風の塔	おざなりダンジョン 風の塔		
 new	TVA	AN-0e6e4bdc3f5ba6e220		のんのんばあとオレ	のんのんばあとオレ		
-continuing	TVA	AN-0e758d83309f79ce7a	신세기 사이버 포뮬러	新世紀GPXサイバーフォーミュラ	신세기 사이버 포뮬러	사이버 포뮬러 | 사이버포뮬러 | 영광의 레이서 | 영광의레이서	
 continuing	TVA	AN-0f6ee979c478aa85ba		ふたりは なかよし	ふたりは なかよし		
 new	극장판	AN-0fc78a75dddcc5cb37		ドキンちゃんのドキドキカレンダー	날아라 호빵맨		
 new	OVA	AN-10b59f70bb9bdbeef2		恐怖新聞 因縁例七代たたる	恐怖新聞 因縁例七代たたる		
@@ -41,9 +37,8 @@ continuing	TVA	AN-14d9cf34ef4a2da355	알프스의 메아리	トラップ一家�
 new	극장판	AN-170fa20ebcc83d03e2		それいけ! アンパンマン とべ!とべ!ちびごん	날아라 호빵맨		
 new	극장판	AN-1a07544951f4f0f4fa		たあ坊の竜宮星大探険	たあ坊の竜宮星大探険		
 new	TVA	AN-1c0ae015d5904cb463		オリジナル･スケベチック･アニメーション  テレクラの秘密	オリジナル･スケベチック･アニメーション  テレクラの秘密		
-new	극장판	AN-1c991371e55356574a		サンリオアニメフェスティバル	サンリオアニメフェスティバル		
+new	극장판	AN-1c991371e55356574a		サンリオアニメフェスティバル	サンリオアニメ フェスティバル[第1回]		
 new	극장판	AN-240a3d5d47776aa7e3		ハックルベリィの冒険	ハックルベリィの冒険		
-new	TVA	AN-254cacaf66e71d19ce		たのしい算数［スペシャル］	たのしい算数［スペシャル］		
 continuing	TVA	AN-2745ed8633897d920b		ハイスクールミステリー 学園七不思議	ハイスクールミステリー 学園七不思議		
 new	OVA	AN-2787d53005d274294f		DETONATORオーガン	DETONATORオーガン		
 new	OVA	AN-291f6453f84789cdec		けっこう仮面	けっこう仮面		
@@ -54,17 +49,16 @@ continuing	TVA	AN-2ebb4e7b4e837f8ddd		少年アシベ	少年アシベ
 new	OVA	AN-2ebfa5344329b73bc0		あさってDaNcE	あさってDaNcE		
 continuing	TVA	AN-37daa7089d1050dacf		ちいさなおばけアッチ コッチ ソッチ	ちいさなおばけアッチ コッチ ソッチ		
 new	OVA	AN-3961b1bcd3935bdf89		星くずパラダイス	星くずパラダイス		
+continuing	TVA	AN-3feceffca06ec75031		ひとりで  できるもん！［第１期］	ひとりでできるもん		
 new	극장판	AN-4302d545fac78ef028		ZIGGY THE MOVIE それゆけ!R&R BAND	ZIGGY THE MOVIE それゆけ!R&R BAND		
 new	OVA	AN-439a9610eb40d4ba1c		シャコタン★ブキ	シャコタン★ブキ		
 new	TVA	AN-46d82d286c3835a424		おにいさまへ…	おにいさまへ…		
 continuing	TVA	AN-47dabbe6cb08fc781b		21エモン	21エモン		
-special	TVA	AN-482bb49b06f10e3809		お～い！  竜馬［少年時代総集編］	お～い！  竜馬［少年時代総集編］		
-special	TV 스페셜	AN-4868710cbc29a4b01b		たのしい算数	たのしい算数		
+special	TV 스페셜	AN-4868710cbc29a4b01b		たのしい算数	たのしい算数［パイロット版］		
 new	극장판	AN-488a19bdf62a1ecc82		ガンバとカワウソの冒険	ガンバの冒険		
 new	OVA	AN-48dc005c852acc6975		DETINATORオーガン	DETINATORオーガン		
 new	OVA	AN-4be9b5ebc9095540c3		横浜名物 男片山組	横浜名物 男片山組		
 new	TVA	AN-5128ba59be0a16c175		恐怖新聞	恐怖新聞		
-new	TVA	AN-54cc648b3d7cd58db3		たのしい算数［スペシャル］	たのしい算数［パイロット版］		
 new	TVA	AN-56886140b56622338b		３×３ ＥＹＥＳ[サザンアイズ]	３×３ ＥＹＥＳ[サザンアイズ]		
 continuing	TVA	AN-5e35202056f826d55f	몽키삼총사	緊急発進セイバーキッズ	몽키삼총사	긴급발진 세이버키즈	
 new	TVA	AN-5f2d5e93caa764d25e		うしろの百太郎	うしろの百太郎		
@@ -80,7 +74,7 @@ special	TV 스페셜	AN-7a32d7c65e588e11e2		ルパン三世 ナポレオンの�
 continuing	TVA	AN-7d42456bdc47aab3ba		人魚姫マリーナの冒険	人魚姫マリーナの冒険		
 continuing	TVA	AN-7edd38e483efb5df63		ゲッターロボ號	ゲッターロボ		
 continuing	TVA	AN-7f747c1bd77cd32241	태양의 용자 파이버드	太陽の勇者ファイバード	태양의 용자 파이버드	선가드 | 지구용사 선가드 | 지구용사 썬가드 | 지구용사선가드	
-continuing	TVA	AN-83bc6cc759378cb454	신세기 사이버 포뮬러	新世紀GPXサイバーフォーミュラ	신세기 사이버 포뮬러		
+continuing	TVA	AN-83bc6cc759378cb454	신세기 사이버 포뮬러	新世紀GPXサイバーフォーミュラ	신세기 사이버 포뮬러	사이버 포뮬러 | 사이버포뮬러 | 영광의 레이서 | 영광의레이서	
 continuing	TVA	AN-84dff2c76fbb91478a		えくぼおうじ [第1期]	えくぼおうじ [第1期]		
 new	TVA	AN-8832c71e950677d02b		キャッツ アンド カンパニー	キャッツ アンド カンパニー		
 new	OVA	AN-89fa9121e339213df2		IZUMO	IZUMO		
@@ -105,10 +99,8 @@ continuing	TVA	AN-b7de7d4f958246f058		アニメ ひみつの花園	アニメ ひ
 new	극장판	AN-b8985a74d790810607		ドラゴンボールZ とびっきりの最強対最強	드래곤볼	드래곤볼 | 드볼 | Dragon Ball	
 new	OVA	AN-b9a7b5526bfe34041d		3×3 EYES	3×3 EYES		
 new	극장판	AN-ba721dae577f9d158d		けろけろけろっぴの三銃士	けろけろけろっぴの大冒険　ふしぎな豆の木		
-new	TVA	AN-bba210d9cfa7ea106b		おにいさまへ…	おにいさまへ…		
 continuing	TVA	AN-bc0bd252cdff01db38		きんぎょ注意報!	きんぎょ注意報!		
 new	극장판	AN-c16704f035399a67aa		アルスラーン戦記	アルスラーン戦記		
-continuing	TVA	AN-c2c5b20aea88fae2dd		ひとりでできるもん!［第1期］	ひとりでできるもん		
 new	OVA	AN-c8158a536c12098a12		LOCK THE SUPERMAN 新世界戦隊	LOCK THE SUPERMAN 新世界戦隊		
 new	OVA	AN-d1371f1e63852637e9		機動戦士SDガンダム パパルの暁	機動戦士SDガンダム パパルの暁		
 continuing	TVA	AN-d27ee1362334cede2f		どろろんぱっ!	どろろんぱっ!		
@@ -116,12 +108,10 @@ new	OVA	AN-d28c5c3534312772ca		いしいひさいちの大政界	いしいひさ
 new	OVA	AN-d818b0b5591d6dd12f		迷宮王BORDER	迷宮王BORDER		
 new	극장판	AN-dac6ae653071256fbf		創竜伝	創竜伝		
 new	극장판	AN-deda460cf78158b3ea		DRAGON QUEST ダイの大冒険	드래곤 퀘스트		
-new	극장판	AN-dfb3d9a0de6e6f350b		サンリオアニメフェスティバル[第3回]	サンリオアニメ フェスティバル[第1回]		
 new	극장판	AN-e0a2b542c3d3929909		SILENT MOBIUS THE MOTION PICTURE	SILENT MOBIUS THE MOTION PICTURE		
 new	극장판	AN-e0a880e9a5bc916c6e	노인 Z	老人Z	노인 Z		
 continuing	TVA	AN-e3c6ae6b4b4d1d4bc8		ハロー、ミーちゃん	ハロー、ミーちゃん		
 new	OVA	AN-e48243ec393c1d5e8a		孔雀王 櫻花豊穣	孔雀王 櫻花豊穣		
-continuing	TVA	AN-e8e83b566a1b1c5be1		ひとりでできるもん!	ひとりでできるもん		
 new	OVA	AN-ed69a2c5229868aa58		しあわせってなあに	しあわせってなあに		
 new	OVA	AN-f0388e372191278670		有閑倶楽部 犬猫まるごとHOWマッチ	有閑倶楽部 犬猫まるごとHOWマッチ		
 new	TVA	AN-f141f66fdb61a1d801		ある日､ラブソングを	ある日､ラブソングを		

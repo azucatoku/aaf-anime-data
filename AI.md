@@ -1,6 +1,10 @@
 # a.a.f | 다른 AI에서 작품 조사와 글쓰기
 
-## 2.4 글에 표기할 제목
+## 2.5 작품 수와 이전 ID
+
+작품 집계에는 [catalog.jsonl](data/catalog.jsonl)의 각 ID를 한 번만 사용하세요. 원장, 편성 자료, 별칭 ID와 제외 이력을 합산하지 마세요. 상세 JSON에 `redirect`가 있으면 대표 ID를 따라갑니다. `excluded`가 있으면 집계에서 빼고 [이력](data/excluded.tsv)의 사유를 확인하세요. `source_id`가 같은 행은 한 건으로 셉니다. CLI와 MCP는 제외된 작품을 요청하면 사유를 안내합니다. 병합한 판본에서 가져온 근거는 `edition.supplement`의 각 항목에 `via`로 이전 ID가 기록됩니다.
+
+## 글에 표기할 제목
 
 - `ko`는 국내 표기입니다. 영문만 있어도 그대로 쓰세요. `CLANNAD`를 한글로 바꾸거나 해외판 `english` 값을 국내 정식명으로 간주하면 안 됩니다.
 - `grades.ko`가 A면 해당 방송·유통처의 명칭, B면 영화진흥위원회 등 기관 자료에 실린 표기입니다. C는 통칭을 포함한 조사 후보입니다. `edition.ko_preference`가 있으면 해당 `urls`가 현재 영문 표기의 근거이며 `previous`가 종전 표기입니다. 그 밖에는 `edition.supplement.ko.urls`와 `sources.ko`를 확인하세요.

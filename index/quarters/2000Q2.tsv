@@ -1,6 +1,5 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
-continuing	TVA	AN-e893239bb6ef3f93c8		ドラえもん［新］	도라에몽	도라에몽 | Doraemon	
 continuing	TVA	AN-3af9d379ae6988de11	짱구는 못말려	クレヨンしんちゃん	짱구는 못말려	짱구는 못말려 | 짱구 | 크레용 신짱 | Crayon Shin-chan	
 continuing	TVA	AN-fbd8e6305887327575	모두 착한 아이예요	しましまとらの しまじろう	모두 착한 아이예요	줄무늬 호랑이 시마지로	
 continuing	TVA	AN-d9dfb0060fb60fc325		親子クラブ	親子クラブ		
@@ -23,7 +22,6 @@ continuing	TVA	AN-93c397d2b01345a7bb		キョロちゃん	キョロちゃん
 continuing	TVA	AN-aa058435d6165ae18e		サイボーグ クロちゃん	サイボーグ クロちゃん		
 continuing	TVA	AN-ac7a26fc137c31f7f4		ぐるぐるタウンはなまるくん	ぐるぐるタウンはなまるくん		
 continuing	TVA	AN-af13315aa1c3507ab7		チックン タック	チックン タック		
-continuing	TVA	AN-af5cb30c3fef86b114		臣士魔法劇場 リスキー☆セフティ	臣士魔法劇場 リスキー★セフティ		
 continuing	TVA	AN-b028c7aafc2ecfb042		101 101匹わんちゃん	101 101匹わんちゃん		
 continuing	TVA	AN-b2ee2f68073de43983		週刊ストーリーランド	週刊ストーリーランド		
 continuing	TVA	AN-bdf9f48a58e1d71f94		メダロット	メダロット		
@@ -31,14 +29,12 @@ continuing	TVA	AN-c0870c8534310ff9c3		未来少年コナンⅡ タイガアド�
 continuing	TVA	AN-c5f62c54292f9e4737		臣士魔法劇場 リスキー★セフティ	臣士魔法劇場 リスキー★セフティ		
 continuing	TVA	AN-ce22327b556e027b8d		金田一少年の事件簿	金田一少年の事件簿		
 continuing	TVA	AN-d3d39366f47a7d4a33	빅쿠리맨 2000	ビックリマン2000	ビックリマン		
-continuing	TVA	AN-d4849ef919a769973f		ぴりっとQ	なんでもQむしむしQ		
+continuing	TVA	AN-d4849ef919a769973f		ぴりっとQ	なんでもＱ  むしむし  Ｑ		
 continuing	TVA	AN-d85daa7282ac8e371d		やんちゃる モンちゃ	やんちゃる モンちゃ		
 continuing	TVA	AN-ddd7deb24b2740e360		ハンター×ハンター	헌터×헌터	헌터×헌터 | 헌헌 | 헌터헌터 | Hunter x Hunter	
 continuing	TVA	AN-e13cc6a0ba020449dc		鋼鉄 天使 くるみ	鋼鉄 天使 くるみ		
 continuing	TVA	AN-e38704fa2ca428ece1		ゾイド	ゾイド		
-continuing	TVA	AN-ede13581324bc2c8c7		なんでもQ むしまるQ ゴールド	なんでもQむしむしQ		
-continuing	TVA	AN-fee288814e1dccf548		サイボーグクロちゃん	サイボーグ クロちゃん		
-continuing	TVA	AN-02396ad805ac9fd2c8	OH! 슈퍼 밀크쨩	OH!スーパーミルクチャン	OH! 슈퍼 밀크쨩		
+continuing	TVA	AN-ede13581324bc2c8c7		なんでもQ むしまるQ ゴールド	なんでもＱ  むしむし  Ｑ		
 new	TVA	AN-0b66a195046a4dd99d		電脳おやじ	電脳おやじ		전뇌 아저씨
 new	TVA	AN-0d71eec5f636d1af0a	성계의 단장: 탄생	星界の断章 -誕生-	星界の紋章		
 new	TVA	AN-129db432c69099ae31	보이즈 비	BOYS BE…	보이즈 비		
@@ -49,15 +45,13 @@ continuing	TVA	AN-23fc6d4fbcd71fcbae	마이애미 건즈	マイアミ★ガン�
 new	TVA	AN-265ade447a87c3f07e		にんじん	にんじん		당근
 new	TVA	AN-277f881a7dfdbebd55	그레고리 호러 쇼: 두 번째 손님	GREGORY HORROR SHOW -THE SECOND GUEST-	GREGORY HORROR SHOW		
 new	극장판	AN-298085e7508d8a2f7d	명탐정 코난: 눈동자 속의 암살자	名探偵コナン瞳の中の暗殺者	명탐정 코난	명탐정 코난 극장판 4기 - 눈동자 속의 암살자 | 명탐정 코난 | 코난 | Detective Conan | Case Closed	
-new	TVA	AN-2b8704c7116bf1e591	커렉터 유이 2기	コレクター・ユイ [第2期]	コレクター・ユイ[第1期]		
+new	TVA	AN-2b8704c7116bf1e591	커렉터 유이 2기	コレクター・ユイ [第2期]	커렉터 유이		
 new	OVA	AN-2dc0f1d0515ecfb2f2		知世のカードキャプターさくら活躍ビデオ日記!	知世のカードキャプターさくら活躍ビデオ日記!		
 new	TVA	AN-2efafe94358c52173d	유희왕 듀얼몬스터즈	遊☆戯☆王 デュエルモンスターズ	유희왕	유희왕 | Yu-Gi-Oh!	
 continuing	TVA	AN-30c403789d1a16dc0d	마슈란보	マシュランボー	마슈란보		
-new	TVA	AN-37ad40bc945a7c6740	뚝딱뚝딱 밥아저씨	ボブと  はたらくブーブーズ	뚝딱뚝딱 밥아저씨		
-new	TVA	AN-37b29a393fbe7d1fac	닌자보이 란타로 8기	忍たま 乱太郎 [第8期]	忍たま 乱太郎［第1期］		
-continuing	TVA	AN-38abd9a722c29d9a56	다!다!다!	だぁ!だぁ!だぁ! ［第1期］	다!다!다!		
+new	TVA	AN-37b29a393fbe7d1fac	닌자보이 란타로 8기	忍たま 乱太郎 [第8期]	닌자보이 란타로		
 new	TVA	AN-3cfaf5c240584fc1aa	선녀전설 세레스	妖しのセレス	선녀전설 세레스		
-new	TVA	AN-3d7b23b661e9b2bb90	몬스터팜 ~전설로의 길~	モンスターファーム ～伝説への道～	몬스터팜 ~전설로의 길~		
+new	TVA	AN-3d7b23b661e9b2bb90	몬스터팜 ~전설로의 길~	モンスターファーム ～伝説への道～	몬스터 팜		
 new	TVA	AN-40ac8d0f8dd1ca863c		KakiKakiBook	KakiKakiBook		카키카키 북
 new	TVA	AN-46165143fd6a78c486	다!다!다!	だぁ!だぁ!だぁ!	다!다!다!		
 new	OVA	AN-461da056d63a6377f6		ジョジョの奇妙な冒険	죠죠의 기묘한 모험	죠죠의 기묘한 모험 | 죠죠 | JoJo | JJBA	
@@ -72,24 +66,19 @@ new	TVA	AN-67e705776f2dbfb016	성계의 전기	星界の戦旗	星界の紋章
 new	OVA	AN-6a1a16635843c22794		ストリートファイターZERO	ストリートファイターZERO		
 new	OVA	AN-6fd934b673722d298c	프리크리	フリクリ	프리크리		
 new	극장판	AN-701c8ecabba5d02870		いじめ14歳のMessage	いじめ14歳のMessage		
-new	TVA	AN-717c8adb023fdceb72		みんなのうた「はる なつ(ロングバージョン)」	みんなのうた「はる なつ(ロングバージョン)」		모두의 노래 〈봄 여름 (롱 버전)〉
 new	극장판	AN-71e6afa99676bda371		学校トイレ出前教室めざせ!うんちの達人!!	学校トイレ出前教室めざせ!うんちの達人!!		
-new	TVA	AN-7256ec24ae91baffb7	코끼리 왕 바바	ぞうの ババール	코끼리 왕 바바		
 new	OVA	AN-731f1b739a267406cb		AMON デビルマン黙示録	AMON デビルマン黙示録		
 new	OVA	AN-752c9ef7dd0d25b4cb		越後の昔ばなし あったてんがのぉ	越後の昔ばなしあったてんがのぉ		
 new	OVA	AN-76efa5fe2ca586dc0a		世にも恐ろしいグリム童話	世にも恐ろしいグリム童話		
 new	극장판	AN-77be0a0adebc13fdc5	짱구는 못말려 극장판: 폭풍을 부르는 정글	クレヨンしんちゃん嵐を呼ぶジャングル	짱구는 못말려	영화 크레용 신짱 아라시를 부르는 정글 | 짱구는 못말려 - 폭풍을 부르는 정글 | 짱구는 못말려 | 짱구 | 크레용 신짱 | Crayon Shin-chan	
 new	극장판	AN-7d304c8a652a615079	에스카플로네	ESCAFLOWNE	천공의 에스카플로네		
 new	극장판	AN-7f3065c53627147b01		学校トイレ出前教室ふしぎなふしぎなトイレの国	学校トイレ出前教室ふしぎなふしぎなトイレの国		
-new	TVA	AN-840bf6838e35289133	파워 디지몬	デジモン アドベンチャー0*2	디지몬	디지몬 | Digimon	
 continuing	TVA	AN-8424600815b88f3baf	OH! 슈퍼 밀크쨩	OH! スーパーミルクちゃん	OH!スーパーミルクチャン		
 new	TVA	AN-84461801437ec9b7d5	타임보칸 2000 괴도 키라메키맨	タイムボカン2000 怪盗 きらめき マン	타임 보칸		
 new	OVA	AN-84a93dc8fa7460656a		スペーストラベラーズ THE ANIMATION	スペーストラベラーズ THE ANIMATION		
 new	TVA	AN-8bff6bd0bbce582983	양지의 나무	陽だまりの樹	양지의 나무		
 new	TVA	AN-8f44b65d01ef757c26	오자루마루 3기	おじゃる丸［第3期］	おじゃる丸[第2期]		
-new	TVA	AN-902521d2f870192add	커렉터 유이 2기	コレクター・ユイ 第二期	커렉터 유이 2기		
 continuing	TVA	AN-90447b92642e47128a	바람 부는대로 츠키카게 란	風まかせ 月影蘭	바람 부는대로 츠키카게 란		
-new	TVA	AN-9410770000847a1452	몬스터팜 ~전설로의 길~	モンスター ファーム ～伝説[レジェンド]への道～	몬스터 팜		
 new	TVA	AN-9759fbdff4607f8b1d	사쿠라 대전 TV	サクラ大戦	사쿠라 대전 TV		
 new	TVA	AN-9a8485ea84fc55d09f		ムーぽん[第2期][短縮版]	ムーぽん		무퐁 2기 단축판
 new	OVA	AN-9b666a969cbb8bd6e3		大草原と白馬	大草原と白馬		
@@ -99,8 +88,7 @@ new	OVA	AN-9d8e50a6f4376458c1		銀河英雄伝説外伝 叛乱者	銀河英雄�
 new	TVA	AN-a3282b2d92ef3c196f	게이트 키퍼즈	ゲートキーパーズ	ゲートキーパーズ	ゲートキーパーズ	
 new	TVA	AN-a5785b81c5927ed83c	두근두근♥전설 마법진 구루구루	ドキドキ♡伝説 魔法陣グルグル	전설의 마법 쿠루쿠루		
 new	OVA	AN-aa03bef42d677e0150		世にも恐ろしい日本昔話	世にも恐ろしい日本昔話		
-new	TVA	AN-acf1df52b14822c683		いない いない ばあっ![第5期]	いない いない ばあっ!		까꿍! 5기
-new	TVA	AN-b0f355eb452df211fd		いない いない ばあっ!	いない いない ばあっ!		까꿍!
+new	TVA	AN-acf1df52b14822c683		いない いない ばあっ![第5期]	いないいないばあっ![パイロット版]		까꿍! 5기
 new	TVA	AN-bfa75ad04ad4b7c8f1	기브리즈 에피소드 1	GHIBLIES	기브리즈 에피소드 1		
 new	OVA	AN-c10e7c2d70fc6ab418		赤ずきんチャチャOVA	아카즈킨 차차		
 new	TVA	AN-c246fc9530c0dcae77	무한의 리바이어스: 일루전	無限の  リヴァイアス  イリュージョン	무한의 리바이어스: 일루전		
@@ -115,23 +103,14 @@ new	OVA	AN-d1ad777eb9a29722eb		Fragile Hearts Series 「こわれもの」	Fragi
 new	TVA	AN-d277c056cba06151d8	애니메 낭곡기행 청수차랑장전	アニメ 浪曲紀行 清水次郎長伝	애니메 낭곡기행 청수차랑장전		
 new	OVA	AN-d93bce3833c347b2bc		リフレインブルー	リフレインブルー		
 new	TVA	AN-d9a64565d0a00efb7d	트랜스포머 카로봇	トランスフォーマー カーロボット	戦え!超ロボット生命体 トランスフォーマー		
-new	TVA	AN-d9ed06dddb4ccb9822		ムーぽん	ムーぽん		무퐁
 new	TVA	AN-dc721342207d92044e		Slimy Monsters ANGJA MONGJA	Slimy Monsters ANGJA MONGJA		슬라이미 몬스터즈 앙자 몽자
 new	극장판	AN-dcfff370297390b16c		少年むくはとじゅう物語	少年むくはとじゅう物語		
 new	TVA	AN-de5497e171d61ef22f	파브르 선생은 명탐정	ファーブル先生は 名探偵	파브르 선생은 명탐정		
-new	TVA	AN-dfd9c4895741a3c98e		みんなのうた「名もない花のように」	みんなのうた「名もない花のように」		모두의 노래 〈이름 없는 꽃처럼〉
 new	OVA	AN-e44375911b79ddc182		銀河英雄伝説外伝 奪還者	銀河英雄伝説外伝 奪還者		
-new	TVA	AN-e76c9af7991612b315	심슨 가족 시즌 10	ザ･シンプソンズ［第10期］	ザ･シンプソンズ［第３期］		
-new	TVA	AN-e861c65e4e74ca5024	게이트 키퍼즈	GATE KEEPERS	게이트 키퍼즈		
-estimated	TVA	AN-e885722dd884c6cb4c	마이애미 건즈	マイアミ☆ガンズ	마이애미 건즈		
-new	TVA	AN-e8c93146ab77cd18e8		春といえばアニメだろこち亀VSGTO大激突これさえ見ればクラスの人気者になれるスペシャル	春といえばアニメだろこち亀VSGTO大激突これさえ見ればクラスの人気者になれるスペシャル		봄 하면 애니지! 여기는 잘나가는 파출소 VS GTO 대격돌 이것만 보면 반에서 인기인이 되는 스페셜
 new	OVA	AN-e95257d1280fdca95c		銀河英雄伝説外伝 決闘者	銀河英雄伝説外伝 決闘者		
 new	TVA	AN-ef58a9028e3bdf0936		くまの子ウーフ	くまの子ウーフ		아기 곰 우프
-new	TVA	AN-f08f29845d3e04a005	환상마전 최유기	幻想魔伝 最遊*記	환상마전 최유기		
 new	TVA	AN-f0c6b6a4d054f3196e		ムーぽん	ムーぽん		무퐁
-new	TVA	AN-f423fa53b66479ca16		いない いないばあっ!［第5期］	いない いない ばあっ!		까꿍! 5기
 new	극장판	AN-f69dfc72110d581238		アイアン・ジャイアント THE IRON GIANT	アイアン・ジャイアント THE IRON GIANT		
 new	TVA	AN-f70d221d4dcb670254	러브히나	ラブひな	러브히나		
 new	기타 확인	AN-fa245e064762dc0444		越後の昔ばなしあったてんがのぉ	越後の昔ばなしあったてんがのぉ		
-new	TVA	AN-fc56dd112e01a3bd48	니아 언더 세븐	NieA_7 domestic poor@nimation	니아 언더 세븐		
 new	OVA	AN-ff2f45b61dd7cfb157		伝心 まもって守護月天!	伝心 まもって守護月天!		

@@ -1,15 +1,12 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
-continuing	TVA	AN-06decc0cda1cd76ce4		まんが名作劇場 サザエさん（再）	사자에상		
 continuing	TVA	AN-a16f06556e04cf2055		まんが日本昔ばなし	まんが日本昔ばなし		
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
-continuing	TVA	AN-e893239bb6ef3f93c8		ドラえもん［新］	도라에몽	도라에몽 | Doraemon	
 continuing	TVA	AN-09e5176add5e9b35be		ことわざハウス健康編	ことわざハウス健康編		
 continuing	TVA	AN-c3c8a7d7f3f901f0e8		キテレツ大百科	キテレツ大百科		
 continuing	TVA	AN-c0cbc2fe821f4fa208	드래곤볼 Z	ドラゴンボールZ	드래곤볼	드래곤 볼 Z | 드래곤볼Z | 드래곤볼 | 드볼 | Dragon Ball	
-continuing	TVA	AN-00282730838adc433d		おばけの…ホーリー	おばけの…ホーリー		
+continuing	TVA	AN-00282730838adc433d	호리	おばけの…ホーリー	호리	도깨비 호리	
 continuing	TVA	AN-0f6ee979c478aa85ba		ふたりは なかよし	ふたりは なかよし		
 continuing	TVA	AN-005a71e2a2dab10774	테카맨 블레이드	宇宙の騎士テッカマンブレード	宇宙の騎士テッカマン	테카맨	
-continuing	TVA	AN-00d613f9e38f53215f		コボちゃん［シリーズ］	コボちゃん［シリーズ］		
 continuing	TVA	AN-00fe556e5a436d6365		お～い! 竜馬	お～い! 竜馬		
 continuing	TVA	AN-078bbe4f99a1d28625		スーパービックリマン	ビックリマン		
 continuing	TVA	AN-086f6d3f58311d39b7		Let's have fun!	Let's have fun!		
@@ -34,7 +31,7 @@ continuing	TVA	AN-89a5129e53dc1e20e7	전설의 용자 다간	伝説の勇者ダ�
 continuing	TVA	AN-8cf1871fe719757f9f		バットマン	バットマン		
 continuing	TVA	AN-91e53ea2a09a3ef252		カリメロ（新）	칼리메로		
 continuing	TVA	AN-96311c4d142a066de0	꽃의 천사 메리벨	花の魔法使い マリーベル	꽃의 천사 메리벨		
-continuing	TVA	AN-979ba62527c119edbf	오즈 탐험대	スペースオズの冒険	スペースオズの冒険	오즈의 마법사 | 스페이스 오즈의 모험	
+continuing	TVA	AN-979ba62527c119edbf	오즈 탐험대	スペースオズの冒険	오즈 탐험대	오즈의 마법사 | 스페이스 오즈의 모험	
 continuing	TVA	AN-9f9c574d581360ba44		まんが日本史［NHK版］	まんが日本史［NHK版］		
 continuing	TVA	AN-ad038640eda41becaf		あしたへフリーキック	あしたへフリーキック		
 continuing	TVA	AN-b0506fa93780b05b90		ノンタンと いっしょ	ノンタンと いっしょ		
@@ -46,10 +43,7 @@ continuing	TVA	AN-c31a6b6d947f818e4e		スーパーヅガン	スーパーヅガ�
 continuing	TVA	AN-c35a3da5a44e67f727		ひとりでできるもん!	ひとりでできるもん		
 continuing	TVA	AN-ccf6c9d0302b814276		ママガウロの使える英語	ママガウロの使える英語		
 continuing	TVA	AN-ce7659882630661fbb		少年アシベ2	少年アシベ		
-continuing	TVA	AN-cfa132dc72db7edbc3		スペースオズの冒険	スペースオズの冒険		
-continuing	TVA	AN-d3fa44f23d52bdfa2c		カリメロ	カリメロ		
-continuing	TVA	AN-d4b382360ada68fea6		たのしい算数	たのしい算数		
-continuing	TVA	AN-ec5a6e61578446a3d6		たのしい算数［シリーズ］	たのしい算数［パイロット版］		
+continuing	TVA	AN-d4b382360ada68fea6		たのしい算数	たのしい算数［パイロット版］		
 continuing	TVA	AN-f50608f917c691f6c5		チロリン村物語	チロリン村物語		
 continuing	TVA	AN-f966f33fa505f0dd40		姫ちゃんのリボン	姫ちゃんのリボン		
 new	TVA	AN-0310e6b7df6ee40bfa		太陽がいっぱい	太陽がいっぱい		
@@ -67,7 +61,7 @@ new	극장판	AN-32cb0587be36913032		鉄腕アトムの交通安全	우주소년
 new	극장판	AN-35ab7fa0e398c24998		カッパの三平	カッパの三平		
 new	OVA	AN-3852f18befbb513960		心をはぐくむ 名作アニメシリーズ	心をはぐくむ 名作アニメシリーズ		
 new	OVA	AN-3927bddec9fd2f0148		マグマ大使	マグマ大使		
-new	OVA	AN-44350baf897160c40a		ああっ女神さまっ	ああっ女神さまっ		
+new	OVA	AN-44350baf897160c40a		ああっ女神さまっ	ああっ女神さまっ	ああっ女神さまっ	
 new	행사	AN-4845f58b23f1e3d440		SDガンダム外伝 聖機兵物語	SDガンダム外伝 聖機兵物語		
 new	TVA	AN-4be7c548a338571937	왈가닥 작은 아씨	若草物語 ナンとジョー先生	왈가닥 작은 아씨		
 new	OVA	AN-4c42b027cc66f700a2		VillgusT 甲竜伝説 ヴィルガスト	VillgusT 甲竜伝説 ヴィルガスト		
@@ -93,7 +87,6 @@ new	극장판	AN-b3d0334f2a4fd86f0d		モンタの冒険	モンタの冒険
 special	TV 스페셜	AN-b50165aa9da8f92ec8		ドラゴンボールZ 絶望への反抗!!残された超戦士・悟飯とトランクス	드래곤볼	드래곤볼 | 드볼 | Dragon Ball	
 new	극장판	AN-b57f53b8e5c44a195d		マリーベルの交通安全	꽃의 천사 메리벨		
 new	OVA	AN-d705d0f297d4afea05		機神兵団	機神兵団		
-new	TVA	AN-dbac9049576c5fee34		ミラクル☆ガールズ	ミラクル★ガールズ		
 new	OVA	AN-e017ac75efaf1a4480		続 黒猫館	続 黒猫館		
 new	OVA	AN-e31db1c9518780d979		寺島町奇譚 ぎんながし	寺島町奇譚 ぎんながし		
 new	행사	AN-e44a226c8c96f8d396		SD戦国伝 天下泰平編	SD戦国伝 天下泰平編		

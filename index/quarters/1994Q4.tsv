@@ -1,7 +1,5 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
-continuing	TVA	AN-06decc0cda1cd76ce4		まんが名作劇場 サザエさん（再）	사자에상		
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
-continuing	TVA	AN-e893239bb6ef3f93c8		ドラえもん［新］	도라에몽	도라에몽 | Doraemon	
 continuing	TVA	AN-c3c8a7d7f3f901f0e8		キテレツ大百科	キテレツ大百科		
 continuing	TVA	AN-c0cbc2fe821f4fa208	드래곤볼 Z	ドラゴンボールZ	드래곤볼	드래곤 볼 Z | 드래곤볼Z | 드래곤볼 | 드볼 | Dragon Ball	
 continuing	TVA	AN-2fd59892d7c1507ddb		ツヨシしっかりしなさい	ツヨシしっかりしなさい		
@@ -16,7 +14,7 @@ continuing	TVA	AN-f35e37d141544b4198		ミュータントタートルズ	ミュ�
 continuing	TVA	AN-fbd8e6305887327575	모두 착한 아이예요	しましまとらの しまじろう	모두 착한 아이예요	줄무늬 호랑이 시마지로	
 new	OVA	AN-01323d0728b4bf1a27		Little Dinosaur	Little Dinosaur		
 continuing	TVA	AN-04d66a24389ebe5285		サイキン ポンタ	サイキン ポンタ		
-new	TVA	AN-05d4e2065d5f9c41f3		忍たま乱太郎 第2期	忍たま 乱太郎［第1期］		
+new	TVA	AN-05d4e2065d5f9c41f3		忍たま乱太郎 第2期	닌자보이 란타로		
 new	TVA	AN-077db30cc997699a03		パパは  グーフィー	パパはグーフィー		
 continuing	TVA	AN-09b03131334e19b9d6	태풍의 그라운드	ゴールFH	태풍의 그라운드		
 new	OVA	AN-0b71108584b0a68fe3		KEY THE METAL IDOL	KEY THE METAL IDOL		
@@ -30,19 +28,16 @@ continuing	TVA	AN-19fad1927581cfa5aa		ママレ～ド❤ボ～イ	ママレ～�
 new	OVA	AN-1cae02802ce0be4edf		GATCHAMAN	GATCHAMAN		
 new	TVA	AN-1dcb6ee9c8d2db342c		えいごだいすき  Ｋ*［1995年度版］	えいごだいすき  Ｋ*［1995年度版］		
 new	TVA	AN-1f7019e4b901f2c079		くまのプーさん  プーさんと遊ぼう	くまのプーさん  プーさんと遊ぼう		
-new	TVA	AN-20196da715f98ba272		リトル･マーメイド	リトル・マーメイド		
 new	OVA	AN-213100c44613ba171c		プリンセスロード～薔薇と髑髏の紋章～	プリンセスロード～薔薇と髑髏の紋章～		
-new	TVA	AN-23801f6679ba3a1b11		魔法騎士[マジックナイト]  レイアース	魔法騎士[マジックナイト]  レイアース		
 new	TVA	AN-27307ca1ab3191a3f4		Bibi & Birdie［キッズ版］	Bibi & Birdie［キッズ版］		
 new	OVA	AN-28cb47b37478d2a828		修羅がゆく	修羅がゆく		
-new	TVA	AN-2a32f3a88240427cf3		ピンクパンサー	ピンクパンサー		
 continuing	TVA	AN-2cdb421898fc96bef9		とんでぶーりん	とんでぶーりん		
 new	OVA	AN-2e05826564e0d7b0b9		臀撃おしおき娘ゴータマンR 愛と悲しみのファイナルバトル!!	臀撃おしおき娘ゴータマンR 愛と悲しみのファイナルバトル!!		
 new	OVA	AN-33a55c24eb9b3a4655		ミネルバの剣士	ミネルバの剣士		
 new	행사	AN-371d2a554f96156333		NINKU -忍空-＜特別編＞「ナイフの墓場」	NINKU -忍空-＜特別編＞「ナイフの墓場」		
 new	OVA	AN-3aa4bcd3ac25678a03		きらめき森のヤンタくん	きらめき森のヤンタくん		
-new	OVA	AN-3b4243c19ac8945fd6		ぼくの地球を守って	ぼくの地球を  守って		
-estimated	TVA	AN-3bd0dc4de70a84f0e7		愛と勇気のピッグガールとんでぶーりん	愛と勇気のピッグガール  とんでぶーりん▽*		
+new	OVA	AN-3b4243c19ac8945fd6		ぼくの地球を守って	ぼくの地球を守って		
+estimated	TVA	AN-3bd0dc4de70a84f0e7		愛と勇気のピッグガールとんでぶーりん	愛と勇気のピッグガールとんでぶーりん		
 continuing	TVA	AN-3fb25088a7864de8b8		ハックルベリー・フィン物語	ハックルベリー・フィン物語		
 continuing	TVA	AN-415b484ae64609bfb0	용자경찰 제이데커	勇者警察ジェイデッカー	용자경찰 제이데커	로봇수사대 K캅스	
 new	OVA	AN-4415122d883fd57d3e		えいごだいすき	えいごだいすき		
@@ -83,7 +78,6 @@ new	OVA	AN-95c3df16c8e027ccbc		すすめ! プクプクごう	すすめ! プク�
 continuing	TVA	AN-9ac1b73e55366e4796		覇王大系リューナイト	覇王大系リューナイト		
 new	OVA	AN-9b33785b2514d99593		らんま1/2 スペシャル	らんま1/2 スペシャル		
 new	OVA	AN-9dc90f658b850cc757		誕生-Debut-	誕生-Debut-		
-new	TVA	AN-9eb01f9d8e51fcf702		TYLOR  The Irresponsible Captain AN EXCEPTIONAL EPISODE ひとりぼっちの戦争	TYLOR  The Irresponsible Captain AN EXCEPTIONAL EPISODE ひとりぼっちの戦争		
 new	OVA	AN-a12d56687f77bc8d53		おいら宇宙の探鉱夫	おいら宇宙の探鉱夫		
 new	OVA	AN-a1b74c65219c0a0301		疾風!アイアンリーガー 銀光の旗の下に	疾風!アイアンリーガー 銀光の旗の下に		
 new	TVA	AN-a218351bc9e1ea2963		きょうふのキョーちゃん	きょうふのキョーちゃん		
@@ -111,12 +105,10 @@ new	OVA	AN-c7b9728f61205c2adb		妖獣教室	妖獣教室
 continuing	TVA	AN-c87052cb1267da2b93		パクシ	パクシ		
 new	TVA	AN-cac6043efc583ca884		リトル・マーメイド	リトル・マーメイド		
 continuing	TVA	AN-caf243d435a8a3069c		サッカーフィーバー	サッカーフィーバー		
-continuing	TVA	AN-d172124d391acf2419		ひとりでできるもん!	ひとりでできるもん		
 new	TVA	AN-d293a8374a39a2b7d8		えいごだいすき  Ｊ*［1995年度版］	えいごだいすき  Ｊ*［1995年度版］		
 new	TVA	AN-d710af83e16e81a278	마법기사 레이어스 (1994년판)	魔法騎士レイアース	마법기사 레이어스 (1994년판)		
 new	TVA	AN-d76408d8eb788e4a31		スペシャル わいわい ドンブリ［第1作］	スペシャル わいわい ドンブリ［第1作］		
 new	OVA	AN-d92ee638fbc6c89605		ぽん・ぱ	ぽん・ぱ		
-new	TVA	AN-d9bb118025fede408b		スペシャルわいわいドンブリ	スペシャルわいわいドンブリ		
 new	TVA	AN-d9dfb0060fb60fc325		親子クラブ	親子クラブ		
 continuing	TVA	AN-dacaa956ad16507a40		あそぼトイちゃん［第1期］	あそぼトイちゃん［第1期］		
 continuing	TVA	AN-e08d123ca5ee641047		ふしぎなあのこはすてきなこのこ	ふしぎなあのこはすてきなこのこ		

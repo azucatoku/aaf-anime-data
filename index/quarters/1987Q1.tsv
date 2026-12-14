@@ -1,13 +1,11 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
-continuing	TVA	AN-06decc0cda1cd76ce4		まんが名作劇場 サザエさん（再）	사자에상		
 continuing	TVA	AN-a16f06556e04cf2055		まんが日本昔ばなし	まんが日本昔ばなし		
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
-continuing	TVA	AN-e893239bb6ef3f93c8		ドラえもん［新］	도라에몽	도라에몽 | Doraemon	
 continuing	TVA	AN-a41e8ae8eea8a73029	꾸러기 닌자 토리 (제1작)	忍者ハットリくん	꾸러기 닌자 토리 (제1작)		
 continuing	TVA	AN-13ff278b5419d54de6		パーマン（新）	파만 (제1작)		
 continuing	TVA	AN-59ea42c81ea94d8bd5		世紀末救世主伝説 北斗の拳	世紀末救世主伝説 北斗の拳		
 continuing	TVA	AN-da45f74953c3ad4b59		ドタンバのマナー	ドタンバのマナー		
-continuing	TVA	AN-3ffc64f6a1848f13ac		ゲゲゲの鬼太郎	게게게의 기타로		
+continuing	TVA	AN-3ffc64f6a1848f13ac		ゲゲゲの鬼太郎	ゲゲゲの鬼太郎		
 continuing	TVA	AN-8ebef64c800bbf5e72		ゲゲゲの鬼太郎 （第3作）	게게게의 기타로 제1시리즈 (60's)		
 continuing	TVA	AN-90cdedfb4d8dcf016f		オバケのQ太郎（新）	オバケのQ太郎		
 continuing	TVA	AN-a079a5a1447627f5d8		プロゴルファー猿 （シリーズ）	プロゴルファー猿		
@@ -40,10 +38,8 @@ new	OVA	AN-1a3d627237d81b6d92		エルフ・17	エルフ・17
 new	극장판	AN-233634007d13da6af5		ダーティペア	ダーティペア ノーランディアの謎		
 new	OVA	AN-252e261abfec080b1f		重戦機エルガイムⅢ フルメタルソルジャー	重戦機エルガイムⅢ フルメタルソルジャー		
 new	OVA	AN-2ec3cf0180fd15cef4		HELL TARGET	HELL TARGET		
-new	TVA	AN-318c4738eab227583e		みんなのうた「おじいちゃんの子守唄」	みんなのうた「おじいちゃんの子守唄」		
 new	극장판	AN-32ea4826e2f81d6d70		デジタル・デビル物語 女神転生	デジタル・デビル物語 女神転生		
 new	극장판	AN-3caf910782160cecb2		オバケのQ太郎 とびだせ!1/100大作戦	オバケのQ太郎		
-new	TVA	AN-3d77f68a3b1c58ccdc		みんなのうた「ぼくのバレンタインデー」	みんなのうた「ぼくのバレンタインデー」		
 new	OVA	AN-43746619b4b32882fb		うる星やつら メモリアル・アルバム アイム・ザ・終ちゃん	うる星やつら メモリアル・アルバム アイム・ザ・終ちゃん		
 new	OVA	AN-46cec316acf85cdd98		るーみっくわーるど 笑う標的	るーみっくわーるど 笑う標的		
 new	OVA	AN-4be31f39b92c4e989e		くりいむレモン パート16 エスカレーション3 ～天使たちのエピローグ～	くりいむレモン パート16 エスカレーション3 ～天使たちのエピローグ～		
@@ -73,5 +69,4 @@ new	TVA	AN-e382e88a5900d3ba9c		新メイプルタウン物語 パームタウン
 new	OVA	AN-e5c332f27581c0910d		魔龍戦紀	魔龍戦紀		
 new	극장판	AN-e6bebd3b26d1e32f93	도라에몽 노비타와 용의기사	ドラえもん のび太と竜の騎士	도라에몽	도라에몽 | Doraemon	
 new	TVA	AN-eb7efadf58cf462e8c		世紀末救世主伝説　北斗の拳２	世紀末救世主伝説 北斗の拳		
-new	TVA	AN-f6d58c899194866644		みんなのうた「風のオルガン」	みんなのうた「風のオルガン」		
 new	OVA	AN-fa2575d779e2664c40		沙羅曼蛇	沙羅曼蛇		

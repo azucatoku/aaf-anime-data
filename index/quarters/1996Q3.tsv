@@ -1,7 +1,5 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
-continuing	TVA	AN-06decc0cda1cd76ce4		まんが名作劇場 サザエさん（再）	사자에상		
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
-continuing	TVA	AN-e893239bb6ef3f93c8		ドラえもん［新］	도라에몽	도라에몽 | Doraemon	
 continuing	TVA	AN-3af9d379ae6988de11	짱구는 못말려	クレヨンしんちゃん	짱구는 못말려	짱구는 못말려 | 짱구 | 크레용 신짱 | Crayon Shin-chan	
 continuing	TVA	AN-b9d90cc1606a7e622e		ダックテイル	ダックテイル		
 continuing	TVA	AN-fbd8e6305887327575	모두 착한 아이예요	しましまとらの しまじろう	모두 착한 아이예요	줄무늬 호랑이 시마지로	
@@ -11,15 +9,12 @@ continuing	TVA	AN-3c5c3d8bb4dc88ddd4		怪盗カルメン サンディエゴ	怪�
 continuing	TVA	AN-3ce1eb0a929d2bc097		怪盗セイント・テール	怪盗セイント・テール		
 continuing	TVA	AN-45d0bfb3755b89d7db		ロボットパルタ	ロボットパルタ		
 continuing	TVA	AN-4c172170bfa6203331		モジャ公	モジャ公		
+continuing	TVA	AN-9610b6c96c2987b23f		わくわく  どうぶつえん［シリーズ］	わくわくどうぶつえん［パイロット版］		
 continuing	TVA	AN-9a49b26ac25bcafdbd		ご近所物語	ご近所物語		
 continuing	TVA	AN-9c141bfbceb6234d7f		野坂昭如 戦争童話集 -忘れてはイケナイ物語り-	野坂昭如 戦争童話集 -忘れてはイケナイ物語り-		
-continuing	TVA	AN-9fba87819296315f39		わくわくどうぶつえん	わくわくどうぶつえん		
-continuing	TVA	AN-a8a787a8f28b90421f		怪盗カルメン サンディエゴ	怪盗カルメン サンディエゴ		
 continuing	TVA	AN-d38162d9a492f0ddac		ぶ～ば～が～	ぶ～ば～が～		
 continuing	TVA	AN-e0fe37070dfa2c2ccb		あずきちゃん	あずきちゃん		
-continuing	TVA	AN-e94fd73fc6b62d0916		アラジン	アラジン		
 continuing	TVA	AN-f1b68ed98799540fe8		ママはぽよぽよザウルスがお好き	ママはぽよぽよザウルスがお好き		
-continuing	TVA	AN-ff393cc728c92deb1c		わくわくどうぶつえん[シリーズ]	わくわくどうぶつえん［パイロット版］		
 continuing	TVA	AN-00816fe396c131c7f7		Lou ＆ Mｉmｉ	Lou ＆ Mｉmｉ		
 continuing	TVA	AN-02dbc58c2393d3e9cd		はじめ人間 ゴン	はじめ人間 ゴン		
 new	OVA	AN-042e5c53bed9069ccc		技 SHADOW SKILL	技 SHADOW SKILL		
@@ -34,8 +29,7 @@ new	TVA	AN-1c28a3c7bddc536ad3		魔討綺譚  ＺＡＮＫＡＮ!	魔討綺譚  �
 new	TVA	AN-2078b4781a6c8c6ab4		［淫獣学園ＥＸ  La★Blue Girl］	［淫獣学園ＥＸ  La★Blue Girl］		
 new	TVA	AN-2853f1c064f0c812ee		［タウザー］	［タウザー］		
 new	극장판	AN-2b3b5e64141bb1be2d		それいけ! アンパンマン 空とぶ絵本とガラスの靴	날아라 호빵맨		
-continuing	TVA	AN-2c9f847e377cc300c0		なんでもQあにまるQ	なんでもQむしむしQ		
-new	TVA	AN-31d4b0b95cc51d95a9		花より男子[だんご]	花より男子[だんご]		
+continuing	TVA	AN-2c9f847e377cc300c0		なんでもQあにまるQ	なんでもＱ  むしむし  Ｑ		
 new	TVA	AN-32b11a4353c01c88af		新世紀ＧＰＸ[フューチャーグランプリ]  サイバーフォーミュラＳＡＧＡ	新世紀ＧＰＸ[フューチャーグランプリ]  サイバーフォーミュラＳＡＧＡ		
 new	OVA	AN-36a393e18dae842adb		ポリリン劇場 MAZE★爆熱時空	ポリリン劇場 MAZE★爆熱時空		
 new	TVA	AN-3b59bfeeda54082288		テリーさんのマジックシザーズ	テリーさんのマジックシザーズ		
@@ -48,16 +42,15 @@ new	극장판	AN-44841fde4d11938eaa		スレイヤーズRETURN	슬레이어즈	�
 new	TVA	AN-454128b2b66d2bf907		花より男子	花より男子		
 new	OVA	AN-45e6b362ffc61ecdef		地獄堂霊界通信	地獄堂霊界通信		
 continuing	TVA	AN-494104a3b0f303e9af		あずきちゃん 〔第2期〕	あずきちゃん		
-special	TV 스페셜	AN-4f278272f56ecc242f		YAWARA! Specialずっと君のことが…。	YAWARA! Specialずっと君のことが…。		
+special	TV 스페셜	AN-4f278272f56ecc242f		YAWARA! Specialずっと君のことが…。	YAWARA!		
 continuing	TVA	AN-4fdb693085ba6b503b		名犬ラッシー	名犬ラッシー		
-special	TV 스페셜	AN-502e8b527975f5c49a		ルパン三世 トワイライト☆ジェミニの秘密	ルパン三世 トワイライトジェミニの秘密		
+special	TV 스페셜	AN-502e8b527975f5c49a		ルパン三世 トワイライト☆ジェミニの秘密	ルパン三世 トワイライト☆ジェミニの秘密		
 continuing	TVA	AN-514855165075ff8cac		積み木ショウ[シリーズ]	積み木ショウ[シリーズ]		
 continuing	TVA	AN-545575a196365b56e6		水色時代	水色時代		
 continuing	TVA	AN-55b43213001c481d3a		アリス探偵局[第2期]	アリス探偵局		
 new	OVA	AN-56fb75da5c3e86549b		個人授業PRIVATE PSYCHO LESSON	個人授業PRIVATE PSYCHO LESSON		
 continuing	TVA	AN-57e7ecf0da2eedf628		ダ･ヴィンチの迷宮	ダ･ヴィンチの迷宮		
 continuing	TVA	AN-5fe601f12517c8ba96		こどものおもちゃ	こどものおもちゃ		
-continuing	TVA	AN-61f246b2bccd476d7d		あずきちゃん[第2期]	あずきちゃん		
 new	OVA	AN-637c9b159c64af8b02	슬레이어즈 스페셜	スレイヤーズすぺしゃる	슬레이어즈	슬레이어즈 | スレイヤーズ	
 new	극장판	AN-65f62fbeacac01484f		地獄先生ぬ～べ～	지옥선생 누베		
 new	TVA	AN-693ee65c882d1284d9		赤ちゃんと僕	赤ちゃんと僕		
@@ -70,57 +63,43 @@ new	OVA	AN-79d75a5e2b760a3dc6		ブルーシード 2	ブルーシード 2
 new	극장판	AN-7df943ae88d5928099		よっちゃんの不思議なクレヨン	よっちゃんの不思議なクレヨン		
 continuing	TVA	AN-8486fb117f3038dff9	신데렐라 이야기	シンデレラ物語	신데렐라 이야기		
 new	TVA	AN-84d896273c78ab93d0		［ふしぎ遊戯］  心宿[なかご]  しっかりしなさい!	［ふしぎ遊戯］  心宿[なかご]  しっかりしなさい!		
-new	TVA	AN-8a9fa0e9adbfcdb42f		ＢＬＵＥ ＳＥＥＤ ２	ＢＬＵＥ ＳＥＥＤ ２		
+new	TVA	AN-8a9fa0e9adbfcdb42f		ＢＬＵＥ ＳＥＥＤ ２	BLUE SEED OMAKE･THEATER [SPECIAL]		
 new	TVA	AN-8d4189cb54afaa7755		家なき子レミ	家なき子レミ		
 new	OVA	AN-8e24bc15a02bb6d154		KI・ME・RA	KI・ME・RA		
-continuing	TVA	AN-8fb01473f19585a151		あずきちゃん	あずきちゃん		
 new	OVA	AN-9354685ce74eb8eed4		ウルトラマン超闘士激伝	ウルトラマン超闘士激伝		
-continuing	TVA	AN-9a59eab331ad200163		積み木ショウ	積み木ショウ		
 new	극장판	AN-9cae932b11c132840f		エンジェルがとんだ日	エンジェルがとんだ日		
 new	TVA	AN-9e81493f7d188460e1		超特急  ヒカリアン  JAPAN HIKARIAN RAILROAD	超特急  ヒカリアン  JAPAN HIKARIAN RAILROAD		
 new	TVA	AN-9eeb8cc3ee11cd2e1c	데굴데굴 꼬마도치	はりもぐハーリー	데굴데굴 꼬마도치		
-new	TVA	AN-9ef30dd3fa85993ef8		BLUE SEED 2	BLUE SEED OMAKE･THEATER [SPECIAL]		
 new	TVA	AN-a1b0704aeae089dc4a		ダック  テイル	ダックテイル		
-continuing	TVA	AN-a3f0f05533563b6a4c		キャッツ＆カンパニー	キャッツ＆カンパニー		
+continuing	TVA	AN-a3f0f05533563b6a4c		キャッツ＆カンパニー	キャッツ アンド カンパニー		
 new	TVA	AN-a4d3fe441568416efe		野々村病院の人々  THE ANIMATION	野々村病院の人々  THE ANIMATION		
 new	극장판	AN-a4ee8c4fdab4aadc05		X	X		
 new	OVA	AN-a733ec96b41b4e0a67		無責任艦長タイラー 地上より永遠に	無責任艦長タイラー 地上より永遠に		
 new	OVA	AN-a751011d5e55f9efe1		ふしぎのくにのウイニー	ふしぎのくにのウイニー		
-continuing	TVA	AN-a80636b527a033eb32		ダ･ヴィンチの迷宮	ダ･ヴィンチの迷宮		
 new	OVA	AN-a821cfd1add99919be		超人学園ゴウカイザー -THE VOLTAGE FIGHTERS-	超人学園ゴウカイザー -THE VOLTAGE FIGHTERS-		
-continuing	TVA	AN-a9f77fcd09e2204163		忍たま乱太郎	忍たま 乱太郎［第1期］		
+continuing	TVA	AN-a9f77fcd09e2204163		忍たま乱太郎	닌자보이 란타로		
 new	TVA	AN-ab07b1e5b04bd59e77		The Adventure of STRAY SHEEP ストレイシープの大冒険	STRAY SHEEP ポーのクリスマス［パイロット］		
 continuing	TVA	AN-ac540b61be1009d5ca		るろうに剣心 -明治剣客浪漫譚-	바람의 검심	바람의 검심 | 바검 | 루로우니 켄신	
-new	TVA	AN-ae5a4d23e0755bf408		夏だ!元気だ!!超合体!!!  ドラえもん  ＆  クレヨンしんちゃん  スペシャル[1996年]	夏だ!元気だ!!超合体!!!  ドラえもん  ＆  クレヨンしんちゃん  スペシャル[1996年]		
 new	극장판	AN-aeff916b72c1e5ef1c		ばいきんまんと 3ばいパンチ	날아라 호빵맨		
-new	TVA	AN-b0410d67821571fe23		BLUE SEED 2	ＢＬＵＥ ＳＥＥＤ ２		
 continuing	TVA	AN-b3d0214a83d44b869b	천공의 에스카플로네	天空のエスカフローネ	천공의 에스카플로네		
 continuing	TVA	AN-b63af96e9b0953e249	기동신세기 건담 X	機動新世紀ガンダムX	기동신세기 건담 X		
-continuing	TVA	AN-bf91c93c208d54b986		るろうに剣心―明治剣客浪漫譚―	바람의 검심	바람의 검심 | 바검 | 루로우니 켄신	
-continuing	TVA	AN-c0f7efd2e077431210	게게게의 기타로	ゲゲゲの鬼太郎	게게게의 기타로		
+continuing	TVA	AN-c0f7efd2e077431210	게게게의 기타로	ゲゲゲの鬼太郎	ゲゲゲの鬼太郎		
 continuing	TVA	AN-c153f33d7ab375ebfa	달의 요정 세일러문 세일러스터즈	美少女戦士セーラームーン セーラースターズ	세일러문	세일러문 | 달의 요정 세일러문 | Sailor Moon	
 new	TVA	AN-c4331b74664d218200		TYLOR  THE IRRESPONSIBLE CAPTAIN［地上[ここ]より永遠[とわ]に］	TYLOR  THE IRRESPONSIBLE CAPTAIN［地上[ここ]より永遠[とわ]に］		
 new	OVA	AN-c56c4ab894d17b72d8		ふしぎ遊戯スペシャル～渡瀬由宇セレクション～	ふしぎ遊戯スペシャル～渡瀬由宇セレクション～		
-new	TVA	AN-c69c1f30ffaee4ba75		［淫獣学園ＥＸ  La★Blue Girl］	［淫獣学園ＥＸ  La★Blue Girl］		
 continuing	TVA	AN-c8d5ab5f4bc6d09708		B'T X	B'T X		
 continuing	TVA	AN-c98abd5c293be0d14f		みどりのマキバオー	みどりのマキバオー		
-continuing	TVA	AN-cb3722c9b6718b0c8b		なんでもQあにまるQ	なんでもＱ  あにまる  Ｑ		
 new	TVA	AN-d4c15801388bbcf4ea		着ぐるみ戦隊  キルティアン	着ぐるみ戦隊  キルティアン		
 new	TVA	AN-d5986a2ffb646dea4e		ガンバリスト！駿  ― From「ガンバ! Fly high」 ―	ガンバリスト！駿  ― From「ガンバ! Fly high」 ―		
 new	극장판	AN-d71f9a11e3525f9fca		負けるな!千太 --さよなら いじめ虫--	負けるな!千太 --さよなら いじめ虫--		
-new	TVA	AN-db668aa55f2e2f197f		YAWARA! Special ずっと君のことが・・。	YAWARA!		
 new	OVA	AN-dfbab0a6dd9144eda3		TWIN SIGNAL~ファミリーゲーム~	TWIN SIGNAL~ファミリーゲーム~		
 continuing	TVA	AN-e0592da93aab72427e		いじわるばあさん	いじわるばあさん		
-continuing	TVA	AN-e0e34c821b951c0b44		いない いない ばあっ!	いない いない ばあっ!		
+continuing	TVA	AN-e0e34c821b951c0b44		いない いない ばあっ!	いないいないばあっ![パイロット版]		
 new	극장판	AN-e1ad9729f740996be4		それいけ!アンパンマン ばいきんまんと3ばいパンチ	それいけ!アンパンマン ばいきんまんと3ばいパンチ		
 new	OVA	AN-e43922a53bba94e81f		鉄腕バーディー	鉄腕バーディー		
-continuing	TVA	AN-e6c6230b0f12485483		Lou ＆ Mimi	Lou ＆ Mｉmｉ		
 continuing	TVA	AN-e70fa500a923f8edfc	드래곤볼 GT	ドラゴンボールGT	드래곤볼	드래곤볼 | 드볼 | Dragon Ball	
-continuing	TVA	AN-e7c61ab1de926382f5		あずきちゃん	あずきちゃん		
 new	OVA	AN-ea5fe0d75ab28670b2		ほんとにあった学校怪談	ほんとにあった学校怪談		
-special	TV 스페셜	AN-ecf22d12bb3e4b7426		ルパン三世 トワイライトジェミニの秘密	ルパン三世 トワイライトジェミニの秘密		
 new	TVA	AN-ed73ab3409baa70e8a		ＴＷＩＮ  ＳＩＧＮＡＬ	ＴＷＩＮ  ＳＩＧＮＡＬ		
-continuing	TVA	AN-ef76b53d5e9002e53c		キャッツ＆カンパニー[新]	キャッツ アンド カンパニー		
 new	OVA	AN-f09f74ffba11ee868d		二人の王子さま	二人の王子さま		
 new	극장판	AN-f564046e9c9f743608		X -エックス-	X -エックス-		
 new	TVA	AN-f931661cb38a47e5d2		ガンバリスト!駿	ガンバリスト!駿		

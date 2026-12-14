@@ -226,10 +226,9 @@ def broadcast(records,lookup,feed,sides,parts,redirects,asof):
         r['continuing']=sorted(set(r['continuing'])-{r['quarter'],*r['resumed']})
         r['estimated']=sorted(set(r['estimated'])-{r['quarter'],*r['resumed'],*r['continuing']})
 
-def enrich(raw,feed,sides,asof):
+def prepare(raw):
     from build import new_candidate
     rules=read(RULE/'reviewed.json')
-    lookup=read(RULE/'lookup.json')
     records={r['id']:r for r in raw}
     if len(records)!=len(raw):raise ValueError('Duplicate input ID')
     for a in rules['additions']:
@@ -260,7 +259,14 @@ def enrich(raw,feed,sides,asof):
     from fields import apply_fields,apply_preferences,apply_proposals
     apply_fields(records)
     apply_preferences(records)
-    groups=series(records,lookup['records'])
     apply_proposals(records)
+    return records,redirects,reason,review
+
+def enrich(raw,feed,sides,asof):
+    from curation import curate
+    lookup=read(RULE/'lookup.json')
+    records,redirects,reason,review=prepare(raw)
+    excluded,review=curate(records,redirects,reason,review,read(RULE/'curation.json'))
+    groups=series(records,lookup['records'])
     broadcast(records,lookup,feed,sides,read(RULE/'parts.json'),redirects,asof)
-    return sorted(records.values(),key=lambda r:(r['year'],r['id'])),redirects,reason,review,groups
+    return sorted(records.values(),key=lambda r:(r['year'],r['id'])),redirects,reason,review,groups,excluded

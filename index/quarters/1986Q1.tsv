@@ -1,8 +1,6 @@
 status	format	id	ko	original	series_name	search_aliases	ko_proposal
-continuing	TVA	AN-06decc0cda1cd76ce4		まんが名作劇場 サザエさん（再）	사자에상		
 continuing	TVA	AN-a16f06556e04cf2055		まんが日本昔ばなし	まんが日本昔ばなし		
 continuing	TVA	AN-2ac432b2567510d88b	도라에몽	ドラえもん	도라에몽	도라에몽 | Doraemon	
-continuing	TVA	AN-e893239bb6ef3f93c8		ドラえもん［新］	도라에몽	도라에몽 | Doraemon	
 continuing	TVA	AN-a41e8ae8eea8a73029	꾸러기 닌자 토리 (제1작)	忍者ハットリくん	꾸러기 닌자 토리 (제1작)		
 continuing	TVA	AN-a450a33a4fdf980276	시끌별 녀석들	うる星やつら	시끌별 녀석들		
 continuing	TVA	AN-c35d3d853f6ad95404	Dr. 슬럼프 아라레쨩	Dr.スランプアラレちゃん	Dr. 슬럼프 아라레쨩		
@@ -16,12 +14,11 @@ continuing	TVA	AN-da45f74953c3ad4b59		ドタンバのマナー	ドタンバの�
 continuing	TVA	AN-14a3263a504c3da8fb	모래요정 바람돌이	おねがい!サミアどん	모래요정 바람돌이	부탁해요 사미아돈	
 continuing	TVA	AN-2027524c411517a863		昭和アホ草紙 あかぬけ 一番!	昭和アホ草紙 あかぬけ 一番!		
 continuing	TVA	AN-2939fec5eb022a3ba7	마법의 스타 매지컬 에미	魔法のスターマジカルエミ	마법의 스타 매지컬 에미		
-continuing	TVA	AN-2cabc547a7cfa32e2a		へーい!ブンブ-	へーい!ブンブ-		
 continuing	TVA	AN-2d8f1dee984b4f4a70	꿈의별 버튼노즈	夢の星のボタンノーズ	꿈의별 버튼노즈		
 continuing	TVA	AN-30c007e9d82a86af81	닌자전사 토비카게	忍者戦士飛影	닌자전사 토비카게	닌자전설 토비카 | 슈퍼 케이 | 슈퍼K | 토비카 | 혼의 후예 슈퍼K	
-continuing	TVA	AN-3ffc64f6a1848f13ac		ゲゲゲの鬼太郎	게게게의 기타로		
+continuing	TVA	AN-3ffc64f6a1848f13ac		ゲゲゲの鬼太郎	ゲゲゲの鬼太郎		
 continuing	TVA	AN-541a1e03847ed3e00f		は～いステップジュン	は～いステップジュン		
-estimated	TVA	AN-700e7a184038536a69	꼬마자동차 붕붕	へーい!ブンブー	꼬마자동차 붕붕		
+continuing	TVA	AN-700e7a184038536a69	꼬마자동차 붕붕	へーい!ブンブー	꼬마자동차 붕붕		
 continuing	TVA	AN-72df603f0037bfd575		蒼き流星SPTレイズナー	蒼き流星SPTレイズナー		
 continuing	TVA	AN-8ebef64c800bbf5e72		ゲゲゲの鬼太郎 （第3作）	게게게의 기타로 제1시리즈 (60's)		
 continuing	TVA	AN-90cdedfb4d8dcf016f		オバケのQ太郎（新）	オバケのQ太郎		
@@ -53,15 +50,12 @@ new	OVA	AN-7be261ad0132c1ffdd		Cool Cool Bye	Cool Cool Bye
 new	TVA	AN-7d56b6ef4461f3d532	꽃나라 요술봉	魔法のアイドル パステルユーミ	꽃나라 요술봉	마법의 아이돌 파스텔유미	
 new	극장판	AN-9362c4aee358e5056d	북두의 권	世紀末救世主伝説 北斗の拳	世紀末救世主伝説 北斗の拳		
 new	극장판	AN-977c78345ffc1eadc9		プロゴルファー猿 スーパーGOLFワールドへの挑戦!!	プロゴルファー猿		
-special	TVA	AN-99bd09d7dce0d813a1		機甲界  ガリアン  PANZ*ER WORLD Galient［総集編］	機甲界  ガリアン  PANZ*ER WORLD Galient［総集編］		
 new	OVA	AN-9b6729241f68e1c5b4		THUNDERBIRDS 2086	THUNDERBIRDS 2086		
 new	극장판	AN-9e296c6e0c6c830b5c		ゆきちゃんの こんにちは	ゆきちゃんの こんにちは		
 new	OVA	AN-abbfe65d0a76307f26		魔法の天使クリィミーマミ カーテンコール	魔法の天使クリィミーマミ カーテンコール		
 new	TVA	AN-ac1f34d0feeb774636		こんなこいるかな	こんなこいるかな		
 new	TVA	AN-b2226ce882caff33b6	드래곤볼	ドラゴンボール	드래곤볼	드래곤볼 | 드볼 | Dragon Ball	
-new	TVA	AN-b3bc06e563a7a00e6c		ロボタン（新）	ロボタン		
 new	TVA	AN-b80ab9b64bfa1523db		ロボタン	ロボタン		
-new	OVA	AN-c6a78427bffac7f61a		機甲界ガリアン OVA	機甲界ガリアン		
 new	OVA	AN-c8667a778aac9d4f21		くりいむレモン パート11 黒猫館	くりいむレモン パート11 黒猫館		
 new	TVA	AN-d0b618bff53f4c75d1	시골소녀 폴리아나	愛少女ポリアンナ物語	시골소녀 폴리아나		
 new	TVA	AN-d2764b8e1e9e0a9ff4	기동전사 건담 ZZ	機動戦士ガンダムΖΖ	기동전사 건담	기동전사 건담 | 건담 | Gundam	
