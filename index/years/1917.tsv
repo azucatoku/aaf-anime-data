@@ -1,22 +1,22 @@
-id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
-AN-20e11769256b735093	극장판		茶目坊空気銃の巻				AS-69f3e5d6c1111e0885	茶目坊空気銃の巻		
-AN-2882445c18b38a51da	영화(개봉 확인)	문지기 이모카와 무쿠조 이야기	芋川椋三玄関番の巻				AS-cdcccadfbe1724b2b0	문지기 이모카와 무쿠조 이야기		
-AN-2efc4a4bddca201927	극장판		夢の自動車				AS-2b90426b650eb67569	夢の自動車		
-AN-3bdf7d424426f77b59	극장판		花咲爺				AS-a6db8c229944aac2ef	花咲爺		
-AN-5011d49d27db8afd69	극장판		カチカチ山				AS-cc9f1a55972a987974	カチカチ山		
-AN-50b49acea6387b9460	극장판		芋川椋三玄関番之巻				AS-22ebeb374ae0b7aca9	芋川椋三玄関番之巻		
-AN-5ff72a3b48e7397c03	극장판		塙凹内名刀（新刀）之巻（なまくら刀）				AS-566c1b46eeac0c5df9	塙凹内名刀（新刀）之巻（なまくら刀）		
-AN-6a10776eca9192d9ee	극장판		茶目坊新画帳 蚤夫婦仕返しの巻				AS-092d3e90483127f83b	茶目坊新画帳 蚤夫婦仕返しの巻		
-AN-703f45af40eaf2d719	영화(개봉 확인)		凸坊新畫帖 名案の失敗				AS-4c5531b68dc29ea943	凸坊新畫帖 名案の失敗		
-AN-8611f572c57bd49a94	극장판		塙凹内 かっぱまつり				AS-221a676afe3f03cb12	塙凹内 かっぱまつり		
-AN-87f37372deb23ea65b	극장판		塵も積もれば山となる				AS-01093ae43cb8306d1c	塵も積もれば山となる		
-AN-8d793037a3e3840141	극장판		お伽噺 文福茶釜				AS-d3828c6540151aa5e9	お伽噺 文福茶釜		
-AN-b8d0cb1435f9721694	극장판		いたずらポスト				AS-3d44d061aca0482375	いたずらポスト		
-AN-b91e34462fde84eaf5	극장판		猿蟹合戦				AS-6fbad81757d15e4f5a	猿蟹合戦		
-AN-c619c654ad89971571	극장판		凸凹新画帳 名案の失敗				AS-e68d9d413d421e3107	凸凹新画帳 名案の失敗		
-AN-ca6492a1232531d04e	극장판		芋川椋三宙返りの巻				AS-9723509bccecbdfb42	芋川椋三宙返りの巻		
-AN-cbcf431a7e8a39ec09	극장판		猫と鼠				AS-a12dbfd37c394c2243	猫と鼠		
-AN-d0143984f97ac23f43	극장판		舌切雀				AS-8a7bcca8bd03bd1386	舌切雀		
-AN-d638659a35a82bc178	극장판		貯金の勧				AS-4d50924f469c9c36d3	貯金の勧		
-AN-da366504bfc476d5a5	영화(개봉 확인)	하나와 헤코나이 명검 이야기	塙凹内名刀之巻				AS-f95365a4caacbe3739	하나와 헤코나이 명검 이야기		
-AN-fcba5f78e7d4fba203	극장판		茶目坊主魚釣の巻				AS-86672476b8e7298fbb	茶目坊主魚釣の巻		
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles	ko_proposal
+AN-20e11769256b735093	극장판		茶目坊空気銃の巻				AS-69f3e5d6c1111e0885	茶目坊空気銃の巻			
+AN-2882445c18b38a51da	영화(개봉 확인)	문지기 이모카와 무쿠조 이야기	芋川椋三玄関番の巻				AS-cdcccadfbe1724b2b0	문지기 이모카와 무쿠조 이야기			
+AN-2efc4a4bddca201927	극장판		夢の自動車				AS-2b90426b650eb67569	夢の自動車			
+AN-3bdf7d424426f77b59	극장판		花咲爺				AS-a6db8c229944aac2ef	花咲爺			
+AN-5011d49d27db8afd69	극장판		カチカチ山				AS-cc9f1a55972a987974	カチカチ山			
+AN-50b49acea6387b9460	극장판		芋川椋三玄関番之巻				AS-22ebeb374ae0b7aca9	芋川椋三玄関番之巻			
+AN-5ff72a3b48e7397c03	극장판		塙凹内名刀（新刀）之巻（なまくら刀）				AS-566c1b46eeac0c5df9	塙凹内名刀（新刀）之巻（なまくら刀）			
+AN-6a10776eca9192d9ee	극장판		茶目坊新画帳 蚤夫婦仕返しの巻				AS-092d3e90483127f83b	茶目坊新画帳 蚤夫婦仕返しの巻			
+AN-703f45af40eaf2d719	영화(개봉 확인)		凸坊新畫帖 名案の失敗				AS-4c5531b68dc29ea943	凸坊新畫帖 名案の失敗			
+AN-8611f572c57bd49a94	극장판		塙凹内 かっぱまつり				AS-221a676afe3f03cb12	塙凹内 かっぱまつり			
+AN-87f37372deb23ea65b	극장판		塵も積もれば山となる				AS-01093ae43cb8306d1c	塵も積もれば山となる			
+AN-8d793037a3e3840141	극장판		お伽噺 文福茶釜				AS-d3828c6540151aa5e9	お伽噺 文福茶釜			
+AN-b8d0cb1435f9721694	극장판		いたずらポスト				AS-3d44d061aca0482375	いたずらポスト			
+AN-b91e34462fde84eaf5	극장판		猿蟹合戦				AS-6fbad81757d15e4f5a	猿蟹合戦			
+AN-c619c654ad89971571	극장판		凸凹新画帳 名案の失敗				AS-e68d9d413d421e3107	凸凹新画帳 名案の失敗			
+AN-ca6492a1232531d04e	극장판		芋川椋三宙返りの巻				AS-9723509bccecbdfb42	芋川椋三宙返りの巻			
+AN-cbcf431a7e8a39ec09	극장판		猫と鼠				AS-a12dbfd37c394c2243	猫と鼠			
+AN-d0143984f97ac23f43	극장판		舌切雀				AS-8a7bcca8bd03bd1386	舌切雀			
+AN-d638659a35a82bc178	극장판		貯金の勧				AS-4d50924f469c9c36d3	貯金の勧			
+AN-da366504bfc476d5a5	영화(개봉 확인)	하나와 헤코나이 명검 이야기	塙凹内名刀之巻				AS-f95365a4caacbe3739	하나와 헤코나이 명검 이야기			
+AN-fcba5f78e7d4fba203	극장판		茶目坊主魚釣の巻				AS-86672476b8e7298fbb	茶目坊主魚釣の巻			

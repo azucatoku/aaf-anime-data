@@ -1,22 +1,22 @@
-status	format	id	ko	original	series_name	search_aliases
-continuing	TVA	AN-0d1691f53c7406acb9		星の子ポロン	星の子ポロン	
-continuing	TVA	AN-3c152d0b6e5d92cfe4		ガンとゴン	ガンとゴン	
-continuing	TVA	AN-4074da9f96e33117a5	그레이트 마징가	グレートマジンガー	그레이트 마징가	
-continuing	TVA	AN-4303a16e00f6c721a3		はじめ人間ギャートルズ	はじめ人間ギャートルズ	
-continuing	TVA	AN-74a4c3ddfd1e4a9e9f		ゲッターロボ	ゲッターロボ	
-continuing	TVA	AN-78d1f4125672139412	칼리메로	カリメロ	칼리메로	
-continuing	TVA	AN-7f238bc1a9aedc085f	비키 바이킹	小さなバイキングビッケ	비키 바이킹	
-continuing	TVA	AN-97a1384a6967455a29		てんとう虫の歌	てんとう虫の歌	
-continuing	TVA	AN-c8cd9813bf52b0ccc8		となりのたまげ太くん	となりのたまげ太くん	
-continuing	TVA	AN-f9b6f8cd284018fa2d	마법소녀 메구쨩	魔女っ子メグちゃん	마법소녀 메구쨩	꼬마 마녀 메구 | 마녀아이 메구 | 마법소녀메구쨩 | 마조코 메구짱 | 요술천사 꽃분이
-special	TVA	AN-06decc0cda1cd76ce4		まんが名作劇場 サザエさん（再）	사자에상	
-new	TVA	AN-13abb396f26cdc166d		ガンバの冒険	ガンバの冒険	
-continuing	TVA	AN-1e40f0b9bae138dbe7	플랜더스의 개	フランダースの犬	플랜더스의 개	
-new	극장판	AN-51ceba0be17ee671cb		猫は生きている	猫は生きている	
-new	TVA	AN-5fbfb0de249cfc4374	용자 라이딘	勇者ライディーン	용자 라이딘	
-new	TVA	AN-803dbcc378296fd697	마야 붕붕	みつばちマーヤの冒険	마야 붕붕	
-new	극장판	AN-82a6c2f6083429f926		ザ★ファイヤーGメン	ザ★ファイヤーGメン	
-new	TVA	AN-d7b32d5abe9185517b	세느강의 별	ラ・セーヌの星	세느강의 별	라 세느의 별 | 센강의 별
-new	TVA	AN-ef9333323b6eb011b7		ゲッターロボG	ゲッターロボG	
-new	TVA	AN-fc3147c2e67fe51aa6		少年徳川家康	少年徳川家康	
-continuing	TVA	AN-ff0316e6a267f845ed		キリンのものしり館	キリンのものしり館	
+status	format	id	ko	original	series_name	search_aliases	ko_proposal
+continuing	TVA	AN-0d1691f53c7406acb9		星の子ポロン	星の子ポロン		
+continuing	TVA	AN-3c152d0b6e5d92cfe4		ガンとゴン	ガンとゴン		
+continuing	TVA	AN-4074da9f96e33117a5	그레이트 마징가	グレートマジンガー	그레이트 마징가		
+continuing	TVA	AN-4303a16e00f6c721a3		はじめ人間ギャートルズ	はじめ人間ギャートルズ		
+continuing	TVA	AN-74a4c3ddfd1e4a9e9f		ゲッターロボ	ゲッターロボ		
+continuing	TVA	AN-78d1f4125672139412	칼리메로	カリメロ	칼리메로		
+continuing	TVA	AN-7f238bc1a9aedc085f	비키 바이킹	小さなバイキングビッケ	비키 바이킹		
+continuing	TVA	AN-97a1384a6967455a29		てんとう虫の歌	てんとう虫の歌		
+continuing	TVA	AN-c8cd9813bf52b0ccc8		となりのたまげ太くん	となりのたまげ太くん		
+continuing	TVA	AN-f9b6f8cd284018fa2d	마법소녀 메구쨩	魔女っ子メグちゃん	마법소녀 메구쨩	꼬마 마녀 메구 | 마녀아이 메구 | 마법소녀메구쨩 | 마조코 메구짱 | 요술천사 꽃분이	
+special	TVA	AN-06decc0cda1cd76ce4		まんが名作劇場 サザエさん（再）	사자에상		
+new	TVA	AN-13abb396f26cdc166d		ガンバの冒険	ガンバの冒険		
+continuing	TVA	AN-1e40f0b9bae138dbe7	플랜더스의 개	フランダースの犬	플랜더스의 개		
+new	극장판	AN-51ceba0be17ee671cb		猫は生きている	猫は生きている		
+new	TVA	AN-5fbfb0de249cfc4374	용자 라이딘	勇者ライディーン	용자 라이딘		
+new	TVA	AN-803dbcc378296fd697	마야 붕붕	みつばちマーヤの冒険	마야 붕붕		
+new	극장판	AN-82a6c2f6083429f926		ザ★ファイヤーGメン	ザ★ファイヤーGメン		
+new	TVA	AN-d7b32d5abe9185517b	세느강의 별	ラ・セーヌの星	세느강의 별	라 세느의 별 | 센강의 별	
+new	TVA	AN-ef9333323b6eb011b7		ゲッターロボG	ゲッターロボG		
+new	TVA	AN-fc3147c2e67fe51aa6		少年徳川家康	少年徳川家康		
+continuing	TVA	AN-ff0316e6a267f845ed		キリンのものしり館	キリンのものしり館		

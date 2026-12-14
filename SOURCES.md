@@ -1,5 +1,15 @@
 # a.a.f 출처와 이용 조건
 
+## 2.3 한국어명 대조
+
+- [영화진흥위원회 영화관입장권통합전산망](https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieList.do)에서 제작 연도·시리즈·부제와 영화코드를 대조했습니다. `ko-kobis` 40건은 해당 등록 표기를 사용한 B등급입니다. [영화코드별 예시](https://www.kobis.or.kr/kobis/business/mast/mvie/searchMovieDtl.do?code=20234654)에서 국내 표기를 확인할 수 있습니다.
+- 나무위키 [방영일 기준 목록](https://namu.wiki/w/애니메이션/방영일%20기준%20목록)에서 연결되는 2000년 1월~2026년 10월 108개 분기 문서를 참고해 일본 원제와 판본을 대조했습니다. `ko-common` 3,684건은 해당 분기의 한국어권 표기를 참고한 C 후보입니다. [각 판본의 출처](rules/fields.json)에서 연결한 문서의 ‘역사’에 참여자가 표시됩니다. 예를 들어 [2014년 1월 문서 기여자](https://namu.wiki/activity/애니메이션/2014년%201월)를 확인할 수 있습니다.
+- 나무위키 각 문서 기여자들의 원문에는 [CC BY-NC-SA 2.0 KR](https://creativecommons.org/licenses/by-nc-sa/2.0/kr/)이 표시됩니다. 작품 식별과 명칭을 대조해 기수·부제·공백을 조정했습니다. 위키의 설명문·이미지·편성표 원문은 담지 않았습니다. 이 자료 중 나무위키의 보호되는 표현을 이용한 부분에는 같은 저작자표시·비영리·동일조건변경허락 조건을 적용합니다. 상업적 이용 전 해당 출처의 권리를 별도 확인하세요. 다른 출처의 이용 조건은 각각 유지됩니다.
+- [a.a.f의 기존 애니메이션 색인](https://azunyaa.tistory.com/35) 및 한국어 위키백과에서 각각 43건과 25건을 추가 대조했습니다. 이전 C 후보 중 16건은 분기 문서와 자체 색인 양쪽에서 확인한 영문 표기를 우선했습니다. [이전 표기와 링크](rules/ko-preferences.json)도 남겼습니다.
+- [원제 기반 임시안 및 검색 독음](rules/ko-proposals.json)은 a.a.f에서 제안한 음역·번역입니다. 판본별 원제와 원자료 식별자는 카탈로그의 `original`, `sources.records`, `sources.work`에서 확인합니다.
+
+## 이전 자료와 원출처
+
 2.2에서는 [애니맥스 프로그램](https://www.animaxtv.co.kr/program?programPart=S) 18쪽의 351개 항목과 [애니박스](https://www.aniboxtv.com/schedule/weekly/?n=2026-02-15)·[애니원](https://www.anionetv.com/schedule/weekly/?n=2023-05-14)의 과거 편성표를 대조했습니다. 두 채널에서 2000~2014년에는 매년 5월, 2015~2026년에는 매 분기 가운데 달의 15일이 속한 주를 표본으로 삼았습니다. 총 126개 주간표 중 프로그램명이 남은 표본은 2023~2026년 32개였습니다. 다른 주차 및 과거 방영 이력 전체를 포괄하지 않습니다.
 
 국내 유통 표기는 [티빙의 OVA](https://www.tving.com/contents/P001775775), [왓챠의 극장판](https://watcha.com/ko/contents/mWpmZpw), [넷플릭스의 온라인 작품](https://www.netflix.com/kr/title/81498882)과 디즈니+, 프라임 비디오, Apple TV 한국어 페이지, 라프텔 공지 등에서 판본별로 확인했습니다. 근거 페이지에는 판매 종료나 지역 제한으로 현재 재생할 수 없는 작품도 있습니다. 국내명과 확인 링크만 선별했고 전체 편성표, 소개문, 영상, 이미지는 포함하지 않았습니다.

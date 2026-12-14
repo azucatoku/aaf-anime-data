@@ -68,9 +68,9 @@ def index(asof):
         write(ROOT/f'index/series/{prefix}.json',dump(families[prefix])+'\n')
     for r in records:
         for q,status in appearances(r):
-            quarters[q].append([status,r['format'],r['id'],r['ko'],r['original'],r['series_name'],r['search_aliases']])
+            quarters[q].append([status,r['format'],r['id'],r['ko'],r['original'],r['series_name'],r['search_aliases'],r['edition'].get('ko_proposal')])
     for q,items in quarters.items():
-        table(ROOT/f'index/quarters/{q}.tsv',['status','format','id','ko','original','series_name','search_aliases'],items,'\t')
+        table(ROOT/f'index/quarters/{q}.tsv',['status','format','id','ko','original','series_name','search_aliases','ko_proposal'],items,'\t')
     byyear=defaultdict(list);buckets=defaultdict(list)
     for r in records:
         if not re.fullmatch(r'AN-[a-f0-9]{18}',r['id']) or not 1800<=r['year']<=int(asof[:4]):raise ValueError('Bad identifier/year')
@@ -83,23 +83,29 @@ def index(asof):
         write(ROOT/f'index/works/{prefix}.json',dump({r['id']:r for r in items})+'\n')
     for year,items in byyear.items():
         fields='id format ko original aliases related_ko english series_id series_name search_aliases other_titles'.split()
-        table(ROOT/f'index/years/{year}.tsv',fields,([r[f] for f in fields] for r in items),'\t')
+        table(ROOT/f'index/years/{year}.tsv',fields+['ko_proposal'],([r[f] for f in fields]+[r['edition'].get('ko_proposal')] for r in items),'\t')
     for folder,expected in [('works',buckets),('years',byyear),('quarters',quarters)]:
         allowed={str(v) for v in expected}
         for p in (ROOT/'index'/folder).iterdir():
             if p.stem not in allowed:raise ValueError(f'Inspect obsolete index file {p.name}')
     keys=['id','year','date','format','detail','ko','aliases','original','english','studios','committee','companies','genres','subgenres','themes','release_status','country_status']
     keys+='series_id series_name series_size search_aliases merged_ids quarter listing broadcast_day continuing resumed estimated'.split()
-    table(DATA.with_suffix('.csv'),'작품ID 연도 기준일자 형식 세부유형 한국어명 한국어별칭 원제 영어명 애니메이션제작 제작위원회 제작관련사 장르 세부장르 소재 공개상태 제작국판정 시리즈ID 시리즈검색명 시리즈작품수 검색별칭 통합된ID 시작분기 분류 방송사편성일 계속방영분기 재개분기 편성추정분기 한국어근거등급 원자료 한국어근거 제작근거 장르근거 애니메이션제작근거등급 장르근거등급'.split(),
+    table(DATA.with_suffix('.csv'),'작품ID 연도 기준일자 형식 세부유형 한국어명 한국어별칭 원제 영어명 애니메이션제작 제작위원회 제작관련사 장르 세부장르 소재 공개상태 제작국판정 시리즈ID 시리즈검색명 시리즈작품수 검색별칭 통합된ID 시작분기 분류 방송사편성일 계속방영분기 재개분기 편성추정분기 한국어근거등급 원자료 한국어근거 제작근거 장르근거 애니메이션제작근거등급 장르근거등급 한국어임시안'.split(),
           ([r[k] for k in keys]+[r['grades']['ko']]+[r['sources'][k] for k in ('work','ko','credits','genres')]
-           +[r['grades'].get('studios'),r['grades'].get('genres')] for r in records))
+           +[r['grades'].get('studios'),r['grades'].get('genres'),r['edition'].get('ko_proposal')] for r in records))
     meta=read(BG/'ko-overlay.json')['meta']
     files=['data/catalog.jsonl','data/catalog.csv','bangumi/bangumi-ko.json','bangumi/ko-overlay.json']
     files+=['data/source.jsonl','data/redirects.json','data/merges.tsv','data/review.tsv','rules/lookup.json','rules/names.txt','rules/reviewed.json','rules/parts.json','index/aliases.tsv']
     from fields import coverage
+    pending=sorted((r for r in records if r['year']>=2000 and not r['ko']),
+                   key=lambda r:(r['format']!='TVA',-r['year'],r['format'],r['date'] or '',r['id']))
+    table(ROOT/'data/ko-review.csv','작품ID 연도 기준일자 형식 원제 한국어임시안 영문명 원자료ID 원자료 제작국판정 공개상태'.split(),
+          ([r['id'],r['year'],r['date'],r['format'],r['original'],r['edition'].get('ko_proposal'),
+            r['english'],r['sources']['records'],r['sources']['work'],r['country_status'],r['release_status']] for r in pending))
+    files.append('data/ko-review.csv')
     write(ROOT/'data/coverage.json',json.dumps(coverage(records,asof),indent=2,ensure_ascii=False,sort_keys=True)+'\n')
-    files+=['data/coverage.json','rules/fields.json','rules/genre-aliases.csv','rules/source-priority.csv']
-    report=dict(schema='2.2',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
+    files+=['rules/ko-proposals.json','rules/ko-preferences.json','data/coverage.json','rules/fields.json','rules/genre-aliases.csv','rules/source-priority.csv']
+    report=dict(schema='2.3',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
         source_rows=len(raw),additions=len(records)+len(redirects)-len(raw),merged=len(redirects),needs_review=len(review),
         families=sum(len(g)>1 for g in groups.values()),linked=sum(len(g) for g in groups.values() if len(g)>1),
         alias_rules=sum(bool(x) and not x.startswith('#') for x in (ROOT/'rules/names.txt').read_text(encoding='utf8').splitlines()),

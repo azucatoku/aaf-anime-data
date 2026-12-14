@@ -1,34 +1,34 @@
-id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
-AN-01e8657a50de825529	영화(개봉 확인)		鼠の留守番				AS-0927e484bb542ebf49	鼠の留守番		
-AN-084950f47a07953c9a	기타 확인		あめや狸				AS-23c8f14c17475d460d	あめや狸		
-AN-0c574b2600f9c4f519	기타 확인		不在地主				AS-68c0ce10f208e1915b	不在地主		
-AN-1bf696f4bb3494ec20	극장판		かうもり				AS-b0747773df8ddc268a	かうもり		
-AN-1cbd837c2d5bdcb8e3	극장판		茶目子の一日				AS-8f5eba71cfb967228f	茶目子の一日		
-AN-205d8eef3d9eace1d6	극장판		浦島太郎				AS-8cee964580076fe0f0	우라시마 타로		
-AN-22e1b0860a3af47fe3	극장판		すずみ船				AS-8677a4d8382e9c612b	すずみ船		
-AN-28d086b2bd049ab365	극장판		春の唄				AS-ffe4284f8a90dc9747	春の唄		
-AN-301bab42f84bff8bb7	극장판		難船ス物語 第壱篇 猿ヶ島				AS-ec74c72ce707a42593	難船ス物語 第壱篇 猿ヶ島		
-AN-3fe5d2f88a1851b502	극장판		おもちゃの汽車				AS-f7a99fb57cb1a64ea0	おもちゃの汽車		
-AN-4149f645df2a4f4591	기타 확인		漫画レビュー 春				AS-aa1e57e37afd7dd8f5	漫画レビュー 春		
-AN-5bbbfaf0a71f0cf1b3	기타 확인		驢馬				AS-6298b8a782c34c8b0b	驢馬		
-AN-681818dfa5ccb88024	극장판		奴隷戦争				AS-0bc7db77be880df720	奴隷戦争		
-AN-6abd58374489eb0b93	극장판		商人と猿の群				AS-c164c324d1bb185055	商人と猿の群		
-AN-6bcc658d64a0a90107	극장판		空の桃太郎				AS-b9fb28d58a1d202afa	空の桃太郎		
-AN-70419b1e1964f68d0b	극장판		国家・君が代				AS-12f608f3ac5ff279fa	国家・君が代		
-AN-7e84ae6103d1219a2f	기타 확인		三角の世界				AS-131d3b8fd75c88be8c	三角の世界		
-AN-80029f2a23868684be	극장판		三匹の小熊さん				AS-8c7f8808ed2a6c813d	三匹の小熊さん		
-AN-84ac802c7a2096cffb	기타 확인		御国の為に				AS-310d8355d4cd14b229	御国の為に		
-AN-8691d33bca8eb7611b	극장판		ちょん切れ蛇				AS-ff0eb58301331bd08f	ちょん切れ蛇		
-AN-8d5cee7b4ccda9f0f9	극장판		タヌ吉のお話				AS-8b7ef55ae6e1f8f14d	タヌ吉のお話		
-AN-9a68c74b696788e3a2	기타 확인		五一ぢいさん				AS-01f431cd5903ea6b5a	五一ぢいさん		
-AN-a539787301b7e695cc	기타 확인		漫画 狼は狼だ				AS-e81e100b55523c62fd	漫画 狼は狼だ		
-AN-b760abf05f20d4946c	기타 확인		朗らかな朝				AS-480ce9dfc7633d84be	朗らかな朝		
-AN-b9e55d7df12341b9ba	영화(개봉 확인)		漫画 見世物見物				AS-2535dbe732edebaa30	漫画 見世物見物		
-AN-c6d0fdc58331d9272b	기타 확인		ゴーストップ				AS-42097372ec9e375a1c	ゴーストップ		
-AN-ca7e10fd3aa865cbd1	극장판		猿蟹合戦				AS-6fbad81757d15e4f5a	猿蟹合戦		
-AN-d3477e07c1576dcea6	극장판		馬鹿八と城主様				AS-b051d5a49a29b3db8c	馬鹿八と城主様		
-AN-d86a826b16dd3cde7f	극장판		難船ス物語 第弐篇 海賊船				AS-251de98a1bafe69c65	難船ス物語 第弐篇 海賊船		
-AN-d9334cb80b43c95a5c	극장판		心の力				AS-185b7fe50af0bc1574	心の力		
-AN-db851ff5b4870c9521	기타 확인		文福茶釜				AS-ed1def387d848251be	文福茶釜		
-AN-ee1fa0177e4f1a37d5	기타 확인		あっぱれ安さん				AS-3c3800bfa4f2bd902c	あっぱれ安さん		
-AN-eff8adf39344954215	기타 확인		武蔵山と朝潮の珍相撲				AS-ad00d348421eb51df1	武蔵山と朝潮の珍相撲		
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles	ko_proposal
+AN-01e8657a50de825529	영화(개봉 확인)		鼠の留守番				AS-0927e484bb542ebf49	鼠の留守番			
+AN-084950f47a07953c9a	기타 확인		あめや狸				AS-23c8f14c17475d460d	あめや狸			
+AN-0c574b2600f9c4f519	기타 확인		不在地主				AS-68c0ce10f208e1915b	不在地主			
+AN-1bf696f4bb3494ec20	극장판		かうもり				AS-b0747773df8ddc268a	かうもり			
+AN-1cbd837c2d5bdcb8e3	극장판		茶目子の一日				AS-8f5eba71cfb967228f	茶目子の一日			
+AN-205d8eef3d9eace1d6	극장판		浦島太郎				AS-8cee964580076fe0f0	우라시마 타로			
+AN-22e1b0860a3af47fe3	극장판		すずみ船				AS-8677a4d8382e9c612b	すずみ船			
+AN-28d086b2bd049ab365	극장판		春の唄				AS-ffe4284f8a90dc9747	春の唄			
+AN-301bab42f84bff8bb7	극장판		難船ス物語 第壱篇 猿ヶ島				AS-ec74c72ce707a42593	難船ス物語 第壱篇 猿ヶ島			
+AN-3fe5d2f88a1851b502	극장판		おもちゃの汽車				AS-f7a99fb57cb1a64ea0	おもちゃの汽車			
+AN-4149f645df2a4f4591	기타 확인		漫画レビュー 春				AS-aa1e57e37afd7dd8f5	漫画レビュー 春			
+AN-5bbbfaf0a71f0cf1b3	기타 확인		驢馬				AS-6298b8a782c34c8b0b	驢馬			
+AN-681818dfa5ccb88024	극장판		奴隷戦争				AS-0bc7db77be880df720	奴隷戦争			
+AN-6abd58374489eb0b93	극장판		商人と猿の群				AS-c164c324d1bb185055	商人と猿の群			
+AN-6bcc658d64a0a90107	극장판		空の桃太郎				AS-b9fb28d58a1d202afa	空の桃太郎			
+AN-70419b1e1964f68d0b	극장판		国家・君が代				AS-12f608f3ac5ff279fa	国家・君が代			
+AN-7e84ae6103d1219a2f	기타 확인		三角の世界				AS-131d3b8fd75c88be8c	三角の世界			
+AN-80029f2a23868684be	극장판		三匹の小熊さん				AS-8c7f8808ed2a6c813d	三匹の小熊さん			
+AN-84ac802c7a2096cffb	기타 확인		御国の為に				AS-310d8355d4cd14b229	御国の為に			
+AN-8691d33bca8eb7611b	극장판		ちょん切れ蛇				AS-ff0eb58301331bd08f	ちょん切れ蛇			
+AN-8d5cee7b4ccda9f0f9	극장판		タヌ吉のお話				AS-8b7ef55ae6e1f8f14d	タヌ吉のお話			
+AN-9a68c74b696788e3a2	기타 확인		五一ぢいさん				AS-01f431cd5903ea6b5a	五一ぢいさん			
+AN-a539787301b7e695cc	기타 확인		漫画 狼は狼だ				AS-e81e100b55523c62fd	漫画 狼は狼だ			
+AN-b760abf05f20d4946c	기타 확인		朗らかな朝				AS-480ce9dfc7633d84be	朗らかな朝			
+AN-b9e55d7df12341b9ba	영화(개봉 확인)		漫画 見世物見物				AS-2535dbe732edebaa30	漫画 見世物見物			
+AN-c6d0fdc58331d9272b	기타 확인		ゴーストップ				AS-42097372ec9e375a1c	ゴーストップ			
+AN-ca7e10fd3aa865cbd1	극장판		猿蟹合戦				AS-6fbad81757d15e4f5a	猿蟹合戦			
+AN-d3477e07c1576dcea6	극장판		馬鹿八と城主様				AS-b051d5a49a29b3db8c	馬鹿八と城主様			
+AN-d86a826b16dd3cde7f	극장판		難船ス物語 第弐篇 海賊船				AS-251de98a1bafe69c65	難船ス物語 第弐篇 海賊船			
+AN-d9334cb80b43c95a5c	극장판		心の力				AS-185b7fe50af0bc1574	心の力			
+AN-db851ff5b4870c9521	기타 확인		文福茶釜				AS-ed1def387d848251be	文福茶釜			
+AN-ee1fa0177e4f1a37d5	기타 확인		あっぱれ安さん				AS-3c3800bfa4f2bd902c	あっぱれ安さん			
+AN-eff8adf39344954215	기타 확인		武蔵山と朝潮の珍相撲				AS-ad00d348421eb51df1	武蔵山と朝潮の珍相撲			

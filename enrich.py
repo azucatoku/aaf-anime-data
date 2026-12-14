@@ -257,8 +257,10 @@ def enrich(raw,feed,sides,asof):
             r['sources']['genres']=['https://www.tbs.co.jp/tbs-ch/item/a0182/','https://www.animaxtv.co.kr/content/77']
     if not rules['edits'].keys()<=records.keys():raise ValueError('Missing reviewed ID')
     records,redirects,reason,review=duplicates(records,rules['merges'])
-    from fields import apply_fields
+    from fields import apply_fields,apply_preferences,apply_proposals
     apply_fields(records)
+    apply_preferences(records)
     groups=series(records,lookup['records'])
+    apply_proposals(records)
     broadcast(records,lookup,feed,sides,read(RULE/'parts.json'),redirects,asof)
     return sorted(records.values(),key=lambda r:(r['year'],r['id'])),redirects,reason,review,groups

@@ -22,6 +22,7 @@ def catalog(mtime):
         fields=[(norm(v),key) for key in ('id','ko','original','aliases','english','other_titles','search_aliases','related_ko','merged_ids','series_id','abbreviations')
                 for v in (r[key] if isinstance(r[key],list) else [r[key]]) if v]
         fields.extend((norm(p['title']),'parts') for p in r['parts'])
+        if 'ko_proposal' in r['edition']:fields.append((norm(r['edition']['ko_proposal']),'ko_proposal'))
         for_search.append((r,fields))
     return for_search
 
@@ -58,24 +59,25 @@ def search_anime(q='',year=None,format='',genre='',limit=10,offset=0,quarter='',
             elif status not in ('all',state):continue
         if tags and not set(tags)<=set(r['genres']+r['subgenres']+r['themes']):continue
         score,matched=(0,'filter') if not term else min(
-            (({'related_ko':3,'abbreviations':6}.get(k,0)+(0 if term==n else 1 if n.startswith(term) else 2),k)
+            (({'related_ko':3,'abbreviations':6,'ko_proposal':5}.get(k,0)+(0 if term==n else 1 if n.startswith(term) else 2),k)
              for n,k in names if term in n and (k!='abbreviations' or term==n)),default=(9,None))
         if matched:
             hit={k:r[k] for k in ('id','year','date','format','ko','original','series_id','series_name','series_size','listing')}
             if quarter:hit.update(quarter=quarter,status=state)
             hit.update(matched_on=matched,ko_grade=r['grades']['ko'])
+            if 'ko_proposal' in r['edition']:hit['ko_proposal']=r['edition']['ko_proposal']
             if matched in ('related_ko','english','aliases','search_aliases','abbreviations','other_titles'):hit[matched]=r[matched]
             hits.append((score,r['year'],r['date'] or '9999',r['id'],hit))
     hits.sort()
     return dict(total=len(hits),offset=offset,results=[i[-1] for i in hits[offset:offset+limit]],
-                caution='검색용 별칭과 자동 약칭, 관련작명은 공식 표기가 아닐 수 있습니다. 시즌과 매체를 확인하세요.')
+                caution='ko_proposal은 원제 기반 임시 번역입니다. 통칭과 검색 별칭은 정식명 확인이 필요합니다.')
 
 def get_series(id,limit=20,offset=0):
     if not id.startswith(('AN-','AS-')):
         target=norm(id)
         if not target:raise ValueError('Provide a work or series ID, or a unique title')
         candidates={r['series_id'] for r,names in catalog(DATA.stat().st_mtime_ns)
-                    if any(n==target and k not in ('related_ko','abbreviations') for n,k in names)}
+                    if any(n==target and k not in ('related_ko','abbreviations','ko_proposal') for n,k in names)}
         if len(candidates)!=1:raise ValueError('No unique series. Use search_anime and select an AN or AS ID.')
         id=candidates.pop()
     if id.startswith('AN-'):id=record(id)['series_id']
@@ -95,6 +97,7 @@ def article_brief(id):
     id=r['id']
     src=r['sources']
     checks=[]
+    if r['edition'].get('ko_proposal'):checks.append('ko_proposal은 원제 기반 임시 표기입니다. 인용 전 국내 사용례 확인')
     if r['grades']['ko']!='A':checks.append('해당 판본의 국내 배급명 또는 공식 한국어명 확인')
     if '필요' in r['country_status'] or 'WD' in r['country_status']:checks.append('제작국과 공동제작 여부 확인')
     if '필요' in r['release_status']:checks.append('실제 공개 여부 및 최초 공개일 확인. 기준일자를 확정일로 쓰지 않기')
@@ -108,7 +111,8 @@ def article_brief(id):
                               ('genres','genres','genres'),('subgenres','genres','genres')]:
         if r[field]:
             evidence.append(dict(field=field,value=r[field],grade=r['grades'].get(grade),
-                                 urls=r['edition'].get('supplement',{}).get(field,{}).get('urls',src[link]),
+                                 urls=(r['edition']['ko_preference']['urls'] if field=='ko' and 'ko_preference' in r['edition']
+                                       else r['edition'].get('supplement',{}).get(field,{}).get('urls',src[link])),
                                  source_key=src['date'] if field=='date' else None))
     return dict(id=id,citation=f'a.a.f {id} · {RAW}/index/works/{id[3:6]}.json',
                 year=r['year'],country_status=r['country_status'],release_status=r['release_status'],

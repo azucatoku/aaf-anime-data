@@ -1,28 +1,28 @@
-status	format	id	ko	original	series_name	search_aliases
-continuing	TVA	AN-142d6a8fb34c53a5c1		いなかっぺ大将	いなかっぺ大将	
-continuing	TVA	AN-0fb16fac92423eb76c		原始少年リュウ	原始少年リュウ	
-continuing	TVA	AN-13cd98bf74d4ea816e		世界ものしり旅行	世界ものしり旅行	
-continuing	TVA	AN-3b0742965e79494d56		カバ トット	カバ トット	
-continuing	TVA	AN-3e41a72c4fb476257b		さるとびエッちゃん	さるとびエッちゃん	
-continuing	TVA	AN-58742897d7e72848c0		ルパン三世	ルパン三世	
-continuing	TVA	AN-692312313bc4186c24		国松さまのお通りだい	ハリスの旋風	
-continuing	TVA	AN-7bf4a6b7a1743e6e00		アパッチ野球軍	アパッチ野球軍	
-continuing	TVA	AN-8221f73ce26b3de2ba		スカイヤーズ5	スカイヤーズ5	
-continuing	TVA	AN-8e4bc9c35ba3fd9c5a		天才バカボン	天才バカボン	
-continuing	TVA	AN-9fe8c70873918d8b90		新オバケのQ太郎	オバケのQ太郎	
-continuing	TVA	AN-a069ba705aa1b5d9fa		ふしぎなメルモ	ふしぎなメルモ	
-continuing	TVA	AN-ad4702d00037c4b18a	게게게의 기타로	ゲゲゲの鬼太郎	게게게의 기타로	
-continuing	TVA	AN-afa9a9541c24061119		ルパン三世 1stシリーズ	ルパン三世 1stシリーズ	
-continuing	TVA	AN-e92221aa07d5afe25c		ゲゲゲの鬼太郎（第2作）	게게게의 기타로 제1시리즈 (60's)	
-continuing	TVA	AN-f9aa7281117b7cdab0		スカイヤーズ5（新）	スカイヤーズ5	
-new	극장판	AN-104a6c584b81a22818		天才バカボン	天才バカボン	
-new	TVA	AN-3118077c4c5dcf7426		ムーミン（新）	ムーミン	
-new	TVA	AN-3566ab3b23b9388f30		ムーミン	ムーミン	
-new	극장판	AN-39f6c419b652f07b5d		みなしごハッチ ママにだかれて	해치의 모험	
-new	극장판	AN-4cf0a19b47f34fca85		ながぐつ三銃士	장화 신은 고양이	
-new	극장판	AN-7a1f04a7c7f7a00fb8		かしの木モック	피노키오의 모험	
-new	TVA	AN-8c4db4a62725f260f1	피노키오의 모험	樫の木モック	피노키오의 모험	
-new	극장판	AN-a61d02b2bd93ffd0eb		昆虫物語 みなしごハッチ ママにだかれて	昆虫物語 みなしごハッチ ママにだかれて	
-new	극장판	AN-b74cb9332507930ec4		ムーミン	ムーミン	
-new	TVA	AN-c297d79751464009bd		正義を愛する者 月光仮面	正義を愛する者 月光仮面	
-new	극장판	AN-ee981ac6396d6f609c		さるとびエッちゃん	さるとびエッちゃん	
+status	format	id	ko	original	series_name	search_aliases	ko_proposal
+continuing	TVA	AN-142d6a8fb34c53a5c1		いなかっぺ大将	いなかっぺ大将		
+continuing	TVA	AN-0fb16fac92423eb76c		原始少年リュウ	原始少年リュウ		
+continuing	TVA	AN-13cd98bf74d4ea816e		世界ものしり旅行	世界ものしり旅行		
+continuing	TVA	AN-3b0742965e79494d56		カバ トット	カバ トット		
+continuing	TVA	AN-3e41a72c4fb476257b		さるとびエッちゃん	さるとびエッちゃん		
+continuing	TVA	AN-58742897d7e72848c0		ルパン三世	ルパン三世		
+continuing	TVA	AN-692312313bc4186c24		国松さまのお通りだい	ハリスの旋風		
+continuing	TVA	AN-7bf4a6b7a1743e6e00		アパッチ野球軍	アパッチ野球軍		
+continuing	TVA	AN-8221f73ce26b3de2ba		スカイヤーズ5	スカイヤーズ5		
+continuing	TVA	AN-8e4bc9c35ba3fd9c5a		天才バカボン	天才バカボン		
+continuing	TVA	AN-9fe8c70873918d8b90		新オバケのQ太郎	オバケのQ太郎		
+continuing	TVA	AN-a069ba705aa1b5d9fa		ふしぎなメルモ	ふしぎなメルモ		
+continuing	TVA	AN-ad4702d00037c4b18a	게게게의 기타로	ゲゲゲの鬼太郎	게게게의 기타로		
+continuing	TVA	AN-afa9a9541c24061119		ルパン三世 1stシリーズ	ルパン三世 1stシリーズ		
+continuing	TVA	AN-e92221aa07d5afe25c		ゲゲゲの鬼太郎（第2作）	게게게의 기타로 제1시리즈 (60's)		
+continuing	TVA	AN-f9aa7281117b7cdab0		スカイヤーズ5（新）	スカイヤーズ5		
+new	극장판	AN-104a6c584b81a22818		天才バカボン	天才バカボン		
+new	TVA	AN-3118077c4c5dcf7426		ムーミン（新）	ムーミン		
+new	TVA	AN-3566ab3b23b9388f30		ムーミン	ムーミン		
+new	극장판	AN-39f6c419b652f07b5d		みなしごハッチ ママにだかれて	해치의 모험		
+new	극장판	AN-4cf0a19b47f34fca85		ながぐつ三銃士	장화 신은 고양이		
+new	극장판	AN-7a1f04a7c7f7a00fb8		かしの木モック	피노키오의 모험		
+new	TVA	AN-8c4db4a62725f260f1	피노키오의 모험	樫の木モック	피노키오의 모험		
+new	극장판	AN-a61d02b2bd93ffd0eb		昆虫物語 みなしごハッチ ママにだかれて	昆虫物語 みなしごハッチ ママにだかれて		
+new	극장판	AN-b74cb9332507930ec4		ムーミン	ムーミン		
+new	TVA	AN-c297d79751464009bd		正義を愛する者 月光仮面	正義を愛する者 月光仮面		
+new	극장판	AN-ee981ac6396d6f609c		さるとびエッちゃん	さるとびエッちゃん		

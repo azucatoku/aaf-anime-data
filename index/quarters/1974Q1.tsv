@@ -1,24 +1,24 @@
-status	format	id	ko	original	series_name	search_aliases
-continuing	TVA	AN-13cd98bf74d4ea816e		世界ものしり旅行	世界ものしり旅行	
-continuing	TVA	AN-6e1321fcc8ac7c56d1	독수리 오형제	科学忍者隊ガッチャマン	독수리 오형제	갓차만2 | 갓차만F | 과학닌자대 갓챠맨 | 독수리 5형제 | 독수리오형제
-continuing	TVA	AN-d5aa31e7a35cbf8d22	마징가Z	マジンガーZ	마징가Z	
-continuing	TVA	AN-ec7c738109fd134d7c		ど根性ガエル	ど根性ガエル	
-continuing	TVA	AN-0907eb1d06a19e5f07	정의의 캐산	新造人間キャシャーン	정의의 캐산	신조인간 캐산 | 정의의 용사 캐산 | 정의의 캐산 안드로메다 침공
-continuing	TVA	AN-0af30153ddc68567f6		侍ジャイアンツ	侍ジャイアンツ	
-continuing	TVA	AN-2564ee71816eb7c6d6		エースをねらえ!	エースをねらえ!	
-continuing	TVA	AN-2e5854105c4f256af2		荒野の少年イサム	荒野の少年イサム	
-continuing	TVA	AN-35616b4aff3de0f5c3	제로 테스터	ゼロテスター	제로 테스터	우주 삼총사 | 우주삼총사 | 제로테스터
-continuing	TVA	AN-4468fac2904cc4eeab		ミラクル少女リミットちゃん	ミラクル少女リミットちゃん	
-continuing	TVA	AN-5ab32bea0e116e52e5	큐티 하니	キューティーハニー	큐티 하니	
-continuing	TVA	AN-7bdf1c303f31b26b44		空手バカ一代	空手バカ一代	
-continuing	TVA	AN-84ed111c1b07172ed6		ドロロンえん魔くん	ドロロンえん魔くん	
-continuing	TVA	AN-975a2a6783b1ab90d7		冒険コロボックル	冒険コロボックル	
-new	극장판	AN-0e5f76efbe43d663e0		アルプスの少女ハイジ	알프스 소녀 하이디	
-new	극장판	AN-12b1afa9713951d169		きかんしゃやえもん D51の大冒険	きかんしゃやえもん D51の大冒険	
-new	TVA	AN-188cbc6f886f9a59d6		０テスター	０テスター	
-new	극장판	AN-3e45b50ffab39777f0		キューティーハニー	큐티 하니	
-new	극장판	AN-6e8766399a733f43a8		侍ジャイアンツ 殺生河原の決闘	侍ジャイアンツ	
-new	극장판	AN-c4aa45a71c8df0f54d		新造人間キャシャーン	정의의 캐산	
-new	극장판	AN-e43f4b024ee8e74356		マジンガーZ対ドクターヘル	마징가Z	
-new	TVA	AN-ed662d6c86481cefad	알프스 소녀 하이디	アルプスの少女ハイジ	알프스 소녀 하이디	
-new	극장판	AN-fe094761104245243b		ミラクル少女リミットちゃん	ミラクル少女リミットちゃん	
+status	format	id	ko	original	series_name	search_aliases	ko_proposal
+continuing	TVA	AN-13cd98bf74d4ea816e		世界ものしり旅行	世界ものしり旅行		
+continuing	TVA	AN-6e1321fcc8ac7c56d1	독수리 오형제	科学忍者隊ガッチャマン	독수리 오형제	갓차만2 | 갓차만F | 과학닌자대 갓챠맨 | 독수리 5형제 | 독수리오형제	
+continuing	TVA	AN-d5aa31e7a35cbf8d22	마징가Z	マジンガーZ	마징가Z		
+continuing	TVA	AN-ec7c738109fd134d7c		ど根性ガエル	ど根性ガエル		
+continuing	TVA	AN-0907eb1d06a19e5f07	정의의 캐산	新造人間キャシャーン	정의의 캐산	신조인간 캐산 | 정의의 용사 캐산 | 정의의 캐산 안드로메다 침공	
+continuing	TVA	AN-0af30153ddc68567f6		侍ジャイアンツ	侍ジャイアンツ		
+continuing	TVA	AN-2564ee71816eb7c6d6		エースをねらえ!	エースをねらえ!		
+continuing	TVA	AN-2e5854105c4f256af2		荒野の少年イサム	荒野の少年イサム		
+continuing	TVA	AN-35616b4aff3de0f5c3	제로 테스터	ゼロテスター	제로 테스터	우주 삼총사 | 우주삼총사 | 제로테스터	
+continuing	TVA	AN-4468fac2904cc4eeab		ミラクル少女リミットちゃん	ミラクル少女リミットちゃん		
+continuing	TVA	AN-5ab32bea0e116e52e5	큐티 하니	キューティーハニー	큐티 하니		
+continuing	TVA	AN-7bdf1c303f31b26b44		空手バカ一代	空手バカ一代		
+continuing	TVA	AN-84ed111c1b07172ed6		ドロロンえん魔くん	ドロロンえん魔くん		
+continuing	TVA	AN-975a2a6783b1ab90d7		冒険コロボックル	冒険コロボックル		
+new	극장판	AN-0e5f76efbe43d663e0		アルプスの少女ハイジ	알프스 소녀 하이디		
+new	극장판	AN-12b1afa9713951d169		きかんしゃやえもん D51の大冒険	きかんしゃやえもん D51の大冒険		
+new	TVA	AN-188cbc6f886f9a59d6		０テスター	０テスター		
+new	극장판	AN-3e45b50ffab39777f0		キューティーハニー	큐티 하니		
+new	극장판	AN-6e8766399a733f43a8		侍ジャイアンツ 殺生河原の決闘	侍ジャイアンツ		
+new	극장판	AN-c4aa45a71c8df0f54d		新造人間キャシャーン	정의의 캐산		
+new	극장판	AN-e43f4b024ee8e74356		マジンガーZ対ドクターヘル	마징가Z		
+new	TVA	AN-ed662d6c86481cefad	알프스 소녀 하이디	アルプスの少女ハイジ	알프스 소녀 하이디		
+new	극장판	AN-fe094761104245243b		ミラクル少女リミットちゃん	ミラクル少女リミットちゃん		

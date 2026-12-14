@@ -1,29 +1,29 @@
-status	format	id	ko	original	series_name	search_aliases
-continuing	TVA	AN-13cd98bf74d4ea816e		世界ものしり旅行	世界ものしり旅行	
-continuing	TVA	AN-6e1321fcc8ac7c56d1	독수리 오형제	科学忍者隊ガッチャマン	독수리 오형제	갓차만2 | 갓차만F | 과학닌자대 갓챠맨 | 독수리 5형제 | 독수리오형제
-continuing	TVA	AN-d5aa31e7a35cbf8d22	마징가Z	マジンガーZ	마징가Z	
-continuing	TVA	AN-ec7c738109fd134d7c		ど根性ガエル	ど根性ガエル	
-continuing	TVA	AN-0af30153ddc68567f6		侍ジャイアンツ	侍ジャイアンツ	
-continuing	TVA	AN-35616b4aff3de0f5c3	제로 테스터	ゼロテスター	제로 테스터	우주 삼총사 | 우주삼총사 | 제로테스터
-continuing	TVA	AN-7bdf1c303f31b26b44		空手バカ一代	空手バカ一代	
-new	TVA	AN-0c7b1fc6c70e278668		ウリクペン救助隊	ウリクペン救助隊	
-continuing	TVA	AN-0d1691f53c7406acb9		星の子ポロン	星の子ポロン	
-continuing	TVA	AN-0f86c374d2724bd984		星の子チョビン	星の子チョビン	
-new	극장판	AN-2c1761caf378e23434		マジンガーZ対暗黒大将軍	마징가Z	
-continuing	TVA	AN-3c152d0b6e5d92cfe4		ガンとゴン	ガンとゴン	
-new	극장판	AN-401d418361d75aa9fd		魔女っ子メグちゃん	마법소녀 메구쨩	
-new	TVA	AN-4074da9f96e33117a5	그레이트 마징가	グレートマジンガー	그레이트 마징가	
-continuing	TVA	AN-4776b08b0e914606a1		ダメおやじ	ダメおやじ	
-new	극장판	AN-4852a06beabeff8cbb		ゲッターロボ 恐竜! 東京ジャック作戦	ゲッターロボ 恐竜! 東京ジャック作戦	
-new	TVA	AN-593c5b1b6d8e9fec25		０テスター  地球を守れ!	０テスター  地球を守れ!	
-new	극장판	AN-5a3183f53a7ad38992		ジャックと豆の木 (1974年の映画)	ジャックと豆の木 (1974年の映画)	
-continuing	TVA	AN-74a4c3ddfd1e4a9e9f		ゲッターロボ	ゲッターロボ	
-new	TVA	AN-7cef2f1d8fc5550ee1		0テスター 地球を守れ!	０テスター  地球を守れ!	
-continuing	TVA	AN-7f238bc1a9aedc085f	비키 바이킹	小さなバイキングビッケ	비키 바이킹	
-new	TVA	AN-974b12cf015c84f0b1		0テスター 地球を守れ!	０テスター  地球を守れ!	
-new	극장판	AN-a4ce0749cef199d623		ゲッターロボ	ゲッターロボ	
-continuing	TVA	AN-b4a644dcf9c30c3460		柔道讃歌	柔道讃歌	
-continuing	TVA	AN-c8cd9813bf52b0ccc8		となりのたまげ太くん	となりのたまげ太くん	
-continuing	TVA	AN-ed662d6c86481cefad	알프스 소녀 하이디	アルプスの少女ハイジ	알프스 소녀 하이디	
-continuing	TVA	AN-f100ead2b088862921		昆虫物語新みなしごハッチ	해치의 모험	
-continuing	TVA	AN-f9b6f8cd284018fa2d	마법소녀 메구쨩	魔女っ子メグちゃん	마법소녀 메구쨩	꼬마 마녀 메구 | 마녀아이 메구 | 마법소녀메구쨩 | 마조코 메구짱 | 요술천사 꽃분이
+status	format	id	ko	original	series_name	search_aliases	ko_proposal
+continuing	TVA	AN-13cd98bf74d4ea816e		世界ものしり旅行	世界ものしり旅行		
+continuing	TVA	AN-6e1321fcc8ac7c56d1	독수리 오형제	科学忍者隊ガッチャマン	독수리 오형제	갓차만2 | 갓차만F | 과학닌자대 갓챠맨 | 독수리 5형제 | 독수리오형제	
+continuing	TVA	AN-d5aa31e7a35cbf8d22	마징가Z	マジンガーZ	마징가Z		
+continuing	TVA	AN-ec7c738109fd134d7c		ど根性ガエル	ど根性ガエル		
+continuing	TVA	AN-0af30153ddc68567f6		侍ジャイアンツ	侍ジャイアンツ		
+continuing	TVA	AN-35616b4aff3de0f5c3	제로 테스터	ゼロテスター	제로 테스터	우주 삼총사 | 우주삼총사 | 제로테스터	
+continuing	TVA	AN-7bdf1c303f31b26b44		空手バカ一代	空手バカ一代		
+new	TVA	AN-0c7b1fc6c70e278668		ウリクペン救助隊	ウリクペン救助隊		
+continuing	TVA	AN-0d1691f53c7406acb9		星の子ポロン	星の子ポロン		
+continuing	TVA	AN-0f86c374d2724bd984		星の子チョビン	星の子チョビン		
+new	극장판	AN-2c1761caf378e23434		マジンガーZ対暗黒大将軍	마징가Z		
+continuing	TVA	AN-3c152d0b6e5d92cfe4		ガンとゴン	ガンとゴン		
+new	극장판	AN-401d418361d75aa9fd		魔女っ子メグちゃん	마법소녀 메구쨩		
+new	TVA	AN-4074da9f96e33117a5	그레이트 마징가	グレートマジンガー	그레이트 마징가		
+continuing	TVA	AN-4776b08b0e914606a1		ダメおやじ	ダメおやじ		
+new	극장판	AN-4852a06beabeff8cbb		ゲッターロボ 恐竜! 東京ジャック作戦	ゲッターロボ 恐竜! 東京ジャック作戦		
+new	TVA	AN-593c5b1b6d8e9fec25		０テスター  地球を守れ!	０テスター  地球を守れ!		
+new	극장판	AN-5a3183f53a7ad38992		ジャックと豆の木 (1974年の映画)	ジャックと豆の木 (1974年の映画)		
+continuing	TVA	AN-74a4c3ddfd1e4a9e9f		ゲッターロボ	ゲッターロボ		
+new	TVA	AN-7cef2f1d8fc5550ee1		0テスター 地球を守れ!	０テスター  地球を守れ!		
+continuing	TVA	AN-7f238bc1a9aedc085f	비키 바이킹	小さなバイキングビッケ	비키 바이킹		
+new	TVA	AN-974b12cf015c84f0b1		0テスター 地球を守れ!	０テスター  地球を守れ!		
+new	극장판	AN-a4ce0749cef199d623		ゲッターロボ	ゲッターロボ		
+continuing	TVA	AN-b4a644dcf9c30c3460		柔道讃歌	柔道讃歌		
+continuing	TVA	AN-c8cd9813bf52b0ccc8		となりのたまげ太くん	となりのたまげ太くん		
+continuing	TVA	AN-ed662d6c86481cefad	알프스 소녀 하이디	アルプスの少女ハイジ	알프스 소녀 하이디		
+continuing	TVA	AN-f100ead2b088862921		昆虫物語新みなしごハッチ	해치의 모험		
+continuing	TVA	AN-f9b6f8cd284018fa2d	마법소녀 메구쨩	魔女っ子メグちゃん	마법소녀 메구쨩	꼬마 마녀 메구 | 마녀아이 메구 | 마법소녀메구쨩 | 마조코 메구짱 | 요술천사 꽃분이	

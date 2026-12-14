@@ -58,7 +58,11 @@ class CatalogTests(unittest.TestCase):
                 if k=='studios':
                     self.assertNotRegex(' '.join(row[k]),'委員会|위원회')
                 if k=='ko':
-                    self.assertRegex(row[k],'[가-힣]')
+                    self.assertRegex(row[k],'[가-힣A-Za-z]')
+                    if not re.search('[가-힣]',item['value']):
+                        self.assertIn(item['source'],('ko-service','ko-kobis','ko-common','aaf-review'))
+                    if item['value']!=row[k]:
+                        self.assertEqual(row['edition']['ko_preference']['previous'],item['value'])
                     self.assertNotRegex(row[k],r'제작위원회|[{}]|\(\)|\(비디오 게임\)')
         wid='AN-0681a4ed1eab16e3d3'
         test=deepcopy(index[wid])
@@ -71,6 +75,54 @@ class CatalogTests(unittest.TestCase):
         self.assertRaises(ValueError,apply_fields,{wid:test},{wid:entries[wid]})
         for wid in ('AN-a5dd897ea4742c60de','AN-fd5da18f27801b833c','AN-4c47a3d3e2b8d28f47'):
             self.assertEqual(index[wid]['studios'],['WIT STUDIO','CloverWorks'])
+
+    def test_korean_usage_and_readings(self):
+        from fields import apply_proposals,apply_fields,apply_preferences
+        from copy import deepcopy
+        drafts=read(ROOT/'rules/ko-proposals.json')
+        index={r['id']:r for r in self.records}
+        with (ROOT/'data/ko-review.csv').open(encoding='utf-8-sig',newline='') as f:
+            pending=[r['작품ID'] for r in csv.DictReader(f)]
+        self.assertCountEqual(pending,[w for w,r in index.items() if r['year']>=2000 and not r['ko']])
+        self.assertEqual(pending,sorted(pending,key=lambda w:index[w]['format']!='TVA'))
+        for w,p in read(ROOT/'rules/ko-preferences.json').items():
+            row=deepcopy(index[w])
+            if 'ko_preference' in row['edition']:
+                self.assertEqual((row['ko'],row['grades']['ko']),(p['value'],'C'))
+                self.assertIn(p['previous'],row['aliases'])
+                self.assertTrue(set(p['urls'])<=set(row['sources']['ko']))
+            row['grades']['ko']='A'
+            row['ko']=p['previous']
+            apply_preferences({w:row},{w:p})
+            self.assertEqual(row['ko'],p['previous'])
+        for w,e in drafts.items():
+            r=index[w]
+            if 'reading_of' in e:
+                if r['ko']==e['reading_of']:self.assertIn(e['value'],r['search_aliases'])
+            elif not r['ko']:
+                self.assertEqual(r['edition']['ko_proposal'],e['value'])
+                self.assertFalse(r['grades']['ko'])
+            if r['ko']:self.assertNotIn('ko_proposal',r['edition'])
+        r=next(r for r in self.records if 'ko_proposal' in r['edition'])
+        w=r['id']
+        hits=call('search_anime',dict(q=r['edition']['ko_proposal'],year=r['year'],limit=20))
+        self.assertTrue(any(h['id']==w and not h['ko'] and h['ko_proposal'] for h in hits['results']))
+        self.assertNotIn('ko',[e['field'] for e in call('article_brief',dict(id=w))['evidence']])
+        r=deepcopy(r)
+        r['edition'].pop('ko_proposal')
+        r['ko']='승인명'
+        apply_proposals({w:r},{w:drafts[w]})
+        self.assertNotIn('ko_proposal',r['edition'])
+        r['year']+=1
+        self.assertRaises(ValueError,apply_proposals,{w:r},{w:drafts[w]})
+        hits=call('search_anime',dict(q='페이트 제로',year=2011))
+        self.assertTrue(any((h['ko'] or '').startswith('Fate/Zero') for h in hits['results']))
+        w=next(w for w,e in drafts.items() if e.get('reading_of')=='PSYCHO-PASS 2')
+        entry=read(ROOT/'rules/fields.json')['entries'][w]
+        item=deepcopy(index[w])
+        self.assertEqual(item['ko'],'PSYCHO-PASS 2')
+        entry['fields']['ko']['source']='interwiki'
+        self.assertRaises(ValueError,apply_fields,{w:item},{w:entry})
 
     def test_domestic_editions(self):
         from urllib.parse import urlsplit

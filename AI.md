@@ -1,5 +1,12 @@
 # a.a.f | 다른 AI에서 작품 조사와 글쓰기
 
+## 2.3 글에 표기할 제목
+
+- `ko`는 국내 표기입니다. 영문만 있어도 그대로 쓰세요. `CLANNAD`를 한글로 바꾸거나 해외판 `english` 값을 국내 정식명으로 간주하면 안 됩니다.
+- `grades.ko`가 A면 해당 방송·유통처의 명칭, B면 이번 보강에서 영화진흥위원회에 등록된 표기입니다. C는 통칭을 포함한 조사 후보입니다. `edition.ko_preference`가 있으면 해당 `urls`가 현재 영문 표기의 근거이며 `previous`가 종전 표기입니다. 그 밖에는 `edition.supplement.ko.urls`와 `sources.ko`를 확인하세요.
+- `ko`가 비어 있으면 원제를 쓰거나 임시안임을 밝히세요. 상세 JSON의 `edition.ko_proposal`은 원제에 기초한 편집 제안입니다. 검색 결과와 연도·분기 TSV에서는 `ko_proposal`, CSV에서는 한국어임시안입니다. `article_brief`의 근거 목록에서 빠지며 외부 인용 근거로 사용할 수 없습니다.
+- 예를 들어 `python aaf.py search "페이트 제로" --year 2011`로 찾고 `python aaf.py brief AN-885da11f80d0f188b0`로 판본을 대조합니다. `ko-common`의 출처와 재사용 조건은 [출처 안내](SOURCES.md)를 확인하세요.
+
 ## 2.2 한국어 대표명
 
 작품별 상세 JSON의 `ko`와 `grades.ko`를 함께 읽습니다. 이번에 보강한 항목에서 `edition.supplement.ko.basis`는 국내 방송사 프로그램(program), 주간 편성표(schedule), 정식 서비스(service)를 구분합니다. 같은 객체의 urls가 인용 근거입니다. 편성 날짜를 일본 최초 공개일이나 국내 초방일로 인용하지 마세요. 예를 들어 [하이큐!! 재능과 센스](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/index/works/99e.json)의 작품 ID는 AN-99e8e4a76681dee914입니다. 2017년 일본 극장판의 국내 표기를 2026년 편성표에서 확인한 사례입니다.

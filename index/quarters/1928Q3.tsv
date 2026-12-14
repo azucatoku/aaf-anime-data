@@ -1,7 +1,7 @@
-status	format	id	ko	original	series_name	search_aliases
-new	영화(개봉 확인)	AN-1cc7bbdf5324b4713f		動物オリムピック大会	動物オリムピック大会	
-new	극장판	AN-4428516e3e1f16141b		孫悟空	孫悟空	
-new	극장판	AN-aa5917a86f67939a90		四十人の盗賊	四十人の盗賊	
-new	극장판	AN-dc5a1dc848592a817b		漫画 花咲爺	漫画 花咲爺	
-new	극장판	AN-ed68e0ec033ac64524		出世忍者術 松之助再来	出世忍者術 松之助再来	
-new	극장판	AN-fed020d0dce7013e2e		文福茶釜	文福茶釜	
+status	format	id	ko	original	series_name	search_aliases	ko_proposal
+new	영화(개봉 확인)	AN-1cc7bbdf5324b4713f		動物オリムピック大会	動物オリムピック大会		
+new	극장판	AN-4428516e3e1f16141b		孫悟空	孫悟空		
+new	극장판	AN-aa5917a86f67939a90		四十人の盗賊	四十人の盗賊		
+new	극장판	AN-dc5a1dc848592a817b		漫画 花咲爺	漫画 花咲爺		
+new	극장판	AN-ed68e0ec033ac64524		出世忍者術 松之助再来	出世忍者術 松之助再来		
+new	극장판	AN-fed020d0dce7013e2e		文福茶釜	文福茶釜		
