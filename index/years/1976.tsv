@@ -1,49 +1,48 @@
-id	format	ko	original	aliases	related_ko	english
-AN-01b47fc6a8cc2d08fc	TVA		ゴワッパー5ゴーダム			
-AN-0f43d18f6ca1557124	TVA		リトル・ルルとちっちゃい仲間			
-AN-11ca1a0e24eb189462	TVA		ほかほか家族			
-AN-148784b8ee436bdd42	TVA		ハックルベリィの冒険			
-AN-226437de5e1d9905ce	TVA		花の係長			
-AN-34ede04e1b9118bd8c	TVA	대공마룡 가이킹	大空魔竜ガイキング			
-AN-3719406e799c9acdba	극장판		さくらより愛をのせて			
-AN-3c1a611950cccef942	극장판		一休さん おねしょお姫さま			
-AN-3cb6e8f81ffa35c75a	TVA		まんが・ふるさと昔話			
-AN-43651db4b42dc058e2	TVA		ドカベン			
-AN-4592ebf54308fc659d	극장판		ちびっこカムのぼうけん			
-AN-468a203d1ceb570dc1	TVA		プロレスの星 アステカイザー［アニメ・実写併用］			
-AN-49b0d2c308f2e4f488	TVA	만화세계 옛이야기	まんが世界昔ばなし			
-AN-4a04915dc559e02bf7	TVA		UFO戦士ダイアポロンⅡ			
-AN-4c8571a74e4f18c3da	TVA		プロレスの星  アステカイザー			
-AN-55e22fe5db5c2608df	극장판		UFOロボ グレンダイザー対グレートマジンガー			
-AN-593ffa2495e6fe9ffa	TVA		マシンハヤブサ			
-AN-5995208182f0d212c2	TVA	엄마 찾아 삼천리	母をたずねて三千里			
-AN-5d5df12fff61c29a1c	극장판		ちからばし			
-AN-687ace6372cd9f15b6	TVA		グロイザーX			
-AN-6ac85858c8b86bfd50	TVA		ピコリーノの冒険			
-AN-6c5d330651c8df723e	TVA	공룡탐험대 본프리	恐竜探険隊ボーンフリー			
-AN-7745e5dc8df4a2564d	TVA		まんが日本昔ばなし （第2期）			
-AN-7772bd990acb2a5152	TVA	이상한 나라의 폴	ポールのミラクル大作戦	폴의 미라클 대작전		
-AN-779e40d00a317fefc1	극장판		一休さん			
-AN-791cfc851de346cc22	극장판		元祖天才バカボン			
-AN-7f90e37974ea629380	TVA		UFO戦士ダイアポロン			
-AN-84f1f202b23a942196	TVA		ブロッカー軍団Ⅳ マシーンブラスター			
-AN-8ea48730aa7c836c8c	극장판		ピノキオより ピコリーノの冒険			
-AN-92beebe3de1c904998	극장판		ひょうたん			
-AN-a16f06556e04cf2055	TVA		まんが日本昔ばなし			
-AN-a1e8eae7d29aafacd6	극장판	장화신은 고양이: 80일간의 세계일주	長靴をはいたネコ 80日間世界一周			
-AN-a6219ec2ad9cf4cca2	TVA	들장미소녀 캔디	キャンディ♡キャンディ		캔디 캔디	
-AN-a69bea01be88d83862	극장판		勇者ライディーン			
-AN-aba738fb63e357c3bb	극장판		グレンダイザー ゲッターロボG グレートマジンガー 決戦!大海獣			
-AN-ae422bd3d4a88b2db1	극장판		一休さん 虎たいじ			
-AN-aef06c61f38757557b	극장판		母をたずねて三千里			
-AN-b083a234290236a200	TVA	자석로보트	マグネロボ ガ・キーン			
-AN-b17fc6fef9349d25f6	극장판		UFOロボ グレンダイザー 赤い夕陽の対決			
-AN-b238c79eaa5532a13b	TVA		ろぼっ子 ビートン			
-AN-c5191a44a3597ea748	극장판		タイムボカン			
-AN-d3ef88fc2987d5e89b	극장판		道成寺			
-AN-d93472f1284a57d488	극장판		あれはだれ?			
-AN-dd633903f01ccf957f	TVA		ＵＦＯ戦士  ダイアポロンII  アクション シリーズ			
-AN-ee76f8c68c7a8c3865	극장판		サクラより愛をのせて			
-AN-f554ca32ec4f02943a	TVA		ドン・チャック物語（新）			
-AN-f5c761711d6741782c	TVA		妖怪伝 猫目小僧			
-AN-fa9890d5c696bf9fa0	TVA	초전자로보 컴배틀러 V	超電磁ロボ コン・バトラーV			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-01b47fc6a8cc2d08fc	TVA		ゴワッパー5ゴーダム				AS-aa0eb189466e4a1bb7	ゴワッパー5ゴーダム		
+AN-0f43d18f6ca1557124	TVA		リトル・ルルとちっちゃい仲間				AS-167a2fb32dc96805d2	リトル・ルルとちっちゃい仲間		
+AN-11ca1a0e24eb189462	TVA		ほかほか家族				AS-0752e2b6d827022b9f	ほかほか家族		
+AN-148784b8ee436bdd42	TVA		ハックルベリィの冒険				AS-766e9b09868f614067	ハックルベリィの冒険		
+AN-226437de5e1d9905ce	TVA		花の係長				AS-1f7d2c37eb54a2ff12	花の係長		
+AN-34ede04e1b9118bd8c	TVA	대공마룡 가이킹	大空魔竜ガイキング				AS-c711c1aaf37a5858af	대공마룡 가이킹		
+AN-3719406e799c9acdba	극장판		さくらより愛をのせて				AS-cd4a4e11d3dbbf72fb	さくらより愛をのせて		
+AN-3c1a611950cccef942	극장판		一休さん おねしょお姫さま				AS-d2b694722473f5fb1a	잇큐씨		
+AN-3cb6e8f81ffa35c75a	TVA		まんが・ふるさと昔話				AS-47836772a2319e6287	まんが・ふるさと昔話		
+AN-43651db4b42dc058e2	TVA		ドカベン				AS-a69647bf1d2f801fe8	ドカベン		
+AN-4592ebf54308fc659d	극장판		ちびっこカムのぼうけん				AS-d213ed289ab198f342	ちびっこカムのぼうけん		
+AN-468a203d1ceb570dc1	TVA		プロレスの星 アステカイザー［アニメ・実写併用］				AS-b5766ce678b2dc28b7	プロレスの星 アステカイザー［アニメ・実写併用］		
+AN-49b0d2c308f2e4f488	TVA	만화세계 옛이야기	まんが世界昔ばなし				AS-ba5cca776a8ecda5e2	만화세계 옛이야기		
+AN-4a04915dc559e02bf7	TVA		UFO戦士ダイアポロンⅡ				AS-ccc08a7248bc0ef91c	UFO戦士ダイアポロン		
+AN-4c8571a74e4f18c3da	TVA		プロレスの星  アステカイザー				AS-2ac1b8d0c22b808fce	プロレスの星  アステカイザー		
+AN-55e22fe5db5c2608df	극장판		UFOロボ グレンダイザー対グレートマジンガー				AS-218b648a5b6d81f87b	UFOロボ グレンダイザー対グレートマジンガー		
+AN-593ffa2495e6fe9ffa	TVA		マシンハヤブサ				AS-13e07aa2df921b0efc	マシンハヤブサ		
+AN-5995208182f0d212c2	TVA	엄마 찾아 삼천리	母をたずねて三千里				AS-aee44837b43202a06e	엄마 찾아 삼천리		
+AN-5d5df12fff61c29a1c	극장판		ちからばし				AS-13cf5b003a4b81109b	ちからばし		
+AN-687ace6372cd9f15b6	TVA		グロイザーX				AS-f7918a7058364cd45c	グロイザーX		
+AN-6ac85858c8b86bfd50	TVA		ピコリーノの冒険				AS-8ffd93e388815b9ba9	ピコリーノの冒険		
+AN-6c5d330651c8df723e	TVA	공룡탐험대 본프리	恐竜探険隊ボーンフリー				AS-9a64a39617f94b9832	공룡탐험대 본프리		
+AN-7772bd990acb2a5152	TVA	이상한 나라의 폴	ポールのミラクル大作戦	폴의 미라클 대작전			AS-e18f1c917d788bf306	이상한 나라의 폴	폴의 미라클 대작전	
+AN-779e40d00a317fefc1	극장판		一休さん				AS-d2b694722473f5fb1a	잇큐씨		
+AN-791cfc851de346cc22	극장판		元祖天才バカボン				AS-1cb027de53e3bf608b	天才バカボン		
+AN-7f90e37974ea629380	TVA		UFO戦士ダイアポロン				AS-ccc08a7248bc0ef91c	UFO戦士ダイアポロン		
+AN-84f1f202b23a942196	TVA		ブロッカー軍団Ⅳ マシーンブラスター				AS-abb2e6eb91319acb49	ブロッカー軍団Ⅳ マシーンブラスター		
+AN-8ea48730aa7c836c8c	극장판		ピノキオより ピコリーノの冒険				AS-fdfb098b2234c5c6b3	ピノキオより ピコリーノの冒険		
+AN-92beebe3de1c904998	극장판		ひょうたん				AS-92286938d188a2e6e1	ひょうたん		
+AN-a16f06556e04cf2055	TVA		まんが日本昔ばなし				AS-8fc81d0f7728e4d569	まんが日本昔ばなし		まんが日本昔ばなし （第2期）
+AN-a1e8eae7d29aafacd6	극장판	장화신은 고양이: 80일간의 세계일주	長靴をはいたネコ 80日間世界一周				AS-f86ac48a3a4d1ee99a	장화 신은 고양이		
+AN-a6219ec2ad9cf4cca2	TVA	들장미소녀 캔디	キャンディ♡キャンディ		캔디 캔디		AS-973e8ba86637b499b7	들장미소녀 캔디		
+AN-a69bea01be88d83862	극장판		勇者ライディーン				AS-e3afaa3c3418625655	용자 라이딘		
+AN-aba738fb63e357c3bb	극장판		グレンダイザー ゲッターロボG グレートマジンガー 決戦!大海獣				AS-4ff9665a386880fe89	グレンダイザー ゲッターロボG グレートマジンガー 決戦!大海獣		
+AN-ae422bd3d4a88b2db1	극장판		一休さん 虎たいじ				AS-d2b694722473f5fb1a	잇큐씨		
+AN-aef06c61f38757557b	극장판		母をたずねて三千里				AS-aee44837b43202a06e	엄마 찾아 삼천리		
+AN-b083a234290236a200	TVA	자석로보트	マグネロボ ガ・キーン				AS-65f9b3e55b530905e8	자석로보트		
+AN-b17fc6fef9349d25f6	극장판		UFOロボ グレンダイザー 赤い夕陽の対決				AS-373a35dc69e0a2cd2a	UFO 로보 그랜다이저		
+AN-b238c79eaa5532a13b	TVA		ろぼっ子 ビートン				AS-24567e6f544677ea74	ろぼっ子 ビートン		
+AN-c5191a44a3597ea748	극장판		タイムボカン				AS-ef07bdcb101c37523d	타임 보칸		
+AN-d3ef88fc2987d5e89b	극장판		道成寺				AS-da44e77fcb30915892	道成寺		
+AN-d93472f1284a57d488	극장판		あれはだれ?				AS-576404c0cd0d04e6e2	あれはだれ?		
+AN-dd633903f01ccf957f	TVA		ＵＦＯ戦士  ダイアポロンII  アクション シリーズ				AS-d4774733fa26f39cf9	ＵＦＯ戦士  ダイアポロンII  アクション シリーズ		
+AN-ee76f8c68c7a8c3865	극장판		サクラより愛をのせて				AS-4ede962ce9cb5aa83e	サクラより愛をのせて		
+AN-f554ca32ec4f02943a	TVA		ドン・チャック物語（新）				AS-7657c051dffe3a8d49	ドン・チャック物語		
+AN-f5c761711d6741782c	TVA		妖怪伝 猫目小僧				AS-55994da5dac6f2fb46	妖怪伝 猫目小僧		
+AN-fa9890d5c696bf9fa0	TVA	초전자로보 컴배틀러 V	超電磁ロボ コン・バトラーV				AS-56b8c9ab57e902fed4	초전자로보 컴배틀러 V		

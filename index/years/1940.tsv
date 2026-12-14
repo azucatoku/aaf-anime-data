@@ -1,15 +1,15 @@
-id	format	ko	original	aliases	related_ko	english
-AN-08c47f58e25f1251f4	극장판		鳥の保険勧誘員			
-AN-36c45af8f9acd80d1e	극장판		あひる陸戦隊			
-AN-4db21b4cda7e65aee8	극장판		キンタロー体育日記			
-AN-56c146526c97d3a825	기타 확인		ピョッ子のピクニック			
-AN-5d13485636bc1c2f88	극장판		テク助物語 四十匹の狼			
-AN-648f72be96be7ca1df	극장판		お蝶婦人の幻想			
-AN-8acdada61f05ad2552	OVA		ファンタジア			
-AN-8fe99ec8f0b638e9f2	기타 확인		狐の行方			
-AN-914e6ff3185be5b75b	기타 확인		烏の保険勧誘員			
-AN-afd1ee9ccd69c2a0cb	극장판		大当り文福			
-AN-bf8fbc4c9b00dd8a1a	극장판		カチカチ山			
-AN-c1811423b2799740f9	기타 확인		狐の小父さん			
-AN-eab95fcb8a343ec8d1	극장판		夢の魔術師			
-AN-eefe2f034494dc7efd	극장판		発声漫画の出来るまで			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-08c47f58e25f1251f4	극장판		鳥の保険勧誘員				AS-05cac450b84da48bdb	鳥の保険勧誘員		
+AN-36c45af8f9acd80d1e	극장판		あひる陸戦隊				AS-e6eae9d6317a8b0074	あひる陸戦隊		
+AN-4db21b4cda7e65aee8	극장판		キンタロー体育日記				AS-4eb9cab5d01b376183	キンタロー体育日記		
+AN-56c146526c97d3a825	기타 확인		ピョッ子のピクニック				AS-b27e94d96b62c89103	ピョッ子のピクニック		
+AN-5d13485636bc1c2f88	극장판		テク助物語 四十匹の狼				AS-e55146814d8b2b15c1	テク助物語 四十匹の狼		
+AN-648f72be96be7ca1df	극장판		お蝶婦人の幻想				AS-ef0934504e5a29a374	お蝶婦人の幻想		
+AN-8acdada61f05ad2552	OVA		ファンタジア				AS-50231615308cccaf09	ファンタジア		
+AN-8fe99ec8f0b638e9f2	기타 확인		狐の行方				AS-0dfa06fb6ae1e27083	狐の行方		
+AN-914e6ff3185be5b75b	기타 확인		烏の保険勧誘員				AS-e0f9998fe2749f7e1c	烏の保険勧誘員		
+AN-afd1ee9ccd69c2a0cb	극장판		大当り文福				AS-73a2bcae9dba548400	大当り文福		
+AN-bf8fbc4c9b00dd8a1a	극장판		カチカチ山				AS-cc9f1a55972a987974	カチカチ山		
+AN-c1811423b2799740f9	기타 확인		狐の小父さん				AS-ff9a422f7e738deadf	狐の小父さん		
+AN-eab95fcb8a343ec8d1	극장판		夢の魔術師				AS-8d862ed86734d2618b	夢の魔術師		
+AN-eefe2f034494dc7efd	극장판		発声漫画の出来るまで				AS-778b8bffe176b4b517	発声漫画の出来るまで		

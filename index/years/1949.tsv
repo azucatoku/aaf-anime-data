@@ -1,24 +1,24 @@
-id	format	ko	original	aliases	related_ko	english
-AN-0d22f72e2b805d0959	기타 확인		金の宿			
-AN-1075016e54644da73a	극장판		スポーツ子狸・競馬篇			
-AN-10ccc02eee9076b2bf	기타 확인		かきくけこ狸			
-AN-12073aefe621e10e31	기타 확인		心のこま			
-AN-1d473a1a4044d90b96	극장판		セロひきのゴーシュ			
-AN-2093708ee0bb52b0dd	기타 확인		アカ吉の智恵			
-AN-3328ca854adf8794ee	기타 확인		森の裁判			
-AN-3f4c7a491f3734521e	극장판		蛙と狐			
-AN-43813c14599e681f7c	기타 확인		鬼とたぬき			
-AN-46f3b6f062ad0d8b06	기타 확인		狸の腹鼓			
-AN-5a37fd5fafdf42e612	기타 확인		愛の鐘は鳴りひびく			
-AN-5fd43a2d42ba1ed17f	극장판		ポッポやさん・のんき機関士			
-AN-79d7517a923004293e	극장판		大聖釈尊			
-AN-857eaa50240301fec8	기타 확인		スポーツ子狸・野球篇			
-AN-8835604328db15fd7b	기타 확인		狐と遠足			
-AN-8b3ce77d2bb0b25c11	기타 확인		自動車の出来る迄			
-AN-8be6f10cd0ff9e5178	기타 확인		鐘が鳴るなる			
-AN-948f457d625c0c4ab2	기타 확인		わたしたちの貯金			
-AN-9d0c86af2338a5bba3	기타 확인		ハチ公物語			
-AN-a51e4d51cab5ea819a	기타 확인		きつねのホームラン王			
-AN-c6a1237706b907cc58	극장판		王様のしっぽ			
-AN-e1f1311257a8f3f870	기타 확인		ポン助の春			
-AN-e5f72892e3addc8396	극장판		動物大野球戦			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-0d22f72e2b805d0959	기타 확인		金の宿				AS-716e9e3f8def8c78d4	金の宿		
+AN-1075016e54644da73a	극장판		スポーツ子狸・競馬篇				AS-5f5da0594a97641963	スポーツ子狸・競馬篇		
+AN-10ccc02eee9076b2bf	기타 확인		かきくけこ狸				AS-e546d5b2b6d2327335	かきくけこ狸		
+AN-12073aefe621e10e31	기타 확인		心のこま				AS-fa176b9b2bfca0989a	心のこま		
+AN-1d473a1a4044d90b96	극장판		セロひきのゴーシュ				AS-3f99baf6d93305aef4	セロひきのゴーシュ		
+AN-2093708ee0bb52b0dd	기타 확인		アカ吉の智恵				AS-294419f4653d3ba86b	アカ吉の智恵		
+AN-3328ca854adf8794ee	기타 확인		森の裁判				AS-6cebbc26ed520bd7c3	森の裁判		
+AN-3f4c7a491f3734521e	극장판		蛙と狐				AS-97c51970a8ea5c536d	蛙と狐		
+AN-43813c14599e681f7c	기타 확인		鬼とたぬき				AS-b14b6f965b8fd65d71	鬼とたぬき		
+AN-46f3b6f062ad0d8b06	기타 확인		狸の腹鼓				AS-2e7940307f9d141d5c	狸の腹鼓		
+AN-5a37fd5fafdf42e612	기타 확인		愛の鐘は鳴りひびく				AS-0759583525f91339f7	愛の鐘は鳴りひびく		
+AN-5fd43a2d42ba1ed17f	극장판		ポッポやさん・のんき機関士				AS-da65992c557b7eaa35	ポッポやさん・のんき機関士		
+AN-79d7517a923004293e	극장판		大聖釈尊				AS-433306733ae1d0f599	大聖釈尊		
+AN-857eaa50240301fec8	기타 확인		スポーツ子狸・野球篇				AS-a0b0fb7c08421c4d8b	スポーツ子狸・野球篇		
+AN-8835604328db15fd7b	기타 확인		狐と遠足				AS-6e2dc17e5de7f32b89	狐と遠足		
+AN-8b3ce77d2bb0b25c11	기타 확인		自動車の出来る迄				AS-438261702193083b59	自動車の出来る迄		
+AN-8be6f10cd0ff9e5178	기타 확인		鐘が鳴るなる				AS-cf43f736dfefc1a852	鐘が鳴るなる		
+AN-948f457d625c0c4ab2	기타 확인		わたしたちの貯金				AS-6436b16e19acae33c8	わたしたちの貯金		
+AN-9d0c86af2338a5bba3	기타 확인		ハチ公物語				AS-802bafd8a004622479	ハチ公物語		
+AN-a51e4d51cab5ea819a	기타 확인		きつねのホームラン王				AS-c1b5f6cc6eb2a6741f	きつねのホームラン王		
+AN-c6a1237706b907cc58	극장판		王様のしっぽ				AS-62e9037d915fc2a78f	王様のしっぽ		
+AN-e1f1311257a8f3f870	기타 확인		ポン助の春				AS-e018e702d551f9994e	ポン助の春		
+AN-e5f72892e3addc8396	극장판		動物大野球戦				AS-33d68736c9945a861f	動物大野球戦		

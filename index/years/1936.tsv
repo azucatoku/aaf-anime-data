@@ -1,22 +1,22 @@
-id	format	ko	original	aliases	related_ko	english
-AN-07947a74f208ee8f92	극장판		日の丸太郎 武者修行			
-AN-20605a985c50d9183a	극장판		お猿の艦隊			
-AN-23f5057db65577afb1	극장판		め組の喧嘩			
-AN-29cdb99e558dea5548	극장판		マー坊の東京オリンピック大會			
-AN-35515f378497dbce12	기타 확인		凸之助武勇伝			
-AN-3fc1a849a9702a8ba2	기타 확인		雷ゴロ吉下界修行			
-AN-414ee0e0c66d3979f0	기타 확인		デブサンの交通係			
-AN-46b3f4df645361211b	기타 확인		皇国のために			
-AN-5468f271ad410e2f3e	극장판		マー坊の大競争			
-AN-66d660dc88b94ae295	극장판		新説カチカチ山			
-AN-6a46e09ba8c3df209b	기타 확인		誠の報ひ			
-AN-887ba6f796005f1066	극장판		ちんころ平平玉手箱			
-AN-90c693bee7f04460be	극장판		小鳥と兎			
-AN-965126df194fd2a00e	극장판		お猿三吉 おい等の艦隊			
-AN-a00b580eed630212f3	극장판		森の小兎			
-AN-a607ceae32027807aa	극장판		お日様と蛙			
-AN-c2dff304a4b4dbcecf	기타 확인		蛸退治			
-AN-ca22783814d2d886c2	기타 확인		凸之助武勇伝第二編			
-AN-d4a86282f6b3b0270f	극장판		おいらの非常時			
-AN-dd6d43a5c8d6b2b9c2	기타 확인		土星			
-AN-f916c04e9f8fe62f89	극장판		日の丸太郎 おばけ退治			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-07947a74f208ee8f92	극장판		日の丸太郎 武者修行				AS-314a4ab0a1658695d1	日の丸太郎 武者修行		
+AN-20605a985c50d9183a	극장판		お猿の艦隊				AS-3d88e982b518f16367	お猿の艦隊		
+AN-23f5057db65577afb1	극장판		め組の喧嘩				AS-edca7c6b3ec7098523	め組の喧嘩		
+AN-29cdb99e558dea5548	극장판		マー坊の東京オリンピック大會				AS-04c3c638e63c72646b	マー坊の東京オリンピック大會		
+AN-35515f378497dbce12	기타 확인		凸之助武勇伝				AS-8fc59a185bb3dfdd52	凸之助武勇伝		
+AN-3fc1a849a9702a8ba2	기타 확인		雷ゴロ吉下界修行				AS-95de87f1ad680c5fe4	雷ゴロ吉下界修行		
+AN-414ee0e0c66d3979f0	기타 확인		デブサンの交通係				AS-62e74e65393a42727f	デブサンの交通係		
+AN-46b3f4df645361211b	기타 확인		皇国のために				AS-de9bac2084a9e9fd5d	皇国のために		
+AN-5468f271ad410e2f3e	극장판		マー坊の大競争				AS-0ff0549e51bc6c5cb3	マー坊の大競争		
+AN-66d660dc88b94ae295	극장판		新説カチカチ山				AS-078927afb40177286d	新説カチカチ山		
+AN-6a46e09ba8c3df209b	기타 확인		誠の報ひ				AS-9b3c4cb3c3507651cc	誠の報ひ		
+AN-887ba6f796005f1066	극장판		ちんころ平平玉手箱				AS-df03f961fb8fcead11	ちんころ平平玉手箱		
+AN-90c693bee7f04460be	극장판		小鳥と兎				AS-622a48c94a74f7920f	小鳥と兎		
+AN-965126df194fd2a00e	극장판		お猿三吉 おい等の艦隊				AS-e5108fa335edf8b7bd	お猿三吉 おい等の艦隊		
+AN-a00b580eed630212f3	극장판		森の小兎				AS-405b0cb1bb9b92d4b2	森の小兎		
+AN-a607ceae32027807aa	극장판		お日様と蛙				AS-0a82efd7477a2d3e4c	お日様と蛙		
+AN-c2dff304a4b4dbcecf	기타 확인		蛸退治				AS-a37d15db3c3901c614	蛸退治		
+AN-ca22783814d2d886c2	기타 확인		凸之助武勇伝第二編				AS-5d715e6c5140d49b63	凸之助武勇伝第二編		
+AN-d4a86282f6b3b0270f	극장판		おいらの非常時				AS-fb773b161d878b0605	おいらの非常時		
+AN-dd6d43a5c8d6b2b9c2	기타 확인		土星				AS-f45ff14b74f09f33f9	土星		
+AN-f916c04e9f8fe62f89	극장판		日の丸太郎 おばけ退治				AS-cfbe81eac241b035fe	日の丸太郎 おばけ退治		

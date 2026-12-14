@@ -1,24 +1,24 @@
-id	format	ko	original	aliases	related_ko	english
-AN-00213c31dbc7169fc5	극장판		狐と小鳥			
-AN-0ce725128fed24fa56	극장판		きつねとサーカス			
-AN-1d4020bd5e94485245	기타 확인		防犯はみんなの力で			
-AN-2cbea3f60630163cce	극장판		カチカチ山の消防隊			
-AN-35062fad2237c09190	극장판		交通訓練			
-AN-3bf6989d1de24b48d3	극장판		ネズミの拳闘			
-AN-54454e225bb56bc5fe	극장판		トラちゃんと花嫁			
-AN-64b77967f8dd94c2ad	극장판		まさかりかついで			
-AN-6a21286d0e63b4c0a5	극장판		続く大漁			
-AN-700b0bd428d1183619	극장판		マー坊火星を行く			
-AN-70eae4f05c7039a261	극장판		鶏になったポチ			
-AN-7628da5b64a7484353	극장판		バクダット姫			
-AN-7d68705e861ac31fa5	극장판		奥様にも春が来た			
-AN-83eace4e4e342d13ca	극장판		僕の野球			
-AN-8a5bb10a94b373ede7	극장판		クン公と怪物船（ワン公の潜水夫）			
-AN-983925d9ea5204b8e6	극장판		じゃんけんぽん			
-AN-b635e14690073562e8	극장판		おやゆび姫			
-AN-c0d6e1c57240928f76	극장판		熊に喰われぬ男			
-AN-c55f876d879de9a69d	극장판		ぽっぽやさん のんき駅長			
-AN-d078a40fae5207f678	극장판		きつねと子守唄			
-AN-ddff85eade78c5c9db	기타 확인		蜂のお国			
-AN-eb4401d1049e14c1d2	극장판		釈迦			
-AN-fab0879c0ea360ce95	기타 확인		弥次喜多 大工の巻			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-00213c31dbc7169fc5	극장판		狐と小鳥				AS-b1df37374b1acf38f9	狐と小鳥		
+AN-0ce725128fed24fa56	극장판		きつねとサーカス				AS-64aa1211a1e4b87b5f	きつねとサーカス		
+AN-1d4020bd5e94485245	기타 확인		防犯はみんなの力で				AS-8664a65d144cf533ea	防犯はみんなの力で		
+AN-2cbea3f60630163cce	극장판		カチカチ山の消防隊				AS-a8b372c9536a8bca5e	カチカチ山の消防隊		
+AN-35062fad2237c09190	극장판		交通訓練				AS-166f2740cf1808ebe7	交通訓練		
+AN-3bf6989d1de24b48d3	극장판		ネズミの拳闘				AS-bf112a9a000382d5ec	ネズミの拳闘		
+AN-54454e225bb56bc5fe	극장판		トラちゃんと花嫁				AS-d16c3e74a1eb3ee312	トラちゃんと花嫁		
+AN-64b77967f8dd94c2ad	극장판		まさかりかついで				AS-c763028e714b324af5	まさかりかついで		
+AN-6a21286d0e63b4c0a5	극장판		続く大漁				AS-b3231dcab01160f615	続く大漁		
+AN-700b0bd428d1183619	극장판		マー坊火星を行く				AS-f10cf1fafa6f4af30f	マー坊火星を行く		
+AN-70eae4f05c7039a261	극장판		鶏になったポチ				AS-f5a3da3db6c197e06c	鶏になったポチ		
+AN-7628da5b64a7484353	극장판		バクダット姫				AS-05a871674ab0c21599	バクダット姫		
+AN-7d68705e861ac31fa5	극장판		奥様にも春が来た				AS-aa068144f697c8f4a1	奥様にも春が来た		
+AN-83eace4e4e342d13ca	극장판		僕の野球				AS-4e913cf2c1e6bd9e7b	僕の野球		
+AN-8a5bb10a94b373ede7	극장판		クン公と怪物船（ワン公の潜水夫）				AS-abc6f89b8796cac844	クン公と怪物船（ワン公の潜水夫）		
+AN-983925d9ea5204b8e6	극장판		じゃんけんぽん				AS-ab1a93a58d43becd51	じゃんけんぽん		
+AN-b635e14690073562e8	극장판		おやゆび姫				AS-85214a3a0d70bccea2	おやゆび姫		
+AN-c0d6e1c57240928f76	극장판		熊に喰われぬ男				AS-93bc4a6aca9f5fbd2d	熊に喰われぬ男		
+AN-c55f876d879de9a69d	극장판		ぽっぽやさん のんき駅長				AS-836195270980cfd672	ぽっぽやさん のんき駅長		
+AN-d078a40fae5207f678	극장판		きつねと子守唄				AS-bf18b705176779f0ed	きつねと子守唄		
+AN-ddff85eade78c5c9db	기타 확인		蜂のお国				AS-101a679c74641131f9	蜂のお国		
+AN-eb4401d1049e14c1d2	극장판		釈迦				AS-0b1b0057397f186d12	釈迦		
+AN-fab0879c0ea360ce95	기타 확인		弥次喜多 大工の巻				AS-054785765ba352bfc2	弥次喜多 大工の巻		

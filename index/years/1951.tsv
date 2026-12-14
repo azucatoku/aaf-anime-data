@@ -1,12 +1,12 @@
-id	format	ko	original	aliases	related_ko	english
-AN-130debc5181d01ec10	기타 확인		お山のがい（凱）歌			
-AN-18877c5f775ff4b7bb	극장판		ポン助の腕くらべ			
-AN-35238b7245dabe70bf	기타 확인		村の人気者			
-AN-3c5cfdf5237999dcc3	기타 확인		夢の笛			
-AN-46beaffca3514c3a2d	기타 확인		赤い靴			
-AN-5acd6deaa7860de649	극장판		アダムとイブ			
-AN-82cb925fd42b685dfe	기타 확인		狸ばやし			
-AN-8449f6eda8521c8e1d	기타 확인		会議のもち方			
-AN-87e0a219be87fb4b21	기타 확인		漫画映画の出来るまで			
-AN-b755a8ea49a223c901	기타 확인		かぼちゃ騒動			
-AN-f90a6f19935fe6ee50	기타 확인		魔法の靴			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-130debc5181d01ec10	기타 확인		お山のがい（凱）歌				AS-800fac3eedebcac5bc	お山のがい（凱）歌		
+AN-18877c5f775ff4b7bb	극장판		ポン助の腕くらべ				AS-b8fd8bfc41bb4b1116	ポン助の腕くらべ		
+AN-35238b7245dabe70bf	기타 확인		村の人気者				AS-d1e995584e702c89a5	村の人気者		
+AN-3c5cfdf5237999dcc3	기타 확인		夢の笛				AS-693eeabf053e21d86d	夢の笛		
+AN-46beaffca3514c3a2d	기타 확인		赤い靴				AS-7bc720b5e7e31ebf88	赤い靴		
+AN-5acd6deaa7860de649	극장판		アダムとイブ				AS-2d4655e8ab809a2c70	アダムとイブ		
+AN-82cb925fd42b685dfe	기타 확인		狸ばやし				AS-025eb95ebb91c5606b	狸ばやし		
+AN-8449f6eda8521c8e1d	기타 확인		会議のもち方				AS-0aae9fbce3269a9e2b	会議のもち方		
+AN-87e0a219be87fb4b21	기타 확인		漫画映画の出来るまで				AS-8e64986bda3945ea66	漫画映画の出来るまで		
+AN-b755a8ea49a223c901	기타 확인		かぼちゃ騒動				AS-4a00840a5f5abd2b21	かぼちゃ騒動		
+AN-f90a6f19935fe6ee50	기타 확인		魔法の靴				AS-114a68161e6aefa239	魔法の靴		

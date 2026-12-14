@@ -1,15 +1,15 @@
-id	format	ko	original	aliases	related_ko	english
-AN-377d9f3865cdd260cb	극장판		のんきなとうさん 山崎街道・定九郎とサツマイモの巻			
-AN-3ab06367b3a9f01fdd	기타 확인		そのつもりで			
-AN-579c8781e40cfe04cd	기타 확인		松ちゃんの剛勇			
-AN-6d553a4cb5c460653d	기타 확인		曽我夜討			
-AN-7de373f856e861bd1d	기타 확인		夢の凸坊 （凸坊の夢物語）			
-AN-7ff1cc63da27af2759	기타 확인		忠臣蔵			
-AN-81084b14e82ed7149c	기타 확인		つばめの報恩			
-AN-c2193e106081620519	기타 확인		公衆衛生を守れ			
-AN-cef3cd1de6528d00b1	영화(개봉 확인)		煙り草物語			
-AN-cf299f11ec94f8dde8	극장판		馬具田城の盗賊			
-AN-d364a6414d5501a283	극장판		孫悟空物語			
-AN-eb2668a3c57b880874	기타 확인		病毒の伝播			
-AN-eebcdd3e6098a319d5	기타 확인		新カチカチ山			
-AN-f89c2fe387c4c03fa1	극장판		怠け太郎と何にも仙人			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-377d9f3865cdd260cb	극장판		のんきなとうさん 山崎街道・定九郎とサツマイモの巻				AS-139525c8ee0a5420b2	のんきなとうさん 山崎街道・定九郎とサツマイモの巻		
+AN-3ab06367b3a9f01fdd	기타 확인		そのつもりで				AS-0951d1e0904ee9cd8f	そのつもりで		
+AN-579c8781e40cfe04cd	기타 확인		松ちゃんの剛勇				AS-df20674998b9d5c251	松ちゃんの剛勇		
+AN-6d553a4cb5c460653d	기타 확인		曽我夜討				AS-2355965a205819778b	曽我夜討		
+AN-7de373f856e861bd1d	기타 확인		夢の凸坊 （凸坊の夢物語）				AS-f671127ff1d349990e	夢の凸坊 （凸坊の夢物語）		
+AN-7ff1cc63da27af2759	기타 확인		忠臣蔵				AS-e88d479b75edcdf940	忠臣蔵		
+AN-81084b14e82ed7149c	기타 확인		つばめの報恩				AS-92baf82d3910a1b34d	つばめの報恩		
+AN-c2193e106081620519	기타 확인		公衆衛生を守れ				AS-3854775668d346a762	公衆衛生を守れ		
+AN-cef3cd1de6528d00b1	영화(개봉 확인)		煙り草物語				AS-86a03aadc6e7ede946	煙り草物語		
+AN-cf299f11ec94f8dde8	극장판		馬具田城の盗賊				AS-180c84b88b92766f46	馬具田城の盗賊		
+AN-d364a6414d5501a283	극장판		孫悟空物語				AS-e3bceac48f175f30b4	孫悟空物語		
+AN-eb2668a3c57b880874	기타 확인		病毒の伝播				AS-78544dacbc1778cc0a	病毒の伝播		
+AN-eebcdd3e6098a319d5	기타 확인		新カチカチ山				AS-da4442ca965b4c8153	新カチカチ山		
+AN-f89c2fe387c4c03fa1	극장판		怠け太郎と何にも仙人				AS-3cded24d025ed7b5ee	怠け太郎と何にも仙人		

@@ -1,23 +1,23 @@
-id	format	ko	original	aliases	related_ko	english
-AN-0c1ef92c52691015ac	기타 확인		花柳病			
-AN-2e4f852edd6539ddf6	극장판		お猿の大漁			
-AN-367b8a72eb330b0875	기타 확인		特急艦隊			
-AN-38d0a297ef7f181b24	기타 확인		漫画 三公と蛸			
-AN-3ffa19429d42d952c3	극장판		動絵狐狸達引			
-AN-4107715f7f4b70eb8a	극장판		沼の大将			
-AN-43f962ac7f55b771c1	기타 확인		ホームラン			
-AN-6397beb6aa5aeca0dd	기타 확인		うに・なまこ			
-AN-6cb65f9d93ac00d043	기타 확인		與七郎の敬禮			
-AN-7e7a2cb2cb48f49d73	기타 확인		猿君のカメラマン			
-AN-88bda75f52dc2e8476	기타 확인		箱根八里			
-AN-8da38825a00fe56029	극장판		雲雀の宿替			
-AN-92f6e51b6b341f7f1a	영화(개봉 확인)		蛙三勇士			
-AN-ab856bb58bd35112a6	극장판		のらくろ二等兵 教練の卷			
-AN-ae6909a2d48335a583	영화(개봉 확인)		證城寺の狸囃子			
-AN-bfb296448b529484ee	기타 확인		愛馬の行方			
-AN-c3b19c59f8160415e1	기타 확인		漫画 紙芝居 いたづら狸の卷			
-AN-f09c4b947486ac48d1	기타 확인		仇討烏			
-AN-f0e1354fa1ac63ef83	기타 확인		カヘル剣法			
-AN-f16dfed69ea24b194c	극장판		力と女の世の中			
-AN-f3a2bb0cb8bf5283cc	극장판		お猿三吉 防空戦の巻			
-AN-fcf9c41984c48b77ef	극장판		結核予防			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-0c1ef92c52691015ac	기타 확인		花柳病				AS-75cf287ebb3374bd57	花柳病		
+AN-2e4f852edd6539ddf6	극장판		お猿の大漁				AS-8216ea083ea21e3600	お猿の大漁		
+AN-367b8a72eb330b0875	기타 확인		特急艦隊				AS-c7e7c897dec1fcf435	特急艦隊		
+AN-38d0a297ef7f181b24	기타 확인		漫画 三公と蛸				AS-4819375fc67927447d	漫画 三公と蛸		
+AN-3ffa19429d42d952c3	극장판		動絵狐狸達引				AS-c0e2e13c5c3c24e923	動絵狐狸達引		
+AN-4107715f7f4b70eb8a	극장판		沼の大将				AS-d38d205b9fd9331ceb	沼の大将		
+AN-43f962ac7f55b771c1	기타 확인		ホームラン				AS-b6ffab6a224cf89d2d	ホームラン		
+AN-6397beb6aa5aeca0dd	기타 확인		うに・なまこ				AS-fbf771aa49094dda7f	うに・なまこ		
+AN-6cb65f9d93ac00d043	기타 확인		與七郎の敬禮				AS-2fc757a980ee6b4615	與七郎の敬禮		
+AN-7e7a2cb2cb48f49d73	기타 확인		猿君のカメラマン				AS-092c2f24e4163d5132	猿君のカメラマン		
+AN-88bda75f52dc2e8476	기타 확인		箱根八里				AS-141443b1fe43215021	箱根八里		
+AN-8da38825a00fe56029	극장판		雲雀の宿替				AS-494e4d4d64ec225eeb	雲雀の宿替		
+AN-92f6e51b6b341f7f1a	영화(개봉 확인)		蛙三勇士				AS-241be7ce6cc3332856	蛙三勇士		
+AN-ab856bb58bd35112a6	극장판		のらくろ二等兵 教練の卷				AS-0ee4ac3f8c8b09e983	のらくろ二等兵 教練の卷		
+AN-ae6909a2d48335a583	영화(개봉 확인)		證城寺の狸囃子				AS-747b38be1e05fd8d2a	證城寺の狸囃子		
+AN-bfb296448b529484ee	기타 확인		愛馬の行方				AS-b795665e575724f0fd	愛馬の行方		
+AN-c3b19c59f8160415e1	기타 확인		漫画 紙芝居 いたづら狸の卷				AS-aac60576d89468a778	漫画 紙芝居 いたづら狸の卷		
+AN-f09c4b947486ac48d1	기타 확인		仇討烏				AS-558c4aae4aa6c2c374	仇討烏		
+AN-f0e1354fa1ac63ef83	기타 확인		カヘル剣法				AS-2139fc123db307c55e	カヘル剣法		
+AN-f16dfed69ea24b194c	극장판		力と女の世の中				AS-330e1e65f92a41fd92	力と女の世の中		
+AN-f3a2bb0cb8bf5283cc	극장판		お猿三吉 防空戦の巻				AS-7485d9a604e40379e6	お猿三吉 防空戦の巻		
+AN-fcf9c41984c48b77ef	극장판		結核予防				AS-2e869544b919c64417	結核予防		

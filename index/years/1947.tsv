@@ -1,17 +1,17 @@
-id	format	ko	original	aliases	related_ko	english
-AN-36f6106423d0cb1ae7	극장판		ちどり			
-AN-38ccfedef9d9c20e04	극장판		マッチ賣りの少女			
-AN-4bf9387169ce2c3355	극장판		花と蝶			
-AN-5914e257f70e5bf6e5	극장판		豚と狼			
-AN-63977d1302e2ed246f	극장판		森の騒動（よくばり狐）			
-AN-65935a7fca56d080b9	기타 확인		豆小僧・拳闘の巻			
-AN-794f5fe4bdbdc0bc82	극장판		雪の夜の夢			
-AN-98760122a49c4f8d80	기타 확인		伸びゆけよい子			
-AN-991d6dc3a2ab9af227	극장판		椰子の実			
-AN-a0c2fa50fa7e98568e	극장판		狐とヒヨコ			
-AN-a947a0d4495823d1e3	극장판		ぼっくり坊やの冒険			
-AN-c5de1b5b4e2c8ace95	기타 확인		地獄に落ちた凡平			
-AN-c611e84e2be52736b9	극장판		ムクの木の話			
-AN-d1da8293df237fe20b	기타 확인		森の中の都			
-AN-f794b9869e9892d882	극장판		すて猫トラちゃん			
-AN-fbb9f23649aa453643	기타 확인		魔法の城			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-36f6106423d0cb1ae7	극장판		ちどり				AS-0ab04ebfa9314c476c	ちどり		
+AN-38ccfedef9d9c20e04	극장판		マッチ賣りの少女				AS-5d46ea934acf9a5fc6	マッチ賣りの少女		
+AN-4bf9387169ce2c3355	극장판		花と蝶				AS-d7580cf916d4c44e3f	花と蝶		
+AN-5914e257f70e5bf6e5	극장판		豚と狼				AS-0a00e6219f8c14fb2f	豚と狼		
+AN-63977d1302e2ed246f	극장판		森の騒動（よくばり狐）				AS-89b4652e577807bac4	森の騒動（よくばり狐）		
+AN-65935a7fca56d080b9	기타 확인		豆小僧・拳闘の巻				AS-0744aa4aea125e94e5	豆小僧・拳闘の巻		
+AN-794f5fe4bdbdc0bc82	극장판		雪の夜の夢				AS-1cc23da50f2d3bdd49	雪の夜の夢		
+AN-98760122a49c4f8d80	기타 확인		伸びゆけよい子				AS-cb6a387b3c7bf0fb72	伸びゆけよい子		
+AN-991d6dc3a2ab9af227	극장판		椰子の実				AS-b18d6fdf4bdc4e442b	椰子の実		
+AN-a0c2fa50fa7e98568e	극장판		狐とヒヨコ				AS-02cc65aabb75baa22e	狐とヒヨコ		
+AN-a947a0d4495823d1e3	극장판		ぼっくり坊やの冒険				AS-139ede2f607d32466c	ぼっくり坊やの冒険		
+AN-c5de1b5b4e2c8ace95	기타 확인		地獄に落ちた凡平				AS-c8897c4eee782aaadf	地獄に落ちた凡平		
+AN-c611e84e2be52736b9	극장판		ムクの木の話				AS-0b1abefc9fbde10c81	ムクの木の話		
+AN-d1da8293df237fe20b	기타 확인		森の中の都				AS-4264e2eed85bae89bd	森の中の都		
+AN-f794b9869e9892d882	극장판		すて猫トラちゃん				AS-bc9fb1665f37896113	すて猫トラちゃん		
+AN-fbb9f23649aa453643	기타 확인		魔法の城				AS-bae4717e75e3671306	魔法の城		

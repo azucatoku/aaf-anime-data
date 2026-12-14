@@ -1,50 +1,50 @@
-id	format	ko	original	aliases	related_ko	english
-AN-000670e5e5d08983c5	TVA		みんなのうた「みどりいろの翼」			
-AN-00a822c6d7ec3b470c	TVA		みんなのうた「ぶたが逃げた」			
-AN-01810ad0d6e2065178	극장판	태양의 왕자 호루스의 대모험	太陽の王子 ホルスの大冒険			
-AN-026e658168e08d30f0	극장판		海ひこ山ひこ			
-AN-0883be6357de61de16	기타 확인		創世記			
-AN-0c3211d20d276ed65b	TVA		ジョニーサイファー			
-AN-0ceb49fe1748884024	TVA		みんなのうた「五年生」			
-AN-0e882dcd731ac3b9c5	극장판		かげ			
-AN-10a52494696e3c2c96	TVA		あかねちゃん			
-AN-10edd7b939fbf9d3a4	TVA		みんなのうた「みんみんぜみの歌」			
-AN-24e9597debe587b52e	TVA		ゲゲゲの鬼太郎		게게게의 기타로	
-AN-26209c1532d6457a84	TVA		ファイトだ!!ピュー太			
-AN-2aeadaf192ac777423	TVA		怪物くん			
-AN-2d1cf82b56dc99d158	TVA		みんなのうた「ずいずいずっころばし」			
-AN-362168c12856d6b8f9	TVA		みんなのうた「雪になりたい」			
-AN-38a0842fb76c012815	극장판		人のくらしの百万年			
-AN-3ba2c1fa7e67b1aa3c	TVA		アニマル1			
-AN-3f480eb7536a0f27e7	TVA		みんなのうた「おかあさんの歌」			
-AN-4822327d0a62dfc461	TVA		みんなのうた「たあんきぼーんき」			
-AN-4f9482bfe8972399d7	극장판		十人の小さなインディアン			
-AN-513bc2febb4bb7ecf2	TVA		バンパイヤ			
-AN-524524f0297be23443	극장판		ゲゲゲの鬼太郎			
-AN-52a6132b455c04bdcd	TVA		みんなのうた「牧場の朝」			
-AN-5ed79f8557f2306240	TVA		ガムガムパンチ			
-AN-6f9f721a2d6cd416d6	극장판		魔法使いサリー			
-AN-72527087653571c71a	TVA		わんぱく探偵団			
-AN-7a2f9aa52ca535af1c	TVA		怪物くん (モノクロアニメ)			
-AN-7e6fb900ab765f5ccf	TVA		みんなのうた「何かいいことあるらしい」			
-AN-a0a18bd1195303964c	TVA		みんなのうた「アマリリス」			
-AN-a0a7f33e00b8d32909	극장판		殺生石（九尾の狐と飛丸）			
-AN-a9f0b08d55d7729058	TVA		サスケ		사스케	
-AN-aabef154ca13da8c4e	TVA		みんなのうた「ぶんぬけた」			
-AN-ac62bb16e7c0e34f0c	TVA		巨人の星			
-AN-b7215dfa9141615324	TVA		みんなのうた「じゃがいも」			
-AN-bcd77a7ec4324a7b39	TVA	요괴인간	妖怪人間ベム	요괴인간 벰		
-AN-c584cddde8af514edf	극장판		透明人間			
-AN-c953fe6abd8bc3a74a	TVA		佐武と市捕物控			
-AN-d0468c3745f91b05fc	TVA		みんなのうた「パパのバイオリン」			
-AN-d2d95989ddb83e8a1b	TVA		みんなのうた「山寺の和尚さん」			
-AN-d98d87b5c1d5c1e840	TVA		夕やけ番長			
-AN-ddc893436d343ae699	극장판		アンデルセン物語			
-AN-dde6a262d856a96443	TVA		みんなのうた「あだなのうた」			
-AN-df4dc98c3b2ae216f3	TVA		ドカチン			
-AN-ee4722a7881cc4522e	TVA		サイボーグ009		사이보그 009	
-AN-f00a2bb668c9416c7d	극장판		おかしなおかしな星の国			
-AN-f16536b87cd5da15d7	TVA		すばらしい世界旅行 ニューヨークの旅 “コンピュートピア 西暦2000年の物語”			
-AN-f45833ce156b814e34	TVA		みんなのうた「いもうとはおなかがいたいんだ」			
-AN-fd7a9080d80127a524	극장판		花折り			
-AN-fe85a859ca2c877a5f	극장판		二匹のサンマ			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-000670e5e5d08983c5	TVA		みんなのうた「みどりいろの翼」				AS-5f9a0da64f78618f2c	みんなのうた「みどりいろの翼」		
+AN-00a822c6d7ec3b470c	TVA		みんなのうた「ぶたが逃げた」				AS-f836bbb43dd6426a42	みんなのうた「ぶたが逃げた」		
+AN-01810ad0d6e2065178	극장판	태양의 왕자 호루스의 대모험	太陽の王子 ホルスの大冒険				AS-2fb8fe4c0b7be66ca0	태양의 왕자 호루스의 대모험		
+AN-026e658168e08d30f0	극장판		海ひこ山ひこ				AS-2d6104aeca7136826b	海ひこ山ひこ		
+AN-0883be6357de61de16	기타 확인		創世記				AS-5a5029148d663021d0	創世記		
+AN-0c3211d20d276ed65b	TVA		ジョニーサイファー				AS-7b2f1b91e3ca9562c7	ジョニーサイファー		
+AN-0ceb49fe1748884024	TVA		みんなのうた「五年生」				AS-492a71aebc1493a3f2	みんなのうた「五年生」		
+AN-0e882dcd731ac3b9c5	극장판		かげ				AS-807750865e220d3785	かげ		
+AN-10a52494696e3c2c96	TVA		あかねちゃん				AS-2e93f00b48fe6363cc	あかねちゃん		
+AN-10edd7b939fbf9d3a4	TVA		みんなのうた「みんみんぜみの歌」				AS-91adcae6f657e9207a	みんなのうた「みんみんぜみの歌」		
+AN-24e9597debe587b52e	TVA		ゲゲゲの鬼太郎		게게게의 기타로		AS-24005fbc9e6f32aae0	ゲゲゲの鬼太郎		
+AN-26209c1532d6457a84	TVA		ファイトだ!!ピュー太				AS-37e3608948bb0454b7	ファイトだ!!ピュー太		
+AN-2aeadaf192ac777423	TVA		怪物くん				AS-3ddff0f8d7cd8eca50	怪物くん		
+AN-2d1cf82b56dc99d158	TVA		みんなのうた「ずいずいずっころばし」				AS-0799789c89e4ded53b	みんなのうた「ずいずいずっころばし」		
+AN-362168c12856d6b8f9	TVA		みんなのうた「雪になりたい」				AS-f1824f5b315733a94c	みんなのうた「雪になりたい」		
+AN-38a0842fb76c012815	극장판		人のくらしの百万年				AS-a07b0eb35196c7f602	人のくらしの百万年		
+AN-3ba2c1fa7e67b1aa3c	TVA		アニマル1				AS-ad80b28584b10d3276	アニマル1		
+AN-3f480eb7536a0f27e7	TVA		みんなのうた「おかあさんの歌」				AS-4152059dc7b9b4be80	みんなのうた「おかあさんの歌」		
+AN-4822327d0a62dfc461	TVA		みんなのうた「たあんきぼーんき」				AS-a10290d0089a2f5ef1	みんなのうた「たあんきぼーんき」		
+AN-4f9482bfe8972399d7	극장판		十人の小さなインディアン				AS-02af6af9bbda93db92	十人の小さなインディアン		
+AN-513bc2febb4bb7ecf2	TVA		バンパイヤ				AS-b087d1831071f6f142	バンパイヤ		
+AN-524524f0297be23443	극장판		ゲゲゲの鬼太郎				AS-24005fbc9e6f32aae0	ゲゲゲの鬼太郎		
+AN-52a6132b455c04bdcd	TVA		みんなのうた「牧場の朝」				AS-aeb98ddbddb32ffed4	みんなのうた「牧場の朝」		
+AN-5ed79f8557f2306240	TVA		ガムガムパンチ				AS-fb2ae0b505c12c9879	ガムガムパンチ		
+AN-6f9f721a2d6cd416d6	극장판		魔法使いサリー				AS-390425aa415804db65	요술공주 샐리		
+AN-72527087653571c71a	TVA		わんぱく探偵団				AS-864e36b5ef49176a21	わんぱく探偵団		
+AN-7a2f9aa52ca535af1c	TVA		怪物くん (モノクロアニメ)				AS-e2e289b87669c3a815	怪物くん (モノクロアニメ)		
+AN-7e6fb900ab765f5ccf	TVA		みんなのうた「何かいいことあるらしい」				AS-7b21915db151a7db4a	みんなのうた「何かいいことあるらしい」		
+AN-a0a18bd1195303964c	TVA		みんなのうた「アマリリス」				AS-09d8acbb7103780c9a	みんなのうた「アマリリス」		
+AN-a0a7f33e00b8d32909	극장판		殺生石（九尾の狐と飛丸）				AS-71e62538daf2220130	殺生石（九尾の狐と飛丸）		
+AN-a9f0b08d55d7729058	TVA		サスケ		사스케		AS-81c35d084929852f54	サスケ		
+AN-aabef154ca13da8c4e	TVA		みんなのうた「ぶんぬけた」				AS-6c8c6f530924bea25e	みんなのうた「ぶんぬけた」		
+AN-ac62bb16e7c0e34f0c	TVA		巨人の星				AS-4b952eeb5df161d6b4	巨人の星		
+AN-b7215dfa9141615324	TVA		みんなのうた「じゃがいも」				AS-7fdfc304ba4deb58fc	みんなのうた「じゃがいも」		
+AN-bcd77a7ec4324a7b39	TVA	요괴인간	妖怪人間ベム	요괴인간 벰			AS-0c07bef73a6472d7fa	요괴인간	요괴인간 벰	
+AN-c584cddde8af514edf	극장판		透明人間				AS-3bf3cd0b784187bb52	透明人間		
+AN-c953fe6abd8bc3a74a	TVA		佐武と市捕物控				AS-c573b908f7a34a34ae	佐武と市捕物控		
+AN-d0468c3745f91b05fc	TVA		みんなのうた「パパのバイオリン」				AS-8c12bcedabd1f8c931	みんなのうた「パパのバイオリン」		
+AN-d2d95989ddb83e8a1b	TVA		みんなのうた「山寺の和尚さん」				AS-6afc8c335e168d9d01	みんなのうた「山寺の和尚さん」		
+AN-d98d87b5c1d5c1e840	TVA		夕やけ番長				AS-000f083132cbd0c721	夕やけ番長		
+AN-ddc893436d343ae699	극장판		アンデルセン物語				AS-2340ece4b6d92260a5	アンデルセン物語		
+AN-dde6a262d856a96443	TVA		みんなのうた「あだなのうた」				AS-9e4c8987f335647b10	みんなのうた「あだなのうた」		
+AN-df4dc98c3b2ae216f3	TVA		ドカチン				AS-2af6f0eb055a473173	ドカチン		
+AN-ee4722a7881cc4522e	TVA		サイボーグ009		사이보그 009		AS-d519f538646cbe82bb	サイボーグ009		
+AN-f00a2bb668c9416c7d	극장판		おかしなおかしな星の国				AS-09206aa8f24840a773	おかしなおかしな星の国		
+AN-f16536b87cd5da15d7	TVA		すばらしい世界旅行 ニューヨークの旅 “コンピュートピア 西暦2000年の物語”				AS-0191e092a7db0c4431	すばらしい世界旅行 アラスカの旅 “第五氷河期”		
+AN-f45833ce156b814e34	TVA		みんなのうた「いもうとはおなかがいたいんだ」				AS-56013465f706a0bc2d	みんなのうた「いもうとはおなかがいたいんだ」		
+AN-fd7a9080d80127a524	극장판		花折り				AS-94c5aa7a56cf1d5568	花折り		
+AN-fe85a859ca2c877a5f	극장판		二匹のサンマ				AS-a842d252bf1f328d7f	二匹のサンマ		

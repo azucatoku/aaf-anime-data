@@ -1,38 +1,38 @@
-id	format	ko	original	aliases	related_ko	english
-AN-0c61c21441697d818e	TVA		エイトマン			
-AN-204a21b950277e2183	TVA		みんなのうた「一週間」			
-AN-32e8a3192aeca63f9b	TVA	우주소년 아톰	鉄腕アトム	철완 아톰		
-AN-33248270b0093cb4cc	극장판		軌跡			
-AN-359776294c2a5807c4	TVA		みんなのうた「サンタクロースにプレゼント」			
-AN-4720d09734ae055585	TVA		仙人部落		선인부락	
-AN-56ba6916a29a8c6d6d	TVA		みんなのうた「バナナを食べる時の歌」			
-AN-6c09f6d795eba2db07	TVA		みんなのうた「こねこの病気」			
-AN-78099ba4bbd5d26eb1	TVA		みんなのうた「ちいさな靴屋さん」			
-AN-78f9909243dc4e34f0	TVA		みんなのうた「お猿と鐘」			
-AN-7bd2f123afa5515795	TVA		みんなのうた「木曽節」			
-AN-7bf0cbce6db7e6561a	TVA		ピノキオの冒険［合作］			
-AN-7c8eae239e7242c8a6	TVA		みんなのうた「トンチあそび」			
-AN-862bfedfd5f95a4e0c	TVA		みんなのうた「お江戸日本橋」			
-AN-88c575d953831e8b44	극장판	개구쟁이 왕자의 왕뱀퇴치	わんぱく王子の大蛇退治			
-AN-8c1b0117b7fef39f49	TVA		ピノキオの冒険			
-AN-8fd0f2ad823b57650d	TVA		みんなのうた「ミシェルおばさん」			
-AN-91571e6538719d51cb	극장판		狼少年ケン			
-AN-925126ea0587039308	극장판		両人侍誉皮切			
-AN-9abcea4e37104ef864	극장판		セロひきのゴーシュ			
-AN-9ca6517010bb1f7513	극장판		LOVE			
-AN-a8a51f770e22b91a62	TVA		みんなのうた「黒い瞳の女の子」			
-AN-b53e36b5ba211cc980	극장판		からすのしかえし			
-AN-bab21a3b3236ba1c5b	극장판		ゼロの発見			
-AN-bcdee6b968aa28c461	극장판		宇宙少年トンダー			
-AN-bd8522259e32c11114	TVA		みんなのうた「クラリネットをこわしちゃった」			
-AN-ca80e7f4c07238d9bd	TVA		みんなのうた「雨の遊園地」			
-AN-ced95577dc2095fd35	TVA	늑대소년 켄	狼少年ケン	늑대소년		
-AN-d5d75c03808c091a79	TVA		シスコン王子			
-AN-d61f599f473d433c82	TVA	철인 28호	鉄人28号			
-AN-da049bae2e39fab602	TVA		銀河少年隊			
-AN-dc7fd8e63c21551fb5	극장판		わんわん忠臣蔵			
-AN-e2a4a9a07be98408dc	극장판		時間			
-AN-ec4061c8e07fc6f6c7	TVA		みんなのうた「ドロップスの歌」			
-AN-f9b38bf3f5456861e7	TVA		みんなのうた「キャンプ料理」			
-AN-faa0e99f4d6caaa63b	TVA		みんなのうた「春のロンド」			
-AN-fb81ee474a9d74d1f7	TVA		みんなのうた「ひげのお医者さん」			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-0c61c21441697d818e	TVA		エイトマン				AS-d814a598ff1f071a5a	エイトマン		
+AN-204a21b950277e2183	TVA		みんなのうた「一週間」				AS-42ae000fb54faed8d8	みんなのうた「一週間」		
+AN-32e8a3192aeca63f9b	TVA	우주소년 아톰	鉄腕アトム	철완 아톰			AS-3c288dd57fdb9d33e0	우주소년 아톰		
+AN-33248270b0093cb4cc	극장판		軌跡				AS-196759a0a8a1baf75f	軌跡		
+AN-359776294c2a5807c4	TVA		みんなのうた「サンタクロースにプレゼント」				AS-b9b185a4b125545528	みんなのうた「サンタクロースにプレゼント」		
+AN-4720d09734ae055585	TVA		仙人部落		선인부락		AS-9a41cfd9bb44f42600	仙人部落		
+AN-56ba6916a29a8c6d6d	TVA		みんなのうた「バナナを食べる時の歌」				AS-8854a940f6a9b90c3d	みんなのうた「バナナを食べる時の歌」		
+AN-6c09f6d795eba2db07	TVA		みんなのうた「こねこの病気」				AS-aa97528f0ef8fcfa3f	みんなのうた「こねこの病気」		
+AN-78099ba4bbd5d26eb1	TVA		みんなのうた「ちいさな靴屋さん」				AS-c4e788bdd2e2fb1576	みんなのうた「ちいさな靴屋さん」		
+AN-78f9909243dc4e34f0	TVA		みんなのうた「お猿と鐘」				AS-4287fb7edbed4cd9d5	みんなのうた「お猿と鐘」		
+AN-7bd2f123afa5515795	TVA		みんなのうた「木曽節」				AS-a0aae1facbbccb3a42	みんなのうた「木曽節」		
+AN-7bf0cbce6db7e6561a	TVA		ピノキオの冒険［合作］				AS-c9d22c2927b202dfb3	ピノキオの冒険［合作］		
+AN-7c8eae239e7242c8a6	TVA		みんなのうた「トンチあそび」				AS-66487933667230f347	みんなのうた「トンチあそび」		
+AN-862bfedfd5f95a4e0c	TVA		みんなのうた「お江戸日本橋」				AS-99d83a5f6e8945103a	みんなのうた「お江戸日本橋」		
+AN-88c575d953831e8b44	극장판	개구쟁이 왕자의 왕뱀퇴치	わんぱく王子の大蛇退治				AS-85c374b94be48f5d0f	개구쟁이 왕자의 왕뱀퇴치		
+AN-8c1b0117b7fef39f49	TVA		ピノキオの冒険				AS-495ad89ea034ce6b57	ピノキオの冒険		
+AN-8fd0f2ad823b57650d	TVA		みんなのうた「ミシェルおばさん」				AS-2050f306efa3cb993c	みんなのうた「ミシェルおばさん」		
+AN-91571e6538719d51cb	극장판		狼少年ケン				AS-6918f5894533316b13	狼少年ケン		
+AN-925126ea0587039308	극장판		両人侍誉皮切				AS-3aa332115f3cbd0f01	両人侍誉皮切		
+AN-9abcea4e37104ef864	극장판		セロひきのゴーシュ				AS-3f99baf6d93305aef4	セロひきのゴーシュ		
+AN-9ca6517010bb1f7513	극장판		LOVE				AS-07ba2057c6ab60c800	LOVE		
+AN-a8a51f770e22b91a62	TVA		みんなのうた「黒い瞳の女の子」				AS-f019c886ceb5dc00bc	みんなのうた「黒い瞳の女の子」		
+AN-b53e36b5ba211cc980	극장판		からすのしかえし				AS-57928b20dc570421e0	からすのしかえし		
+AN-bab21a3b3236ba1c5b	극장판		ゼロの発見				AS-73013a0b9ec59d734f	ゼロの発見		
+AN-bcdee6b968aa28c461	극장판		宇宙少年トンダー				AS-3ade5d339a811c44fd	宇宙少年トンダー		
+AN-bd8522259e32c11114	TVA		みんなのうた「クラリネットをこわしちゃった」				AS-b18ce75c5bbb077dbe	みんなのうた「クラリネットをこわしちゃった」		
+AN-ca80e7f4c07238d9bd	TVA		みんなのうた「雨の遊園地」				AS-903e8031a4c08797e1	みんなのうた「雨の遊園地」		
+AN-ced95577dc2095fd35	TVA	늑대소년 켄	狼少年ケン	늑대소년			AS-3f6938bff71896f1a2	늑대소년 켄	늑대소년	
+AN-d5d75c03808c091a79	TVA		シスコン王子				AS-a7a77d5b31b6891c8a	シスコン王子		
+AN-d61f599f473d433c82	TVA	철인 28호	鉄人28号				AS-1b3992f62f594c021c	철인 28호		
+AN-da049bae2e39fab602	TVA		銀河少年隊				AS-bb85e720bfdad1914d	銀河少年隊		
+AN-dc7fd8e63c21551fb5	극장판		わんわん忠臣蔵				AS-ebd4e285f24c4eb0a5	わんわん忠臣蔵		
+AN-e2a4a9a07be98408dc	극장판		時間				AS-f2462574c0bcb083ba	時間		
+AN-ec4061c8e07fc6f6c7	TVA		みんなのうた「ドロップスの歌」				AS-363865b3c336e9d9fd	みんなのうた「ドロップスの歌」		
+AN-f9b38bf3f5456861e7	TVA		みんなのうた「キャンプ料理」				AS-c903b69333f9bc91fd	みんなのうた「キャンプ料理」		
+AN-faa0e99f4d6caaa63b	TVA		みんなのうた「春のロンド」				AS-3e485f978ed995ce61	みんなのうた「春のロンド」		
+AN-fb81ee474a9d74d1f7	TVA		みんなのうた「ひげのお医者さん」				AS-e834d85b806b7e8e9b	みんなのうた「ひげのお医者さん」		

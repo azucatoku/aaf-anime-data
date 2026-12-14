@@ -1,7 +1,7 @@
-id	format	ko	original	aliases	related_ko	english
-AN-03d53286c28ac426c7	OVA		ピーター・パン			
-AN-29c72621bb04aee4d6	극장판		森の音楽会			
-AN-3a8752ae2ff94c514b	극장판		かかし			
-AN-52e7703141fb8f9471	극장판		ありとはと			
-AN-68d25ea86cf122ce9c	극장판		小人の電話			
-AN-d98ac9ed0ce9d0eae8	기타 확인		スポーツ子狸・競馬篇			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-03d53286c28ac426c7	OVA		ピーター・パン				AS-86eb89903b32cf9c7a	ピーター・パン		
+AN-29c72621bb04aee4d6	극장판		森の音楽会				AS-49e831037d625fdf1c	森の音楽会		
+AN-3a8752ae2ff94c514b	극장판		かかし				AS-9259906c9ba5aaf548	かかし		
+AN-52e7703141fb8f9471	극장판		ありとはと				AS-b90da81cc3fc23cdc1	ありとはと		
+AN-68d25ea86cf122ce9c	극장판		小人の電話				AS-155f88698e3c387018	小人の電話		
+AN-d98ac9ed0ce9d0eae8	기타 확인		スポーツ子狸・競馬篇				AS-5f5da0594a97641963	スポーツ子狸・競馬篇		

@@ -1,45 +1,45 @@
-id	format	ko	original	aliases	related_ko	english
-AN-0c7b1fc6c70e278668	TVA		ウリクペン救助隊			
-AN-0d1691f53c7406acb9	TVA		星の子ポロン			
-AN-0e5f76efbe43d663e0	극장판		アルプスの少女ハイジ			
-AN-0efc9e69a57cd23043	기타 확인		詩人の生涯			
-AN-0f86c374d2724bd984	TVA		星の子チョビン			
-AN-12b1afa9713951d169	극장판		きかんしゃやえもん D51の大冒険			
-AN-188cbc6f886f9a59d6	TVA		０テスター			
-AN-2c1761caf378e23434	극장판		マジンガーZ対暗黒大将軍			
-AN-2ff14f2571f65587a4	TVA		破裏拳ポリマー			
-AN-3c152d0b6e5d92cfe4	TVA		ガンとゴン			
-AN-3e45b50ffab39777f0	극장판		キューティーハニー			
-AN-401d418361d75aa9fd	극장판		魔女っ子メグちゃん			
-AN-4074da9f96e33117a5	TVA	그레이트 마징가	グレートマジンガー			
-AN-4303a16e00f6c721a3	TVA		はじめ人間ギャートルズ			
-AN-4776b08b0e914606a1	TVA		ダメおやじ			
-AN-4852a06beabeff8cbb	극장판		ゲッターロボ 恐竜! 東京ジャック作戦			
-AN-4ebc6bea22867fe739	TVA		怪物の狂宴			
-AN-593c5b1b6d8e9fec25	TVA		０テスター  地球を守れ!			
-AN-5a3183f53a7ad38992	극장판		ジャックと豆の木 (1974年の映画)			
-AN-5b0488610c29559f4c	TVA	차지맨 켄!	チャージマン研!			
-AN-6e8766399a733f43a8	극장판		侍ジャイアンツ 殺生河原の決闘			
-AN-74a4c3ddfd1e4a9e9f	TVA		ゲッターロボ			
-AN-78d1f4125672139412	TVA	칼리메로	カリメロ			
-AN-7cef2f1d8fc5550ee1	TVA		0テスター 地球を守れ!			
-AN-7de7ce0d7f14203114	TVA		Vicky the Viking, season 1			
-AN-7f238bc1a9aedc085f	TVA	비키 바이킹	小さなバイキングビッケ			
-AN-8abb09745f4ccf52c8	TVA		ジムボタン			
-AN-8fa401fcaf641820d4	TVA		怪物の狂宴［合作］			
-AN-932aab1c79b24b7139	TVA	우주전함 야마토	宇宙戦艦ヤマト	우주 전함 야마토		
-AN-974b12cf015c84f0b1	TVA		0テスター 地球を守れ!			
-AN-97a1384a6967455a29	TVA		てんとう虫の歌			
-AN-9f0695346824e524cb	TVA		バーバパパ		바바파파	
-AN-a3a2ff3cbf09f22be4	극장판		小さな五つのお話			
-AN-a4ce0749cef199d623	극장판		ゲッターロボ			
-AN-b4a644dcf9c30c3460	TVA		柔道讃歌			
-AN-b61783488b8a0b64a2	극장판		驚き盤			
-AN-be74bf14092de71847	TVA		たまげ太くん			
-AN-c4aa45a71c8df0f54d	극장판		新造人間キャシャーン			
-AN-c8cd9813bf52b0ccc8	TVA		となりのたまげ太くん			
-AN-e43f4b024ee8e74356	극장판		マジンガーZ対ドクターヘル			
-AN-ed662d6c86481cefad	TVA	알프스 소녀 하이디	アルプスの少女ハイジ		하이디	
-AN-f100ead2b088862921	TVA		昆虫物語新みなしごハッチ			
-AN-f9b6f8cd284018fa2d	TVA	마법소녀 메구쨩	魔女っ子メグちゃん	꼬마 마녀 메구 | 마녀아이 메구 | 마법소녀메구쨩 | 마조코 메구짱 | 요술천사 꽃분이		
-AN-fe094761104245243b	극장판		ミラクル少女リミットちゃん			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-0c7b1fc6c70e278668	TVA		ウリクペン救助隊				AS-536552b0703656d3ef	ウリクペン救助隊		
+AN-0d1691f53c7406acb9	TVA		星の子ポロン				AS-0c6ac2d6c76cf878eb	星の子ポロン		
+AN-0e5f76efbe43d663e0	극장판		アルプスの少女ハイジ				AS-47320bce10d5de6c7c	알프스 소녀 하이디		
+AN-0efc9e69a57cd23043	기타 확인		詩人の生涯				AS-03167aac74a9bb2e17	詩人の生涯		
+AN-0f86c374d2724bd984	TVA		星の子チョビン				AS-6172cce4dda1764045	星の子チョビン		
+AN-12b1afa9713951d169	극장판		きかんしゃやえもん D51の大冒険				AS-6f273439c769831999	きかんしゃやえもん D51の大冒険		
+AN-188cbc6f886f9a59d6	TVA		０テスター				AS-10a2ae6ff7f9e14dfe	０テスター		
+AN-2c1761caf378e23434	극장판		マジンガーZ対暗黒大将軍				AS-dbb4e36944de49d130	마징가Z		
+AN-2ff14f2571f65587a4	TVA		破裏拳ポリマー				AS-defb6fc561284ffa24	破裏拳ポリマー		
+AN-3c152d0b6e5d92cfe4	TVA		ガンとゴン				AS-90ec3472b56c85f288	ガンとゴン		
+AN-3e45b50ffab39777f0	극장판		キューティーハニー				AS-8c03ed38ad55458b38	큐티 하니		
+AN-401d418361d75aa9fd	극장판		魔女っ子メグちゃん				AS-601198977fd9510a9c	마법소녀 메구쨩		
+AN-4074da9f96e33117a5	TVA	그레이트 마징가	グレートマジンガー				AS-fbedea9b1977c9c903	그레이트 마징가		
+AN-4303a16e00f6c721a3	TVA		はじめ人間ギャートルズ				AS-1a2ae2fd827398b814	はじめ人間ギャートルズ		
+AN-4776b08b0e914606a1	TVA		ダメおやじ				AS-4b617ce2cc0cfb3727	ダメおやじ		
+AN-4852a06beabeff8cbb	극장판		ゲッターロボ 恐竜! 東京ジャック作戦				AS-c01c2dcf19796a773b	ゲッターロボ 恐竜! 東京ジャック作戦		
+AN-4ebc6bea22867fe739	TVA		怪物の狂宴				AS-5615d82c7142cf405a	怪物の狂宴		
+AN-593c5b1b6d8e9fec25	TVA		０テスター  地球を守れ!				AS-db3a30fb1fbb277a17	０テスター  地球を守れ!		
+AN-5a3183f53a7ad38992	극장판		ジャックと豆の木 (1974年の映画)				AS-5bfbf72861cb59d37d	ジャックと豆の木 (1974年の映画)		
+AN-5b0488610c29559f4c	TVA	차지맨 켄!	チャージマン研!				AS-d6a6217229e69fa5a7	차지맨 켄!		
+AN-6e8766399a733f43a8	극장판		侍ジャイアンツ 殺生河原の決闘				AS-0f2429adb4c7d08343	侍ジャイアンツ		
+AN-74a4c3ddfd1e4a9e9f	TVA		ゲッターロボ				AS-00b591cefebe96a20a	ゲッターロボ		
+AN-78d1f4125672139412	TVA	칼리메로	カリメロ				AS-ad68a5d3e0cceb3daf	칼리메로		
+AN-7cef2f1d8fc5550ee1	TVA		0テスター 地球を守れ!				AS-db3a30fb1fbb277a17	０テスター  地球を守れ!		
+AN-7de7ce0d7f14203114	TVA		Vicky the Viking, season 1				AS-5c210648e4a3f10425	Vicky the Viking, season 1		
+AN-7f238bc1a9aedc085f	TVA	비키 바이킹	小さなバイキングビッケ				AS-aa7c3b3fc29e89a131	비키 바이킹		
+AN-8abb09745f4ccf52c8	TVA		ジムボタン				AS-45a20dd1f99802f320	ジムボタン		
+AN-8fa401fcaf641820d4	TVA		怪物の狂宴［合作］				AS-9da3bd76e92a90999e	怪物の狂宴［合作］		
+AN-932aab1c79b24b7139	TVA	우주전함 야마토	宇宙戦艦ヤマト	우주 전함 야마토			AS-37950159a81687fc1e	우주전함 야마토	우주 전함 야마토 | 우주전함 야마토 | 야마토 | Star Blazers	
+AN-974b12cf015c84f0b1	TVA		0テスター 地球を守れ!				AS-db3a30fb1fbb277a17	０テスター  地球を守れ!		
+AN-97a1384a6967455a29	TVA		てんとう虫の歌				AS-57e9b8f03075e138e5	てんとう虫の歌		
+AN-9f0695346824e524cb	TVA		バーバパパ		바바파파		AS-57cb1882da25d4bef4	バーバパパ		
+AN-a3a2ff3cbf09f22be4	극장판		小さな五つのお話				AS-a690edbc8fe0327d68	小さな五つのお話		
+AN-a4ce0749cef199d623	극장판		ゲッターロボ				AS-00b591cefebe96a20a	ゲッターロボ		
+AN-b4a644dcf9c30c3460	TVA		柔道讃歌				AS-b6a8d2c3028922fbc9	柔道讃歌		
+AN-b61783488b8a0b64a2	극장판		驚き盤				AS-845b5d736bc156816a	驚き盤		
+AN-be74bf14092de71847	TVA		たまげ太くん				AS-5a26f962b3ffe7872b	たまげ太くん		
+AN-c4aa45a71c8df0f54d	극장판		新造人間キャシャーン				AS-1854f2e93eef5e1400	정의의 캐산		
+AN-c8cd9813bf52b0ccc8	TVA		となりのたまげ太くん				AS-85bd8aeb92ccaf2b18	となりのたまげ太くん		
+AN-e43f4b024ee8e74356	극장판		マジンガーZ対ドクターヘル				AS-dbb4e36944de49d130	마징가Z		
+AN-ed662d6c86481cefad	TVA	알프스 소녀 하이디	アルプスの少女ハイジ		하이디		AS-47320bce10d5de6c7c	알프스 소녀 하이디		
+AN-f100ead2b088862921	TVA		昆虫物語新みなしごハッチ				AS-856935cb9b26716d58	해치의 모험		
+AN-f9b6f8cd284018fa2d	TVA	마법소녀 메구쨩	魔女っ子メグちゃん	꼬마 마녀 메구 | 마녀아이 메구 | 마법소녀메구쨩 | 마조코 메구짱 | 요술천사 꽃분이			AS-601198977fd9510a9c	마법소녀 메구쨩	꼬마 마녀 메구 | 마녀아이 메구 | 마법소녀메구쨩 | 마조코 메구짱 | 요술천사 꽃분이	
+AN-fe094761104245243b	극장판		ミラクル少女リミットちゃん				AS-caee8aa0760a81a481	ミラクル少女リミットちゃん		

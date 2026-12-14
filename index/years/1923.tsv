@@ -1,5 +1,5 @@
-id	format	ko	original	aliases	related_ko	english
-AN-7f8608d74b73b6de53	극장판		悪魔祓い			
-AN-a48641a26033a4cb24	극장판		転ばぬ先の杖			
-AN-df9974902b71984e1e	극장판		雪			
-AN-f9f0b6c8895d7c129c	극장판		舌切雀			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-7f8608d74b73b6de53	극장판		悪魔祓い				AS-17ee569a2b4e74cc09	悪魔祓い		
+AN-a48641a26033a4cb24	극장판		転ばぬ先の杖				AS-5d8a5f1f21ffc2a98e	転ばぬ先の杖		
+AN-df9974902b71984e1e	극장판		雪				AS-6b72ac61360fe5ba29	雪		
+AN-f9f0b6c8895d7c129c	극장판		舌切雀				AS-9eea51b039d8bcd833	舌切雀		

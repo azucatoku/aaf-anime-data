@@ -1,5 +1,9 @@
 # a.a.f 출처와 이용 조건
 
+2.0에서는 일본 미디어예술 데이터베이스의 상위 작품과 방영 기간, Anilogia의 시작·종료일, Wikidata 대체 표기와 작품군 관계를 [연결 근거](rules/lookup.json)에 추가했습니다. しょぼいカレンダー의 [TitleLookup](https://cal.syoboi.jp/db?Command=TitleLookup&TID=2911&Fields=TID,FirstYear,FirstMonth,FirstEndYear,FirstEndMonth)에서 기존 TV 항목의 초방·종영 연월을 조회해 재사용합니다. SY 뒤의 번호는 해당 사이트의 프로그램 ID입니다. 예시로 [SY 2911](https://cal.syoboi.jp/tid/2911)은 내청코 1기입니다.
+
+[개별 대조](rules/reviewed.json)에는 [TBS](https://www.tbs.co.jp/anime/oregairu/1st/story/), [MAGES.](https://oregairu.mages.co.jp/), [애니맥스](https://www.animaxtv.co.kr/content/75), [2013년 봄 편성 자료](https://www.animatetimes.com/tag/details.php?id=3158) 등의 사실과 링크를 사용했습니다. [한국어 검색 사전](rules/names.txt)은 편집한 검색어입니다. 판본별 공식명으로 인용하지 마세요.
+
 a.a.f가 여러 출처의 사실을 판본별로 연결하고 표기·역할·형식을 정리한 독립 편집본입니다. 원자료 제공자의 공식판이나 보증을 의미하지 않습니다. [필드별 대조 순서](rules/source-priority.csv)를 따릅니다. 출처가 많아도 같은 판본인지 확인할 수 없으면 병합을 보류합니다.
 
 | 코드 | 자료 및 조건 | 사용과 편집 |

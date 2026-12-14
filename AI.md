@@ -1,5 +1,16 @@
 # a.a.f | 다른 AI에서 작품 조사와 글쓰기
 
+## 2.0 약칭과 시리즈·분기 조회
+
+> a.a.f에서 내청코 시리즈를 발매 순서대로 정리하고, 1기의 첫 방송 분기에 시작한 TVA와 계속 방영된 TVA를 따로 집계해 줘. OVA와 분할 방영을 구분하고 제목과 날짜의 근거도 보여 줘.
+
+1. [약칭 색인](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/index/aliases.tsv)에서 검색합니다. 내청코의 ID는 AS-9ecbbe624ad4aac8cc입니다. AS- 다음 두 글자로 [시리즈 색인](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/index/series/9e.json)을 열고 전체 키를 조회합니다. 약칭이 여러 시리즈를 가리키면 원제와 판본을 대조합니다.
+2. 작품별 AN- 다음 세 글자를 사용해 상세 JSON을 읽습니다. redirect가 있으면 그 값으로 대표 작품을 다시 조회합니다. parts는 분할 방영분입니다. broadcast_day는 방송사 편성일, date는 달력상 기준일입니다. edition.refs에서 개별 근거를 확인하세요.
+3. [2013Q2 색인](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/index/quarters/2013Q2.tsv)에서 format=TVA를 고르고 status별로 구분합니다. new는 신작·새 시즌, continuing은 이전 분기부터 계속 방영, resumed는 재개, special은 별도 편성입니다. estimated와 review는 기본 집계에서 제외합니다. 다른 분기는 파일 이름의 연도와 분기를 바꿉니다.
+4. MCP로 조회할 경우 `get_series({"id":"내청코"})`, `search_anime({"quarter":"2013Q2","status":"continuing","format":"TVA","limit":20})`를 사용합니다. offset을 반환된 건수만큼 늘려 total까지 읽습니다. 로컬 CLI는 `python aaf.py series 내청코 --all` 또는 `python aaf.py search --quarter 2013Q2 --format TVA --all`로 전체를 받습니다.
+
+검색 별칭과 어절 첫 글자로 만든 자동 약칭은 공식명 근거에서 제외하세요. [규칙 및 한계](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/RULES.md)를 확인하세요.
+
 ## 웹을 읽을 수 있는 AI
 
 아래 문장을 복사하고 작품명과 연도를 바꿔 사용하세요.
@@ -19,6 +30,7 @@ Python 3.11 이상으로 저장소를 복제한 다음 [mcp.example.json](mcp.ex
 |---|---|---|
 | search_anime | `{"q":"장송의 프리렌","year":2023,"format":"TVA"}` | 검색 근거와 후보 판본 ID. genre, offset, limit(1~20) 지원 |
 | get_anime | `{"id":"AN-0681a4ed1eab16e3d3"}` | 판본 전체, 별칭과 필드별 근거 |
+| get_series | `{"id":"AN-0681a4ed1eab16e3d3"}` | 작품 ID, 시리즈 ID 또는 고유한 이름으로 판본을 시간순 조회 |
 | article_brief | 같은 ID | 원고에 쓸 항목별 근거, 확인 과제, 인용 링크 |
 
 도구는 로컬 파일만 읽습니다. 검색어와 원고를 외부에 전송하지 않습니다. 도구를 사용하는 AI 서비스 자체의 처리 방식은 해당 서비스 설정을 확인하세요. 최신 공개본을 받으려면 저장소 폴더에서 `git pull --ff-only`를 실행하고 서버를 다시 시작하세요. 웹 URL만 받는 AI에는 위의 웹 경로를 사용하세요.

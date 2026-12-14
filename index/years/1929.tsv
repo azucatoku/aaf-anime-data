@@ -1,32 +1,32 @@
-id	format	ko	original	aliases	related_ko	english
-AN-0fe75df39dab77e081	기타 확인		凸坊猛獣狩			
-AN-160488dd721a50096b	극장판		蛙は蛙			
-AN-1ebd5213ef4dd2171b	기타 확인		太郎と白・毛生え薬の巻			
-AN-30261bd6b6ed859277	영화(개봉 확인)		太郎さんの汽車			
-AN-3609fc517f35c2364a	기타 확인		実録忠臣蔵			
-AN-37ae4f94f33db5a2b7	기타 확인		アリババの話			
-AN-3bd3dba8517f06bc45	기타 확인		一寸法師			
-AN-4a5ecb8bb30569915b	극장판		ジラフの首はなぜ長い			
-AN-4ed15a8ee878e554d8	극장판		瘤取り			
-AN-4f9de3de00a4bbf1a1	기타 확인		忍術チビスケ			
-AN-5baf4fac0166f9fbab	기타 확인		土瓶のゆくへ			
-AN-5e516e0ebd20d8ac69	극장판		こがねの花			
-AN-5edbcb0062a4c50cab	기타 확인		憧れて			
-AN-66ddddf2d7e913ced1	기타 확인		豹の斑はどうして出来た			
-AN-6d68586cfe05c6a297	기타 확인		忠吉は帰った			
-AN-725b2c452c98eec8c4	극장판		黄金の花			
-AN-79732b6aa62ba98429	기타 확인		昭和の浦島			
-AN-7acaac2050c63bdaf3	기타 확인		雪			
-AN-959816dbbff71dc16e	기타 확인		魚の曲芸			
-AN-9777e2b7cc74dd36b3	기타 확인		二つの世界			
-AN-998aedb0542750b24f	기타 확인		衛生かるた （保健イロハカルタ）			
-AN-9ca77e4dcd93510c2e	기타 확인		うそつき城			
-AN-ab28a92537d47677a2	기타 확인		太郎と白・学校の巻			
-AN-abc313ebb28b64fb42	기타 확인		因幡の兎			
-AN-bd0cea89f583e5df15	극장판		アルキメデスと黄金の王冠			
-AN-c29ae70b56fefab6ca	기타 확인		愚かな鳥			
-AN-cb3ae24be3c3c15850	기타 확인		二つの太陽			
-AN-d21fe18c540cd41852	기타 확인		団子串助			
-AN-d2baa362ca9825476f	기타 확인		普選漫史協定案の巻			
-AN-e41dc97a293e58557e	기타 확인		家庭衛生			
-AN-f45188a0e7f0eea276	영화(개봉 확인)		黒ニャゴ			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-0fe75df39dab77e081	기타 확인		凸坊猛獣狩				AS-4cf3aaedbe7a3daa8b	凸坊猛獣狩		
+AN-160488dd721a50096b	극장판		蛙は蛙				AS-01086e249e92aad254	蛙は蛙		
+AN-1ebd5213ef4dd2171b	기타 확인		太郎と白・毛生え薬の巻				AS-79d97daa87db602b9a	太郎と白・毛生え薬の巻		
+AN-30261bd6b6ed859277	영화(개봉 확인)		太郎さんの汽車				AS-0ec45b20d4562ef4d3	太郎さんの汽車		
+AN-3609fc517f35c2364a	기타 확인		実録忠臣蔵				AS-477238b239df4ab7f4	実録忠臣蔵		
+AN-37ae4f94f33db5a2b7	기타 확인		アリババの話				AS-2dabe57184064cdfbc	アリババの話		
+AN-3bd3dba8517f06bc45	기타 확인		一寸法師				AS-957f6a2c7d1c3d5787	一寸法師		
+AN-4a5ecb8bb30569915b	극장판		ジラフの首はなぜ長い				AS-88561d900e722ca38c	ジラフの首はなぜ長い		
+AN-4ed15a8ee878e554d8	극장판		瘤取り				AS-1fb9bd632a771dd03a	瘤取り		
+AN-4f9de3de00a4bbf1a1	기타 확인		忍術チビスケ				AS-8a3dad1c7545fbdb4c	忍術チビスケ		
+AN-5baf4fac0166f9fbab	기타 확인		土瓶のゆくへ				AS-12b1b458f5c3b70851	土瓶のゆくへ		
+AN-5e516e0ebd20d8ac69	극장판		こがねの花				AS-b8e62bbca22d30d608	こがねの花		
+AN-5edbcb0062a4c50cab	기타 확인		憧れて				AS-a871c63248e566d3d9	憧れて		
+AN-66ddddf2d7e913ced1	기타 확인		豹の斑はどうして出来た				AS-d1c8c4b9e9873bb5f3	豹の斑はどうして出来た		
+AN-6d68586cfe05c6a297	기타 확인		忠吉は帰った				AS-18b38e1868153db307	忠吉は帰った		
+AN-725b2c452c98eec8c4	극장판		黄金の花				AS-26c84a1dd743169ca0	黄金の花		
+AN-79732b6aa62ba98429	기타 확인		昭和の浦島				AS-f43476d25a9c1077a4	昭和の浦島		
+AN-7acaac2050c63bdaf3	기타 확인		雪				AS-323c23ad30bea59e4b	雪		
+AN-959816dbbff71dc16e	기타 확인		魚の曲芸				AS-0ddb38ab5e5427da6f	魚の曲芸		
+AN-9777e2b7cc74dd36b3	기타 확인		二つの世界				AS-cb74bccad062b32a7f	二つの世界		
+AN-998aedb0542750b24f	기타 확인		衛生かるた （保健イロハカルタ）				AS-877f99a23a0bb9124f	衛生かるた （保健イロハカルタ）		
+AN-9ca77e4dcd93510c2e	기타 확인		うそつき城				AS-ab89027a93e14cc908	うそつき城		
+AN-ab28a92537d47677a2	기타 확인		太郎と白・学校の巻				AS-850c01c0486f631fe1	太郎と白・学校の巻		
+AN-abc313ebb28b64fb42	기타 확인		因幡の兎				AS-d8eeb493b9ecf7e9bb	因幡の兎		
+AN-bd0cea89f583e5df15	극장판		アルキメデスと黄金の王冠				AS-64e73bec06ddc112e0	アルキメデスと黄金の王冠		
+AN-c29ae70b56fefab6ca	기타 확인		愚かな鳥				AS-36d5043e52b26c86a4	愚かな鳥		
+AN-cb3ae24be3c3c15850	기타 확인		二つの太陽				AS-27b38f3a8b1a8ab68f	二つの太陽		
+AN-d21fe18c540cd41852	기타 확인		団子串助				AS-8545b3fa52edf8a8c5	団子串助		
+AN-d2baa362ca9825476f	기타 확인		普選漫史協定案の巻				AS-93d21445d8bd3325f6	普選漫史協定案の巻		
+AN-e41dc97a293e58557e	기타 확인		家庭衛生				AS-d490cb6d209cfaa20d	家庭衛生		
+AN-f45188a0e7f0eea276	영화(개봉 확인)		黒ニャゴ				AS-15981cf9e57b655415	黒ニャゴ		

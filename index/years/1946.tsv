@@ -1,5 +1,5 @@
-id	format	ko	original	aliases	related_ko	english
-AN-0ea4d08ca3df04ce92	극장판		蜘蛛の糸			
-AN-6e8e2945451f4eb907	극장판		桜（春の幻想）			
-AN-7f232ae4d2887add87	기타 확인		森の鍛冶屋			
-AN-fa98d8bf35a13a8f82	극장판		魔法のペン			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-0ea4d08ca3df04ce92	극장판		蜘蛛の糸				AS-957082946852924358	蜘蛛の糸		
+AN-6e8e2945451f4eb907	극장판		桜（春の幻想）				AS-37304e70df608bfee0	桜（春の幻想）		
+AN-7f232ae4d2887add87	기타 확인		森の鍛冶屋				AS-ef3de18c7894553dd1	森の鍛冶屋		
+AN-fa98d8bf35a13a8f82	극장판		魔法のペン				AS-3be7f5be696ff7dce4	魔法のペン		

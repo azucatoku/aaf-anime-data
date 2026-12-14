@@ -1,7 +1,7 @@
-id	format	ko	original	aliases	related_ko	english
-AN-01a03ac7c70c30ee9a	극장판		郵便の旅			
-AN-057540c79a0b3f8d51	기타 확인		傀儡師			
-AN-2f3f7761ca91306801	기타 확인		宝珠のささやき			
-AN-95e9baa340fb1e3931	극장판		蟹満寺縁起			
-AN-ceac1fd1f6c52c4731	극장판		人気の焦点に立てる後藤新平			
-AN-d7b866160de800d918	영화(개봉 확인)		教育お伽漫画 兎と亀			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-01a03ac7c70c30ee9a	극장판		郵便の旅				AS-211e37d0be331a88fc	郵便の旅		
+AN-057540c79a0b3f8d51	기타 확인		傀儡師				AS-42e0649549945fea7b	傀儡師		
+AN-2f3f7761ca91306801	기타 확인		宝珠のささやき				AS-9aede4a275aa0a4e10	宝珠のささやき		
+AN-95e9baa340fb1e3931	극장판		蟹満寺縁起				AS-69a29d689dd8dd6155	蟹満寺縁起		
+AN-ceac1fd1f6c52c4731	극장판		人気の焦点に立てる後藤新平				AS-6cd7dd144a8133386e	人気の焦点に立てる後藤新平		
+AN-d7b866160de800d918	영화(개봉 확인)		教育お伽漫画 兎と亀				AS-4050363fe1c859197d	教育お伽漫画 兎と亀		

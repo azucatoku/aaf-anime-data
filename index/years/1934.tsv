@@ -1,30 +1,30 @@
-id	format	ko	original	aliases	related_ko	english
-AN-0a1898d19e5e496e3b	극장판		絵本1936年			
-AN-0a45ecfe7a92e9e0f5	극장판		西遊記			
-AN-1c5fc79586408b9093	기타 확인		カチカチ山（海・山篇）			
-AN-206b05effaa70003f4	기타 확인		天国は銀世界			
-AN-22f136c86c5d79c96a	극장판		のらくろ伍長			
-AN-23ae3243c5723ba550	극장판		森の野球団			
-AN-2d12f31d03b170f34e	영화(개봉 확인)		Dekobo the Big Head's Road Trip			
-AN-2d307d4206919fbc59	극장판		ギャングと踊り子			
-AN-2e010498401d81a744	극장판		鼠と獅子			
-AN-2fc478da01804e1d16	극장판		ポン助の春			
-AN-490a8e85bac0218889	기타 확인		三羽の蝶			
-AN-4e92573bc84fa387d3	기타 확인		動物運動会			
-AN-6303149bfe8aa45297	기타 확인		豪力坊や熊退治の巻（鉄腕金太郎坊や）			
-AN-6af127f388a365e0f4	기타 확인		漫画 紙芝居 金太郎の卷			
-AN-6bc6f7cf372fb3db22	극장판		月の宮の王女様			
-AN-76a8e6aeb0d817af21	기타 확인		ハイキング萬歳			
-AN-8158bc1d152465a04b	극장판		天狗退治			
-AN-89a37cdcef7f88190b	기타 확인		空襲対防空			
-AN-953e05410b3423f84b	극장판		悟空武勇伝			
-AN-96325583e92892608c	극장판		黒猫萬歳			
-AN-a77187439e9a3a6547	극장판		ポンポコ武勇伝			
-AN-adfe5c28cecfe86dfc	극장판		ターちゃんの海底旅行			
-AN-b2d60e63613dd5ce43	영화(개봉 확인)		元禄恋模様 三吉とおさよ			
-AN-b69a3328b269f3e29d	극장판		お猿の三吉 突撃隊			
-AN-b72cbacccfb29f9c06	기타 확인		おいらの生命線			
-AN-b7f56ad9741e553b2b	극장판		忍術火の玉小僧 江戸の巻			
-AN-cb8d7f8d6034ec98b7	기타 확인		飛び入り忠臣蔵			
-AN-eed84d686c2d0134e9	극장판		茶釜音頭			
-AN-f5ad17c38c867ac764	기타 확인		とのちゃんのいたずら			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-0a1898d19e5e496e3b	극장판		絵本1936年				AS-fcc989921aab905068	絵本1936年		
+AN-0a45ecfe7a92e9e0f5	극장판		西遊記				AS-15b52ace5820642566	西遊記		
+AN-1c5fc79586408b9093	기타 확인		カチカチ山（海・山篇）				AS-33bf9c5f5cba6d1fe9	カチカチ山（海・山篇）		
+AN-206b05effaa70003f4	기타 확인		天国は銀世界				AS-75e4b0fde4077919d2	天国は銀世界		
+AN-22f136c86c5d79c96a	극장판		のらくろ伍長				AS-7a5514340b63d501e2	のらくろ伍長		
+AN-23ae3243c5723ba550	극장판		森の野球団				AS-81e0419aa770e190d2	森の野球団		
+AN-2d12f31d03b170f34e	영화(개봉 확인)		Dekobo the Big Head's Road Trip				AS-1bc95e0e497ee78780	Dekobo the Big Head's Road Trip		
+AN-2d307d4206919fbc59	극장판		ギャングと踊り子				AS-d648f2ad80c608f8a7	ギャングと踊り子		
+AN-2e010498401d81a744	극장판		鼠と獅子				AS-fe3fe317ac87a0b652	鼠と獅子		
+AN-2fc478da01804e1d16	극장판		ポン助の春				AS-e018e702d551f9994e	ポン助の春		
+AN-490a8e85bac0218889	기타 확인		三羽の蝶				AS-66b05404332156509f	三羽の蝶		
+AN-4e92573bc84fa387d3	기타 확인		動物運動会				AS-52b336b140babc0d34	動物運動会		
+AN-6303149bfe8aa45297	기타 확인		豪力坊や熊退治の巻（鉄腕金太郎坊や）				AS-b43d745e3abb580550	豪力坊や熊退治の巻（鉄腕金太郎坊や）		
+AN-6af127f388a365e0f4	기타 확인		漫画 紙芝居 金太郎の卷				AS-27dd6bfa332fb47793	漫画 紙芝居 金太郎の卷		
+AN-6bc6f7cf372fb3db22	극장판		月の宮の王女様				AS-3501829175dcd973e0	月の宮の王女様		
+AN-76a8e6aeb0d817af21	기타 확인		ハイキング萬歳				AS-b133543ec393873cf4	ハイキング萬歳		
+AN-8158bc1d152465a04b	극장판		天狗退治				AS-1f27b972afdcee9f4c	天狗退治		
+AN-89a37cdcef7f88190b	기타 확인		空襲対防空				AS-c400f29f8d532734d1	空襲対防空		
+AN-953e05410b3423f84b	극장판		悟空武勇伝				AS-9bf83e188d5dce5f5b	悟空武勇伝		
+AN-96325583e92892608c	극장판		黒猫萬歳				AS-b0e85ba66a61cc8091	黒猫萬歳		
+AN-a77187439e9a3a6547	극장판		ポンポコ武勇伝				AS-e9b14d484c209e5821	ポンポコ武勇伝		
+AN-adfe5c28cecfe86dfc	극장판		ターちゃんの海底旅行				AS-38120e9807d3deaee5	ターちゃんの海底旅行		
+AN-b2d60e63613dd5ce43	영화(개봉 확인)		元禄恋模様 三吉とおさよ				AS-17d0d9f16a21fbb1a8	元禄恋模様 三吉とおさよ		
+AN-b69a3328b269f3e29d	극장판		お猿の三吉 突撃隊				AS-e13fc7232840c62eea	お猿の三吉 突撃隊		
+AN-b72cbacccfb29f9c06	기타 확인		おいらの生命線				AS-37935d5a04902637fc	おいらの生命線		
+AN-b7f56ad9741e553b2b	극장판		忍術火の玉小僧 江戸の巻				AS-f0f319dbbe365115b8	忍術火の玉小僧 江戸の巻		
+AN-cb8d7f8d6034ec98b7	기타 확인		飛び入り忠臣蔵				AS-3fa3bde6fc4305aedd	飛び入り忠臣蔵		
+AN-eed84d686c2d0134e9	극장판		茶釜音頭				AS-fc69340b6804bd5977	茶釜音頭		
+AN-f5ad17c38c867ac764	기타 확인		とのちゃんのいたずら				AS-f63732e5df238aeadb	とのちゃんのいたずら		

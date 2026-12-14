@@ -26,6 +26,7 @@ class CatalogTests(unittest.TestCase):
         for k in ('ko','genres','studios'):
             self.assertEqual(sum(bool(r[k]) for r in self.records),m[k])
         keys=set('aliases committee companies country_status date detail english format genre_codes genres grades id japan_theatrical ko original premiere quarter related_ko related_refs release_status sources studios subgenres themes year'.split())
+        keys.update('search_aliases merged_ids other_titles series_id series_basis series_name series_size broadcast_day edition continuing resumed estimated parts windows listing abbreviations'.split())
         for r in self.records:
             self.assertEqual(set(r),keys)
             self.assertEqual(set(r['sources']),set('records work ko credits genres date'.split()))
@@ -43,7 +44,13 @@ class CatalogTests(unittest.TestCase):
             bucket=read(file)
             self.assertTrue(all(k[3:6]==file.stem for k in bucket))
             index.update(bucket)
-        self.assertEqual(len(index),len(self.records))
+        redirects=read(ROOT/'data/redirects.json')
+        self.assertEqual(len(index),len(self.records)+len(redirects))
+        for old,current in redirects.items():
+            self.assertEqual(index.pop(old),dict(id=old,redirect=current))
+            self.assertIn(old,index[current]['merged_ids'])
+        self.assertEqual(len(redirects),self.m['merged'])
+        self.assertEqual(len(index)+len(redirects),self.m['source_rows']+self.m['additions'])
         for row in self.records:self.assertEqual(index[row['id']],row)
         seen=[]
         for file in (ROOT/'index/years').glob('*.tsv'):
@@ -52,6 +59,68 @@ class CatalogTests(unittest.TestCase):
                     seen.append(row['id'])
                     self.assertEqual(str(index[row['id']]['year']),file.stem)
         self.assertCountEqual(seen,index.keys())
+
+    def test_catalog_relationships(self):
+        import build
+        byid={r['id']:r for r in self.records}
+        original={r['id'] for r in rows(build.SOURCE)}
+        expected=original|{a['id'] for a in read(ROOT/'rules/reviewed.json')['additions']}
+        self.assertEqual(expected,set(byid)|set(read(ROOT/'data/redirects.json')))
+        seen=[]
+        for file in (ROOT/'index/series').glob('*.json'):
+            for sid,family in read(file).items():
+                self.assertEqual(sid[3:5],file.stem)
+                for entry in family:
+                    r=byid[entry['id']]
+                    self.assertEqual(entry,build.summary(r))
+                    self.assertEqual(sid,r['series_id'])
+                    self.assertEqual(len(family),r['series_size'])
+                    seen.append(r['id'])
+        self.assertCountEqual(seen,byid.keys())
+        events=set()
+        for r in self.records:
+            for q,status in build.appearances(r):
+                self.assertRegex(q,r'^\d{4}Q[1-4]$')
+                if status in ['continuing','estimated','resumed'] and r['quarter']:self.assertGreater(q,r['quarter'])
+                self.assertNotIn((r['id'],q),events)
+                events.add((r['id'],q))
+        for f in (ROOT/'index/quarters').glob('*.tsv'):
+            with f.open(encoding='utf8',newline='') as stream:
+                for entry in csv.DictReader(stream,delimiter='\t'):
+                    r=byid[entry['id']]
+                    self.assertEqual(dict(build.appearances(r))[f.stem],entry['status'])
+                    events.remove((r['id'],f.stem))
+        self.assertFalse(events)
+
+    def test_series_search(self):
+        for term in ['내청코','역내청','Oregairu','俺ガイル','역시 내 청춘 러브코메디는 잘못됐다']:
+            hits=call('search_anime',dict(q=term))
+            self.assertEqual(hits['total'],6)
+            self.assertEqual(len({h['series_id'] for h in hits['results']}),1)
+        first=hits['results'][0]
+        family=call('get_series',dict(id=first['id']))
+        self.assertEqual(family,call('get_series',dict(id='내청코')))
+        self.assertEqual(family,call('get_series',dict(id=first['series_id'])))
+        self.assertEqual([r['edition']['order'] for r in family['results']],list(range(1,7)))
+        self.assertEqual([r['date'] for r in family['results'] if r['format']=='OVA'],['2013-09-19','2016-10-27','2023-04-27'])
+        self.assertEqual(family['results'][0]['broadcast_day'],'2013-04-04')
+        self.assertEqual(sum(r['edition']['episodes'] for r in family['results']),41)
+        for q in ['어과초','나히아','소아온','강연금','리제로','귀칼','스파패','진격거','프리렌']:
+            self.assertGreaterEqual(call('search_anime',dict(q=q))['total'],2)
+        self.assertRaises(ValueError,call,'get_series',dict(id='../manifest'))
+        self.assertEqual(call('get_anime',dict(id='AN-9e60b003ad3b213cde'))['id'],'AN-724ae94d65388c1c71')
+
+    def test_quarter_search(self):
+        options=dict(quarter='2013Q2',format='TVA')
+        for q in ['진격거','내청코','발브레이브']:
+            self.assertEqual(call('search_anime',dict(q=q,**options))['total'],1)
+        self.assertEqual(call('search_anime',dict(q='발브레이브',year=2013))['total'],2)
+        self.assertEqual(call('search_anime',dict(q='치하야후루',**options))['total'],0)
+        self.assertEqual(call('search_anime',dict(q='치하야후루',status='continuing',**options))['total'],1)
+        self.assertGreaterEqual(call('search_anime',options)['total'],60)
+        self.assertRaises(ValueError,call,'search_anime',dict(quarter='2013Q5'))
+        self.assertRaises(ValueError,call,'search_anime',dict(quarter='2013Q2',year=2024))
+        self.assertRaises(ValueError,call,'search_anime',dict(status='continuing'))
 
     def test_languages(self):
         meta=self.overlay['meta']
@@ -106,12 +175,16 @@ class CatalogTests(unittest.TestCase):
         msgs=[req(1,'initialize',protocolVersion='2025-06-18'),dict(jsonrpc='2.0',method='notifications/initialized'),
               req(2,'tools/list'),req(3,'tools/call',name='search_anime',arguments=dict(q='장송의 프리렌',year=2023)),
               req(4,'tools/call',name='get_anime',arguments=args),req(5,'tools/call',name='article_brief',arguments=args),
-              req(6,'tools/call',name='get_anime',arguments=dict(id='bad'))]
+              req(6,'tools/call',name='get_series',arguments=args),
+              req(7,'tools/call',name='search_anime',arguments=dict(q='내청코',quarter='2013Q2')),
+              req(8,'tools/call',name='get_anime',arguments=dict(id='bad'))]
         proc=subprocess.run([sys.executable,str(ROOT/'aaf.py'),'mcp'],input=''.join(dump(m)+'\n' for m in msgs).encode(),
                             stdout=subprocess.PIPE,timeout=60,check=True)
         replies=[json.loads(line)['result'] for line in proc.stdout.splitlines()]
-        self.assertEqual(len(replies),6)
-        self.assertEqual(len(replies[1]['tools']),3)
+        self.assertEqual(len(replies),8)
+        self.assertEqual(len(replies[1]['tools']),4)
+        self.assertEqual(json.loads(replies[5]['content'][0]['text'])['total'],2)
+        self.assertEqual(json.loads(replies[6]['content'][0]['text'])['total'],1)
         search,row,brief=[json.loads(r['content'][0]['text']) for r in replies[2:5]]
         self.assertEqual(search['results'][0]['id'],args['id'])
         self.assertEqual(row['original'],'葬送のフリーレン 第1期')

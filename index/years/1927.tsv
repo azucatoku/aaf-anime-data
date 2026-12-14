@@ -1,15 +1,15 @@
-id	format	ko	original	aliases	related_ko	english
-AN-01cd4862e833012253	기타 확인		菌軍征服			
-AN-05c73dda1a87b9369a	기타 확인		福の神と貧乏神			
-AN-065943cd12c46d3f1c	극장판		猿蟹合戦			
-AN-2306e47356adc331e3	영화(개봉 확인)		みかん舩			
-AN-5d901ea720cac48f30	기타 확인		飽くまで斗え			
-AN-5e04067c0d6dedd9ba	극장판		鯨			
-AN-649f6f31aaf76d0330	기타 확인		新・塩原多助			
-AN-86fd38f8b84a1bed34	극장판		みかん船			
-AN-96c46cf566db767478	극장판		映画演説 政治の倫理化 後藤新平 1926			
-AN-a980da831b83ceac85	기타 확인		弥次喜多・地獄極楽			
-AN-b3acf78f56257a62c7	기타 확인		協同の力			
-AN-c523aca748c22021b4	극장판		大和魂			
-AN-cde9e9ba4e9886c7f2	기타 확인		七つの夢			
-AN-d6daf51a5b9df7123c	극장판		蛸の骨			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-01cd4862e833012253	기타 확인		菌軍征服				AS-c5687450bb469a28b2	菌軍征服		
+AN-05c73dda1a87b9369a	기타 확인		福の神と貧乏神				AS-32148e40e84ed7c4c1	福の神と貧乏神		
+AN-065943cd12c46d3f1c	극장판		猿蟹合戦				AS-6fbad81757d15e4f5a	猿蟹合戦		
+AN-2306e47356adc331e3	영화(개봉 확인)		みかん舩				AS-ccc651c185d4011eef	みかん舩		
+AN-5d901ea720cac48f30	기타 확인		飽くまで斗え				AS-713b5846aaf788fc8f	飽くまで斗え		
+AN-5e04067c0d6dedd9ba	극장판		鯨				AS-9dacfa5e6a6d837580	鯨		
+AN-649f6f31aaf76d0330	기타 확인		新・塩原多助				AS-a31c616388f56d1a9f	新・塩原多助		
+AN-86fd38f8b84a1bed34	극장판		みかん船				AS-2edcd7b1ae93b939e8	みかん船		
+AN-96c46cf566db767478	극장판		映画演説 政治の倫理化 後藤新平 1926				AS-633711223ea6f2479d	映画演説 政治の倫理化 後藤新平 1926		
+AN-a980da831b83ceac85	기타 확인		弥次喜多・地獄極楽				AS-f0e7d5b170aae89b5c	弥次喜多・地獄極楽		
+AN-b3acf78f56257a62c7	기타 확인		協同の力				AS-4a195e50a985ef8b6e	協同の力		
+AN-c523aca748c22021b4	극장판		大和魂				AS-837e276d3976660ec7	大和魂		
+AN-cde9e9ba4e9886c7f2	기타 확인		七つの夢				AS-23b9a7e2464e879d23	七つの夢		
+AN-d6daf51a5b9df7123c	극장판		蛸の骨				AS-4c65f354f67211304d	蛸の骨		

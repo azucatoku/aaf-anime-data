@@ -7,6 +7,7 @@ from urllib.request import Request,urlopen
 
 ROOT=Path(__file__).resolve().parent
 DATA=ROOT/'data/catalog.jsonl'
+SOURCE=ROOT/'data/source.jsonl'
 BG=ROOT/'bangumi'
 REPO='https://github.com/bangumi-data/bangumi-data'
 RAW='https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main'
@@ -33,34 +34,75 @@ def table(p,fields,values,sep=','):
         w=csv.writer(out,delimiter=sep,lineterminator='\n')
         w.writerow(fields)
         for row in values:w.writerow([safe(v) for v in row])
-def rows():
-    with DATA.open(encoding='utf8') as stream:
+def rows(path=DATA):
+    with path.open(encoding='utf8') as stream:
         for line in stream:yield json.loads(line)
+
+def appearances(r):
+    if r['quarter']:yield r['quarter'],r['listing']
+    for mode in ('continuing','resumed','estimated'):
+        for q in r[mode]:yield q,mode
+
+def summary(r):
+    return {k:r[k] for k in ('id','year','date','format','ko','original','series_id','series_name','listing')}
 
 def index(asof):
     date.fromisoformat(asof)
-    records=list(rows())
+    from enrich import enrich
+    raw=list(rows(SOURCE))
+    records,redirects,why,review,groups=enrich(raw,read(BG/'bangumi-ko.json'),read(BG/'ko-overlay.json'),asof)
+    write(DATA,''.join(dump(r)+'\n' for r in records))
+    write(ROOT/'data/redirects.json',dump(redirects)+'\n')
+    table(ROOT/'data/merges.tsv',['old_id','canonical_id','basis'],([a,b,why[a]] for a,b in sorted(redirects.items())),'\t')
+    table(ROOT/'data/review.tsv',['date','format','title','reason','ids'],(v[:4]+[v[4:]] for v in review),'\t')
+    quarters=defaultdict(list)
+    families=defaultdict(dict)
+    aliases=[]
+    for group in groups.values():
+        sid=group[0]['series_id']
+        families[sid[3:5]][sid]=[summary(r) for r in group]
+        terms=sorted({term for r in group for term in r['search_aliases']})
+        if terms:aliases.append([sid,group[0]['series_name'],len(group),terms])
+    table(ROOT/'index/aliases.tsv',['series_id','series_name','works','search_aliases'],sorted(aliases),'\t')
+    for prefix in (f'{i:02x}' for i in range(256)):
+        write(ROOT/f'index/series/{prefix}.json',dump(families[prefix])+'\n')
+    for r in records:
+        for q,status in appearances(r):
+            quarters[q].append([status,r['format'],r['id'],r['ko'],r['original'],r['series_name'],r['search_aliases']])
+    for q,items in quarters.items():
+        table(ROOT/f'index/quarters/{q}.tsv',['status','format','id','ko','original','series_name','search_aliases'],items,'\t')
     byyear=defaultdict(list);buckets=defaultdict(list)
     for r in records:
         if not re.fullmatch(r'AN-[a-f0-9]{18}',r['id']) or not 1800<=r['year']<=int(asof[:4]):raise ValueError('Bad identifier/year')
         byyear[r['year']].append(r)
         buckets[r['id'][3:6]].append(r)
     # One small object per prefix, so an assistant can fetch a work without the whole catalog.
+    for old,target in redirects.items():
+        buckets[old[3:6]].append(dict(id=old,redirect=target))
     for prefix,items in buckets.items():
         write(ROOT/f'index/works/{prefix}.json',dump({r['id']:r for r in items})+'\n')
     for year,items in byyear.items():
-        table(ROOT/f'index/years/{year}.tsv',['id','format','ko','original','aliases','related_ko','english'],
-            ([r[f] for f in ('id','format','ko','original','aliases','related_ko','english')] for r in items),'\t')
-    for folder,expected in [('works',buckets),('years',byyear)]:
+        fields='id format ko original aliases related_ko english series_id series_name search_aliases other_titles'.split()
+        table(ROOT/f'index/years/{year}.tsv',fields,([r[f] for f in fields] for r in items),'\t')
+    for folder,expected in [('works',buckets),('years',byyear),('quarters',quarters)]:
         allowed={str(v) for v in expected}
         for p in (ROOT/'index'/folder).iterdir():
             if p.stem not in allowed:raise ValueError(f'Inspect obsolete index file {p.name}')
     keys=['id','year','date','format','detail','ko','aliases','original','english','studios','committee','companies','genres','subgenres','themes','release_status','country_status']
-    table(DATA.with_suffix('.csv'),'작품ID 연도 기준일자 형식 세부유형 한국어명 한국어별칭 원제 영어명 애니메이션제작 제작위원회 제작관련사 장르 세부장르 소재 공개상태 제작국판정 한국어근거등급 원자료 한국어근거 제작근거 장르근거'.split(),
+    keys+='series_id series_name series_size search_aliases merged_ids quarter listing broadcast_day continuing resumed estimated'.split()
+    table(DATA.with_suffix('.csv'),'작품ID 연도 기준일자 형식 세부유형 한국어명 한국어별칭 원제 영어명 애니메이션제작 제작위원회 제작관련사 장르 세부장르 소재 공개상태 제작국판정 시리즈ID 시리즈검색명 시리즈작품수 검색별칭 통합된ID 시작분기 분류 방송사편성일 계속방영분기 재개분기 편성추정분기 한국어근거등급 원자료 한국어근거 제작근거 장르근거'.split(),
           ([r[k] for k in keys]+[r['grades']['ko']]+[r['sources'][k] for k in ('work','ko','credits','genres')] for r in records))
     meta=read(BG/'ko-overlay.json')['meta']
     files=['data/catalog.jsonl','data/catalog.csv','bangumi/bangumi-ko.json','bangumi/ko-overlay.json']
-    report=dict(schema='1.0',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
+    files+=['data/source.jsonl','data/redirects.json','data/merges.tsv','data/review.tsv','rules/lookup.json','rules/names.txt','rules/reviewed.json','rules/parts.json','index/aliases.tsv']
+    report=dict(schema='2.0',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
+        source_rows=len(raw),additions=len(records)+len(redirects)-len(raw),merged=len(redirects),needs_review=len(review),
+        families=sum(len(g)>1 for g in groups.values()),linked=sum(len(g) for g in groups.values() if len(g)>1),
+        alias_rules=sum(bool(x) and not x.startswith('#') for x in (ROOT/'rules/names.txt').read_text(encoding='utf8').splitlines()),
+        alias_records=sum(bool(r['search_aliases']) for r in records),parts=sum(len(r['parts']) for r in records),
+        tv_periods=dict(Counter(w['quality'] for r in records for w in r['windows'])),
+        series_index='index/series/{first_2_hex_after_AS-}.json',quarter_index='index/quarters/{YYYYQn}.tsv',
+        quarters={q:dict(Counter(i[0] for i in items)) for q,items in quarters.items()},
         rows=len(records),years={str(k):len(v) for k,v in byyear.items()},
         since2000=sum(r['year']>=2000 for r in records),ko=sum(bool(r['ko']) for r in records),
         studios=sum(bool(r['studios']) for r in records),genres=sum(bool(r['genres']) for r in records),
@@ -122,7 +164,9 @@ def merge(source,old,previous,records,asof,tag,digest):
         raise ValueError('Unexpected upstream churn')
     active={r['id']:r for r in records}
     known=defaultdict(set)
-    for r in records:known[norm(r['original']),r['year']].add(r['id'])
+    for r in records:known[norm(r['original']),r['year'],r['format']].add(r['id'])
+    for r in read(ROOT/'rules/reviewed.json')['additions']:
+        known[norm(r['original']),int(r['date'][:4]),r['format']].add(r['id'])
     changes=[[k,'missing',before[k][0]['ja']] for k in sorted(missing)]
     overlay=[];items=[];grades=Counter()
     for n,key,day,it in latest:
@@ -141,7 +185,7 @@ def merge(source,old,previous,records,asof,tag,digest):
             past=None
             changes.append([key,'new',it['title']])
         if day<=asof and w not in active and (not olditem or past>old['meta'].get('as_of','9999')):
-            identity=norm(it['title']),int(day[:4])
+            identity=norm(it['title']),int(day[:4]),FORMAT[it['type']]
             if known[identity] or conflict:
                 changes.append([key,'possible-duplicate',it['title']])
             else:
@@ -185,10 +229,10 @@ def update(asof,health):
         old=read(BG/'ko-overlay.json')
         if prior==tag and digest!=old['meta']['sha256LF']:raise ValueError('Same tag changed')
         old['meta']['as_of']=manifest['as_of']
-        records=list(rows())
+        records=list(rows(SOURCE))
         output,overlay,changes=merge(json.loads(blob),old,read(BG/'bangumi-ko.json'),records,asof,tag,digest)
         overlay['meta'].pop('as_of',None)
-        write(DATA,''.join(dump(r)+'\n' for r in sorted(records,key=lambda r:(r['year'],r['id']))))
+        write(SOURCE,''.join(dump(r)+'\n' for r in sorted(records,key=lambda r:(r['year'],r['id']))))
         write(BG/'bangumi-ko.json',dump(output)+'\n')
         write(BG/'ko-overlay.json',dump(overlay)+'\n')
         write(BG/'README.md',(BG/'README.md').read_text(encoding='utf8').replace(prior,tag))

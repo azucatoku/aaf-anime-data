@@ -1,18 +1,18 @@
-id	format	ko	original	aliases	related_ko	english
-AN-38d801afec79d2d7da	극장판		荒鷲			
-AN-3de9f228704db6a95c	기타 확인		源九郎義経			
-AN-4f146029ac977bc61b	극장판		マー坊の木下藤吉郎			
-AN-6488d3b621dfbb672d	기타 확인		荒鷲万才			
-AN-6c397eea297b033d0a	기타 확인		のらくろ虎退治			
-AN-7b63eb22cd9f410b69	기타 확인		非常時の桃太郎			
-AN-889b169b08d45cce78	기타 확인		お猿飛助スパイ戦線			
-AN-b4a625706315d16117	극장판		森の妖精			
-AN-b62eb95e6eb681bbdb	기타 확인		わかもと行進曲			
-AN-bdee699db36df5d59a	극장판		爆弾二将校 ニュースマンガ 支那事変に拾う第一集			
-AN-c9411705ea3e7fcb6b	기타 확인		笑へ山男			
-AN-d26c367217ee2d7966	극장판		マー坊の大陸秘境探検			
-AN-db0ce92a69cc8fb42d	극장판		空の上海戦線 ニュースマンガ 支那事変拾う第二集			
-AN-e677a03b8d652074da	극장판		空の荒鷲			
-AN-f1704635315f0d718e	극장판		幸福の母			
-AN-fae837482e79c22d54	극장판		日の丸旗之助・山賊退治（三太と山賊）			
-AN-fba3c485a1ea0361c2	기타 확인		飛行機の発達			
+id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_aliases	other_titles
+AN-38d801afec79d2d7da	극장판		荒鷲				AS-269f4b1d3292842944	荒鷲		
+AN-3de9f228704db6a95c	기타 확인		源九郎義経				AS-473bab4a46943af401	源九郎義経		
+AN-4f146029ac977bc61b	극장판		マー坊の木下藤吉郎				AS-6b592a2ac618479835	マー坊の木下藤吉郎		
+AN-6488d3b621dfbb672d	기타 확인		荒鷲万才				AS-559f38436657322524	荒鷲万才		
+AN-6c397eea297b033d0a	기타 확인		のらくろ虎退治				AS-f61ab2e23aeb83a365	のらくろ虎退治		
+AN-7b63eb22cd9f410b69	기타 확인		非常時の桃太郎				AS-935be0f7b0286c6b6e	非常時の桃太郎		
+AN-889b169b08d45cce78	기타 확인		お猿飛助スパイ戦線				AS-13c3121aab75c41fb1	お猿飛助スパイ戦線		
+AN-b4a625706315d16117	극장판		森の妖精				AS-67af21010e66ac5745	森の妖精		
+AN-b62eb95e6eb681bbdb	기타 확인		わかもと行進曲				AS-718e587c2d0426017d	わかもと行進曲		
+AN-bdee699db36df5d59a	극장판		爆弾二将校 ニュースマンガ 支那事変に拾う第一集				AS-96382293ea7e6d8022	爆弾二将校 ニュースマンガ 支那事変に拾う第一集		
+AN-c9411705ea3e7fcb6b	기타 확인		笑へ山男				AS-c98dc33f5186ae2215	笑へ山男		
+AN-d26c367217ee2d7966	극장판		マー坊の大陸秘境探検				AS-35303d603f6f0d4899	マー坊の大陸秘境探検		
+AN-db0ce92a69cc8fb42d	극장판		空の上海戦線 ニュースマンガ 支那事変拾う第二集				AS-0d0503b597f409d2ba	空の上海戦線 ニュースマンガ 支那事変拾う第二集		
+AN-e677a03b8d652074da	극장판		空の荒鷲				AS-96359c3789df32d106	空の荒鷲		
+AN-f1704635315f0d718e	극장판		幸福の母				AS-065f15c3080f13c650	幸福の母		
+AN-fae837482e79c22d54	극장판		日の丸旗之助・山賊退治（三太と山賊）				AS-c31bec0f83feb7eda0	日の丸旗之助・山賊退治（三太と山賊）		
+AN-fba3c485a1ea0361c2	기타 확인		飛行機の発達				AS-96d7c1bea4db7f1a3b	飛行機の発達		

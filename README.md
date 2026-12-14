@@ -4,6 +4,19 @@
 
 **[AI 연결 및 글쓰기](AI.md) · [전체 CSV](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/data/catalog.csv) · [최신 집계](manifest.json) · [출처와 이용 조건](SOURCES.md)**
 
+## 2.0에서 달라진 점
+
+**[한국어 약칭·영문명 찾기](index/aliases.tsv) · [분기별 목록](index/quarters/) · [시리즈·중복·편성 규칙](RULES.md)**
+
+2026년 12월 14일 기준 원장 18,817행에 별도 대조한 6건을 추가하고, 472개 중복 ID를 대표 ID로 연결했습니다. 검색용 목록은 **18,351건**이며 2000년 이후는 12,450건입니다. 2,131개 시리즈 후보에 7,398건을 연결했습니다. 수동 사전은 112개 항목으로 시작합니다. 나머지 작품은 개별 ID로 찾을 수 있습니다. [최신 통계와 해시](manifest.json)에서 갱신된 수치를 확인하세요.
+
+| 예시 | 조회 방법 |
+|---|---|
+| 내청코 TV 3기와 OVA 3편 | [시리즈 AS-9ecbbe624ad4aac8cc](index/series/9e.json) 또는 `python aaf.py series 내청코` |
+| 2013년 2분기 TV 신작 | [2013Q2 색인](index/quarters/2013Q2.tsv)에서 new와 TVA로 필터 |
+| 같은 분기에 계속 방영된 TV 작품 | 같은 파일에서 continuing과 TVA로 필터 |
+| 이전 ID로 대표 판본 찾기 | [이전 ID 색인](data/redirects.json) 또는 기존 get 명령 |
+
 ## 원하는 자료 고르기
 
 | 용도 | 파일 | 읽는 법 |
@@ -14,7 +27,7 @@
 | 기존 bangumi-data 연동 | [한국어 추가판과 별도 색인](bangumi/) | 일본어 원제 행에 한국어명과 근거를 연결한 별도 편성 자료. 작품 목록과 합산 금지 |
 | 편집 규칙 | [출처 우선순위](rules/source-priority.csv) · [장르 표기](rules/genre-aliases.csv) · [외부 분류](rules/genre-map.csv) | 표기 충돌과 복합 장르 처리 |
 
-첫 공개판의 집계는 2026년 12월 14일 기준 작품 후보 18,817건입니다. 2000년 이후 12,810건이며 전체 중 한국어명 2,121건, 제작 역할을 구분한 애니메이션 제작사 5,635건, 표준 장르 3,886건이 있습니다. 연도나 원제가 없는 자료, 시리즈 묶음, 확인한 중복과 분할 방영은 별도로 관리합니다. 모든 작품의 일본 제작 여부와 실제 공개일이 검증된 상태는 아닙니다. 최신 건수와 파일별 SHA-256은 [manifest.json](manifest.json)에 있습니다.
+연도나 원제가 없는 자료는 별도 관리합니다. 제작국, 실제 공개 여부와 시리즈 연결에는 검토 중인 후보가 있습니다. 원장 발췌와 편성 원본은 중복을 포함하므로 일반 검색과 집계는 catalog 파일을 사용하세요.
 
 ## 검색해 보기
 
@@ -24,6 +37,9 @@ Python 3.11 이상으로 실행합니다. 별도 패키지나 API 키는 필요 
 git clone https://github.com/azucatoku/aaf-anime-data.git
 cd aaf-anime-data
 python aaf.py search "장송의 프리렌" --year 2023
+python aaf.py series 내청코 --all
+python aaf.py search --quarter 2013Q2 --format TVA --status new --all
+python aaf.py search --quarter 2013Q2 --format TVA --status continuing --all
 python aaf.py search --year 2024 --format TVA --genre 코미디 --limit 5
 python aaf.py get AN-0681a4ed1eab16e3d3
 python aaf.py brief AN-0681a4ed1eab16e3d3
@@ -45,6 +61,6 @@ python aaf.py brief AN-0681a4ed1eab16e3d3
 
 기존 판본의 검토 결과를 유지하고, 새 편성은 기준일이 지난 뒤 후보로 추가합니다. 원본 수정·누락과 유사 제목은 검토 대상으로 남깁니다. 한국어 정식명·장르·제작사와 타 출처 보강은 별도로 대조해 반영합니다. 단일 편성 자료에는 미수록 작품이 있을 수 있습니다. 스키마·라이선스 이상과 대량 변동, 테스트 실패 시 자동 배포하지 않습니다.
 
-로컬에서 `python build.py health`로 원본을 확인하고 `python build.py update`로 갱신합니다. 검토한 JSONL을 편집한 뒤에는 `python build.py index --as-of YYYY-MM-DD`와 `python test_catalog.py`를 실행합니다. 기존 ID와 근거는 보존하고 수정 내용은 Git 이력에 남겨 주세요.
+로컬에서 `python build.py health`로 원본을 확인하고 `python build.py update`로 갱신합니다. 편집 규칙을 수정한 뒤에는 `python build.py index --as-of YYYY-MM-DD`와 `python test_catalog.py`를 실행합니다. 기존 ID와 근거는 보존하고 수정 내용은 Git 이력에 남겨 주세요.
 
 원자료에 **bangumi-data** ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), Wikidata, 미디어예술 데이터베이스, Anilogia, しょぼいカレンダー 등을 사용했습니다. 재배포 시 [출처와 변경 내역](SOURCES.md) 및 해당 고지를 함께 확인하세요.
