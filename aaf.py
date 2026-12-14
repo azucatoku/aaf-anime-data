@@ -1,4 +1,4 @@
-"""Read-only a.a.f search, article briefs and MCP stdio server."""
+"""a.a.f search, article briefs, MCP stdio server (read-only) and the two local edit commands."""
 import argparse, csv, json, re, sys, unicodedata
 from functools import lru_cache
 from build import DATA, ROOT, RAW, read, rows, dump, appearances
@@ -115,7 +115,8 @@ def article_brief(id):
                               ('genres','genres','genres'),('subgenres','genres','genres')]:
         if r[field]:
             evidence.append(dict(field=field,value=r[field],grade=r['grades'].get(grade),
-                                 urls=(r['edition']['ko_preference']['urls'] if field=='ko' and 'ko_preference' in r['edition']
+                                 urls=([r['edition']['ko_edit']] if field=='ko' and 'ko_edit' in r['edition']
+                                       else r['edition']['ko_preference']['urls'] if field=='ko' and 'ko_preference' in r['edition']
                                        else r['edition'].get('supplement',{}).get(field,{}).get('urls',src[link])),
                                  source_key=src['date'] if field=='date' else None))
     return dict(id=id,citation=f'a.a.f {id} · {RAW}/index/works/{id[3:6]}.json',
@@ -206,8 +207,20 @@ if __name__=='__main__':
     series.add_argument('id')
     for field in ['limit','offset']:series.add_argument('--'+field,type=int)
     for op in ('get','brief'):sub.add_parser(op).add_argument('id')
+    add=sub.add_parser('add',help='새 작품 한 편 추가')
+    add.add_argument('original',help='일본어 원제')
+    for field in ['date','format','link']:add.add_argument('--'+field,required=True)
+    for field in ['ko','ko-link']:add.add_argument('--'+field)
+    title=sub.add_parser('title',help='한국어 제목 고치기')
+    for field in ['id','ko']:title.add_argument(field)
+    title.add_argument('--link',required=True)
     opts=vars(parser.parse_args());cmd=opts.pop('command')
     if cmd=='mcp':serve()
+    elif cmd in ('add','title'):
+        import edit
+        sys.stdout.reconfigure(encoding='utf8');sys.stderr.reconfigure(encoding='utf8')
+        try:print(getattr(edit,cmd)(**opts)+'\n검사까지 끝났습니다. 올릴 때는 커밋하고 푸시하세요.')
+        except ValueError as exc:sys.exit('하지 못했습니다: '+str(exc))
     else:
         try:
             full=opts.pop('all',False)

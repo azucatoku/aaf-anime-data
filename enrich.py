@@ -269,11 +269,26 @@ def prepare(raw):
     apply_proposals(records)
     return records,redirects,reason,review
 
+def apply_titles(records,redirects):
+    """Titles the editor decided. They come last, so no automatic source can replace them."""
+    from edit import titles
+    for e in titles():
+        r=records.get(redirects.get(e['id'],e['id']))
+        if not r:continue
+        r['aliases']=seq(a for a in [r['ko'],*r['aliases']] if a!=e['ko'])
+        r['ko']=e['ko'];r['grades']['ko']=e['grade'];r['sources']['ko']=seq([e['link'],*r['sources']['ko']])
+        for k in ('ko_preference','ko_proposal'):r['edition'].pop(k,None)
+        if 'supplement' in r['edition']:
+            r['edition']['supplement'].pop('ko',None)
+            if not r['edition']['supplement']:del r['edition']['supplement']
+        r['edition']['ko_edit']=e['link']
+
 def enrich(raw,feed,sides,asof,known={}):
     from curation import curate
     lookup=read(RULE/'lookup.json')
     records,redirects,reason,review=prepare(raw)
     excluded,review=curate(records,redirects,reason,review,read(RULE/'curation.json'))
+    apply_titles(records,redirects)
     groups=series(records,lookup['records'],known)
     broadcast(records,lookup,feed,sides,read(RULE/'parts.json'),redirects,asof)
     return sorted(records.values(),key=lambda r:(r['year'],r['id'])),redirects,reason,review,groups,excluded

@@ -1674,7 +1674,8 @@
     "rules/names.txt": "a29e0144417614b5849841d4da59559d202a764b47ee2e63a9e8d1a63bde3684",
     "rules/parts.json": "0755d2e436a5a255c903109682cf51a56d70061dfd82afa87297871cba791cfa",
     "rules/reviewed.json": "84e09f8b09b219a387c041627d73c193006ac39a180d0c82d824bf5681be6a90",
-    "rules/source-priority.csv": "b5d96f76f988cfc725f48900bc7a39b82545f1273c025bc3fb61b997c6107b03"
+    "rules/source-priority.csv": "b5d96f76f988cfc725f48900bc7a39b82545f1273c025bc3fb61b997c6107b03",
+    "rules/titles.tsv": "b628b2c1139aaf5cfcaca92fb1918d04d16e74cfc0eff63889cba69fa64ccba5"
   },
   "since2000": 10766,
   "source_rows": 18817,

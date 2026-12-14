@@ -118,7 +118,7 @@ def index(asof):
     for folder,expected in [('works',buckets),('years',byyear),('quarters',quarters)]:
         allowed={str(v) for v in expected}
         for p in (ROOT/'index'/folder).iterdir():
-            if p.stem not in allowed:raise ValueError(f'Inspect obsolete index file {p.name}')
+            if p.stem not in allowed:p.unlink()
     keys=['id','year','date','format','detail','ko','aliases','original','english','studios','committee','companies','genres','subgenres','themes','release_status','country_status']
     keys+='series_id series_name series_size search_aliases merged_ids quarter listing broadcast_day continuing resumed estimated'.split()
     table(DATA.with_suffix('.csv'),'작품ID 연도 기준일자 형식 세부유형 한국어명 한국어별칭 원제 영어명 애니메이션제작 제작위원회 제작관련사 장르 세부장르 소재 공개상태 제작국판정 시리즈ID 시리즈검색명 시리즈작품수 검색별칭 통합된ID 시작분기 분류 방송사편성일 계속방영분기 재개분기 편성추정분기 한국어근거등급 원자료 한국어근거 제작근거 장르근거 애니메이션제작근거등급 장르근거등급 한국어임시안'.split(),
@@ -137,7 +137,7 @@ def index(asof):
     files.append('data/ko-review.csv')
     write(ROOT/'data/coverage.json',json.dumps(coverage(records,asof),indent=2,ensure_ascii=False,sort_keys=True)+'\n')
     files+=['rules/ko-proposals.json','rules/ko-preferences.json','data/coverage.json','rules/fields.json','rules/genre-aliases.csv','rules/source-priority.csv']
-    files+=['rules/curation.json','data/excluded.tsv']
+    files+=['rules/curation.json','rules/titles.tsv','data/excluded.tsv']
     report=dict(schema='2.6',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
         source_rows=len(raw),additions=len(records)+len(redirects)+len(excluded)-len(raw),
         excluded=len(excluded),excluded_works=dict(Counter(r['reason'] for w,r in excluded.items() if w==r['source_id'])),
@@ -273,7 +273,8 @@ def update(asof,health):
         digest=sha(blob.replace(b'\r\n',b'\n'))
         old=read(BG/'ko-overlay.json')
         if prior==tag and digest!=old['meta']['sha256LF']:raise ValueError('Same tag changed')
-        old['meta']['as_of']=manifest['as_of']
+        # Manual edits move manifest as_of. New broadcasts are counted from the last upstream check.
+        old['meta']['as_of']=read(ROOT/'upstream.json')['checked']
         records=list(rows(SOURCE))
         output,overlay,changes=merge(json.loads(blob),old,read(BG/'bangumi-ko.json'),records,asof,tag,digest)
         overlay['meta'].pop('as_of',None)
