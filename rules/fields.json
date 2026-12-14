@@ -524,6 +524,26 @@
     "2010-04-06"
    ]
   },
+  "AN-026dac65e32c1acf43": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/99"
+     ],
+     "value": "안녕,나의 크라머"
+    }
+   },
+   "identity": [
+    "さよなら私のクラマー",
+    2021,
+    "TVA",
+    "2021-04-04"
+   ]
+  },
   "AN-02716f511be8170bdd": {
    "fields": {
     "genres": {
@@ -573,6 +593,16 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/70"
+     ],
+     "value": "카구야 님은 고백받고 싶어? -천재들의 연애 두뇌전- 시즌2"
     }
    },
    "identity": [
@@ -741,6 +771,26 @@
     2024,
     "TVA",
     "2024-10-04"
+   ]
+  },
+  "AN-031abdcee9446b989f": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/166"
+     ],
+     "value": "우자키 양은 놀고 싶어! 더블"
+    }
+   },
+   "identity": [
+    "宇崎ちゃんは遊びたい！ω",
+    2022,
+    "TVA",
+    "2022-10-01"
    ]
   },
   "AN-032268e5270a435384": {
@@ -1412,6 +1462,26 @@
     "2012-03-19"
    ]
   },
+  "AN-0662ee0d03d5baccf4": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000365638"
+     ],
+     "value": "곶의 마요이가"
+    }
+   },
+   "identity": [
+    "岬のマヨイガ",
+    2021,
+    "극장판",
+    "2021-08-27"
+   ]
+  },
   "AN-066ce1244b35ed0ee3": {
    "fields": {
     "ko": {
@@ -1953,6 +2023,26 @@
     "2020-07-04"
    ]
   },
+  "AN-07f6bb8534d5c580b9": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001683531"
+     ],
+     "value": "나의 히어로 아카데미아 2기"
+    }
+   },
+   "identity": [
+    "僕のヒーローアカデミア 第2期",
+    2017,
+    "TVA",
+    "2017-04-01"
+   ]
+  },
   "AN-07f978d606ac65eece": {
    "fields": {
     "genres": {
@@ -2143,6 +2233,16 @@
      "value": [
       "축구"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2026-11-15"
+     ],
+     "value": "아오아시 시즌2"
     }
    },
    "identity": [
@@ -2341,6 +2441,16 @@
       "액션",
       "모험"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/E003234922"
+     ],
+     "value": "소드 아트 온라인 2기"
     }
    },
    "identity": [
@@ -2431,6 +2541,26 @@
     2014,
     "TVA",
     "2014-07-14"
+   ]
+  },
+  "AN-0a5710a71856617efe": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000244638"
+     ],
+     "value": "원피스 극장판6기: 오마츠리 남작과 비밀의 섬"
+    }
+   },
+   "identity": [
+    "ONE PIECE -オマツリ男爵と秘密の島-",
+    2005,
+    "극장판",
+    "2005-03-05"
    ]
   },
   "AN-0a764f440ffd1224be": {
@@ -3026,6 +3156,16 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001729186"
+     ],
+     "value": "모브사이코100 시즌3"
     }
    },
    "identity": [
@@ -3589,6 +3729,16 @@
       "액션",
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001491678"
+     ],
+     "value": "원펀맨 시즌2"
     }
    },
    "identity": [
@@ -4009,6 +4159,16 @@
      "value": [
       "로맨스"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2026-08-09"
+     ],
+     "value": "′널 사랑할 생각은 없어′라던 차기 공작님이 어째선지 제게 푹 빠졌어요"
     }
    },
    "identity": [
@@ -4374,6 +4534,26 @@
     "2024-01-06"
    ]
   },
+  "AN-10c7de41a47e9c715c": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://watcha.com/ko/contents/tPVwZ9e"
+     ],
+     "value": "나츠메 우인장: 언젠가 눈오는 날에"
+    }
+   },
+   "identity": [
+    "夏目友人帳 いつかゆきのひに",
+    2014,
+    "OVA",
+    "2014-02-06"
+   ]
+  },
   "AN-10cbe4a1ca3e447ced": {
    "fields": {
     "studios": {
@@ -4656,6 +4836,16 @@
      "value": [
       "액션"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001683046"
+     ],
+     "value": "나의 히어로 아카데미아 3기"
     }
    },
    "identity": [
@@ -5002,6 +5192,26 @@
     2004,
     "TVA",
     "2004-10-09"
+   ]
+  },
+  "AN-1333672cbe0db85df2": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001274566"
+     ],
+     "value": "Re:제로부터 시작하는 이세계 생활 2기"
+    }
+   },
+   "identity": [
+    "Re:ゼロから始める異世界生活2nd season",
+    2020,
+    "TVA",
+    "2020-07-08"
    ]
   },
   "AN-133c340284f3278dc7": {
@@ -5712,6 +5922,26 @@
     "2016-01-11"
    ]
   },
+  "AN-16929e8853bd5f4292": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/930"
+     ],
+     "value": "못 미더운 악녀입니다만"
+    }
+   },
+   "identity": [
+    "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～",
+    2026,
+    "TVA",
+    "2026-07-12"
+   ]
+  },
   "AN-16af80eb2fe005ca35": {
    "fields": {
     "studios": {
@@ -5838,6 +6068,26 @@
     2011,
     "TVA",
     "2011-04-11"
+   ]
+  },
+  "AN-1722a3d92c538a194a": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/51"
+     ],
+     "value": "불쾌한 모노노케안 속"
+    }
+   },
+   "identity": [
+    "不機嫌なモノノケ庵 續",
+    2019,
+    "TVA",
+    "2019-01-06"
    ]
   },
   "AN-17753b4ba69b3ecf56": {
@@ -6007,6 +6257,66 @@
     2023,
     "TVA",
     "2023-04-11"
+   ]
+  },
+  "AN-180bcdd5e9230c574f": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/113"
+     ],
+     "value": "좀비 랜드 사가 리벤지"
+    }
+   },
+   "identity": [
+    "ゾンビランドサガリベンジ",
+    2021,
+    "TVA",
+    "2021-04-08"
+   ]
+  },
+  "AN-181b2da12430bacc1a": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001773988"
+     ],
+     "value": "방패 용사 성공담 Season4"
+    }
+   },
+   "identity": [
+    "盾の勇者の成り上がり Season4",
+    2025,
+    "TVA",
+    "2025-07-09"
+   ]
+  },
+  "AN-18207ce916603326b6": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001490878"
+     ],
+     "value": "나츠메 우인장 5기"
+    }
+   },
+   "identity": [
+    "夏目友人帳 伍",
+    2016,
+    "TVA",
+    "2016-10-05"
    ]
   },
   "AN-18208b856a4fae8996": {
@@ -6470,6 +6780,26 @@
     "2001-01-08"
    ]
   },
+  "AN-19b490143c6bcb3625": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P000440144"
+     ],
+     "value": "오버로드 2기"
+    }
+   },
+   "identity": [
+    "オーバーロードⅡ",
+    2018,
+    "TVA",
+    "2018-01-10"
+   ]
+  },
   "AN-19cb3afba94b800559": {
    "fields": {
     "ko": {
@@ -6547,6 +6877,16 @@
      "value": [
       "판타지"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/950"
+     ],
+     "value": "사사키와 피짱2"
     }
    },
    "identity": [
@@ -7122,6 +7462,16 @@
       "미스터리"
      ]
     },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P000142721"
+     ],
+     "value": "흑집사 Book of Circus"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -7266,6 +7616,26 @@
     2024,
     "ONA",
     "2024-01-21"
+   ]
+  },
+  "AN-1d00ca57838aabb756": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/143"
+     ],
+     "value": "데아이몬: 화과자 이야기"
+    }
+   },
+   "identity": [
+    "であいもん",
+    2022,
+    "TVA",
+    "2022-04-06"
    ]
   },
   "AN-1d05345bec681be5cb": {
@@ -7562,6 +7932,26 @@
     2019,
     "TVA",
     "2019-04-28"
+   ]
+  },
+  "AN-1dd90ff7ee044a82c8": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001305042"
+     ],
+     "value": "메이저 2기"
+    }
+   },
+   "identity": [
+    "メジャー2",
+    2005,
+    "TVA",
+    "2005-12-10"
    ]
   },
   "AN-1e01b1a6420ee3b0d3": {
@@ -7890,6 +8280,26 @@
     "2025-04-30"
    ]
   },
+  "AN-1ef841579485a5ab67": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001762365"
+     ],
+     "value": "Re:제로부터 시작하는 이세계 생활 3기"
+    }
+   },
+   "identity": [
+    "Re:ゼロから始める異世界生活3rd season",
+    2024,
+    "TVA",
+    "2024-10-02"
+   ]
+  },
   "AN-1f24e1e1a9ba8cc9d1": {
    "fields": {
     "ko": {
@@ -8019,6 +8429,26 @@
     2008,
     "극장판",
     "2008-10-18"
+   ]
+  },
+  "AN-1f8745533f069928e3": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001784849"
+     ],
+     "value": "기븐 OAD 2"
+    }
+   },
+   "identity": [
+    "ギヴン OAD",
+    2025,
+    "OVA",
+    "2025-10-01"
    ]
   },
   "AN-1f910e047a81091af7": {
@@ -8240,6 +8670,26 @@
     2017,
     "극장판",
     "2017-07-16"
+   ]
+  },
+  "AN-205a3b32b372adaafb": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001666056"
+     ],
+     "value": "던전에서 만남을 추구하면 안 되는 걸까 3 OVA"
+    }
+   },
+   "identity": [
+    "ダンジョンに出会いを求めるのは間違っているだろうかⅢ OVA",
+    2021,
+    "OVA",
+    "2021-04-28"
    ]
   },
   "AN-207fd0e90cca8c8d42": {
@@ -8517,6 +8967,26 @@
     "2009-04-12"
    ]
   },
+  "AN-21d0a6c2009edafc2c": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/881"
+     ],
+     "value": "귀족 전생 -축복받은 태생으로 최강의 힘을 손에 넣다-"
+    }
+   },
+   "identity": [
+    "貴族転生 ～恵まれた生まれから最強の力を得る～",
+    2026,
+    "TVA",
+    "2026-01-05"
+   ]
+  },
   "AN-21fef4b84982194c04": {
    "fields": {
     "studios": {
@@ -8640,6 +9110,26 @@
     "2026-07-03"
    ]
   },
+  "AN-2227e678b6a6e954a3": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/E003853377"
+     ],
+     "value": "너에게 닿기를 2"
+    }
+   },
+   "identity": [
+    "君に届け 第2期",
+    2011,
+    "TVA",
+    "2011-01-12"
+   ]
+  },
   "AN-22323184c6989fadc5": {
    "fields": {
     "ko": {
@@ -8742,6 +9232,26 @@
     "2024-01-03"
    ]
   },
+  "AN-22813d45bd4d90b89e": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001250744"
+     ],
+     "value": "신 테니스의 왕자 OVA : vs Genius 10"
+    }
+   },
+   "identity": [
+    "新テニスの王子様 OVA vs Genius10",
+    2014,
+    "OVA",
+    "2014-10-30"
+   ]
+  },
   "AN-229d85f6fc659bd457": {
    "fields": {
     "studios": {
@@ -8788,6 +9298,26 @@
     2018,
     "TVA",
     "2018-10-06"
+   ]
+  },
+  "AN-22dfe4c1e10f99ff6c": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.netflix.com/kr/title/81263946"
+     ],
+     "value": "일곱 개의 대죄: 빛에 저주받은 자들"
+    }
+   },
+   "identity": [
+    "劇場版 七つの大罪 光に呪われし者たち",
+    2021,
+    "극장판",
+    "2021-07-02"
    ]
   },
   "AN-2348ff929eb4e881ac": {
@@ -8938,6 +9468,16 @@
      "value": [
       "액션"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001701050"
+     ],
+     "value": "나의 히어로 아카데미아 5기"
     }
    },
    "identity": [
@@ -9585,6 +10125,16 @@
   },
   "AN-26750189b53c755454": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/E003723974"
+     ],
+     "value": "모브사이코100 OVA"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -9740,6 +10290,26 @@
     2016,
     "TVA",
     "2016-10-04"
+   ]
+  },
+  "AN-26e83971fafac527db": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/121"
+     ],
+     "value": "진정한 동료가 아니라고 용사 파티에서 쫓겨났기 때문에,변경에서 슬로우 라이프 하기로 했습니다"
+    }
+   },
+   "identity": [
+    "真の仲間じゃないと勇者のパーティーを追い出されたので、辺境でスローライフすることにしました 第1期",
+    2021,
+    "TVA",
+    "2021-10-06"
    ]
   },
   "AN-26fae0691a1c797be0": {
@@ -10087,6 +10657,46 @@
     "2024-02-23"
    ]
   },
+  "AN-28494a68d1c5e5a030": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/130"
+     ],
+     "value": "사사키와 미야노"
+    }
+   },
+   "identity": [
+    "佐々木と宮野",
+    2022,
+    "TVA",
+    "2022-01-10"
+   ]
+  },
+  "AN-285abd2517590c9bc9": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2023-05-14"
+     ],
+     "value": "Dr.STONE 3기"
+    }
+   },
+   "identity": [
+    "Dr.STONE NEW WORLD",
+    2023,
+    "TVA",
+    "2023-04-06"
+   ]
+  },
   "AN-286a12a0e49295ecc2": {
    "fields": {
     "genres": {
@@ -10134,6 +10744,106 @@
     2008,
     "TVA",
     "2008-04-05"
+   ]
+  },
+  "AN-28921df8d4f193099b": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.anionetv.com/schedule/weekly/?n=2024-05-12"
+     ],
+     "value": "다녀왔어, 어서 와"
+    }
+   },
+   "identity": [
+    "ただいま、おかえり",
+    2024,
+    "TVA",
+    "2024-04-09"
+   ]
+  },
+  "AN-2896c08c45061423f2": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/161"
+     ],
+     "value": "농민 관련 스킬만 올렸는데 어째서인지 강해졌다."
+    }
+   },
+   "identity": [
+    "農民関連のスキルばっか上げてたら何故か強くなった。",
+    2022,
+    "TVA",
+    "2022-10-01"
+   ]
+  },
+  "AN-28a09d51f944cf2987": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/748"
+     ],
+     "value": "바이바이, 어스2"
+    }
+   },
+   "identity": [
+    "ばいばい、アース 第2期",
+    2025,
+    "TVA",
+    "2025-04-04"
+   ]
+  },
+  "AN-28cd483e807e78824c": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001776432"
+     ],
+     "value": "정글은 언제나 맑음 뒤 흐림 파이널"
+    }
+   },
+   "identity": [
+    "ジャングルはいつもハレのちグゥFINAL",
+    2003,
+    "OVA",
+    "2003-12-22"
+   ]
+  },
+  "AN-28d8a9f28881ff71ac": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/49"
+     ],
+     "value": "나에게 천사가 내려왔다!"
+    }
+   },
+   "identity": [
+    "私に天使が舞い降りた!",
+    2019,
+    "TVA",
+    "2019-01-08"
    ]
   },
   "AN-28ebf6331f2793a070": {
@@ -10191,6 +10901,26 @@
     2021,
     "TVA",
     "2021-10-09"
+   ]
+  },
+  "AN-28fde2a31fd57c514e": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/68"
+     ],
+     "value": "이종족 리뷰어스"
+    }
+   },
+   "identity": [
+    "異種族レビュアーズ",
+    2020,
+    "TVA",
+    "2020-01-11"
    ]
   },
   "AN-290668cca9c66ba803": {
@@ -10271,6 +11001,46 @@
     "2021-01-01"
    ]
   },
+  "AN-29544812f3d45fffcc": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/645"
+     ],
+     "value": "신은 유희에 굶주려 있다."
+    }
+   },
+   "identity": [
+    "神は遊戯に飢えている。",
+    2024,
+    "TVA",
+    "2024-04-01"
+   ]
+  },
+  "AN-296678f65bf8895d90": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001790584"
+     ],
+     "value": "골든 카무이 2기"
+    }
+   },
+   "identity": [
+    "ゴールデンカムイ(第二期)",
+    2018,
+    "TVA",
+    "2018-10-08"
+   ]
+  },
   "AN-2982086a9adea68a17": {
    "fields": {
     "genres": {
@@ -10291,6 +11061,16 @@
       "시대극",
       "스릴러"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2025-11-09"
+     ],
+     "value": "3학년 Z반 긴파치 선생"
     },
     "studios": {
      "grade": "C",
@@ -10350,6 +11130,16 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/100"
+     ],
+     "value": "궁극 진화한 풀다이브RPG가 현실보다도 망겜이라면"
     }
    },
    "identity": [
@@ -10407,6 +11197,26 @@
     "2014-12-31"
    ]
   },
+  "AN-29d97e9c3cae0aa081": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/63"
+     ],
+     "value": "치하야후루 3"
+    }
+   },
+   "identity": [
+    "ちはやふる３",
+    2019,
+    "TVA",
+    "2019-10-22"
+   ]
+  },
   "AN-29e2dd25adcaf11724": {
    "fields": {
     "genres": {
@@ -10432,6 +11242,66 @@
     2026,
     "TVA",
     "2026-07-25"
+   ]
+  },
+  "AN-2a02ed6a31adacffc3": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/927"
+     ],
+     "value": "여성향 게임 세계는 모브에게 가혹한 세계입니다2"
+    }
+   },
+   "identity": [
+    "乙女ゲー世界はモブに厳しい世界です2",
+    2026,
+    "TVA",
+    "2026-07-08"
+   ]
+  },
+  "AN-2a0d39292b8f7817b8": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/796"
+     ],
+     "value": "내가 연인이 될 수 있을 리 없잖아, 무리무리! (※무리가 아니었다?!)"
+    }
+   },
+   "identity": [
+    "わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）",
+    2025,
+    "TVA",
+    "2025-07-08"
+   ]
+  },
+  "AN-2a1a7de05636ce6b23": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2024-02-11"
+     ],
+     "value": "시끌별 녀석들 2기"
+    }
+   },
+   "identity": [
+    "うる星やつら(2022)第2期",
+    2024,
+    "TVA",
+    "2024-01-12"
    ]
   },
   "AN-2a20015bc93672113b": {
@@ -11169,6 +12039,16 @@
   },
   "AN-2ba9e12ef9d608921e": {
    "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2025-11-09"
+     ],
+     "value": "서번트X서비스"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -11310,6 +12190,16 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/52"
+     ],
+     "value": "카구야 님은 고백받고 싶어 -천재들의 연애 두뇌전-"
     },
     "studios": {
      "grade": "C",
@@ -11851,6 +12741,26 @@
     "2012-04-07"
    ]
   },
+  "AN-2e22d426477abd9d23": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.netflix.com/kr/title/81001990"
+     ],
+     "value": "브라이트: 무사의 혼"
+    }
+   },
+   "identity": [
+    "Bright: Samurai Soul",
+    2021,
+    "ONA",
+    "2021-10-12"
+   ]
+  },
   "AN-2e33f064f70240910c": {
    "fields": {
     "genres": {
@@ -11867,6 +12777,16 @@
       "액션",
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001627495"
+     ],
+     "value": "흑집사"
     }
    },
    "identity": [
@@ -12766,6 +13686,16 @@
       "코미디",
       "학원"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001777787"
+     ],
+     "value": "이세계 콰르텟 3"
     }
    },
    "identity": [
@@ -12773,6 +13703,26 @@
     2025,
     "TVA",
     "2025-10-13"
+   ]
+  },
+  "AN-311a95b19fd1fe9043": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2023-02-12"
+     ],
+     "value": "겁쟁이 페달 LIMIT BREAK"
+    }
+   },
+   "identity": [
+    "弱虫ペダル LIMIT BREAK",
+    2022,
+    "TVA",
+    "2022-10-09"
    ]
   },
   "AN-3149e4401d696d3165": {
@@ -13052,6 +14002,26 @@
     "2023-06-23"
    ]
   },
+  "AN-31e38e03a38a59056f": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2023-11-12"
+     ],
+     "value": "도그 시그널"
+    }
+   },
+   "identity": [
+    "DOG SIGNAL",
+    2023,
+    "TVA",
+    "2023-10-22"
+   ]
+  },
   "AN-31ef19be0a9d3e8062": {
    "fields": {
     "studios": {
@@ -13280,8 +14250,38 @@
     "2026-01-11"
    ]
   },
+  "AN-32e7e8a65476068dc3": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2026-02-15"
+     ],
+     "value": "DARK MOON: 달의 제단"
+    }
+   },
+   "identity": [
+    "黒の月: 月の祭壇",
+    2026,
+    "TVA",
+    "2026-01-10"
+   ]
+  },
   "AN-33087fb06fae322d79": {
    "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/164"
+     ],
+     "value": "살생님 Q!"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -13300,6 +14300,46 @@
     2016,
     "ONA",
     "2016-12-23"
+   ]
+  },
+  "AN-3338ade276d370d9c8": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/849"
+     ],
+     "value": "카쿠리요의 여관밥2"
+    }
+   },
+   "identity": [
+    "かくりよの宿飯 弐",
+    2025,
+    "TVA",
+    "2025-10-02"
+   ]
+  },
+  "AN-3366afd5ed267f2126": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/131"
+     ],
+     "value": "살애"
+    }
+   },
+   "identity": [
+    "殺し愛",
+    2022,
+    "TVA",
+    "2022-01-13"
    ]
   },
   "AN-338cd63e4a71df39e1": {
@@ -13467,6 +14507,16 @@
       "드라마",
       "서스펜스"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001751367"
+     ],
+     "value": "어서 오세요 실력지상주의 교실에 3rd Season"
     }
    },
    "identity": [
@@ -13766,6 +14816,26 @@
     1997,
     "OVA",
     "1997-01-29"
+   ]
+  },
+  "AN-352270fa216de23410": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000371850"
+     ],
+     "value": "극장판 겁쟁이 페달"
+    }
+   },
+   "identity": [
+    "劇 場 版 弱虫ペダル",
+    2015,
+    "극장판",
+    "2015-08-28"
    ]
   },
   "AN-354404ddcf9d25d078": {
@@ -14529,6 +15599,16 @@
       "드라마",
       "서스펜스"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001625275"
+     ],
+     "value": "어서 오세요 실력지상주의 교실에 2nd Season"
     }
    },
    "identity": [
@@ -14689,6 +15769,16 @@
   },
   "AN-3877df3514766edad3": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://tv.apple.com/kr/show/%E1%84%89%E1%85%A2%E1%86%AB%E1%84%83%E1%85%B3-%E1%84%85%E1%85%A2%E1%86%AB%E1%84%83%E1%85%B3-%E1%84%89%E1%85%B5%E1%84%85%E1%85%B5%E1%84%8C%E1%85%B3/umc.cmc.nr5algsukbctsai8ecfgpadz"
+     ],
+     "value": "샌드 랜드: 시리즈"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -14798,6 +15888,26 @@
     2019,
     "TVA",
     "2019-10-05"
+   ]
+  },
+  "AN-38b7631ceb4791f948": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/40"
+     ],
+     "value": "도쿄 구울 :re"
+    }
+   },
+   "identity": [
+    "東京喰種:re",
+    2018,
+    "TVA",
+    "2018-04-03"
    ]
   },
   "AN-38d9cc22461bc448a8": {
@@ -15240,6 +16350,26 @@
     "2001-07-04"
    ]
   },
+  "AN-3a93a93a792d9663fa": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000364751"
+     ],
+     "value": "해변의 에트랑제"
+    }
+   },
+   "identity": [
+    "海辺のエトランゼ",
+    2020,
+    "극장판",
+    "2020-09-11"
+   ]
+  },
   "AN-3ac1a11164e6c5de33": {
    "fields": {
     "genres": {
@@ -15355,6 +16485,26 @@
     2021,
     "TVA",
     "2021-01-13"
+   ]
+  },
+  "AN-3b4de31c87d422a40b": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001757055"
+     ],
+     "value": "판도라 하츠"
+    }
+   },
+   "identity": [
+    "PandoraHearts",
+    2009,
+    "TVA",
+    "2009-04-03"
    ]
   },
   "AN-3b5f03b358145a3298": {
@@ -15546,6 +16696,26 @@
     "2017-10-29"
    ]
   },
+  "AN-3bdaeb587cba648cdd": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.netflix.com/kr/title/81002441"
+     ],
+     "value": "철권: 블러드라인"
+    }
+   },
+   "identity": [
+    "TEKKEN BLOODLINE",
+    2022,
+    "ONA",
+    "2022-08-25"
+   ]
+  },
   "AN-3bdd4e7b1326ef9948": {
    "fields": {
     "studios": {
@@ -15611,6 +16781,26 @@
     2005,
     "TVA",
     "2005-10-08"
+   ]
+  },
+  "AN-3c0b1561d537d50c3b": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000380315"
+     ],
+     "value": "겁쟁이페달 스페어바이크"
+    }
+   },
+   "identity": [
+    "弱虫ペダル SPARE BIKE",
+    2016,
+    "극장판",
+    "2016-09-09"
    ]
   },
   "AN-3c1d3a191a9ea713c2": {
@@ -15788,6 +16978,26 @@
     "2024-07-06"
    ]
   },
+  "AN-3cc82ce0966af821b0": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P000349997"
+     ],
+     "value": "코바야시네 메이드래곤"
+    }
+   },
+   "identity": [
+    "小林さんちのメイドラゴン 第1期",
+    2017,
+    "TVA",
+    "2017-01-12"
+   ]
+  },
   "AN-3ccac61cb1434427f4": {
    "fields": {
     "genres": {
@@ -15892,6 +17102,26 @@
     2000,
     "TVA",
     "2000-04-20"
+   ]
+  },
+  "AN-3cfb580280e83e9513": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000369199"
+     ],
+     "value": "극장판 세계 제일의 첫사랑 - 요코자와 타카후미의 경우"
+    }
+   },
+   "identity": [
+    "劇場版 世界一初恋 ～横澤隆史の場合～",
+    2014,
+    "극장판",
+    "2014-03-15"
    ]
   },
   "AN-3d01df66757c73f805": {
@@ -16540,6 +17770,26 @@
     "2007-07-27"
    ]
   },
+  "AN-3f5775f9bff7b1836c": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.primevideo.com/-/ko/detail/0JHJJJYBCOBY4LZFYHGU6JJDWX"
+     ],
+     "value": "루팡 3세 VS 캣츠 아이"
+    }
+   },
+   "identity": [
+    "ルパン三世VSキャッツ・アイ",
+    2023,
+    "ONA",
+    "2023-01-27"
+   ]
+  },
   "AN-3f5d6badee055a3cbd": {
    "fields": {
     "studios": {
@@ -16691,6 +17941,16 @@
      "value": [
       "SF"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001690943"
+     ],
+     "value": "어떤 과학의 초전자포 S"
     }
    },
    "identity": [
@@ -16768,6 +18028,46 @@
     "2008-10-17"
    ]
   },
+  "AN-402e245f8ae784411a": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/842"
+     ],
+     "value": "결혼반지 이야기2"
+    }
+   },
+   "identity": [
+    "結婚指輪物語 第2期",
+    2025,
+    "TVA",
+    "2025-10-04"
+   ]
+  },
+  "AN-402f82b7072bd876b2": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/947"
+     ],
+     "value": "전생 귀족, 감정 스킬로 성공하다3"
+    }
+   },
+   "identity": [
+    "転生貴族、鑑定スキルで成り上がる(第3期)",
+    2026,
+    "TVA",
+    "2026-09-27"
+   ]
+  },
   "AN-4031d7127ce0ae6085": {
    "fields": {
     "studios": {
@@ -16806,6 +18106,16 @@
      "value": [
       "액션"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2026-02-15"
+     ],
+     "value": "비질랜티 -나의 히어로 아카데미아 ILLEGALS- 2기"
     }
    },
    "identity": [
@@ -17006,6 +18316,26 @@
     "2011-01-11"
    ]
   },
+  "AN-40fe63ca748a0eb06d": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/951"
+     ],
+     "value": "수왕무신 댄디바인"
+    }
+   },
+   "identity": [
+    "獣王武神ダンデヴァイン",
+    2026,
+    "TVA",
+    "2026-10-08"
+   ]
+  },
   "AN-4120c5702bb25f909a": {
    "fields": {
     "genres": {
@@ -17157,6 +18487,26 @@
     "2024-07-19"
    ]
   },
+  "AN-4207424154858a5019": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/790"
+     ],
+     "value": "강해져서 뉴 사가"
+    }
+   },
+   "identity": [
+    "強くてニューサーガ",
+    2025,
+    "TVA",
+    "2025-07-03"
+   ]
+  },
   "AN-421dbf43a44834ed9e": {
    "fields": {
     "studios": {
@@ -17203,6 +18553,26 @@
     "2005-04-05"
    ]
   },
+  "AN-42a0cc86008c4abe86": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/48"
+     ],
+     "value": "벨제붑 아가씨의 뜻대로"
+    }
+   },
+   "identity": [
+    "ベルゼブブ嬢のお気に召すまま。",
+    2018,
+    "TVA",
+    "2018-10-11"
+   ]
+  },
   "AN-42bb73705e84c6a026": {
    "fields": {
     "ko": {
@@ -17222,6 +18592,26 @@
     2023,
     "TVA",
     "2023-07-12"
+   ]
+  },
+  "AN-42c2ea7be1ce9aafea": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001516126"
+     ],
+     "value": "겁쟁이 페달 3기"
+    }
+   },
+   "identity": [
+    "弱虫ペダル NEW GENERATION",
+    2017,
+    "TVA",
+    "2017-01-10"
    ]
   },
   "AN-42cbdbd81bf898fcfc": {
@@ -17245,6 +18635,26 @@
     1989,
     "TVA",
     "1989-04-15"
+   ]
+  },
+  "AN-42d100d172357c24e0": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.anionetv.com/schedule/weekly/?n=2026-05-10"
+     ],
+     "value": "로젠 메이든 트로이멘트"
+    }
+   },
+   "identity": [
+    "ローゼンメイデン トロイメント",
+    2005,
+    "TVA",
+    "2005-10-21"
    ]
   },
   "AN-42e06744713e41b62f": {
@@ -18043,6 +19453,26 @@
     "2014-04-08"
    ]
   },
+  "AN-4629a8c98d7c03c84f": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/94"
+     ],
+     "value": "일하는 세포!! 시즌2"
+    }
+   },
+   "identity": [
+    "はたらく細胞!!",
+    2021,
+    "TVA",
+    "2021-01-09"
+   ]
+  },
   "AN-4634fa84c8d95e0046": {
    "fields": {
     "genres": {
@@ -18129,6 +19559,26 @@
     2026,
     "TVA",
     "2026-01-09"
+   ]
+  },
+  "AN-46acd77b22f99e7bf1": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/115"
+     ],
+     "value": "변경의 팔라딘"
+    }
+   },
+   "identity": [
+    "最果てのパラディン 第1期",
+    2021,
+    "TVA",
+    "2021-10-09"
    ]
   },
   "AN-46adae9dab9f8506b6": {
@@ -18275,6 +19725,26 @@
     "2008-07-07"
    ]
   },
+  "AN-47259c9c626f894e9a": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2025-08-10"
+     ],
+     "value": "가라오케 가자!"
+    }
+   },
+   "identity": [
+    "カラオケ行こ!",
+    2025,
+    "TVA",
+    "2025-07-24"
+   ]
+  },
   "AN-473efcebdf3306a1c6": {
    "fields": {
     "genres": {
@@ -18409,6 +19879,26 @@
     "2016-04-06"
    ]
   },
+  "AN-47efee46ab86912072": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/9"
+     ],
+     "value": "하이큐!!"
+    }
+   },
+   "identity": [
+    "ハイキュー!! 第1期",
+    2014,
+    "TVA",
+    "2014-04-06"
+   ]
+  },
   "AN-47f6f777690380e904": {
    "fields": {
     "ko": {
@@ -18489,6 +19979,26 @@
     2009,
     "TVA",
     "2009-01-10"
+   ]
+  },
+  "AN-481bd6eff36570bf4c": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P000438441"
+     ],
+     "value": "마법사의 신부 : 별을 기다리는 이"
+    }
+   },
+   "identity": [
+    "魔法使いの嫁 星待つひと",
+    2016,
+    "OVA",
+    "2016-09-11"
    ]
   },
   "AN-483320e4ed4ab1f1d1": {
@@ -18676,6 +20186,16 @@
      "value": [
       "로맨스"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2025-02-09"
+     ],
+     "value": "어차피, 사랑하고 만다."
     }
    },
    "identity": [
@@ -18683,6 +20203,46 @@
     2025,
     "TVA",
     "2025-01-10"
+   ]
+  },
+  "AN-49673eaf91704625f1": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000379235"
+     ],
+     "value": "하이큐!! 특집! 봄철 배구에 건 청춘"
+    }
+   },
+   "identity": [
+    "ハイキュー!! 特集！春高バレーに賭けた青春",
+    2017,
+    "OVA",
+    "2017-08-05"
+   ]
+  },
+  "AN-4987a3ddc225c21d8a": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000058264"
+     ],
+     "value": "극장판 테니스의 왕자: 2인의 사무라이"
+    }
+   },
+   "identity": [
+    "劇場版 テニスの王子様 二人のサムライThe First Game",
+    2005,
+    "극장판",
+    "2005-01-29"
    ]
   },
   "AN-49a3d76901103c5a5a": {
@@ -18828,6 +20388,26 @@
     "2004-11-20"
    ]
   },
+  "AN-4aae9b293aa5283204": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000376391"
+     ],
+     "value": "쿠로코의 농구 윈터컵 총집편 - 문의 저편"
+    }
+   },
+   "identity": [
+    "黒子のバスケ ウインターカップ総集編 扉の向こう",
+    2016,
+    "극장판",
+    "2016-12-03"
+   ]
+  },
   "AN-4ab284f11bc8cd1563": {
    "fields": {
     "genres": {
@@ -18852,6 +20432,16 @@
   },
   "AN-4abfd7a4260c862fbe": {
    "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/647"
+     ],
+     "value": "망각 배터리"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -19788,6 +21378,26 @@
     "2018-04-01"
    ]
   },
+  "AN-4d7365587bcdb92c11": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/56"
+     ],
+     "value": "마왕님,리트라이!"
+    }
+   },
+   "identity": [
+    "魔王様、リトライ!",
+    2019,
+    "TVA",
+    "2019-07-04"
+   ]
+  },
   "AN-4d751beddfd8647987": {
    "fields": {
     "genres": {
@@ -19913,6 +21523,16 @@
       "모험"
      ]
     },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P000677340"
+     ],
+     "value": "소드 아트 온라인 앨리시제이션"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -19994,6 +21614,16 @@
   },
   "AN-4de90e7a10411c19f3": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.disneyplus.com/ko-kr/browse/entity-52e7dbe7-b28a-428a-963e-acfaa81b4ba6"
+     ],
+     "value": "불릿/불릿"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -20048,6 +21678,26 @@
     2026,
     "TVA",
     "2026-04-02"
+   ]
+  },
+  "AN-4e00699a0e0f40234c": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000371735"
+     ],
+     "value": "소드아트 온라인 오디널 스케일"
+    }
+   },
+   "identity": [
+    "劇場版 ソードアート・オンライン SWORD ART ONLINE-オーディナル・スケール-",
+    2017,
+    "극장판",
+    "2017-02-18"
    ]
   },
   "AN-4e348370c02df68fee": {
@@ -20169,6 +21819,26 @@
     2008,
     "TVA",
     "2008-04-13"
+   ]
+  },
+  "AN-4ee7d1c26c3db5a608": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/201"
+     ],
+     "value": "모험가가 되고 싶다며 도시로 떠났던 딸이 S랭크가 되었다"
+    }
+   },
+   "identity": [
+    "冒険者になりたいと都に出て行った娘がSランクになってた",
+    2023,
+    "TVA",
+    "2023-09-28"
    ]
   },
   "AN-4eedddf112ba4d954b": {
@@ -20333,6 +22003,26 @@
     2022,
     "ONA",
     "2022-10-16"
+   ]
+  },
+  "AN-4f4bd6f308e42aff75": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/138"
+     ],
+     "value": "여성향 게임 세계는 모브에게 가혹한 세계입니다"
+    }
+   },
+   "identity": [
+    "乙女ゲー世界はモブに厳しい世界です",
+    2022,
+    "TVA",
+    "2022-04-03"
    ]
   },
   "AN-4f7e15fd60fa66759a": {
@@ -20768,6 +22458,26 @@
     "2015-10-05"
    ]
   },
+  "AN-5125223963d7a215d4": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2024-11-10"
+     ],
+     "value": "정령환상기 2기"
+    }
+   },
+   "identity": [
+    "精霊幻想記 第2期",
+    2024,
+    "TVA",
+    "2024-10-08"
+   ]
+  },
   "AN-512dd1541ae503aea1": {
    "fields": {
     "genres": {
@@ -20844,6 +22554,16 @@
   },
   "AN-517bfd04a979a10516": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.netflix.com/kr/title/81498882"
+     ],
+     "value": "프리즘 윤무곡"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -21190,6 +22910,26 @@
     "2019-07-02"
    ]
   },
+  "AN-52cbec65e3d4c7fdda": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2024-08-11"
+     ],
+     "value": "델리코스 너서리"
+    }
+   },
+   "identity": [
+    "デリコズ・ナーサリー",
+    2024,
+    "TVA",
+    "2024-08-08"
+   ]
+  },
   "AN-52d4964a49b5813b90": {
    "fields": {
     "studios": {
@@ -21232,6 +22972,26 @@
     2019,
     "TVA",
     "2019-04-10"
+   ]
+  },
+  "AN-53090a9af1f1cf7235": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001782761"
+     ],
+     "value": "나츠메 우인장 OVA: 야옹 선생과 첫 심부름"
+    }
+   },
+   "identity": [
+    "夏目友人帳 ニャンコ先生とはじめてのおつかい",
+    2013,
+    "OVA",
+    "2013-12-16"
    ]
   },
   "AN-5309870552289cd7c0": {
@@ -21429,6 +23189,16 @@
   },
   "AN-538588be0980c27160": {
    "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/170"
+     ],
+     "value": "유나이트업!"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -21899,6 +23669,26 @@
     2022,
     "TVA",
     "2022-01-11"
+   ]
+  },
+  "AN-5612ac8c856468d41c": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/864"
+     ],
+     "value": "이 멋진 세계에 축복을!3 OVA"
+    }
+   },
+   "identity": [
+    "この素晴らしい世界に祝福を！3 ―BONUS STAGE―",
+    2025,
+    "OVA",
+    "2025-03-14"
    ]
   },
   "AN-5625ffd71a98ab5862": {
@@ -22469,6 +24259,26 @@
     "2019-04-08"
    ]
   },
+  "AN-584fada11b2500ba14": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001489517"
+     ],
+     "value": "나츠메 우인장 4기"
+    }
+   },
+   "identity": [
+    "夏目友人帳 肆",
+    2012,
+    "TVA",
+    "2012-01-03"
+   ]
+  },
   "AN-5889cd599570abd8ad": {
    "fields": {
     "ko": {
@@ -22488,6 +24298,26 @@
     2024,
     "TVA",
     "2024-01-09"
+   ]
+  },
+  "AN-58d687c8aabb1cb2db": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/46"
+     ],
+     "value": "좀비 랜드 사가"
+    }
+   },
+   "identity": [
+    "ゾンビランドサガ 第1期",
+    2018,
+    "TVA",
+    "2018-10-05"
    ]
   },
   "AN-594ef833ddd043710e": {
@@ -22615,6 +24445,66 @@
     2006,
     "TVA",
     "2006-01-09"
+   ]
+  },
+  "AN-5a141e46eed617fde2": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/133"
+     ],
+     "value": "종말의 하렘"
+    }
+   },
+   "identity": [
+    "終末のハーレム",
+    2021,
+    "TVA",
+    "2021-10-08"
+   ]
+  },
+  "AN-5a376a6bb8c0c01660": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001465553"
+     ],
+     "value": "후르츠 바스켓 더 파이널"
+    }
+   },
+   "identity": [
+    "フルーツバスケット The Final",
+    2021,
+    "TVA",
+    "2021-04-06"
+   ]
+  },
+  "AN-5a5e507eaab8a79393": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001785213"
+     ],
+     "value": "Re:제로부터 시작하는 이세계 생활 4기"
+    }
+   },
+   "identity": [
+    "Re:ゼロから始める異世界生活4th season",
+    2026,
+    "TVA",
+    "2026-04-08"
    ]
   },
   "AN-5a5ffacdfeb0c2240a": {
@@ -23172,6 +25062,26 @@
     "2018-07-10"
    ]
   },
+  "AN-5c9c29e852528cf38d": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/98"
+     ],
+     "value": "이세계 마왕과 소환 소녀의 노예 마술 Ω"
+    }
+   },
+   "identity": [
+    "異世界魔王と召喚少女の奴隷魔術Ω",
+    2021,
+    "TVA",
+    "2021-04-09"
+   ]
+  },
   "AN-5ca753412174f743aa": {
    "fields": {
     "genres": {
@@ -23339,6 +25249,16 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/141"
+     ],
+     "value": "카구야 님은 고백받고 싶어 -울트라 로맨틱-"
     }
    },
    "identity": [
@@ -23570,6 +25490,16 @@
      "value": [
       "액션"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/E003235987"
+     ],
+     "value": "소드 아트 온라인"
     }
    },
    "identity": [
@@ -23602,6 +25532,26 @@
     2016,
     "TVA",
     "2016-07-05"
+   ]
+  },
+  "AN-5de574822524438725": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2023-08-13"
+     ],
+     "value": "언데드 걸 머더 파르스"
+    }
+   },
+   "identity": [
+    "アンデッドガール・マーダーファルス",
+    2023,
+    "TVA",
+    "2023-07-06"
    ]
   },
   "AN-5e1284f2f94327c7aa": {
@@ -23669,6 +25619,16 @@
   },
   "AN-5e6592fd699925e62f": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001693848"
+     ],
+     "value": "아따맘마"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -23964,6 +25924,26 @@
     "2005-08-24"
    ]
   },
+  "AN-5ff505af2c2b7059a7": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/646"
+     ],
+     "value": "전생 귀족, 감정 스킬로 성공하다"
+    }
+   },
+   "identity": [
+    "転生貴族、鑑定スキルで成り上がる",
+    2024,
+    "TVA",
+    "2024-04-07"
+   ]
+  },
   "AN-5ff6dadea2aa4c1f96": {
    "fields": {
     "genres": {
@@ -24112,6 +26092,26 @@
     2011,
     "ONA",
     "2011-09-23"
+   ]
+  },
+  "AN-60698561b12d3d93fd": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001747453"
+     ],
+     "value": "성녀의 마력은 만능입니다 Season2"
+    }
+   },
+   "identity": [
+    "聖女の魔力は万能です Season2",
+    2023,
+    "TVA",
+    "2023-10-03"
    ]
   },
   "AN-609f884d60ab91d59d": {
@@ -24292,6 +26292,16 @@
       "판타지",
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/36"
+     ],
+     "value": "미이라 사육법"
     }
    },
    "identity": [
@@ -25379,6 +27389,26 @@
     "2019-07-07"
    ]
   },
+  "AN-669fa0bece844d33c8": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001686512"
+     ],
+     "value": "던전에서 만남을 추구하면 안 되는 걸까 4 심장 재액편"
+    }
+   },
+   "identity": [
+    "ダンジョンに出会いを求めるのは間違っているだろうかIV 深章 厄災篇",
+    2023,
+    "TVA",
+    "2023-01-05"
+   ]
+  },
   "AN-66c76b6c13f3ed5469": {
    "fields": {
     "ko": {
@@ -25750,6 +27780,26 @@
     "2021-01-10"
    ]
   },
+  "AN-684521d9a6b735ec40": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001583368"
+     ],
+     "value": "방패 용사 성공담 Season2"
+    }
+   },
+   "identity": [
+    "盾の勇者の成り上がり Season2",
+    2022,
+    "TVA",
+    "2022-04-06"
+   ]
+  },
   "AN-684dbf071197d38a5d": {
    "fields": {
     "ko": {
@@ -25857,6 +27907,26 @@
     "2009-10-09"
    ]
   },
+  "AN-68d39299e057469eb3": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.primevideo.com/-/ko/detail/0RD4PL7UJ9UOSGAMJOA8VB9INJ"
+     ],
+     "value": "후지모토 타츠키 단편집 17-26"
+    }
+   },
+   "identity": [
+    "藤本タツキ17-26",
+    2025,
+    "ONA",
+    "2025-11-08"
+   ]
+  },
   "AN-68faacf4186abe82a3": {
    "fields": {
     "ko": {
@@ -25914,6 +27984,26 @@
     2009,
     "TVA",
     "2009-10-02"
+   ]
+  },
+  "AN-6926f1bd2fca95488e": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000370137"
+     ],
+     "value": "영화 너무 좋아 폼포씨"
+    }
+   },
+   "identity": [
+    "映画大好きポンポさん",
+    2021,
+    "극장판",
+    "2021-06-11"
    ]
   },
   "AN-6927e1737c620572ce": {
@@ -26058,6 +28148,46 @@
     "2009-07-05"
    ]
   },
+  "AN-6987cb3edd2ec3dc24": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000375748"
+     ],
+     "value": "겁쟁이페달 리:제너레이션"
+    }
+   },
+   "identity": [
+    "弱虫ペダル Re:GENERATION",
+    2017,
+    "극장판",
+    "2017-10-14"
+   ]
+  },
+  "AN-698bb271e52ccf642e": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001657396"
+     ],
+     "value": "던전에서 만남을 추구하면 안 되는 걸까 2 OVA"
+    }
+   },
+   "identity": [
+    "ダンジョンに出会いを求めるのは間違っているだろうか 2期 OVA",
+    2020,
+    "OVA",
+    "2020-01-30"
+   ]
+  },
   "AN-698e3546dae36f0791": {
    "fields": {
     "ko": {
@@ -26123,6 +28253,26 @@
     2014,
     "TVA",
     "2014-04-05"
+   ]
+  },
+  "AN-69d2e7f89c783294f6": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000381056"
+     ],
+     "value": "극장판 전생했더니 슬라임이었던 건에 대하여 창해의 눈물편"
+    }
+   },
+   "identity": [
+    "劇場版 転生したらスライムだった件 蒼海の涙編",
+    2026,
+    "극장판",
+    "2026-02-27"
    ]
   },
   "AN-69e342cd7de7dff993": {
@@ -26488,6 +28638,16 @@
       "코미디",
       "학원"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P000842653"
+     ],
+     "value": "이세계 콰르텟"
     }
    },
    "identity": [
@@ -26495,6 +28655,26 @@
     2019,
     "TVA",
     "2019-04-10"
+   ]
+  },
+  "AN-6af4adcb2b80d350f5": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000379594"
+     ],
+     "value": "극장판 짱구는 못말려: 초화려! 작열하는 떡잎마을 댄서즈"
+    }
+   },
+   "identity": [
+    "クレヨンしんちゃん 超華麗!灼熱のカスカベダンサーズ",
+    2025,
+    "극장판",
+    "2025-08-08"
    ]
   },
   "AN-6b3eb506a6e4729b56": {
@@ -26560,6 +28740,26 @@
     2016,
     "TVA",
     "2016-04-07"
+   ]
+  },
+  "AN-6b5f3e57fcf293559b": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/114"
+     ],
+     "value": "안녕,나의 크라머: 퍼스트 터치"
+    }
+   },
+   "identity": [
+    "映画 さよなら私のクラマー ファーストタッチ",
+    2021,
+    "극장판",
+    "2021-06-11"
    ]
   },
   "AN-6b95b1a48a993a5a04": {
@@ -26646,6 +28846,26 @@
     2010,
     "TVA",
     "2010-04-03"
+   ]
+  },
+  "AN-6be0c50392d579bb25": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2025-08-10"
+     ],
+     "value": "오소마츠 6쌍둥이 4기"
+    }
+   },
+   "identity": [
+    "おそ松さん(第4期)",
+    2025,
+    "TVA",
+    "2025-07-09"
    ]
   },
   "AN-6bebc119faebe0e3f3": {
@@ -26815,6 +29035,16 @@
       "판타지",
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001785882"
+     ],
+     "value": "호오즈키의 냉철 2기"
     }
    },
    "identity": [
@@ -26873,6 +29103,46 @@
     2025,
     "TVA",
     "2025-01-04"
+   ]
+  },
+  "AN-6d06f268048f914fe3": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/935"
+     ],
+     "value": "세계 최강의 후위 -미궁국의 신인 탐색자-"
+    }
+   },
+   "identity": [
+    "世界最強の後衛 ～迷宮国の新人探索者～",
+    2026,
+    "TVA",
+    "2026-07-05"
+   ]
+  },
+  "AN-6d0c6a53a19c10528e": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001701501"
+     ],
+     "value": "마법사의 신부 특별편 : 서쪽의 소년과 청람의 기사"
+    }
+   },
+   "identity": [
+    "魔法使いの嫁 西の少年と青嵐の騎士",
+    2021,
+    "OVA",
+    "2021-09-10"
    ]
   },
   "AN-6d13ea708825e5a0a8": {
@@ -27004,6 +29274,26 @@
     "2024-08-30"
    ]
   },
+  "AN-6d826eb8a073afc415": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/592"
+     ],
+     "value": "치유마법의 잘못된 사용법"
+    }
+   },
+   "identity": [
+    "治癒魔法の間違った使い方 ~戦場を駆ける回復要員~ 第1期",
+    2024,
+    "TVA",
+    "2024-01-06"
+   ]
+  },
   "AN-6d9ecd841b8bcf0121": {
    "fields": {
     "genres": {
@@ -27029,6 +29319,26 @@
     2017,
     "TVA",
     "2017-04-13"
+   ]
+  },
+  "AN-6dafde87a7aa28b1ed": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/912"
+     ],
+     "value": "요자쿠라 일가의 대작전2"
+    }
+   },
+   "identity": [
+    "夜桜さんちの大作戦 第2期",
+    2026,
+    "TVA",
+    "2026-04-12"
    ]
   },
   "AN-6dbb8c122a032be46d": {
@@ -27104,6 +29414,16 @@
   },
   "AN-6e0eb08bc8dd6f2861": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://help.laftel.net/hc/ko/articles/15658197482767"
+     ],
+     "value": "도로헤도로 Season2"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -27251,6 +29571,16 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001570739"
+     ],
+     "value": "모브사이코100"
     }
    },
    "identity": [
@@ -27258,6 +29588,26 @@
     2016,
     "TVA",
     "2016-07-13"
+   ]
+  },
+  "AN-6e6d0988c963a7831b": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/165"
+     ],
+     "value": "초보 연금술사의 점포경영"
+    }
+   },
+   "identity": [
+    "新米錬金術師の店舗経営",
+    2022,
+    "TVA",
+    "2022-10-03"
    ]
   },
   "AN-6e7c58c61312be7f42": {
@@ -27989,6 +30339,16 @@
      "value": [
       "판타지"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P000105298"
+     ],
+     "value": "알바 뛰는 마왕님!"
     }
    },
    "identity": [
@@ -28084,6 +30444,26 @@
     2018,
     "TVA",
     "2018-09-30"
+   ]
+  },
+  "AN-709671ac64271993df": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001278241"
+     ],
+     "value": "메이드 인 어비스 총집편 (전) 여행의 새벽"
+    }
+   },
+   "identity": [
+    "劇場版総集編メイドインアビス 【前編】旅立ちの夜明け",
+    2019,
+    "극장판",
+    "2019-01-05"
    ]
   },
   "AN-709966d4866fb46fd5": {
@@ -28365,6 +30745,26 @@
     "2017-10-06"
    ]
   },
+  "AN-7173ff97cb6729b0c7": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2024-08-11"
+     ],
+     "value": "라멘 아카네코"
+    }
+   },
+   "identity": [
+    "ラーメン赤猫",
+    2024,
+    "TVA",
+    "2024-07-04"
+   ]
+  },
   "AN-71827f5147260659e8": {
    "fields": {
     "genres": {
@@ -28458,6 +30858,26 @@
     2007,
     "TVA",
     "2007-04-04"
+   ]
+  },
+  "AN-71d28fb6f762e5d572": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000361749"
+     ],
+     "value": "나츠메 우인장：이시오코시와 수상한 방문자"
+    }
+   },
+   "identity": [
+    "夏目友人帳 石起こしと怪しき来訪者",
+    2021,
+    "극장판",
+    "2021-01-16"
    ]
   },
   "AN-71d904bf7a80858cb5": {
@@ -29680,6 +32100,46 @@
     "2023-04-09"
    ]
   },
+  "AN-7682eef7c34ef2ba3a": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001305541"
+     ],
+     "value": "메이저 6기"
+    }
+   },
+   "identity": [
+    "メジャー6",
+    2010,
+    "TVA",
+    "2010-04-03"
+   ]
+  },
+  "AN-768c1347eb4e97a473": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2023-05-14"
+     ],
+     "value": "원피스-기계태엽성의 메카거병"
+    }
+   },
+   "identity": [
+    "ONE PIECE カラクリ城のメカ巨兵",
+    2006,
+    "극장판",
+    "2006-03-04"
+   ]
+  },
   "AN-769684663087081ad1": {
    "fields": {
     "ko": {
@@ -29790,6 +32250,46 @@
     1994,
     "극장판",
     "1994-08-20"
+   ]
+  },
+  "AN-770ab0ecdac09bce0d": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2024-02-11"
+     ],
+     "value": "이세계에서 복슬복슬을 쓰담쓰담하기 위해 노력 중입니다"
+    }
+   },
+   "identity": [
+    "異世界でもふもふなでなでするためにがんばってます。",
+    2024,
+    "TVA",
+    "2024-01-01"
+   ]
+  },
+  "AN-770feabe42e9b304b1": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001383644"
+     ],
+     "value": "쿠로코의 농구 3기"
+    }
+   },
+   "identity": [
+    "黒子のバスケ(第3期)",
+    2015,
+    "TVA",
+    "2015-01-11"
    ]
   },
   "AN-772383574f9f570353": {
@@ -30085,6 +32585,16 @@
   },
   "AN-78550bc89522f035c1": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001748732"
+     ],
+     "value": "전생했더니 슬라임이었던 건에 대하여 : 콜레우스의 꿈"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -30193,6 +32703,16 @@
       "판타지",
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/90"
+     ],
+     "value": "천지창조 디자인부"
     }
    },
    "identity": [
@@ -30539,6 +33059,26 @@
     "2025-10-05"
    ]
   },
+  "AN-7a5003c125a4af8798": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001780465"
+     ],
+     "value": "해파리 공주"
+    }
+   },
+   "identity": [
+    "海月姫",
+    2010,
+    "TVA",
+    "2010-10-15"
+   ]
+  },
   "AN-7a572d83dacd7c278c": {
    "fields": {
     "genres": {
@@ -30690,6 +33230,26 @@
     "2020-04-05"
    ]
   },
+  "AN-7ac672c6677adbbc51": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/127"
+     ],
+     "value": "오리엔트"
+    }
+   },
+   "identity": [
+    "オリエント",
+    2022,
+    "TVA",
+    "2022-01-06"
+   ]
+  },
   "AN-7adc671e22d789cb6f": {
    "fields": {
     "genres": {
@@ -30805,6 +33365,26 @@
     2013,
     "TVA",
     "2013-01-06"
+   ]
+  },
+  "AN-7beeabf742f22a35cf": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001548850"
+     ],
+     "value": "장난을 잘 치는 타카기 양 3"
+    }
+   },
+   "identity": [
+    "からかい上手の高木さん3",
+    2022,
+    "TVA",
+    "2022-01-08"
    ]
   },
   "AN-7beeb0cfc7f91a7411": {
@@ -31105,6 +33685,26 @@
     "2001-10-11"
    ]
   },
+  "AN-7d0cf8613f074e5ba8": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000375794"
+     ],
+     "value": "극장판 포켓몬스터DP: 아르세우스 초극의 시공으로"
+    }
+   },
+   "identity": [
+    "劇場版 ポケットモンスター ダイヤモンド＆パール プラチナ アルセウス 超克の時空へ",
+    2009,
+    "극장판",
+    "2009-07-18"
+   ]
+  },
   "AN-7d191716bbe03fea3e": {
    "fields": {
     "studios": {
@@ -31185,6 +33785,26 @@
     "2015-10-01"
    ]
   },
+  "AN-7d3651a00ec5162d55": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P000404372"
+     ],
+     "value": "러브라이브! 선샤인!! 2기"
+    }
+   },
+   "identity": [
+    "ラブライブ！サンシャイン!! 第2期",
+    2017,
+    "TVA",
+    "2017-10-07"
+   ]
+  },
   "AN-7d48eeda3d1c3320dd": {
    "fields": {
     "ko": {
@@ -31256,6 +33876,16 @@
   },
   "AN-7db1f6ac4d54873fde": {
    "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/55"
+     ],
+     "value": "우리는 공부를 못해"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -31426,6 +34056,26 @@
     2015,
     "극장판",
     "2015-07-18"
+   ]
+  },
+  "AN-7e918166e09b683aad": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/932"
+     ],
+     "value": "최강 찌꺼기 황자의 암약 제위 쟁탈전"
+    }
+   },
+   "identity": [
+    "最強出涸らし皇子の暗躍帝位争い 無能を演じるSSランク皇子は皇位継承戦を影から支配する",
+    2026,
+    "TVA",
+    "2026-07-06"
    ]
   },
   "AN-7ea00eb29bae3f46cf": {
@@ -32352,6 +35002,16 @@
       "스릴러"
      ]
     },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.anionetv.com/schedule/weekly/?n=2023-05-14"
+     ],
+     "value": "이누야샤 완결편"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -32525,6 +35185,26 @@
     2015,
     "TVA",
     "2015-04-10"
+   ]
+  },
+  "AN-825a3256cb9bd9f130": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/152"
+     ],
+     "value": "여친,빌리겠습니다 2"
+    }
+   },
+   "identity": [
+    "彼女、お借りします 第2期",
+    2022,
+    "TVA",
+    "2022-07-02"
    ]
   },
   "AN-8262d4f3126d300b3b": {
@@ -32887,6 +35567,26 @@
     "2006-10-16"
    ]
   },
+  "AN-83959040f0fa700014": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001513084"
+     ],
+     "value": "전생했더니 슬라임이었던 건에 대하여 2기"
+    }
+   },
+   "identity": [
+    "転生したらスライムだった件 第2期",
+    2021,
+    "TVA",
+    "2021-01-12"
+   ]
+  },
   "AN-839ebae319316c96e7": {
    "fields": {
     "genres": {
@@ -32910,6 +35610,46 @@
     2016,
     "TVA",
     "2016-10-04"
+   ]
+  },
+  "AN-83b46aff5be397530c": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.netflix.com/kr/title/80115466"
+     ],
+     "value": "블레임"
+    }
+   },
+   "identity": [
+    "BLAME!",
+    2017,
+    "극장판",
+    "2017-05-21"
+   ]
+  },
+  "AN-83c91685224a82678d": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.netflix.com/kr/title/81261227"
+     ],
+     "value": "나의 데몬"
+    }
+   },
+   "identity": [
+    "ぼくのデーモン",
+    2023,
+    "ONA",
+    "2023-11-23"
    ]
   },
   "AN-83cbb87f15ef6befc9": {
@@ -33046,6 +35786,46 @@
     2014,
     "OVA",
     "2014-10-18"
+   ]
+  },
+  "AN-83f749c3d0174a4db5": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001740750"
+     ],
+     "value": "어쨌든 귀여워 여고편"
+    }
+   },
+   "identity": [
+    "トニカクカワイイ 女子高編",
+    2023,
+    "ONA",
+    "2023-07-12"
+   ]
+  },
+  "AN-8401308d3c040808f3": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000369034"
+     ],
+     "value": "반딧불이의 숲으로"
+    }
+   },
+   "identity": [
+    "蛍火の杜へ",
+    2011,
+    "극장판",
+    "2011-09-17"
    ]
   },
   "AN-840bf6838e35289133": {
@@ -33495,6 +36275,26 @@
     2014,
     "TVA",
     "2014-04-05"
+   ]
+  },
+  "AN-856063fed176c767af": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/27"
+     ],
+     "value": "불쾌한 모노노케안"
+    }
+   },
+   "identity": [
+    "不機嫌なモノノケ庵 第1期",
+    2016,
+    "TVA",
+    "2016-06-28"
    ]
   },
   "AN-8582282bd36faa3a93": {
@@ -34275,6 +37075,26 @@
     "2021-10-03"
    ]
   },
+  "AN-886d862902ded39310": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.anionetv.com/schedule/weekly/?n=2023-05-14"
+     ],
+     "value": "앨리스 기어 아이기스 expansion"
+    }
+   },
+   "identity": [
+    "アリス・ギア・アイギス Expansion",
+    2023,
+    "TVA",
+    "2023-04-04"
+   ]
+  },
   "AN-887996e62b97179f18": {
    "fields": {
     "genres": {
@@ -34522,6 +37342,46 @@
     "2018-03-24"
    ]
   },
+  "AN-894b57d9578bb7a67a": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001612409"
+     ],
+     "value": "오소마츠 6쌍둥이 2기"
+    }
+   },
+   "identity": [
+    "おそ松さん 第2期",
+    2017,
+    "TVA",
+    "2017-10-03"
+   ]
+  },
+  "AN-896f7f2194200da45b": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/642"
+     ],
+     "value": "이 멋진 세계에 축복을! 3"
+    }
+   },
+   "identity": [
+    "この素晴らしい世界に祝福を! 3",
+    2024,
+    "TVA",
+    "2024-04-10"
+   ]
+  },
   "AN-89b1159cca8c192470": {
    "fields": {
     "genres": {
@@ -34656,6 +37516,26 @@
     2005,
     "TVA",
     "2005-10-23"
+   ]
+  },
+  "AN-8a93a444a4b997e671": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001278242"
+     ],
+     "value": "메이드 인 어비스 총집편 (후) 방랑하는 황혼"
+    }
+   },
+   "identity": [
+    "劇場版総集編メイドインアビス 【後編】放浪する黄昏",
+    2019,
+    "극장판",
+    "2019-01-19"
    ]
   },
   "AN-8a9745af5f0f04e7d6": {
@@ -34826,6 +37706,26 @@
     "2018-07-14"
    ]
   },
+  "AN-8b271a69f7fc780fe5": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/106"
+     ],
+     "value": "피치보이 리버사이드"
+    }
+   },
+   "identity": [
+    "ピーチボーイリバーサイド",
+    2021,
+    "TVA",
+    "2021-07-01"
+   ]
+  },
   "AN-8b372da0a76845339d": {
    "fields": {
     "genres": {
@@ -34844,6 +37744,16 @@
       "판타지",
       "액션"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001762563"
+     ],
+     "value": "청의 엑소시스트 눈의 최후편"
     }
    },
    "identity": [
@@ -35004,6 +37914,26 @@
     "2026-10-01"
    ]
   },
+  "AN-8b8f26e86a009e2830": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/88"
+     ],
+     "value": "예를 들어 라스트 던전 앞마을의 소년이 초반 마을에서 사는 듯한 이야기"
+    }
+   },
+   "identity": [
+    "たとえばラストダンジョン前の村の少年が序盤の街で暮らすような物語",
+    2021,
+    "TVA",
+    "2021-01-04"
+   ]
+  },
   "AN-8b9fb64875d5b4b025": {
    "fields": {
     "studios": {
@@ -35062,6 +37992,26 @@
     2022,
     "TVA",
     "2022-01-06"
+   ]
+  },
+  "AN-8be1f567500ca8843f": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/701"
+     ],
+     "value": "전생 귀족, 감정 스킬로 성공하다2"
+    }
+   },
+   "identity": [
+    "転生貴族、鑑定スキルで成り上がる 第2期",
+    2024,
+    "TVA",
+    "2024-09-29"
    ]
   },
   "AN-8be55d39e77a2b67e3": {
@@ -35319,6 +38269,26 @@
     "2010-07-02"
    ]
   },
+  "AN-8cd0868f648217c970": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/132"
+     ],
+     "value": "현자의 제자를 자칭하는 현자"
+    }
+   },
+   "identity": [
+    "賢者の弟子を名乗る賢者",
+    2022,
+    "TVA",
+    "2022-01-12"
+   ]
+  },
   "AN-8cded000e7f38d8e51": {
    "fields": {
     "genres": {
@@ -35445,6 +38415,26 @@
     2026,
     "TVA",
     "2026-04-01"
+   ]
+  },
+  "AN-8d1aa9f3adf00c484f": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/178"
+     ],
+     "value": "극장판 나에게 천사가 내려왔다! 프레셔스 프렌즈"
+    }
+   },
+   "identity": [
+    "私に天使が舞い降りた！プレシャス・フレンズ",
+    2022,
+    "극장판",
+    "2022-10-14"
    ]
   },
   "AN-8d54efd274b73f0eaf": {
@@ -35792,6 +38782,26 @@
     "2008-10-02"
    ]
   },
+  "AN-8edb927e1138e4f5d5": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2023-05-14"
+     ],
+     "value": "데드 마운트 데스 플레이"
+    }
+   },
+   "identity": [
+    "デッドマウント・デスプレイ",
+    2023,
+    "TVA",
+    "2023-04-11"
+   ]
+  },
   "AN-8ee1dc3b13966e78a2": {
    "fields": {
     "genres": {
@@ -36020,6 +39030,26 @@
     "2017-04-02"
    ]
   },
+  "AN-8f6da77fe7a292e55b": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.disneyplus.com/ko-kr/browse/entity-94d70c2e-5ded-45bc-907a-8eb6a654d7f3"
+     ],
+     "value": "캣츠 아이"
+    }
+   },
+   "identity": [
+    "キャッツ・アイ",
+    2025,
+    "ONA",
+    "2025-09-26"
+   ]
+  },
   "AN-8fabae76dc4facd6e4": {
    "fields": {
     "genres": {
@@ -36040,6 +39070,16 @@
       "액션",
       "미스터리"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/E004166624"
+     ],
+     "value": "흑집사 -기숙학교 편-"
     },
     "studios": {
      "grade": "C",
@@ -36266,6 +39306,16 @@
   },
   "AN-8ff9b8111dcb9f1530": {
    "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2024-05-12"
+     ],
+     "value": "윈브레 -WINBRE-"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -36612,6 +39662,16 @@
   },
   "AN-90eda99a9f76dcbd9b": {
    "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/593"
+     ],
+     "value": "최강 탱커의 미궁 공략 -체력 9999의 레어 스킬을 가진 탱커, 용사 파티에서 추방당하다-"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -36805,6 +39865,26 @@
     "2022-04-08"
    ]
   },
+  "AN-91fc91c6b99040f7bb": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/196"
+     ],
+     "value": "라그나 크림슨"
+    }
+   },
+   "identity": [
+    "ラグナクリムゾン",
+    2023,
+    "TVA",
+    "2023-10-01"
+   ]
+  },
   "AN-9223e3839e79c43b5d": {
    "fields": {
     "genres": {
@@ -36939,6 +40019,26 @@
     "2026-10-04"
    ]
   },
+  "AN-9246371554f6edc1ec": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/41"
+     ],
+     "value": "하이큐!! 세컨드 시즌"
+    }
+   },
+   "identity": [
+    "ハイキュー!! セカンドシーズン",
+    2015,
+    "TVA",
+    "2015-10-04"
+   ]
+  },
   "AN-925322ae06f9be3826": {
    "fields": {
     "genres": {
@@ -37012,6 +40112,16 @@
      "value": [
       "미스터리"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2026-08-09"
+     ],
+     "value": "약사의 혼잣말 2기"
     }
    },
    "identity": [
@@ -37044,6 +40154,26 @@
     "2025-01-10"
    ]
   },
+  "AN-92affc005f5c12f48e": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/183"
+     ],
+     "value": "이세계는 스마트폰과 함께. 2"
+    }
+   },
+   "identity": [
+    "異世界はスマートフォンとともに。2",
+    2023,
+    "TVA",
+    "2023-04-03"
+   ]
+  },
   "AN-92b34003a48ee4c960": {
    "fields": {
     "studios": {
@@ -37064,6 +40194,26 @@
     2011,
     "OVA",
     "2011-03-25"
+   ]
+  },
+  "AN-92b3e23fb01045bba1": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001673703"
+     ],
+     "value": "에미야 가의 오늘의 밥상"
+    }
+   },
+   "identity": [
+    "衛宮さんちの今日のごはん",
+    2018,
+    "ONA",
+    "2018-01-01"
    ]
   },
   "AN-92b720b9d87965b2c2": {
@@ -37518,6 +40668,26 @@
     "2025-10-05"
    ]
   },
+  "AN-95d2b1eea6921219ce": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.netflix.com/kr/title/81922765"
+     ],
+     "value": "바키도: 무적의 검사 편"
+    }
+   },
+   "identity": [
+    "刃牙道",
+    2026,
+    "ONA",
+    "2026-02-26"
+   ]
+  },
   "AN-95dc1a7b64ba7e5708": {
    "fields": {
     "ko": {
@@ -37664,6 +40834,46 @@
     2013,
     "TVA",
     "2013-04-06"
+   ]
+  },
+  "AN-96064afc372a095011": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/E003769984"
+     ],
+     "value": "데이트 어 라이브 4기"
+    }
+   },
+   "identity": [
+    "デート・ア・ライブIV",
+    2022,
+    "TVA",
+    "2022-04-08"
+   ]
+  },
+  "AN-962a7aace737367564": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001755166"
+     ],
+     "value": "유루캠△ 3"
+    }
+   },
+   "identity": [
+    "ゆるキャン△ SEASON3",
+    2024,
+    "TVA",
+    "2024-04-04"
    ]
   },
   "AN-964604093f05512b9a": {
@@ -37909,6 +41119,26 @@
     "2010-09-18"
    ]
   },
+  "AN-9734ea13fc94182846": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001489518"
+     ],
+     "value": "나츠메 우인장 2기"
+    }
+   },
+   "identity": [
+    "続夏目友人帳",
+    2009,
+    "TVA",
+    "2009-01-06"
+   ]
+  },
   "AN-9740c641b70d807e5a": {
    "fields": {
     "genres": {
@@ -37990,6 +41220,16 @@
   },
   "AN-978fd5d4bfb63940e9": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://tv.apple.com/kr/show/%E1%84%83%E1%85%A1%E1%84%83%E1%85%A1%E1%84%86%E1%85%B5-%E1%84%82%E1%85%A5%E1%86%A8-%E1%84%8C%E1%85%A1%E1%86%BC-%E1%84%87%E1%85%A1%E1%86%AB-%E1%84%90%E1%85%A1%E1%84%8B%E1%85%B5%E1%86%B7%E1%84%86%E1%85%A5%E1%84%89%E1%85%B5%E1%86%AB-%E1%84%87%E1%85%B3%E1%86%AF%E1%84%85%E1%85%AE%E1%84%89%E1%85%B3/umc.cmc.5y1b245pul53y2j4ahtssx69"
+     ],
+     "value": "다다미 넉 장 반 타임머신 블루스"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -38077,6 +41317,26 @@
     2020,
     "TVA",
     "2020-04-02"
+   ]
+  },
+  "AN-9878c2b650367df748": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001516124"
+     ],
+     "value": "겁쟁이 페달"
+    }
+   },
+   "identity": [
+    "弱虫ペダル",
+    2013,
+    "TVA",
+    "2013-10-08"
    ]
   },
   "AN-98e02c331d441fa777": {
@@ -38189,6 +41449,26 @@
     "1996-06-16"
    ]
   },
+  "AN-99e8e4a76681dee914": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2026-02-15"
+     ],
+     "value": "하이큐!! 재능과 센스"
+    }
+   },
+   "identity": [
+    "ハイキュー!! 才能とセンス",
+    2017,
+    "극장판",
+    "2017-09-16"
+   ]
+  },
   "AN-99ee97e73638e839fa": {
    "fields": {
     "studios": {
@@ -38279,6 +41559,26 @@
     2012,
     "OVA",
     "2012-02-16"
+   ]
+  },
+  "AN-9a48e4317966ed7f80": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/744"
+     ],
+     "value": "길티 기어 스트라이브: 듀얼 룰러스"
+    }
+   },
+   "identity": [
+    "GUILTY GEAR STRIVE: DUAL RULERS",
+    2025,
+    "TVA",
+    "2025-04-05"
    ]
   },
   "AN-9aa195a55355c48b7a": {
@@ -38445,6 +41745,26 @@
     2025,
     "TVA",
     "2025-04-06"
+   ]
+  },
+  "AN-9b22f52f8f72f940e2": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2025-02-09"
+     ],
+     "value": "Dr.STONE 4기"
+    }
+   },
+   "identity": [
+    "Dr.STONE SCIENCE FUTURE",
+    2025,
+    "TVA",
+    "2025-01-09"
    ]
   },
   "AN-9b3c6c2d6d5377c11e": {
@@ -38697,6 +42017,26 @@
     2002,
     "TVA",
     "2002-04-10"
+   ]
+  },
+  "AN-9c8e4a17f70c5c7b5c": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001305043"
+     ],
+     "value": "메이저 3기"
+    }
+   },
+   "identity": [
+    "メジャー3",
+    2007,
+    "TVA",
+    "2007-01-06"
    ]
   },
   "AN-9cc99de54c675d68da": {
@@ -39122,6 +42462,26 @@
     "2025-06-28"
    ]
   },
+  "AN-9ecf589402355bde1c": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2024-11-10"
+     ],
+     "value": "정령환상기"
+    }
+   },
+   "identity": [
+    "精霊幻想記 第1期",
+    2021,
+    "TVA",
+    "2021-07-06"
+   ]
+  },
   "AN-9ef8392e253636036d": {
    "fields": {
     "genres": {
@@ -39332,6 +42692,26 @@
     2002,
     "TVA",
     "2002-07-02"
+   ]
+  },
+  "AN-9fe511dcd90118daac": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001305441"
+     ],
+     "value": "메이저 4기"
+    }
+   },
+   "identity": [
+    "メジャー4",
+    2008,
+    "TVA",
+    "2008-01-05"
    ]
   },
   "AN-9fe5c991c669cebdef": {
@@ -39799,6 +43179,66 @@
     "2015-07-05"
    ]
   },
+  "AN-a141afa0eeffbb0911": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/19"
+     ],
+     "value": "요괴소년 호야"
+    }
+   },
+   "identity": [
+    "うしおととら",
+    2015,
+    "TVA",
+    "2015-07-03"
+   ]
+  },
+  "AN-a15c1b63974e862903": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2026-02-15"
+     ],
+     "value": "지옥락 2기"
+    }
+   },
+   "identity": [
+    "地獄楽 第2期",
+    2026,
+    "TVA",
+    "2026-01-11"
+   ]
+  },
+  "AN-a195db4accbca808a3": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/703"
+     ],
+     "value": "미팅에 나갔는데 여자가 없었던 이야기"
+    }
+   },
+   "identity": [
+    "合コンに行ったら女がいなかった話",
+    2024,
+    "TVA",
+    "2024-10-05"
+   ]
+  },
   "AN-a19ce422f40c641846": {
    "fields": {
     "studios": {
@@ -39951,6 +43391,16 @@
       "액션",
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001778344"
+     ],
+     "value": "원펀맨 시즌3"
     }
    },
    "identity": [
@@ -39980,6 +43430,16 @@
       "액션",
       "모험"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/678"
+     ],
+     "value": "전국요호 천마혼돈 편"
     }
    },
    "identity": [
@@ -40028,6 +43488,16 @@
      "value": [
       "역사"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2023-02-12"
+     ],
+     "value": "빈란드 사가 시즌2"
     }
    },
    "identity": [
@@ -40324,6 +43794,16 @@
       "판타지",
       "미스터리"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/67"
+     ],
+     "value": "허구추리"
     }
    },
    "identity": [
@@ -40354,6 +43834,26 @@
     2021,
     "극장판",
     "2021-01-10"
+   ]
+  },
+  "AN-a3707f5ac9eba20e58": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.anionetv.com/schedule/weekly/?n=2026-05-10"
+     ],
+     "value": "최강의 왕, 두 번째 인생에는 무엇을 하는가? 시즌2"
+    }
+   },
+   "identity": [
+    "最強の王様、二度目の人生は何をする？ 第2期",
+    2026,
+    "TVA",
+    "2026-04-01"
    ]
   },
   "AN-a39fdf715ce11eb5d4": {
@@ -40812,6 +44312,26 @@
     "2001-05-10"
    ]
   },
+  "AN-a551123a5f9a63f708": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001215042"
+     ],
+     "value": "후르츠 바스켓 시즌2"
+    }
+   },
+   "identity": [
+    "フルーツバスケット 2nd season",
+    2020,
+    "TVA",
+    "2020-04-07"
+   ]
+  },
   "AN-a556df4a5de596e8cf": {
    "fields": {
     "genres": {
@@ -41037,6 +44557,16 @@
      "value": [
       "로맨스"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/798"
+     ],
+     "value": "뻐꾸기 커플2"
     }
    },
    "identity": [
@@ -41260,6 +44790,26 @@
     "2019-07-05"
    ]
   },
+  "AN-a72285d56e2f937604": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/39"
+     ],
+     "value": "이세계 마왕과 소환 소녀의 노예 마술"
+    }
+   },
+   "identity": [
+    "異世界魔王と召喚少女の奴隷魔術 第1期",
+    2018,
+    "TVA",
+    "2018-07-05"
+   ]
+  },
   "AN-a7308f80ecdaa0d0aa": {
    "fields": {
     "genres": {
@@ -41381,6 +44931,16 @@
   },
   "AN-a7d47260113bdafe70": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000290433"
+     ],
+     "value": "하이큐!! 땅 VS 하늘"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -41614,6 +45174,26 @@
     "2014-07-06"
    ]
   },
+  "AN-a97cb2b432f5452147": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/154"
+     ],
+     "value": "흑의 소환사"
+    }
+   },
+   "identity": [
+    "黒の召喚士",
+    2022,
+    "TVA",
+    "2022-07-09"
+   ]
+  },
   "AN-a97cbd0583c17d981c": {
    "fields": {
     "ko": {
@@ -41829,6 +45409,26 @@
     "2011-04-03"
    ]
   },
+  "AN-aa9b6e92cc9b36bd8f": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2026-11-15"
+     ],
+     "value": "하이큐!! 콘셉트의 싸움"
+    }
+   },
+   "identity": [
+    "ハイキュー!! コンセプトの戦い",
+    2017,
+    "극장판",
+    "2017-09-30"
+   ]
+  },
   "AN-aaac6622bb4f7dc151": {
    "fields": {
     "genres": {
@@ -41866,6 +45466,16 @@
      "value": [
       "판타지"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/66"
+     ],
+     "value": "아픈 건 싫으니까 방어력에 올인하려고 합니다"
     }
    },
    "identity": [
@@ -41894,6 +45504,26 @@
     2017,
     "TVA",
     "2017-07-05"
+   ]
+  },
+  "AN-aaf160f65fe0e0bd16": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/162"
+     ],
+     "value": "용사 파티에서 추방된 비스트테이머,최강종의 고양이귀 소녀와 만나다"
+    }
+   },
+   "identity": [
+    "勇者パーティーを追放されたビーストテイマー、最強種の猫耳少女と出会う",
+    2022,
+    "TVA",
+    "2022-10-01"
    ]
   },
   "AN-ab03062d188c60ce86": {
@@ -42431,6 +46061,26 @@
     "2018-04-04"
    ]
   },
+  "AN-ad59d524a19d881568": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001625178"
+     ],
+     "value": "오버로드 4기"
+    }
+   },
+   "identity": [
+    "オーバーロードⅣ",
+    2022,
+    "TVA",
+    "2022-07-05"
+   ]
+  },
   "AN-ad70cf0d8cbbb33c3b": {
    "fields": {
     "genres": {
@@ -42483,6 +46133,26 @@
     "2007-10-06"
    ]
   },
+  "AN-ade837cdfd4fdb77f3": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000363112"
+     ],
+     "value": "Re: 제로부터 시작하는 이세계 생활 - 빙결의 인연"
+    }
+   },
+   "identity": [
+    "Re:ゼロから始める異世界生活 氷結の絆",
+    2019,
+    "OVA",
+    "2019-11-09"
+   ]
+  },
   "AN-adfab0aa54b60b3f24": {
    "fields": {
     "studios": {
@@ -42504,6 +46174,26 @@
     2010,
     "TVA",
     "2010-10-08"
+   ]
+  },
+  "AN-ae4a08a51fdea0bec4": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/194"
+     ],
+     "value": "실은 나,최강이었다?"
+    }
+   },
+   "identity": [
+    "実は俺、最強でした?",
+    2023,
+    "TVA",
+    "2023-07-02"
    ]
   },
   "AN-ae511ef5224c936765": {
@@ -42667,6 +46357,16 @@
      "value": [
       "판타지"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/176"
+     ],
+     "value": "스파이 교실"
     }
    },
    "identity": [
@@ -42728,6 +46428,46 @@
     "2023-04-08"
    ]
   },
+  "AN-af09da6c8a4ba65a97": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001457360"
+     ],
+     "value": "전생했더니 슬라임이었던 건에 대하여-전생슬라임 일기"
+    }
+   },
+   "identity": [
+    "転生したらスライムだった件 転スラ日記",
+    2021,
+    "TVA",
+    "2021-04-06"
+   ]
+  },
+  "AN-af0cb25d8224d00c9f": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/45"
+     ],
+     "value": "이웃집 흡혈귀 씨"
+    }
+   },
+   "identity": [
+    "となりの吸血鬼さん",
+    2018,
+    "TVA",
+    "2018-10-06"
+   ]
+  },
   "AN-af18e8a8719ea91d14": {
    "fields": {
     "genres": {
@@ -42771,6 +46511,16 @@
       "코미디",
       "학원"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001129864"
+     ],
+     "value": "이세계 콰르텟 2"
     }
    },
    "identity": [
@@ -42778,6 +46528,26 @@
     2020,
     "TVA",
     "2020-01-15"
+   ]
+  },
+  "AN-af4990b676b487cec2": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001430643"
+     ],
+     "value": "고블린 슬레이어"
+    }
+   },
+   "identity": [
+    "ゴブリンスレイヤー",
+    2018,
+    "TVA",
+    "2018-10-07"
    ]
   },
   "AN-af5e03e6bddf9d9b3b": {
@@ -43252,6 +47022,26 @@
     "2016-04-05"
    ]
   },
+  "AN-b0b967ed7457b78c63": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.anionetv.com/schedule/weekly/?n=2023-05-14"
+     ],
+     "value": "MIX 시즌2"
+    }
+   },
+   "identity": [
+    "MIX 2nd SEASON ～二度目の夏、空の向こうへ～",
+    2023,
+    "TVA",
+    "2023-04-01"
+   ]
+  },
   "AN-b0ee1fce4c673b9446": {
    "fields": {
     "genres": {
@@ -43392,6 +47182,26 @@
     "2019-10-06"
    ]
   },
+  "AN-b19f5376fbb99c0fb9": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/929"
+     ],
+     "value": "해골기사님은 지금 이세계 모험 중Ⅱ"
+    }
+   },
+   "identity": [
+    "骸骨騎士様、只今異世界へお出掛け中II",
+    2026,
+    "TVA",
+    "2026-07-04"
+   ]
+  },
   "AN-b1b922057c51799c3d": {
    "fields": {
     "studios": {
@@ -43480,6 +47290,46 @@
     2002,
     "TVA",
     "2002-04-06"
+   ]
+  },
+  "AN-b2434d7371512a469f": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001771762"
+     ],
+     "value": "카이지 시즌1"
+    }
+   },
+   "identity": [
+    "逆境無頼カイジUltimate Survivor",
+    2007,
+    "TVA",
+    "2007-10-03"
+   ]
+  },
+  "AN-b2587e6d30e51bf792": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001490996"
+     ],
+     "value": "원펀맨"
+    }
+   },
+   "identity": [
+    "ONE PUNCH MAN ワンパンマン",
+    2015,
+    "TVA",
+    "2015-10-05"
    ]
   },
   "AN-b29cecf220bbe49529": {
@@ -43985,6 +47835,26 @@
     "2008-10-29"
    ]
   },
+  "AN-b4d06d770267ecb362": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001762562"
+     ],
+     "value": "던전에서 만남을 추구하면 안 되는 걸까 5 풍요의 여신편"
+    }
+   },
+   "identity": [
+    "ダンジョンに出会いを求めるのは間違っているだろうかV",
+    2024,
+    "TVA",
+    "2024-10-05"
+   ]
+  },
   "AN-b4f9e175496dc351a8": {
    "fields": {
     "genres": {
@@ -44113,6 +47983,26 @@
     2008,
     "OVA",
     "2008-09-26"
+   ]
+  },
+  "AN-b557c9e34293e40b1d": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/843"
+     ],
+     "value": "무직의 영웅 -스킬 따위는 별로 필요하지 않았다만-"
+    }
+   },
+   "identity": [
+    "無職の英雄 別にスキルなんか要らなかったんだが",
+    2025,
+    "TVA",
+    "2025-10-01"
    ]
   },
   "AN-b5655261329526d0d3": {
@@ -44331,6 +48221,16 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001583271"
+     ],
+     "value": "모브사이코100 시즌2"
     }
    },
    "identity": [
@@ -44619,6 +48519,26 @@
     2012,
     "TVA",
     "2012-04-07"
+   ]
+  },
+  "AN-b6e31d1fb11f06c0e4": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://watcha.com/ko/contents/mdE0QBp"
+     ],
+     "value": "디지몬 테이머즈 6기: 폭주 디지몬 특급"
+    }
+   },
+   "identity": [
+    "デジモンテイマーズ 暴走デジモン特急",
+    2002,
+    "극장판",
+    "2002-03-02"
    ]
   },
   "AN-b6ee0f6ded4f0a1010": {
@@ -45217,6 +49137,16 @@
      "value": [
       "액션"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2025-11-09"
+     ],
+     "value": "나의 히어로 아카데미아 FINAL SEASON"
     }
    },
    "identity": [
@@ -45330,6 +49260,16 @@
       "서스펜스",
       "스릴러"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/13"
+     ],
+     "value": "도쿄 구울 √A"
     }
    },
    "identity": [
@@ -45382,6 +49322,26 @@
     1984,
     "극장판",
     "1984-02-11"
+   ]
+  },
+  "AN-baed6f3847c604344b": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/800"
+     ],
+     "value": "수속성의 마법사"
+    }
+   },
+   "identity": [
+    "水属性の魔法使い",
+    2025,
+    "TVA",
+    "2025-07-04"
    ]
   },
   "AN-baf3117bfc3b57d2f7": {
@@ -45577,6 +49537,26 @@
     2023,
     "TVA",
     "2023-01-06"
+   ]
+  },
+  "AN-bba351346fb35c0f2c": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001519046"
+     ],
+     "value": "코바야시네 메이드래곤 S"
+    }
+   },
+   "identity": [
+    "小林さんちのメイドラゴンS",
+    2021,
+    "TVA",
+    "2021-07-08"
    ]
   },
   "AN-bbba4bb002f5009fc2": {
@@ -45874,6 +49854,26 @@
     "2015-10-04"
    ]
   },
+  "AN-bd2810f64137628268": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001660393"
+     ],
+     "value": "러브 라이브!"
+    }
+   },
+   "identity": [
+    "ラブライブ! School idol project",
+    2013,
+    "TVA",
+    "2013-01-06"
+   ]
+  },
   "AN-bd50b5ad2498497f5f": {
    "fields": {
     "genres": {
@@ -46137,6 +50137,16 @@
       "판타지",
       "액션"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001751823"
+     ],
+     "value": "청의 엑소시스트 시마네 일루미너티편"
     }
    },
    "identity": [
@@ -46166,6 +50176,26 @@
     2012,
     "TVA",
     "2012-04-02"
+   ]
+  },
+  "AN-be902a89cf0ea7ab44": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/598"
+     ],
+     "value": "진정한 동료가 아니라고 용사파티에서 쫓겨났기 때문에, 변경에서 슬로우라이프 하기로 했습니다2"
+    }
+   },
+   "identity": [
+    "真の仲間じゃないと勇者のパーティーを追い出されたので、辺境でスローライフすることにしました 2nd Season",
+    2024,
+    "TVA",
+    "2024-01-07"
    ]
   },
   "AN-beaaca35ecbff7a153": {
@@ -46317,6 +50347,16 @@
   },
   "AN-bf0be4a39b90df63f5": {
    "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.anionetv.com/schedule/weekly/?n=2025-05-11"
+     ],
+     "value": "노래하는 왕자님 진심 LOVE 1000%"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -46625,6 +50665,26 @@
     "2015-04-04"
    ]
   },
+  "AN-c0a68493c400f62e62": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/44"
+     ],
+     "value": "스노하라장의 관리인 씨"
+    }
+   },
+   "identity": [
+    "すのはら荘の管理人さん",
+    2018,
+    "TVA",
+    "2018-07-05"
+   ]
+  },
   "AN-c0b989c0fd0208a915": {
    "fields": {
     "genres": {
@@ -46823,6 +50883,26 @@
     "2026-04-05"
    ]
   },
+  "AN-c12267fb9e8fb1c1f0": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.anionetv.com/schedule/weekly/?n=2025-11-09"
+     ],
+     "value": "미남고교 지구방위부 하이칼라!"
+    }
+   },
+   "identity": [
+    "美男高校地球防衛部ハイカラ!",
+    2025,
+    "TVA",
+    "2025-07-07"
+   ]
+  },
   "AN-c126e07b0052f9ae7b": {
    "fields": {
     "genres": {
@@ -46839,6 +50919,16 @@
      "value": [
       "판타지"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/103"
+     ],
+     "value": "유녀전기"
     }
    },
    "identity": [
@@ -46996,6 +51086,26 @@
     "2004-01-11"
    ]
   },
+  "AN-c17cc976f707ffb9ce": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://watcha.com/ko/contents/m5e2q8M"
+     ],
+     "value": "Re: 제로부터 시작하는 이세계 생활 메모리 스노우"
+    }
+   },
+   "identity": [
+    "Re:ゼロから始める異世界生活 Memory Snow",
+    2018,
+    "OVA",
+    "2018-10-07"
+   ]
+  },
   "AN-c18088ab8dbf5d5c2b": {
    "fields": {
     "ko": {
@@ -47062,6 +51172,16 @@
       "액션",
       "미스터리"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/E003805815"
+     ],
+     "value": "흑집사 Ⅱ"
     }
    },
    "identity": [
@@ -47505,6 +51625,16 @@
      "value": [
       "모험"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2026-08-09"
+     ],
+     "value": "버려진 성녀의 이세계 밥 여행: 숨겨진 스킬로 캠핑카를 소환했습니다"
     }
    },
    "identity": [
@@ -47886,6 +52016,16 @@
       "액션",
       "미스터리"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001770036"
+     ],
+     "value": "흑집사 -녹색의 마녀 편-"
     },
     "studios": {
      "grade": "C",
@@ -48488,6 +52628,16 @@
   },
   "AN-c797af8e7630339e4a": {
    "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/745"
+     ],
+     "value": "착각하는 공방주 -영웅 파티의 전 잡무 담당이, 실은 전투 이외에는 SSS 랭크였다는 흔히 있는 이야기-"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -49090,6 +53240,16 @@
      "value": [
       "로맨스"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2026-08-09"
+     ],
+     "value": "아름다운 그대에게 2기"
     }
    },
    "identity": [
@@ -49328,6 +53488,26 @@
     2000,
     "TVA",
     "2000-04-04"
+   ]
+  },
+  "AN-ca315c82d0e4699f05": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P000956547"
+     ],
+     "value": "전생했더니 슬라임이었던 건에 대하여 OAD"
+    }
+   },
+   "identity": [
+    "転生したらスライムだった件 OAD",
+    2019,
+    "OVA",
+    "2019-07-10"
    ]
   },
   "AN-ca5d67c28d4dfd93cd": {
@@ -49783,6 +53963,26 @@
     "2016-07-03"
    ]
   },
+  "AN-cc72cc9cda53887188": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/E001192200"
+     ],
+     "value": "소드 오라토리아 - 던전에서 만남을 추구하면 안되는 걸까 외전"
+    }
+   },
+   "identity": [
+    "ダンジョンに出会いを求めるのは間違っているだろうか外伝 ソード・オラトリア",
+    2017,
+    "TVA",
+    "2017-04-15"
+   ]
+  },
   "AN-cc7de7cced6f88a513": {
    "fields": {
     "studios": {
@@ -49984,6 +54184,16 @@
      "value": [
       "서스펜스"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/137"
+     ],
+     "value": "친구게임"
     }
    },
    "identity": [
@@ -49991,6 +54201,26 @@
     2022,
     "TVA",
     "2022-04-06"
+   ]
+  },
+  "AN-cd613a4e02f941a290": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/936"
+     ],
+     "value": "도굴왕"
+    }
+   },
+   "identity": [
+    "盗掘王",
+    2026,
+    "TVA",
+    "2026-07-09"
    ]
   },
   "AN-cd99a9dfc3a6c81478": {
@@ -50154,6 +54384,26 @@
     "2016-10-06"
    ]
   },
+  "AN-ce57c44b82917b547c": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/684"
+     ],
+     "value": "마도구사 달리아는 고개 숙이지 않아"
+    }
+   },
+   "identity": [
+    "魔導具師ダリヤはうつむかない",
+    2024,
+    "TVA",
+    "2024-07-06"
+   ]
+  },
   "AN-ceb6b087560a9291cc": {
    "fields": {
     "genres": {
@@ -50183,6 +54433,16 @@
   },
   "AN-cecdb2c8a411ddd4fc": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.primevideo.com/-/ko/detail/0I1FLPJR5P008ZZEZY0YFF5M01"
+     ],
+     "value": "무한의 주인"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -50538,6 +54798,26 @@
     "2017-10-12"
    ]
   },
+  "AN-d0f8c58425b4c02907": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001322651"
+     ],
+     "value": "던전에서 만남을 추구하면 안 되는 걸까 2"
+    }
+   },
+   "identity": [
+    "ダンジョンに出会いを求めるのは間違っているだろうかII",
+    2019,
+    "TVA",
+    "2019-07-06"
+   ]
+  },
   "AN-d0fe79fd8e66549d37": {
    "fields": {
     "genres": {
@@ -50680,6 +54960,16 @@
      "value": [
       "SF"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001672710"
+     ],
+     "value": "어떤 과학의 초전자포 T"
     }
    },
    "identity": [
@@ -50866,6 +55156,16 @@
   },
   "AN-d228c49a06c256737a": {
    "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2026-08-09"
+     ],
+     "value": "우리 남동생들이 죄송합니다"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -51019,6 +55319,16 @@
      "value": [
       "판타지"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2024-05-12"
+     ],
+     "value": "이웃집 요괴씨"
     }
    },
    "identity": [
@@ -51189,6 +55499,16 @@
   },
   "AN-d37c1309e970389769": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000375808"
+     ],
+     "value": "극장판 포켓몬스터 베스트위시 비크티니와 백의 영웅 레시라무"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -51409,6 +55729,26 @@
     2017,
     "TVA",
     "2017-04-09"
+   ]
+  },
+  "AN-d43faa821e03d6aa30": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/61"
+     ],
+     "value": "초인 고교생들은 이세계에서도 여유롭게 살아가나 봅니다!"
+    }
+   },
+   "identity": [
+    "超人高校生たちは異世界でも余裕で生き抜くようです!",
+    2019,
+    "TVA",
+    "2019-10-03"
    ]
   },
   "AN-d45325d7bcbc1dfb49": {
@@ -52030,6 +56370,26 @@
     "2016-11-27"
    ]
   },
+  "AN-d6a1c40c9466b23fab": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/1"
+     ],
+     "value": "치하야후루"
+    }
+   },
+   "identity": [
+    "ちはやふる",
+    2011,
+    "TVA",
+    "2011-10-05"
+   ]
+  },
   "AN-d6aed611fa8d9be61b": {
    "fields": {
     "ko": {
@@ -52319,6 +56679,26 @@
     "2004-10-03"
    ]
   },
+  "AN-d7e2976348805b2c0c": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001516125"
+     ],
+     "value": "겁쟁이 페달 4기 : GLORY LINE"
+    }
+   },
+   "identity": [
+    "弱虫ペダルＧＬＯＲＹＬＩＮＥ",
+    2018,
+    "TVA",
+    "2018-01-08"
+   ]
+  },
   "AN-d7ef148ff5b2f3bec2": {
    "fields": {
     "ko": {
@@ -52495,6 +56875,26 @@
     "2007-04-01"
    ]
   },
+  "AN-d85b1189884a13872f": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.disneyplus.com/ko-kr/browse/entity-9d4585ce-6e80-442d-8c04-b8dcf21ca8b2"
+     ],
+     "value": "코드 기아스 탈환의 로제"
+    }
+   },
+   "identity": [
+    "コードギアス 奪還のロゼ",
+    2024,
+    "ONA",
+    "2024-06-21"
+   ]
+  },
   "AN-d85f8b3cbcf4a391da": {
    "fields": {
     "genres": {
@@ -52560,6 +56960,26 @@
     2024,
     "TVA",
     "2024-12-23"
+   ]
+  },
+  "AN-d898ad59459d9f837e": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/649"
+     ],
+     "value": "린카이!"
+    }
+   },
+   "identity": [
+    "リンカイ!",
+    2024,
+    "TVA",
+    "2024-04-09"
    ]
   },
   "AN-d89f3b1b7e0d558090": {
@@ -52642,6 +57062,16 @@
      "value": [
       "액션"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P000845240"
+     ],
+     "value": "문호 스트레이독스 3기"
     }
    },
    "identity": [
@@ -53076,6 +57506,26 @@
     "2014-04-08"
    ]
   },
+  "AN-da4d043066d686814f": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://watcha.com/ko/contents/mWpmZpw"
+     ],
+     "value": "디지몬 어드벤처 02 4기: 디아블로몬의 역습"
+    }
+   },
+   "identity": [
+    "デジモン アドベンチャー 02 ディアボロモンの逆襲",
+    2001,
+    "극장판",
+    "2001-03-03"
+   ]
+  },
   "AN-da5c1944acf367a00c": {
    "fields": {
     "ko": {
@@ -53203,6 +57653,26 @@
     2018,
     "TVA",
     "2018-07-08"
+   ]
+  },
+  "AN-db218ce52dd81b95f6": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/145"
+     ],
+     "value": "카구야 님은 고백받고 싶어? -천재들의 연애 두뇌전- 시즌2 OVA"
+    }
+   },
+   "identity": [
+    "かぐや様は告らせたい？～天才たちの恋愛頭脳戦～ OVA",
+    2021,
+    "OVA",
+    "2021-05-19"
    ]
   },
   "AN-db26b1338a98fc8d1e": {
@@ -53514,6 +57984,26 @@
     "2015-07-11"
    ]
   },
+  "AN-dd985fbb7c2b9c7f14": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/157"
+     ],
+     "value": "이 멋진 세계에 축복을! OVA"
+    }
+   },
+   "identity": [
+    "この素晴らしい世界に祝福を！ OAD",
+    2016,
+    "OVA",
+    "2016-06-25"
+   ]
+  },
   "AN-dd9c553cfa5db9bd97": {
    "fields": {
     "ko": {
@@ -53637,6 +58127,26 @@
     2007,
     "TVA",
     "2007-04-03"
+   ]
+  },
+  "AN-de041cef65d1ba2d84": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P000598949"
+     ],
+     "value": "오버로드 3기"
+    }
+   },
+   "identity": [
+    "オーバーロードⅢ",
+    2018,
+    "TVA",
+    "2018-07-11"
    ]
   },
   "AN-de0d111bfa91d2ed1e": {
@@ -53907,6 +58417,26 @@
     "2009-12-05"
    ]
   },
+  "AN-dece53bfe2e3141b3d": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/129"
+     ],
+     "value": "장미왕의 장례 행렬"
+    }
+   },
+   "identity": [
+    "薔薇王の葬列",
+    2022,
+    "TVA",
+    "2022-01-09"
+   ]
+  },
   "AN-dedc74ae749f50394b": {
    "fields": {
     "genres": {
@@ -53980,6 +58510,26 @@
     "2025-07-10"
    ]
   },
+  "AN-df16eb63814b18eef3": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000370136"
+     ],
+     "value": "극장판 이세계 콰르텟: 어나더 월드"
+    }
+   },
+   "identity": [
+    "劇場版 異世界かるてっと ～あなざーわーるど～",
+    2022,
+    "극장판",
+    "2022-06-10"
+   ]
+  },
   "AN-df29fdf91bb6e127eb": {
    "fields": {
     "ko": {
@@ -53997,6 +58547,26 @@
     2023,
     "TVA",
     "2023-07-07"
+   ]
+  },
+  "AN-df2e71244bd4b4e9fd": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001336144"
+     ],
+     "value": "던전에서 만남을 추구하면 안 되는 걸까 3"
+    }
+   },
+   "identity": [
+    "ダンジョンに出会いを求めるのは間違っているだろうかIII",
+    2020,
+    "TVA",
+    "2020-10-03"
    ]
   },
   "AN-df2f527f493e223bfc": {
@@ -54033,6 +58603,46 @@
     2007,
     "TVA",
     "2007-10-08"
+   ]
+  },
+  "AN-df6a218aba122ed3e3": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001754899"
+     ],
+     "value": "전생했더니 슬라임이었던 건에 대하여 3기"
+    }
+   },
+   "identity": [
+    "転生したらスライムだった件 第3期",
+    2024,
+    "TVA",
+    "2024-04-05"
+   ]
+  },
+  "AN-df7723495908733772": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001516127"
+     ],
+     "value": "겁쟁이 페달 2기"
+    }
+   },
+   "identity": [
+    "弱虫ペダル GRANDE ROAD",
+    2014,
+    "TVA",
+    "2014-10-07"
    ]
   },
   "AN-df7c2f9eb227c94b72": {
@@ -54134,6 +58744,26 @@
     "2022-01-09"
    ]
   },
+  "AN-dfe8e0491cf741d663": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://watcha.com/ko/contents/mO1nXyP"
+     ],
+     "value": "디지몬 테이머즈 5기: 모험자들의 싸움"
+    }
+   },
+   "identity": [
+    "デジモンテイマーズ 冒険者たちの戦い",
+    2001,
+    "극장판",
+    "2001-07-14"
+   ]
+  },
   "AN-e008d3a8ab3d3661e3": {
    "fields": {
     "genres": {
@@ -54189,6 +58819,26 @@
     2015,
     "TVA",
     "2015-10-07"
+   ]
+  },
+  "AN-e027c44d41095813f4": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/144"
+     ],
+     "value": "사상 최강의 대마왕,마을 사람 A로 전생하다"
+    }
+   },
+   "identity": [
+    "史上最強の大魔王、村人Aに転生する",
+    2022,
+    "TVA",
+    "2022-04-06"
    ]
   },
   "AN-e05720fc12067ca002": {
@@ -54332,6 +58982,16 @@
   },
   "AN-e15a0e706721a04421": {
    "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2023-08-13"
+     ],
+     "value": "주술회전 2기"
+    },
     "studios": {
      "grade": "A",
      "rank": 2,
@@ -54350,6 +59010,26 @@
     2023,
     "TVA",
     "2023-07-06"
+   ]
+  },
+  "AN-e166b603a6ce41a7ff": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/706"
+     ],
+     "value": "마왕님, 리트라이! R"
+    }
+   },
+   "identity": [
+    "魔王様、リトライ！R",
+    2024,
+    "TVA",
+    "2024-10-05"
    ]
   },
   "AN-e1906d08e179ef8685": {
@@ -54722,6 +59402,26 @@
     "2018-01-07"
    ]
   },
+  "AN-e39cf5cde233c26a5a": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/E004164601"
+     ],
+     "value": "데이트 어 라이브 5기"
+    }
+   },
+   "identity": [
+    "デート・ア・ライブV",
+    2024,
+    "TVA",
+    "2024-04-10"
+   ]
+  },
   "AN-e3a9ed076b72b0f7af": {
    "fields": {
     "genres": {
@@ -54869,6 +59569,16 @@
       "코미디",
       "서스펜스"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/23"
+     ],
+     "value": "암살교실 시즌 2"
     }
    },
    "identity": [
@@ -55080,8 +59790,38 @@
     "2017-01-07"
    ]
   },
+  "AN-e507d95408d6445181": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001787703"
+     ],
+     "value": "로젠 메이든"
+    }
+   },
+   "identity": [
+    "ローゼンメイデン",
+    2004,
+    "TVA",
+    "2004-10-08"
+   ]
+  },
   "AN-e5391f0a0851bdbdc8": {
    "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/621"
+     ],
+     "value": "최약 테이머는 폐지 줍는 여행을 시작했습니다."
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -55354,6 +60094,16 @@
       "판타지",
       "SF"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001632571"
+     ],
+     "value": "닥터스톤"
     }
    },
    "identity": [
@@ -55397,6 +60147,26 @@
     "2024-01-05"
    ]
   },
+  "AN-e625adc9b3f99d7d92": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001422041"
+     ],
+     "value": "유루캠△ 2"
+    }
+   },
+   "identity": [
+    "ゆるキャン△ SEASON2",
+    2021,
+    "TVA",
+    "2021-01-07"
+   ]
+  },
   "AN-e65519e60eaf40c034": {
    "fields": {
     "studios": {
@@ -55422,6 +60192,16 @@
   },
   "AN-e659df4fc368ce66cc": {
    "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001771851"
+     ],
+     "value": "리코리스 리코일 Friends are thieves of time."
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -56003,6 +60783,26 @@
     "2023-04-06"
    ]
   },
+  "AN-e81e147cc4a63ef83d": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/786"
+     ],
+     "value": "여친, 빌리겠습니다4"
+    }
+   },
+   "identity": [
+    "彼女、お借りします 第4期",
+    2025,
+    "TVA",
+    "2025-07-05"
+   ]
+  },
   "AN-e861666612249faccd": {
    "fields": {
     "studios": {
@@ -56198,6 +60998,26 @@
     1991,
     "OVA",
     "1991-04-01"
+   ]
+  },
+  "AN-e8d92cae5068bbc1e8": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/E004535761"
+     ],
+     "value": "전생했더니 슬라임이었던 건에 대하여 4기"
+    }
+   },
+   "identity": [
+    "転生したらスライムだった件 第4期",
+    2026,
+    "TVA",
+    "2026-04-03"
    ]
   },
   "AN-e8e1eab7198788fe3e": {
@@ -56584,6 +61404,26 @@
     "2024-07-05"
    ]
   },
+  "AN-ea6b0246878859ce5a": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001635170"
+     ],
+     "value": "오소마츠 6쌍둥이 3기"
+    }
+   },
+   "identity": [
+    "おそ松さん(第3期)",
+    2020,
+    "TVA",
+    "2020-10-13"
+   ]
+  },
   "AN-ea847b9ec57cd7ddf7": {
    "fields": {
     "ko": {
@@ -56653,6 +61493,26 @@
     2022,
     "TVA",
     "2022-04-06"
+   ]
+  },
+  "AN-eaf202ee96c346b62d": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2025-05-11"
+     ],
+     "value": "윈브레 -WINBRE- 시즌2"
+    }
+   },
+   "identity": [
+    "WIND BREAKER 第2期",
+    2025,
+    "TVA",
+    "2025-04-04"
    ]
   },
   "AN-eaf62179ef9511551e": {
@@ -57285,6 +62145,26 @@
     "2013-02-23"
    ]
   },
+  "AN-ed70c12370ab1dfde3": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001751368"
+     ],
+     "value": "약캐 토모자키 군 2nd STAGE"
+    }
+   },
+   "identity": [
+    "弱キャラ友崎くん 2nd STAGE",
+    2024,
+    "TVA",
+    "2024-01-03"
+   ]
+  },
   "AN-edad36199bd9dd4abc": {
    "fields": {
     "genres": {
@@ -57445,6 +62325,26 @@
     2007,
     "TVA",
     "2007-10-05"
+   ]
+  },
+  "AN-ee7cc5efd17aa044c1": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001754705"
+     ],
+     "value": "우에키의 법칙(배틀짱)"
+    }
+   },
+   "identity": [
+    "うえきの法則",
+    2005,
+    "TVA",
+    "2005-04-04"
    ]
   },
   "AN-ee94dee504cc8a171b": {
@@ -57702,6 +62602,16 @@
      "value": [
       "모험"
      ]
+    },
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/151"
+     ],
+     "value": "메이드 인 어비스: 열일의 황금향"
     }
    },
    "identity": [
@@ -57757,6 +62667,26 @@
     2022,
     "TVA",
     "2022-10-11"
+   ]
+  },
+  "AN-f08c6350fcc29ca0cf": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001305442"
+     ],
+     "value": "메이저 5기"
+    }
+   },
+   "identity": [
+    "メジャー5",
+    2009,
+    "TVA",
+    "2009-01-10"
    ]
   },
   "AN-f0c04d0759f63730a1": {
@@ -58081,6 +63011,16 @@
      "value": [
       "액션"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2023-02-12"
+     ],
+     "value": "나의 히어로 아카데미아 6기"
     }
    },
    "identity": [
@@ -58306,6 +63246,16 @@
   },
   "AN-f27bf5e05518fe789f": {
    "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/931"
+     ],
+     "value": "구박하지 않는 계모와 언니들"
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -58541,6 +63491,26 @@
     "2022-04-15"
    ]
   },
+  "AN-f31477853c869fb398": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001747715"
+     ],
+     "value": "방패 용사 성공담 Season3"
+    }
+   },
+   "identity": [
+    "盾の勇者の成り上がり Season3",
+    2023,
+    "TVA",
+    "2023-10-06"
+   ]
+  },
   "AN-f33cdc05f9f39b1f38": {
    "fields": {
     "studios": {
@@ -58562,6 +63532,26 @@
     2005,
     "TVA",
     "2005-10-07"
+   ]
+  },
+  "AN-f346191f3e60cc4a6d": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/30"
+     ],
+     "value": "극장판 암살교실: 365일의 시간"
+    }
+   },
+   "identity": [
+    "劇場版「暗殺教室」365日の時間",
+    2016,
+    "극장판",
+    "2016-11-19"
    ]
   },
   "AN-f39e51d29302f021c7": {
@@ -58625,6 +63615,16 @@
      "value": [
       "액션"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001698955"
+     ],
+     "value": "나의 히어로 아카데미아 4기"
     }
    },
    "identity": [
@@ -58676,6 +63676,26 @@
     2006,
     "TVA",
     "2006-04-05"
+   ]
+  },
+  "AN-f3f46f5612ac17197c": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/173"
+     ],
+     "value": "최강 음양사의 이세계 전생기"
+    }
+   },
+   "identity": [
+    "最強陰陽師の異世界転生記",
+    2023,
+    "TVA",
+    "2023-01-07"
    ]
   },
   "AN-f43561ac543c94ca4d": {
@@ -58760,6 +63780,26 @@
     "2014-01-16"
    ]
   },
+  "AN-f48f8eae165b621637": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/E000610092"
+     ],
+     "value": "러브 라이브! 2기"
+    }
+   },
+   "identity": [
+    "ラブライブ！ School idol project(第2期)",
+    2014,
+    "TVA",
+    "2014-04-06"
+   ]
+  },
   "AN-f4b49be054d69b1aab": {
    "fields": {
     "studios": {
@@ -58806,6 +63846,26 @@
     2020,
     "TVA",
     "2020-10-03"
+   ]
+  },
+  "AN-f4c969f613e4f156d9": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000372744"
+     ],
+     "value": "극장판 전생했더니 슬라임이었던 건에 대하여: 홍련의 인연편"
+    }
+   },
+   "identity": [
+    "劇場版 転生したらスライムだった件 紅蓮の絆編",
+    2022,
+    "극장판",
+    "2022-11-25"
    ]
   },
   "AN-f4e8cc93816902c5b5": {
@@ -58977,6 +64037,26 @@
     "1967-04-02"
    ]
   },
+  "AN-f565ed17e09ba50d7c": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000372788"
+     ],
+     "value": "블루 서멀, 같은 하늘을 보고 싶어"
+    }
+   },
+   "identity": [
+    "ブルーサーマル -青凪大学体育会航空部-",
+    2022,
+    "극장판",
+    "2022-03-04"
+   ]
+  },
   "AN-f58e7493ed5f748110": {
    "fields": {
     "genres": {
@@ -59045,6 +64125,26 @@
     2024,
     "TVA",
     "2024-01-11"
+   ]
+  },
+  "AN-f5cdde018fa4c7f192": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.anionetv.com/schedule/weekly/?n=2024-08-11"
+     ],
+     "value": "이 세계는 너무나 불완전하다"
+    }
+   },
+   "identity": [
+    "この世界は不完全すぎる",
+    2024,
+    "TVA",
+    "2024-07-06"
    ]
   },
   "AN-f5f3bbab87d97f7ad2": {
@@ -59816,6 +64916,16 @@
      "value": [
       "액션"
      ]
+    },
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2024-05-12"
+     ],
+     "value": "나의 히어로 아카데미아 7기"
     }
    },
    "identity": [
@@ -60204,6 +65314,16 @@
      "value": [
       "코미디"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001755953"
+     ],
+     "value": "순정 로맨티카"
     }
    },
    "identity": [
@@ -60488,6 +65608,26 @@
     2013,
     "TVA",
     "2013-04-06"
+   ]
+  },
+  "AN-fa19c22cbb2a11af08": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.aniboxtv.com/schedule/weekly/?n=2023-02-12"
+     ],
+     "value": "바빌론"
+    }
+   },
+   "identity": [
+    "バビロン",
+    2019,
+    "TVA",
+    "2019-10-07"
    ]
   },
   "AN-fa1bb8b59c4136307e": {
@@ -60877,6 +66017,26 @@
     "2006-04-29"
    ]
   },
+  "AN-fafae8f2bfbb3100c6": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/M000168540"
+     ],
+     "value": "학살기관"
+    }
+   },
+   "identity": [
+    "虐殺器官",
+    2017,
+    "극장판",
+    "2017-02-04"
+   ]
+  },
   "AN-fb1073b9ba6fc69c8a": {
    "fields": {
     "studios": {
@@ -60972,6 +66132,26 @@
     "2003-04-07"
    ]
   },
+  "AN-fb79a9c23070574376": {
+   "fields": {
+    "ko": {
+     "basis": "schedule",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.anionetv.com/schedule/weekly/?n=2026-08-09"
+     ],
+     "value": "스킵 비트!"
+    }
+   },
+   "identity": [
+    "スキップ・ビート!",
+    2008,
+    "TVA",
+    "2008-10-06"
+   ]
+  },
   "AN-fb7d21e40d3253ed6a": {
    "fields": {
     "genres": {
@@ -60990,6 +66170,16 @@
       "판타지",
       "SF"
      ]
+    },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001699493"
+     ],
+     "value": "닥터스톤 2기"
     }
    },
    "identity": [
@@ -61148,6 +66338,26 @@
     "2024-10-07"
    ]
   },
+  "AN-fcb8d153e02db0433f": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/150"
+     ],
+     "value": "이세계 미궁에서 하렘을"
+    }
+   },
+   "identity": [
+    "異世界迷宮でハーレムを",
+    2022,
+    "TVA",
+    "2022-07-06"
+   ]
+  },
   "AN-fcdba3d889aeb0dad4": {
    "fields": {
     "genres": {
@@ -61227,6 +66437,26 @@
     2015,
     "TVA",
     "2015-04-05"
+   ]
+  },
+  "AN-fd07065c075983ec1f": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001775775"
+     ],
+     "value": "정글은 언제나 맑음 뒤 흐림 디럭스"
+    }
+   },
+   "identity": [
+    "ジャングルはいつもハレのちグゥ デラックス",
+    2002,
+    "OVA",
+    "2002-08-26"
    ]
   },
   "AN-fd2b7a6482eee98b89": {
@@ -61349,6 +66579,16 @@
       "액션"
      ]
     },
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001751713"
+     ],
+     "value": "스파이 패밀리 Season2"
+    },
     "studios": {
      "grade": "A",
      "rank": 2,
@@ -61393,6 +66633,26 @@
     2024,
     "TVA",
     "2024-04-07"
+   ]
+  },
+  "AN-fd688be2270f9fff0a": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/112"
+     ],
+     "value": "이세계 치트 마술사"
+    }
+   },
+   "identity": [
+    "異世界チート魔術師",
+    2019,
+    "TVA",
+    "2019-07-10"
    ]
   },
   "AN-fd83a88baf67ae6097": {
@@ -61704,6 +66964,46 @@
     2024,
     "TVA",
     "2024-02-04"
+   ]
+  },
+  "AN-fea566d23ee27e5bcb": {
+   "fields": {
+    "ko": {
+     "basis": "service",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001490879"
+     ],
+     "value": "나츠메 우인장 6기"
+    }
+   },
+   "identity": [
+    "夏目友人帳 陸",
+    2017,
+    "TVA",
+    "2017-04-05"
+   ]
+  },
+  "AN-febb365ad45024c488": {
+   "fields": {
+    "ko": {
+     "basis": "program",
+     "grade": "A",
+     "rank": 1,
+     "source": "ko-service",
+     "urls": [
+      "https://www.animaxtv.co.kr/content/3"
+     ],
+     "value": "치하야후루 2"
+    }
+   },
+   "identity": [
+    "ちはやふる 2",
+    2013,
+    "TVA",
+    "2013-01-12"
    ]
   },
   "AN-fed54e866807b8d5fc": {

@@ -57,7 +57,12 @@ def apply_fields(records,entries=None):
             r['grades'][field]=e['grade']
             link='credits' if field=='studios' else field
             r['sources'][link]=list(dict.fromkeys(e['urls']+r['sources'][link]))
-            r['edition'].setdefault('supplement',{})[field]={k:e[k] for k in ['source','rank','urls']}
+            evidence={k:e[k] for k in ('source','rank','urls','basis') if k in e}
+            if 'basis' in e:
+                if (field!='ko' or name!='ko-service' or
+                    e['basis'] not in ('program','schedule','service')):
+                    raise ValueError('Check Korean release evidence '+wid)
+            r['edition'].setdefault('supplement',{})[field]=evidence
 
 def coverage(records,asof):
     def group(items):
@@ -67,6 +72,9 @@ def coverage(records,asof):
             new=Counter(e[field]['source'] for r in filled if field in (e:=r['edition'].get('supplement',{})))
             data[field]=dict(filled=len(filled),missing=len(items)-len(filled),added=sum(new.values()),
                              sources=dict(new),grades=dict(Counter(r['grades'].get(field) or 'ungraded' for r in filled)))
+        data['ko']['domestic_archive']=dict(Counter(
+            proof['basis'] for r in items
+            if 'basis' in (proof:=r['edition'].get('supplement',{}).get('ko',{}))))
         data['all_three']=sum(all(r[f] for f in SOURCES) for r in items)
         return data
     byyear=defaultdict(list);byformat=defaultdict(list)

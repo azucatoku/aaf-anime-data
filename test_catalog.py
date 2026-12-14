@@ -72,6 +72,39 @@ class CatalogTests(unittest.TestCase):
         for wid in ('AN-a5dd897ea4742c60de','AN-fd5da18f27801b833c','AN-4c47a3d3e2b8d28f47'):
             self.assertEqual(index[wid]['studios'],['WIT STUDIO','CloverWorks'])
 
+    def test_domestic_editions(self):
+        from urllib.parse import urlsplit
+        sample={}
+        known=set()
+        for r in self.records:
+            e=r['edition'].get('supplement',{}).get('ko',{})
+            if 'basis' not in e:continue
+            self.assertEqual((e['source'],e['rank'],r['grades']['ko']),('ko-service',1,'A'))
+            self.assertTrue(set(e['urls'])<=set(r['sources']['ko']))
+            self.assertNotRegex(r['ko'],r'방송 예정|판매종료| \d+화$|\| TVING|^\[자막\]')
+            url=e['urls'][0]
+            u=urlsplit(url)
+            self.assertEqual(u.scheme,'https')
+            if e['basis']=='schedule':
+                self.assertIn(u.hostname,('www.aniboxtv.com','www.anionetv.com'))
+                self.assertEqual(u.path,'/schedule/weekly/')
+                self.assertRegex(u.query,r'^n=\d{4}-\d\d-\d\d$')
+                self.assertGreaterEqual(u.query[2:],r['date'])
+            elif e['basis']=='program':
+                self.assertEqual(u.hostname,'www.animaxtv.co.kr')
+                self.assertRegex(u.path,r'^/content/\d+$')
+            else:
+                self.assertEqual(e['basis'],'service')
+                self.assertIn(u.hostname,('www.tving.com','watcha.com','www.netflix.com',
+                    'www.disneyplus.com','www.primevideo.com','tv.apple.com','help.laftel.net'))
+            token=(url,r['ko'] if e['basis']=='schedule' or u.hostname=='help.laftel.net' else '')
+            self.assertNotIn(token,known)
+            known.add(token)
+            sample[r['ko']]=r['format']
+        for ko,fmt in [('약사의 혼잣말 2기','TVA'),('하이큐!! 재능과 센스','극장판'),
+                       ('정글은 언제나 맑음 뒤 흐림 디럭스','OVA'),('프리즘 윤무곡','ONA')]:
+            self.assertEqual(sample[ko],fmt)
+
     def test_genre_rules(self):
         from fields import genre_values
         self.assertEqual(genre_values(['코메디']),genre_values(['코미디']))

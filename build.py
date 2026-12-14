@@ -99,7 +99,7 @@ def index(asof):
     from fields import coverage
     write(ROOT/'data/coverage.json',json.dumps(coverage(records,asof),indent=2,ensure_ascii=False,sort_keys=True)+'\n')
     files+=['data/coverage.json','rules/fields.json','rules/genre-aliases.csv','rules/source-priority.csv']
-    report=dict(schema='2.1',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
+    report=dict(schema='2.2',coverage='data/coverage.json',brand='a.a.f',as_of=asof,upstream=meta['upstream'],
         source_rows=len(raw),additions=len(records)+len(redirects)-len(raw),merged=len(redirects),needs_review=len(review),
         families=sum(len(g)>1 for g in groups.values()),linked=sum(len(g) for g in groups.values() if len(g)>1),
         alias_rules=sum(bool(x) and not x.startswith('#') for x in (ROOT/'rules/names.txt').read_text(encoding='utf8').splitlines()),

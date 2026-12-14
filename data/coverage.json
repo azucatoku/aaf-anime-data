@@ -16,6 +16,7 @@
     },
     "ko": {
       "added": 22,
+      "domestic_archive": {},
       "filled": 480,
       "grades": {
         "A": 10,
@@ -45,7 +46,7 @@
     }
   },
   "since2000": {
-    "all_three": 1469,
+    "all_three": 1623,
     "genres": {
       "added": 1053,
       "filled": 3951,
@@ -65,20 +66,25 @@
       }
     },
     "ko": {
-      "added": 829,
-      "filled": 2497,
+      "added": 1138,
+      "domestic_archive": {
+        "program": 108,
+        "schedule": 48,
+        "service": 153
+      },
+      "filled": 2806,
       "grades": {
-        "A": 116,
+        "A": 425,
         "C": 2378,
         "개별 대조": 3
       },
-      "missing": 9953,
+      "missing": 9644,
       "sources": {
         "aaf-review": 48,
         "interwiki": 26,
         "ko-anime": 675,
         "ko-film": 19,
-        "ko-service": 61
+        "ko-service": 370
       }
     },
     "rows": 12450,
@@ -114,6 +120,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 1,
@@ -141,6 +148,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 3,
@@ -156,7 +164,7 @@
       }
     },
     "ONA": {
-      "all_three": 26,
+      "all_three": 27,
       "genres": {
         "added": 13,
         "filled": 96,
@@ -172,16 +180,21 @@
         }
       },
       "ko": {
-        "added": 5,
-        "filled": 92,
+        "added": 24,
+        "domestic_archive": {
+          "program": 1,
+          "service": 18
+        },
+        "filled": 111,
         "grades": {
-          "A": 33,
+          "A": 52,
           "C": 59
         },
-        "missing": 497,
+        "missing": 478,
         "sources": {
           "aaf-review": 1,
-          "interwiki": 4
+          "interwiki": 4,
+          "ko-service": 19
         }
       },
       "rows": 589,
@@ -215,15 +228,21 @@
         }
       },
       "ko": {
-        "added": 7,
-        "filled": 59,
+        "added": 26,
+        "domestic_archive": {
+          "program": 3,
+          "service": 16
+        },
+        "filled": 78,
         "grades": {
+          "A": 19,
           "C": 59
         },
-        "missing": 1854,
+        "missing": 1835,
         "sources": {
           "interwiki": 3,
-          "ko-anime": 4
+          "ko-anime": 4,
+          "ko-service": 19
         }
       },
       "rows": 1913,
@@ -255,6 +274,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 14,
         "grades": {
           "C": 14
@@ -274,7 +294,7 @@
       }
     },
     "TVA": {
-      "all_three": 1302,
+      "all_three": 1449,
       "genres": {
         "added": 998,
         "filled": 3023,
@@ -293,18 +313,23 @@
         }
       },
       "ko": {
-        "added": 795,
-        "filled": 1751,
+        "added": 1032,
+        "domestic_archive": {
+          "program": 101,
+          "schedule": 45,
+          "service": 91
+        },
+        "filled": 1988,
         "grades": {
-          "A": 72,
+          "A": 309,
           "C": 1679
         },
-        "missing": 5569,
+        "missing": 5332,
         "sources": {
           "aaf-review": 47,
           "interwiki": 19,
           "ko-anime": 668,
-          "ko-service": 61
+          "ko-service": 298
         }
       },
       "rows": 7320,
@@ -327,7 +352,7 @@
       }
     },
     "극장판": {
-      "all_three": 134,
+      "all_three": 140,
       "genres": {
         "added": 23,
         "filled": 511,
@@ -342,17 +367,23 @@
         }
       },
       "ko": {
-        "added": 22,
-        "filled": 532,
+        "added": 56,
+        "domestic_archive": {
+          "program": 3,
+          "schedule": 3,
+          "service": 28
+        },
+        "filled": 566,
         "grades": {
-          "A": 11,
+          "A": 45,
           "C": 519,
           "개별 대조": 2
         },
-        "missing": 1638,
+        "missing": 1604,
         "sources": {
           "ko-anime": 3,
-          "ko-film": 19
+          "ko-film": 19,
+          "ko-service": 34
         }
       },
       "rows": 2170,
@@ -383,6 +414,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 1,
         "grades": {
           "개별 대조": 1
@@ -412,6 +444,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 40,
@@ -437,6 +470,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 1,
         "grades": {
           "C": 1
@@ -466,6 +500,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 24,
         "grades": {
           "C": 24
@@ -497,6 +532,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 23,
         "grades": {
           "C": 23
@@ -524,6 +560,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 21,
@@ -540,7 +577,7 @@
     }
   },
   "total": {
-    "all_three": 1573,
+    "all_three": 1727,
     "genres": {
       "added": 1071,
       "filled": 4962,
@@ -560,21 +597,26 @@
       }
     },
     "ko": {
-      "added": 851,
-      "filled": 2977,
+      "added": 1160,
+      "domestic_archive": {
+        "program": 108,
+        "schedule": 48,
+        "service": 153
+      },
+      "filled": 3286,
       "grades": {
-        "A": 126,
+        "A": 435,
         "B": 6,
         "C": 2842,
         "개별 대조": 3
       },
-      "missing": 15374,
+      "missing": 15065,
       "sources": {
         "aaf-review": 48,
         "interwiki": 26,
         "ko-anime": 697,
         "ko-film": 19,
-        "ko-service": 61
+        "ko-service": 370
       }
     },
     "rows": 18351,
@@ -608,6 +650,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 1,
         "grades": {
           "C": 1
@@ -635,6 +678,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 2,
         "grades": {
           "C": 2
@@ -662,6 +706,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 1,
         "grades": {
           "C": 1
@@ -689,6 +734,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 1,
@@ -714,6 +760,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 2,
@@ -739,6 +786,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 4,
@@ -764,6 +812,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 6,
@@ -789,6 +838,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 12,
@@ -814,6 +864,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 14,
@@ -839,6 +890,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 14,
@@ -866,6 +918,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 25,
@@ -891,6 +944,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 31,
@@ -916,6 +970,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 25,
@@ -941,6 +996,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 33,
@@ -966,6 +1022,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 1,
         "grades": {
           "C": 1
@@ -993,6 +1050,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 22,
@@ -1018,6 +1076,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 29,
@@ -1043,6 +1102,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 26,
@@ -1068,6 +1128,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 21,
@@ -1093,6 +1154,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 10,
@@ -1118,6 +1180,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 17,
@@ -1143,6 +1206,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 12,
@@ -1168,6 +1232,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 14,
@@ -1193,6 +1258,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 16,
@@ -1218,6 +1284,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 23,
@@ -1245,6 +1312,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 13,
@@ -1270,6 +1338,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 2,
@@ -1295,6 +1364,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 1,
         "grades": {
           "C": 1
@@ -1322,6 +1392,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 4,
@@ -1347,6 +1418,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 16,
@@ -1372,6 +1444,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 23,
@@ -1397,6 +1470,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 23,
@@ -1422,6 +1496,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 7,
@@ -1447,6 +1522,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 11,
@@ -1472,6 +1548,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 10,
@@ -1497,6 +1574,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 6,
@@ -1522,6 +1600,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 7,
@@ -1547,6 +1626,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 9,
@@ -1572,6 +1652,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 11,
@@ -1597,6 +1678,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 13,
@@ -1624,6 +1706,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 1,
         "grades": {
           "C": 1
@@ -1653,6 +1736,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 1,
         "grades": {
           "C": 1
@@ -1682,6 +1766,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 4,
@@ -1709,6 +1794,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 1,
         "grades": {
           "C": 1
@@ -1738,6 +1824,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 36,
@@ -1767,6 +1854,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 4,
         "grades": {
           "B": 1,
@@ -1799,6 +1887,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 0,
         "grades": {},
         "missing": 41,
@@ -1828,6 +1917,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 2,
         "grades": {
           "C": 2
@@ -1859,6 +1949,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 4,
         "grades": {
           "C": 4
@@ -1892,6 +1983,7 @@
       },
       "ko": {
         "added": 2,
+        "domestic_archive": {},
         "filled": 5,
         "grades": {
           "B": 1,
@@ -1931,6 +2023,7 @@
       },
       "ko": {
         "added": 1,
+        "domestic_archive": {},
         "filled": 3,
         "grades": {
           "C": 3
@@ -1969,6 +2062,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 5,
         "grades": {
           "C": 5
@@ -2000,6 +2094,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 3,
         "grades": {
           "C": 3
@@ -2033,6 +2128,7 @@
       },
       "ko": {
         "added": 1,
+        "domestic_archive": {},
         "filled": 2,
         "grades": {
           "C": 2
@@ -2072,6 +2168,7 @@
       },
       "ko": {
         "added": 1,
+        "domestic_archive": {},
         "filled": 6,
         "grades": {
           "C": 6
@@ -2107,6 +2204,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 9,
         "grades": {
           "C": 9
@@ -2142,6 +2240,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 7,
         "grades": {
           "C": 7
@@ -2176,6 +2275,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 11,
         "grades": {
           "C": 11
@@ -2210,6 +2310,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 9,
         "grades": {
           "B": 1,
@@ -2242,6 +2343,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 11,
         "grades": {
           "C": 11
@@ -2273,6 +2375,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 13,
         "grades": {
           "A": 1,
@@ -2305,6 +2408,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 13,
         "grades": {
           "B": 1,
@@ -2341,6 +2445,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 15,
         "grades": {
           "B": 1,
@@ -2376,6 +2481,7 @@
       },
       "ko": {
         "added": 1,
+        "domestic_archive": {},
         "filled": 15,
         "grades": {
           "C": 15
@@ -2409,6 +2515,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 8,
         "grades": {
           "C": 8
@@ -2442,6 +2549,7 @@
       },
       "ko": {
         "added": 2,
+        "domestic_archive": {},
         "filled": 18,
         "grades": {
           "C": 18
@@ -2482,6 +2590,7 @@
       },
       "ko": {
         "added": 1,
+        "domestic_archive": {},
         "filled": 12,
         "grades": {
           "C": 12
@@ -2520,6 +2629,7 @@
       },
       "ko": {
         "added": 1,
+        "domestic_archive": {},
         "filled": 14,
         "grades": {
           "C": 14
@@ -2556,6 +2666,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 19,
         "grades": {
           "C": 19
@@ -2590,6 +2701,7 @@
       },
       "ko": {
         "added": 1,
+        "domestic_archive": {},
         "filled": 15,
         "grades": {
           "C": 15
@@ -2626,6 +2738,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 13,
         "grades": {
           "C": 13
@@ -2662,6 +2775,7 @@
       },
       "ko": {
         "added": 1,
+        "domestic_archive": {},
         "filled": 19,
         "grades": {
           "C": 19
@@ -2699,6 +2813,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 9,
         "grades": {
           "C": 9
@@ -2735,6 +2850,7 @@
       },
       "ko": {
         "added": 1,
+        "domestic_archive": {},
         "filled": 20,
         "grades": {
           "A": 1,
@@ -2775,6 +2891,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 17,
         "grades": {
           "C": 17
@@ -2813,6 +2930,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 22,
         "grades": {
           "C": 22
@@ -2851,6 +2969,7 @@
       },
       "ko": {
         "added": 3,
+        "domestic_archive": {},
         "filled": 23,
         "grades": {
           "C": 23
@@ -2888,6 +3007,7 @@
       },
       "ko": {
         "added": 2,
+        "domestic_archive": {},
         "filled": 25,
         "grades": {
           "A": 1,
@@ -2928,6 +3048,7 @@
       },
       "ko": {
         "added": 3,
+        "domestic_archive": {},
         "filled": 25,
         "grades": {
           "B": 1,
@@ -2968,6 +3089,7 @@
       },
       "ko": {
         "added": 1,
+        "domestic_archive": {},
         "filled": 18,
         "grades": {
           "A": 2,
@@ -3010,6 +3132,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 23,
         "grades": {
           "A": 1,
@@ -3049,6 +3172,7 @@
       },
       "ko": {
         "added": 0,
+        "domestic_archive": {},
         "filled": 34,
         "grades": {
           "A": 4,
@@ -3089,6 +3213,7 @@
       },
       "ko": {
         "added": 9,
+        "domestic_archive": {},
         "filled": 35,
         "grades": {
           "C": 35
@@ -3129,17 +3254,21 @@
         }
       },
       "ko": {
-        "added": 7,
-        "filled": 42,
+        "added": 9,
+        "domestic_archive": {
+          "service": 2
+        },
+        "filled": 44,
         "grades": {
-          "A": 2,
+          "A": 4,
           "C": 40
         },
-        "missing": 291,
+        "missing": 289,
         "sources": {
           "interwiki": 1,
           "ko-anime": 5,
-          "ko-film": 1
+          "ko-film": 1,
+          "ko-service": 2
         }
       },
       "rows": 333,
@@ -3158,7 +3287,7 @@
       }
     },
     "2002": {
-      "all_three": 38,
+      "all_three": 39,
       "genres": {
         "added": 18,
         "filled": 108,
@@ -3173,16 +3302,21 @@
         }
       },
       "ko": {
-        "added": 18,
-        "filled": 63,
+        "added": 21,
+        "domestic_archive": {
+          "service": 3
+        },
+        "filled": 66,
         "grades": {
+          "A": 3,
           "C": 63
         },
-        "missing": 319,
+        "missing": 316,
         "sources": {
           "interwiki": 1,
           "ko-anime": 15,
-          "ko-film": 2
+          "ko-film": 2,
+          "ko-service": 3
         }
       },
       "rows": 382,
@@ -3216,16 +3350,20 @@
         }
       },
       "ko": {
-        "added": 9,
-        "filled": 48,
+        "added": 10,
+        "domestic_archive": {
+          "service": 1
+        },
+        "filled": 49,
         "grades": {
-          "A": 1,
+          "A": 2,
           "C": 47
         },
-        "missing": 328,
+        "missing": 327,
         "sources": {
           "interwiki": 2,
-          "ko-anime": 7
+          "ko-anime": 7,
+          "ko-service": 1
         }
       },
       "rows": 376,
@@ -3245,7 +3383,7 @@
       }
     },
     "2004": {
-      "all_three": 35,
+      "all_three": 36,
       "genres": {
         "added": 14,
         "filled": 124,
@@ -3260,14 +3398,19 @@
         }
       },
       "ko": {
-        "added": 13,
-        "filled": 64,
+        "added": 14,
+        "domestic_archive": {
+          "service": 1
+        },
+        "filled": 65,
         "grades": {
+          "A": 1,
           "C": 64
         },
-        "missing": 352,
+        "missing": 351,
         "sources": {
-          "ko-anime": 13
+          "ko-anime": 13,
+          "ko-service": 1
         }
       },
       "rows": 416,
@@ -3286,7 +3429,7 @@
       }
     },
     "2005": {
-      "all_three": 32,
+      "all_three": 35,
       "genres": {
         "added": 20,
         "filled": 105,
@@ -3301,15 +3444,20 @@
         }
       },
       "ko": {
-        "added": 22,
-        "filled": 58,
+        "added": 27,
+        "domestic_archive": {
+          "schedule": 1,
+          "service": 4
+        },
+        "filled": 63,
         "grades": {
-          "A": 1,
+          "A": 6,
           "C": 57
         },
-        "missing": 335,
+        "missing": 330,
         "sources": {
-          "ko-anime": 22
+          "ko-anime": 22,
+          "ko-service": 5
         }
       },
       "rows": 393,
@@ -3343,17 +3491,21 @@
         }
       },
       "ko": {
-        "added": 28,
-        "filled": 77,
+        "added": 29,
+        "domestic_archive": {
+          "schedule": 1
+        },
+        "filled": 78,
         "grades": {
-          "A": 1,
+          "A": 2,
           "C": 76
         },
-        "missing": 423,
+        "missing": 422,
         "sources": {
           "interwiki": 2,
           "ko-anime": 25,
-          "ko-film": 1
+          "ko-film": 1,
+          "ko-service": 1
         }
       },
       "rows": 500,
@@ -3388,14 +3540,19 @@
         }
       },
       "ko": {
-        "added": 29,
-        "filled": 82,
+        "added": 31,
+        "domestic_archive": {
+          "service": 2
+        },
+        "filled": 84,
         "grades": {
+          "A": 2,
           "C": 82
         },
-        "missing": 407,
+        "missing": 405,
         "sources": {
-          "ko-anime": 29
+          "ko-anime": 29,
+          "ko-service": 2
         }
       },
       "rows": 489,
@@ -3415,7 +3572,7 @@
       }
     },
     "2008": {
-      "all_three": 42,
+      "all_three": 44,
       "genres": {
         "added": 45,
         "filled": 155,
@@ -3430,15 +3587,21 @@
         }
       },
       "ko": {
-        "added": 26,
-        "filled": 68,
+        "added": 30,
+        "domestic_archive": {
+          "schedule": 1,
+          "service": 3
+        },
+        "filled": 72,
         "grades": {
+          "A": 4,
           "C": 68
         },
-        "missing": 459,
+        "missing": 455,
         "sources": {
           "interwiki": 1,
-          "ko-anime": 25
+          "ko-anime": 25,
+          "ko-service": 4
         }
       },
       "rows": 527,
@@ -3458,7 +3621,7 @@
       }
     },
     "2009": {
-      "all_three": 43,
+      "all_three": 46,
       "genres": {
         "added": 21,
         "filled": 127,
@@ -3473,15 +3636,20 @@
         }
       },
       "ko": {
-        "added": 21,
-        "filled": 75,
+        "added": 26,
+        "domestic_archive": {
+          "schedule": 1,
+          "service": 4
+        },
+        "filled": 80,
         "grades": {
-          "A": 1,
+          "A": 6,
           "C": 74
         },
-        "missing": 420,
+        "missing": 415,
         "sources": {
-          "ko-anime": 21
+          "ko-anime": 21,
+          "ko-service": 5
         }
       },
       "rows": 495,
@@ -3501,7 +3669,7 @@
       }
     },
     "2010": {
-      "all_three": 46,
+      "all_three": 48,
       "genres": {
         "added": 33,
         "filled": 120,
@@ -3515,17 +3683,22 @@
         }
       },
       "ko": {
-        "added": 31,
-        "filled": 72,
+        "added": 34,
+        "domestic_archive": {
+          "service": 3
+        },
+        "filled": 75,
         "grades": {
+          "A": 3,
           "C": 72
         },
-        "missing": 437,
+        "missing": 434,
         "sources": {
           "aaf-review": 1,
           "interwiki": 2,
           "ko-anime": 27,
-          "ko-film": 1
+          "ko-film": 1,
+          "ko-service": 3
         }
       },
       "rows": 509,
@@ -3545,7 +3718,7 @@
       }
     },
     "2011": {
-      "all_three": 53,
+      "all_three": 54,
       "genres": {
         "added": 26,
         "filled": 122,
@@ -3559,15 +3732,22 @@
         }
       },
       "ko": {
-        "added": 33,
-        "filled": 86,
+        "added": 38,
+        "domestic_archive": {
+          "program": 1,
+          "schedule": 1,
+          "service": 3
+        },
+        "filled": 91,
         "grades": {
+          "A": 5,
           "C": 86
         },
-        "missing": 475,
+        "missing": 470,
         "sources": {
           "aaf-review": 1,
-          "ko-anime": 32
+          "ko-anime": 32,
+          "ko-service": 5
         }
       },
       "rows": 561,
@@ -3587,7 +3767,7 @@
       }
     },
     "2012": {
-      "all_three": 58,
+      "all_three": 60,
       "genres": {
         "added": 38,
         "filled": 151,
@@ -3602,17 +3782,22 @@
         }
       },
       "ko": {
-        "added": 35,
-        "filled": 98,
+        "added": 37,
+        "domestic_archive": {
+          "service": 2
+        },
+        "filled": 100,
         "grades": {
+          "A": 2,
           "C": 98
         },
-        "missing": 473,
+        "missing": 471,
         "sources": {
           "aaf-review": 2,
           "interwiki": 2,
           "ko-anime": 27,
-          "ko-film": 4
+          "ko-film": 4,
+          "ko-service": 2
         }
       },
       "rows": 571,
@@ -3632,7 +3817,7 @@
       }
     },
     "2013": {
-      "all_three": 54,
+      "all_three": 57,
       "genres": {
         "added": 46,
         "filled": 168,
@@ -3648,18 +3833,23 @@
         }
       },
       "ko": {
-        "added": 28,
-        "filled": 93,
+        "added": 35,
+        "domestic_archive": {
+          "program": 1,
+          "schedule": 1,
+          "service": 5
+        },
+        "filled": 100,
         "grades": {
-          "A": 2,
+          "A": 9,
           "C": 91
         },
-        "missing": 508,
+        "missing": 501,
         "sources": {
           "aaf-review": 1,
           "ko-anime": 24,
           "ko-film": 2,
-          "ko-service": 1
+          "ko-service": 8
         }
       },
       "rows": 601,
@@ -3679,7 +3869,7 @@
       }
     },
     "2014": {
-      "all_three": 70,
+      "all_three": 72,
       "genres": {
         "added": 49,
         "filled": 177,
@@ -3695,15 +3885,21 @@
         }
       },
       "ko": {
-        "added": 50,
-        "filled": 112,
+        "added": 58,
+        "domestic_archive": {
+          "program": 1,
+          "service": 7
+        },
+        "filled": 120,
         "grades": {
+          "A": 8,
           "C": 112
         },
-        "missing": 516,
+        "missing": 508,
         "sources": {
           "ko-anime": 48,
-          "ko-film": 2
+          "ko-film": 2,
+          "ko-service": 8
         }
       },
       "rows": 628,
@@ -3724,7 +3920,7 @@
       }
     },
     "2015": {
-      "all_three": 49,
+      "all_three": 51,
       "genres": {
         "added": 52,
         "filled": 149,
@@ -3740,17 +3936,23 @@
         }
       },
       "ko": {
-        "added": 29,
-        "filled": 95,
+        "added": 35,
+        "domestic_archive": {
+          "program": 3,
+          "service": 3
+        },
+        "filled": 101,
         "grades": {
+          "A": 6,
           "C": 95
         },
-        "missing": 540,
+        "missing": 534,
         "sources": {
           "aaf-review": 2,
           "interwiki": 1,
           "ko-anime": 24,
-          "ko-film": 2
+          "ko-film": 2,
+          "ko-service": 6
         }
       },
       "rows": 635,
@@ -3770,7 +3972,7 @@
       }
     },
     "2016": {
-      "all_three": 61,
+      "all_three": 65,
       "genres": {
         "added": 56,
         "filled": 152,
@@ -3787,16 +3989,22 @@
         }
       },
       "ko": {
-        "added": 43,
-        "filled": 115,
+        "added": 53,
+        "domestic_archive": {
+          "program": 5,
+          "service": 5
+        },
+        "filled": 125,
         "grades": {
+          "A": 10,
           "C": 115
         },
-        "missing": 557,
+        "missing": 547,
         "sources": {
           "aaf-review": 1,
           "interwiki": 1,
-          "ko-anime": 41
+          "ko-anime": 41,
+          "ko-service": 10
         }
       },
       "rows": 672,
@@ -3817,7 +4025,7 @@
       }
     },
     "2017": {
-      "all_three": 60,
+      "all_three": 66,
       "genres": {
         "added": 57,
         "filled": 145,
@@ -3833,19 +4041,24 @@
         }
       },
       "ko": {
-        "added": 31,
-        "filled": 95,
+        "added": 47,
+        "domestic_archive": {
+          "program": 1,
+          "schedule": 2,
+          "service": 13
+        },
+        "filled": 111,
         "grades": {
-          "A": 2,
+          "A": 18,
           "C": 93
         },
-        "missing": 405,
+        "missing": 389,
         "sources": {
           "aaf-review": 2,
           "interwiki": 1,
           "ko-anime": 25,
           "ko-film": 1,
-          "ko-service": 2
+          "ko-service": 18
         }
       },
       "rows": 500,
@@ -3865,7 +4078,7 @@
       }
     },
     "2018": {
-      "all_three": 60,
+      "all_three": 66,
       "genres": {
         "added": 55,
         "filled": 166,
@@ -3882,19 +4095,23 @@
         }
       },
       "ko": {
-        "added": 44,
-        "filled": 120,
+        "added": 60,
+        "domestic_archive": {
+          "program": 7,
+          "service": 9
+        },
+        "filled": 136,
         "grades": {
-          "A": 2,
+          "A": 18,
           "C": 118
         },
-        "missing": 338,
+        "missing": 322,
         "sources": {
           "aaf-review": 2,
           "interwiki": 2,
           "ko-anime": 38,
           "ko-film": 1,
-          "ko-service": 1
+          "ko-service": 17
         }
       },
       "rows": 458,
@@ -3914,7 +4131,7 @@
       }
     },
     "2019": {
-      "all_three": 49,
+      "all_three": 62,
       "genres": {
         "added": 51,
         "filled": 141,
@@ -3931,18 +4148,23 @@
         }
       },
       "ko": {
-        "added": 29,
-        "filled": 106,
+        "added": 51,
+        "domestic_archive": {
+          "program": 8,
+          "schedule": 1,
+          "service": 13
+        },
+        "filled": 128,
         "grades": {
-          "A": 4,
+          "A": 26,
           "C": 102
         },
-        "missing": 316,
+        "missing": 294,
         "sources": {
           "aaf-review": 2,
           "interwiki": 2,
           "ko-anime": 24,
-          "ko-service": 1
+          "ko-service": 23
         }
       },
       "rows": 422,
@@ -3961,7 +4183,7 @@
       }
     },
     "2020": {
-      "all_three": 48,
+      "all_three": 54,
       "genres": {
         "added": 48,
         "filled": 134,
@@ -3978,17 +4200,21 @@
         }
       },
       "ko": {
-        "added": 23,
-        "filled": 84,
+        "added": 36,
+        "domestic_archive": {
+          "program": 4,
+          "service": 9
+        },
+        "filled": 97,
         "grades": {
-          "A": 9,
+          "A": 22,
           "C": 75
         },
-        "missing": 227,
+        "missing": 214,
         "sources": {
           "aaf-review": 5,
           "ko-anime": 16,
-          "ko-service": 2
+          "ko-service": 15
         }
       },
       "rows": 311,
@@ -4010,7 +4236,7 @@
       }
     },
     "2021": {
-      "all_three": 69,
+      "all_three": 82,
       "genres": {
         "added": 47,
         "filled": 159,
@@ -4028,17 +4254,23 @@
         }
       },
       "ko": {
-        "added": 42,
-        "filled": 131,
+        "added": 70,
+        "domestic_archive": {
+          "program": 13,
+          "schedule": 1,
+          "service": 14
+        },
+        "filled": 159,
         "grades": {
-          "A": 3,
+          "A": 31,
           "C": 128
         },
-        "missing": 247,
+        "missing": 219,
         "sources": {
           "aaf-review": 13,
           "interwiki": 1,
-          "ko-anime": 28
+          "ko-anime": 28,
+          "ko-service": 28
         }
       },
       "rows": 378,
@@ -4058,7 +4290,7 @@
       }
     },
     "2022": {
-      "all_three": 75,
+      "all_three": 95,
       "genres": {
         "added": 56,
         "filled": 167,
@@ -4076,18 +4308,24 @@
         }
       },
       "ko": {
-        "added": 38,
-        "filled": 117,
+        "added": 70,
+        "domestic_archive": {
+          "program": 19,
+          "schedule": 2,
+          "service": 11
+        },
+        "filled": 149,
         "grades": {
-          "A": 8,
+          "A": 40,
           "C": 108,
           "개별 대조": 1
         },
-        "missing": 246,
+        "missing": 214,
         "sources": {
           "aaf-review": 5,
           "interwiki": 3,
-          "ko-anime": 30
+          "ko-anime": 30,
+          "ko-service": 32
         }
       },
       "rows": 363,
@@ -4109,7 +4347,7 @@
       }
     },
     "2023": {
-      "all_three": 91,
+      "all_three": 103,
       "genres": {
         "added": 54,
         "filled": 185,
@@ -4128,18 +4366,23 @@
         }
       },
       "ko": {
-        "added": 53,
-        "filled": 136,
+        "added": 76,
+        "domestic_archive": {
+          "program": 7,
+          "schedule": 8,
+          "service": 8
+        },
+        "filled": 159,
         "grades": {
-          "A": 27,
+          "A": 50,
           "C": 109
         },
-        "missing": 244,
+        "missing": 221,
         "sources": {
           "aaf-review": 4,
           "interwiki": 2,
           "ko-anime": 31,
-          "ko-service": 16
+          "ko-service": 39
         }
       },
       "rows": 380,
@@ -4161,7 +4404,7 @@
       }
     },
     "2024": {
-      "all_three": 76,
+      "all_three": 98,
       "genres": {
         "added": 62,
         "filled": 183,
@@ -4179,18 +4422,23 @@
         }
       },
       "ko": {
-        "added": 51,
-        "filled": 133,
+        "added": 87,
+        "domestic_archive": {
+          "program": 14,
+          "schedule": 10,
+          "service": 12
+        },
+        "filled": 169,
         "grades": {
-          "A": 22,
+          "A": 58,
           "C": 111
         },
-        "missing": 254,
+        "missing": 218,
         "sources": {
           "aaf-review": 5,
           "interwiki": 1,
           "ko-anime": 32,
-          "ko-service": 13
+          "ko-service": 49
         }
       },
       "rows": 387,
@@ -4210,7 +4458,7 @@
       }
     },
     "2025": {
-      "all_three": 102,
+      "all_three": 120,
       "genres": {
         "added": 48,
         "filled": 200,
@@ -4229,18 +4477,23 @@
         }
       },
       "ko": {
-        "added": 24,
-        "filled": 146,
+        "added": 55,
+        "domestic_archive": {
+          "program": 12,
+          "schedule": 9,
+          "service": 10
+        },
+        "filled": 177,
         "grades": {
-          "A": 11,
+          "A": 42,
           "C": 135
         },
-        "missing": 278,
+        "missing": 247,
         "sources": {
           "aaf-review": 2,
           "interwiki": 1,
           "ko-anime": 16,
-          "ko-service": 5
+          "ko-service": 36
         }
       },
       "rows": 424,
@@ -4262,7 +4515,7 @@
       }
     },
     "2026": {
-      "all_three": 96,
+      "all_three": 108,
       "genres": {
         "added": 53,
         "filled": 194,
@@ -4277,17 +4530,22 @@
         }
       },
       "ko": {
-        "added": 63,
-        "filled": 146,
+        "added": 90,
+        "domestic_archive": {
+          "program": 12,
+          "schedule": 9,
+          "service": 6
+        },
+        "filled": 173,
         "grades": {
-          "A": 20,
+          "A": 47,
           "C": 124,
           "개별 대조": 2
         },
-        "missing": 280,
+        "missing": 253,
         "sources": {
           "ko-anime": 43,
-          "ko-service": 20
+          "ko-service": 47
         }
       },
       "rows": 426,

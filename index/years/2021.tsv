@@ -2,12 +2,12 @@ id	format	ko	original	aliases	related_ko	english	series_id	series_name	search_al
 AN-003732df72e1eb88ab	TVA		ポケットモンスター		포켓몬스터 | 포켓몬스터 W		AS-f65ced05a09527b338	포켓몬스터	포켓몬스터 | 포켓몬 | Pokemon | Pokémon	
 AN-00747f59d46f8a24aa	판정 보류		PUI PUI モルカー		뿌이뿌이 모루카		AS-def4930ebc6c41b9d6	PUI PUI モルカー		
 AN-007f16dcb36a36ccff	TVA	Vivy -Fluorite Eye’s Song-	Vivy -Fluorite Eye's Song-				AS-011107939050be4fe2	Vivy -Fluorite Eye’s Song-		
-AN-026dac65e32c1acf43	TVA		さよなら私のクラマー		안녕, 나의 크라머	Good-bye, Cramer	AS-4112f47205ec73cb39	さよなら私のクラマー		
+AN-026dac65e32c1acf43	TVA	안녕,나의 크라머	さよなら私のクラマー		안녕, 나의 크라머	Good-bye, Cramer	AS-4112f47205ec73cb39	안녕,나의 크라머		
 AN-028e809bda3bcc7254	TVA		迷宮ブラックカンパニー		미궁 블랙 컴퍼니		AS-63f3a38f8ca4365aa9	迷宮ブラックカンパニー		
 AN-036a96539a2eac5611	TVA		ロード・エルメロイⅡ世の事件簿 -魔眼蒐集列車 特別編			"Lord El-Melloi II-sei no Jikenbo: ""Rail Zeppelin"" Grace note"	AS-b3a59859d5d39ca3a2	ロード・エルメロイⅡ世の事件簿 -魔眼蒐集列車 特別編		
 AN-040c456c01588b26b7	TVA		もっと！まじめにふまじめ かいけつゾロリ(第2シリーズ)				AS-1231752db14249ea53	もっと!まじめにふまじめ かいけつゾロリ		
 AN-049bfdbcfa883baa8a	TVA	문호 스트레이 독스 멍!	文豪ストレイドッグス わん！			BUNGO STRAY DOGS WAN!	AS-8fa2fae0bf1361b53e	문호 스트레이독스	문호 스트레이독스 | 문스독 | Bungo Stray Dogs	
-AN-0662ee0d03d5baccf4	극장판		岬のマヨイガ		곶의 마요이가		AS-6862f5a9049cc6005a	岬のマヨイガ		
+AN-0662ee0d03d5baccf4	극장판	곶의 마요이가	岬のマヨイガ		곶의 마요이가		AS-6862f5a9049cc6005a	곶의 마요이가		
 AN-069b760101d8dca890	TVA		宇宙なんちゃら こてつくん				AS-f0fe4d9939dd5a8faa	宇宙なんちゃら こてつくん		
 AN-06ca46a9a8aa640a00	TVA		おしりたんてい(第5シリーズ)				AS-e141728eac43f8e109	엉덩이 탐정		
 AN-070c46c4f010ac736d	TVA		デュエル・マスターズ キング！			DUEL MASTERS KING!	AS-4a8f44b1804cf3c5c3	デュエル・マスターズ キング		
@@ -29,7 +29,7 @@ AN-150dc4693290bead64	TVA	5등분의 신부 ∬	五等分の花嫁∬		5등분�
 AN-16438270d81abf23fa	TVA	괴물사변	怪物事変		괴물사변	Kemono Jihen	AS-49fd424ff621d2188a	괴물사변		
 AN-16585e38f498670c10	극장판	뱅드림! 로젤리아 에피소드 I : 약속	BanG Dream! Episode of Roselia I : 約束				AS-4e16cce3742c3b7688	BanG Dream!	BanG Dream!	
 AN-1679cfce49e18e612a	TVA		真・中華一番！(第二期)				AS-d1e403fee7302a72fa	真・中華一番！(第二期)		
-AN-180bcdd5e9230c574f	TVA		ゾンビランドサガリベンジ		좀비 랜드 사가		AS-2c98a9d01b9ad7638b	좀비 랜드 사가	좀비 랜드 사가 | ゾンビランドサガ	
+AN-180bcdd5e9230c574f	TVA	좀비 랜드 사가 리벤지	ゾンビランドサガリベンジ		좀비 랜드 사가		AS-2c98a9d01b9ad7638b	좀비 랜드 사가	좀비 랜드 사가 | ゾンビランドサガ	
 AN-181afa1ccfdae8184e	TVA	드래곤, 집을 사다.	ドラゴン、家を買う。				AS-fbe32af59e811d8f58	드래곤, 집을 사다.		
 AN-19435315115585510f	TVA	다이쇼 소녀 전래동화	大正処女御伽話				AS-6750b87d76d6933134	다이쇼 소녀 전래동화		
 AN-19664db6b91f48d30b	TVA	괴롭히지 말아요, 나가토로 양	イジらないで、長瀞さん		괴롭히지 말아요, 나가토로 양	Don't Toy With Me, Miss Nagatoro	AS-c2fb4111d051a3fe3d	괴롭히지 말아요, 나가토로 양	괴롭히지 말아요, 나가토로 양 | イジらないで、長瀞さん	
@@ -39,22 +39,22 @@ AN-1c20f9e83814f5b378	TVA		NOMAD メガロボクス２		메갈로복스		AS-8e44
 AN-1cd32e223f5eb0838f	TVA		SELECTION PROJECT				AS-99d492cb7962864171	SELECTION PROJECT		
 AN-1dcc3851f4331c7f12	극장판	극장판 트로피컬 루즈! 프리큐어 눈의 프린세스와 기적의 반지!	映画 トロピカル〜ジュ!プリキュア 雪のプリンセスと奇跡の指輪!			Gundam Breaker Battlogue	AS-8e5af57bce123c166a	극장판 트로피컬 루즈! 프리큐어 눈의 프린세스와 기적의 반지!		
 AN-1e01b1a6420ee3b0d3	TVA	일곱 개의 대죄: 분노의 심판	七つの大罪 憤怒の審判			The Seven Deadly Sins Dragon's Judgement	AS-68d6c8b3e62de66bbf	일곱 개의 대죄: 분노의 심판		
-AN-205a3b32b372adaafb	OVA		ダンジョンに出会いを求めるのは間違っているだろうかⅢ OVA				AS-706b217c97c8562176	던전에서 만남을 추구하면 안 되는 걸까	던전에서 만남을 추구하면 안 되는 걸까 | 던만추 | 던전만남 | Danmachi	
+AN-205a3b32b372adaafb	OVA	던전에서 만남을 추구하면 안 되는 걸까 3 OVA	ダンジョンに出会いを求めるのは間違っているだろうかⅢ OVA				AS-706b217c97c8562176	던전에서 만남을 추구하면 안 되는 걸까	던전에서 만남을 추구하면 안 되는 걸까 | 던만추 | 던전만남 | Danmachi	
 AN-2083def184a39dd9e6	TVA		憂国のモリアーティ(2クール目)			MORIARTY THE PATRIOT	AS-8926a45d1c09295be7	憂国のモリアーティ(2クール目)		
 AN-21532be1446fb8db67	TVA		黒ギャルになったから親友とヤってみた。				AS-01512c7de4fd889d3a	黒ギャルになったから親友とヤってみた。		
 AN-2237b943fd27ade0ee	TVA	트로피컬 루즈! 프리큐어	トロピカル〜ジュ！プリキュア			Tropical-Rouge! Precure	AS-2f4796e078f0944583	트로피컬 루즈! 프리큐어		
-AN-22dfe4c1e10f99ff6c	극장판		劇場版 七つの大罪 光に呪われし者たち			The Seven Deadly Sins: Cursed by Light	AS-cbf33d67c84576b796	七つの大罪	七つの大罪	
+AN-22dfe4c1e10f99ff6c	극장판	일곱 개의 대죄: 빛에 저주받은 자들	劇場版 七つの大罪 光に呪われし者たち			The Seven Deadly Sins: Cursed by Light	AS-cbf33d67c84576b796	七つの大罪	七つの大罪	
 AN-23035328c9db134b60	TVA	오드 택시	オッドタクシー			ODD TAXI	AS-e6a0db2542abaf2c69	オッドタクシー	オッドタクシー	
 AN-2362b3c7ff065b526f	극장판	극장판 힐링굿♥프리큐어 꿈의 마을에서 큥!하고 GoGo! 대변신!!	映画 ヒーリングっど♥プリキュア ゆめのまちでキュン!っとGoGo!大変身!!				AS-95adf17c219962cf33	극장판 힐링굿♥프리큐어 꿈의 마을에서 큥!하고 GoGo! 대변신!!		
-AN-23b416ba25797a9260	TVA		僕のヒーローアカデミア 第5期		나의 히어로 아카데미아	My Hero Academia (Season 5) | MY HERO ACADEMIA	AS-20d20b54a8ed6c1468	나의 히어로 아카데미아	나의 히어로 아카데미아 | 나히아 | 히로아카 | My Hero Academia | MHA	
+AN-23b416ba25797a9260	TVA	나의 히어로 아카데미아 5기	僕のヒーローアカデミア 第5期		나의 히어로 아카데미아	My Hero Academia (Season 5) | MY HERO ACADEMIA	AS-20d20b54a8ed6c1468	나의 히어로 아카데미아	나의 히어로 아카데미아 | 나히아 | 히로아카 | My Hero Academia | MHA	
 AN-24ef12d642e3a45023	극장판		劇場版 美少女戦士セーラームーンEternal 後編			Pretty Guardian Sailor Moon Eternal The Movie Part 2	AS-4a368f7be7e6c5e6e1	세일러문	세일러문 | 달의 요정 세일러문 | Sailor Moon	
 AN-25e365bab4d22b41a3	TVA	하얀 모래의 아쿠아토프	白い砂のアクアトープ				AS-1d5dc99f863a13adfe	하얀 모래의 아쿠아토프		
 AN-269c598343f628c8c2	OVA		planetarian 〜雪圏球〜				AS-253e731fb06a5636a2	planetarian	planetarian	
-AN-26e83971fafac527db	TVA		真の仲間じゃないと勇者のパーティーを追い出されたので、辺境でスローライフすることにしました 第1期		진정한 동료가 아니라고 용사 파티에서 쫓겨났기 때문에, 변경에서 슬로우 라이프 하기로 했습니다		AS-2bac3d00d4feb3f63b	真の仲間じゃないと勇者のパーティーを追い出されたので、辺境でスローライフすることにしました 第1期		
+AN-26e83971fafac527db	TVA	진정한 동료가 아니라고 용사 파티에서 쫓겨났기 때문에,변경에서 슬로우 라이프 하기로 했습니다	真の仲間じゃないと勇者のパーティーを追い出されたので、辺境でスローライフすることにしました 第1期		진정한 동료가 아니라고 용사 파티에서 쫓겨났기 때문에, 변경에서 슬로우 라이프 하기로 했습니다		AS-2bac3d00d4feb3f63b	진정한 동료가 아니라고 용사 파티에서 쫓겨났기 때문에,변경에서 슬로우 라이프 하기로 했습니다		
 AN-28ed9529ec54af0b00	TVA	비주얼 프리즌	ヴィジュアルプリズン				AS-79feaea0060fd990c9	비주얼 프리즌		
 AN-2943d335a587806568	ONA		幼女社長				AS-a76f6790fd38ce0c9f	幼女社長		
 AN-2971b1e51809b2e37c	ONA		烈火浇愁				AS-1e2aaea0e3aa275c8f	烈火浇愁		
-AN-298b58e786b1086dde	TVA		究極進化したフルダイブRPGが現実よりもクソゲーだったら		궁극 진화한 풀다이브RPG가 현실보다 망겜이라면		AS-89d5424bca01da18c9	究極進化したフルダイブRPGが現実よりもクソゲーだったら		
+AN-298b58e786b1086dde	TVA	궁극 진화한 풀다이브RPG가 현실보다도 망겜이라면	究極進化したフルダイブRPGが現実よりもクソゲーだったら		궁극 진화한 풀다이브RPG가 현실보다 망겜이라면		AS-89d5424bca01da18c9	궁극 진화한 풀다이브RPG가 현실보다도 망겜이라면		
 AN-2af4ec87c33c0af9b1	TVA	불멸의 그대에게	不滅のあなたへ 第1期		불멸의 그대에게	To Your Eternity	AS-30d7e9192c003d8b60	불멸의 그대에게		
 AN-2bf4db0e80faeb125d	ONA		BASTARD!! -暗黒の破壊神-			BASTARD‼ -Heavy Metal, Dark Fantasy-	AS-09a6be8a24bbdfd1d4	BASTARD!! 暗黒の破壊神		
 AN-2c531017f6c130d7ee	극장판		宇宙の法―エローヒム編―				AS-8a52073c5d0a33c6fd	宇宙の法―エローヒム編―		
@@ -65,7 +65,7 @@ AN-2dfe5d671255d985d4	TVA		D_CIDE TRAUMEREI				AS-f67a60ce3874063a13	D_CIDE TRAU
 AN-2e04e882294b251ab0	ONA		ヘタリア World★Stars				AS-0a66cf4e2658f32f69	ヘタリア World★Stars		
 AN-2e0a35f4287c6f7683	TVA	사쿠간	サクガン				AS-3b03ca0a19f25d148c	사쿠간		
 AN-2e0b6f41885b3f5c9b	미분류		暗黒家族 ワラビさん				AS-a6dc1e2ca450a5a616	暗黒家族 ワラビさん		
-AN-2e22d426477abd9d23	ONA		Bright: Samurai Soul				AS-5a88dda03277e0d348	Bright: Samurai Soul		
+AN-2e22d426477abd9d23	ONA	브라이트: 무사의 혼	Bright: Samurai Soul				AS-5a88dda03277e0d348	브라이트: 무사의 혼		
 AN-2f4a09aa19e9e5d572	TVA	스칼렛 넥서스	Scarlet Nexus		스칼렛 넥서스	Scarlet Nexus	AS-84839dcc9af0338896	스칼렛 넥서스		
 AN-2fc59e475ccd647a49	TVA		ハイパーポジティブよごれモン				AS-2da50661505f0a3155	ハイパーポジティブよごれモン		
 AN-3244dda5f3dee7f029	TVA		魔術士オーフェンはぐれ旅 キムラック編				AS-2389650784cd29c9be	魔術士オーフェンはぐれ旅	魔術士オーフェンはぐれ旅	
@@ -78,7 +78,7 @@ AN-367161078ec318c057	TVA		指先から本気の熱情2-恋人は消防士-				A
 AN-385d4cedcec91d1b82	TVA	우리들의 리메이크	ぼくたちのリメイク		우리들의 리메이크	Remake Our Life!	AS-cc5a28f6bae9ecaa48	우리들의 리메이크		
 AN-385f4d7b51517f61df	TVA		闘神機ジーズフレーム				AS-513ecb2eeeccc28725	투신기 지즈 플레임		
 AN-395f814cda24d0ad32	TVA		忍たま乱太郎 第29シリーズ				AS-9e00f34b6d7aa3439d	닌자보이 란타로		
-AN-39821beb6727aac245	ONA		天地創造デザイン部 特別編				AS-fdfef895d8a0767a9a	天地創造デザイン部		
+AN-39821beb6727aac245	ONA		天地創造デザイン部 特別編				AS-fdfef895d8a0767a9a	천지창조 디자인부		
 AN-3a7c48771e26ac4090	TVA		弱キャラ友崎くん		약캐 토모자키 군		AS-70639d202af902f4d8	弱キャラ友崎くん	弱キャラ友崎くん	
 AN-3b3ec4a0e119bb5131	TVA		ログ・ホライズン 円卓崩壊			Log Horizon	AS-68a4f4b8a6db8876ee	ログ・ホライズン 円卓崩壊		
 AN-3b9c8e930fdd57c4e2	TVA		名探偵コナン 警察学校編 Wild Police Story		명탐정 코난 경찰학원편		AS-21a7d9f0b156904e65	명탐정 코난	명탐정 코난 | 코난 | Detective Conan | Case Closed	
@@ -94,10 +94,10 @@ AN-3f935d1eb400ef1e1f	TVA		オルタンシア・サーガ			Hortensia Saga	AS-e2
 AN-410d39b8baf0488876	TVA		セブンナイツ レボリューション -英雄の継承者-			SEVEN KNIGHTS REVOLUTION	AS-3fe18a21ce2c6c0414	セブンナイツ レボリューション -英雄の継承者-		
 AN-410ddda69bbcbabeb4	극장판	극장판 소드 아트 온라인 -프로그레시브-: 별 없는 밤의 아리아	劇場版 ソードアート・オンライン -プログレッシブ- 星なき夜のアリア			Sword Art Online the Movie -Progressive- Aria of a Starless Night	AS-1696732edcb282302d	소드 아트 온라인	소드 아트 온라인 | 소아온 | SAO | Sword Art Online	
 AN-41b28d1e14a1fed1c3	극장판		劇場短編マクロスF ～時の迷宮～			Macross Frontier: Labyrinth of Time	AS-717fcde589e724f11b	劇場短編マクロスF ～時の迷宮～		
-AN-424af3f9bb9007a2fe	영화(개봉 확인)		さよなら私のクラマー ファーストタッチ				AS-7e6969a91bbfd3452f	映画 さよなら私のクラマー ファーストタッチ		
+AN-424af3f9bb9007a2fe	영화(개봉 확인)		さよなら私のクラマー ファーストタッチ				AS-7e6969a91bbfd3452f	안녕,나의 크라머: 퍼스트 터치		
 AN-434a264a1670df8752	TVA		テスラノート		테슬라 노트	TESLA NOTE	AS-92a0c23ba0f93d69cd	テスラノート		
-AN-4629a8c98d7c03c84f	TVA		はたらく細胞!!			Cells at Work!	AS-6922e1e0387c14de0e	일하는 세포	일하는 세포 | 일세포 | Cells at Work	
-AN-46acd77b22f99e7bf1	TVA		最果てのパラディン 第1期		변경의 팔라딘	The Faraway Paladin	AS-2b22aaf6a633c2a644	最果てのパラディン	最果てのパラディン	
+AN-4629a8c98d7c03c84f	TVA	일하는 세포!! 시즌2	はたらく細胞!!			Cells at Work!	AS-6922e1e0387c14de0e	일하는 세포	일하는 세포 | 일세포 | Cells at Work	
+AN-46acd77b22f99e7bf1	TVA	변경의 팔라딘	最果てのパラディン 第1期		변경의 팔라딘	The Faraway Paladin	AS-2b22aaf6a633c2a644	最果てのパラディン	最果てのパラディン	
 AN-474a32285345f957e1	ONA	슈퍼크룩스	スーパー・クルックス			Super Crooks	AS-dd2b9cdef5d0ace6b7	슈퍼크룩스		
 AN-483320e4ed4ab1f1d1	TVA	성녀의 마력은 만능입니다	聖女の魔力は万能です 第1期		성녀의 마력은 만능입니다	THE SAINT'S MAGIC POWER IS OMNIPOTENT	AS-9a6be87c96198d306d	성녀의 마력은 만능입니다		
 AN-491813194321758d03	TVA	위크로스 디바 얼라이브	WIXOSS DIVA(A)LIVE				AS-f291411494ca6d8389	위크로스 디바 얼라이브		
@@ -128,9 +128,9 @@ AN-57714309ffd4f4709d	OVA		Fate/Grand Carnival				AS-4c3fe850d1a646f00b	Fate/Gra
 AN-58adf75500bc4ce2a3	ONA		リッチ警官 キャッシュ! ～ゼロの事件簿～				AS-54be0b7c7034abd64f	リッチ警官 キャッシュ! ～ゼロの事件簿～		
 AN-5958441675e571bedb	TVA		出会って5秒でバトル		만난 지에 5초 만에 배틀		AS-cb3846853bf3e35595	出会って5秒でバトル		
 AN-5a01116fc6c2db5755	TVA	선배가 짜증나는 후배이야기	先輩がうざい後輩の話		선배가 짜증나는 후배이야기	My Senpai is Annoying	AS-d59ad62e50445aa550	선배가 짜증나는 후배이야기		
-AN-5a141e46eed617fde2	TVA		終末のハーレム		종말의 하렘	world's end harem	AS-b07e16edd7b350a899	終末のハーレム		
+AN-5a141e46eed617fde2	TVA	종말의 하렘	終末のハーレム		종말의 하렘	world's end harem	AS-b07e16edd7b350a899	종말의 하렘		
 AN-5a265bafdf9c24f506	TVA	Sonny Boy	Sonny Boy				AS-9ac0e14a7dd5ace987	Sonny Boy		
-AN-5a376a6bb8c0c01660	TVA		フルーツバスケット The Final			Fruits Basket The Final Season	AS-d7ad94c28c9a8ce05b	フルーツバスケット The Final		
+AN-5a376a6bb8c0c01660	TVA	후르츠 바스켓 더 파이널	フルーツバスケット The Final			Fruits Basket The Final Season	AS-d7ad94c28c9a8ce05b	후르츠 바스켓 더 파이널		
 AN-5a37fdb693ca9c8efe	TVA		SHOW BY ROCK!! STARS!!				AS-f2cd4a9d3118248e19	SHOW BY ROCK!! STARS!!		
 AN-5a59fc8651b4453660	TVA		マギアレコード 魔法少女まどか☆マギカ外伝 2nd SEASON -覚醒前夜-				AS-d3e29754bbeddafdd7	마법소녀 마도카☆마기카	마법소녀 마도카☆마기카 | 마마마 | 마도마기 | Madoka Magica	
 AN-5b1e2f19b3ed44c527	TVA	SSSS.DYNAZENON	SSSS.DYNAZENON				AS-e1715688d8d9a7d96a	SSSS.DYNAZENON		
@@ -138,7 +138,7 @@ AN-5b323e288218de40e7	TVA		しょうたいむ！～歌のお姉さんだって�
 AN-5bf3ff5ba0df75129a	TVA	코미 양은 커뮤증입니다	古見さんは、コミュ症です。 1期		코미 양은 커뮤증입니다	Komi Can't Communicate	AS-248ae3cdba530b5e95	코미 양은 커뮤증입니다		
 AN-5c435e8fd90a55271b	TVA		ワールドトリガー 3rdシーズン			WORLD TRIGGER THIRD SEASON	AS-0c21e6ef427b03ec60	ワールドトリガー		
 AN-5c9a702a6365d13568	TVA		メガトン級ムサシ		메가톤급 무사시	Megaton Musashi	AS-7320872de07b1e8bb1	メガトン級ムサシ		
-AN-5c9c29e852528cf38d	TVA		異世界魔王と召喚少女の奴隷魔術Ω		이세계 마왕과 소환 소녀의 노예 마술	How NOT to Summon a Demon Lord Season2	AS-48a9441ffcaf8fee0d	異世界魔王と召喚少女の奴隷魔術	異世界魔王と召喚少女の奴隷魔術	
+AN-5c9c29e852528cf38d	TVA	이세계 마왕과 소환 소녀의 노예 마술 Ω	異世界魔王と召喚少女の奴隷魔術Ω		이세계 마왕과 소환 소녀의 노예 마술	How NOT to Summon a Demon Lord Season2	AS-48a9441ffcaf8fee0d	異世界魔王と召喚少女の奴隷魔術	異世界魔王と召喚少女の奴隷魔術	
 AN-5cb306b8867faae36b	ONA		ミニドラ				AS-9a28d737437a7df700	ミニドラ		
 AN-5cfced8504b78bd95b	TVA	PROJECT SCARD	PROJECT SCARD				AS-b6c2c9ce19d88dee22	PROJECT SCARD		
 AN-5d4414b19cdfec26a7	OVA		乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった… OAD				AS-f0d768ed456f172d14	乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった… 第1期		
@@ -157,15 +157,15 @@ AN-682605074babf30408	TVA		アイカツプラネット！			Aikatsu Planet!	AS-5
 AN-6848c9a0e95d3ec468	ONA	포켓몬 에볼루션즈	Pokémon Evolutions				AS-22faa7c44d70254f7e	포켓몬 에볼루션즈		
 AN-68faacf4186abe82a3	TVA	현실주의 용사의 왕국 재건기	現実主義勇者の王国再建記		현실주의 용사의 왕국 재건기	HOW A REALIST HERO REBUILT THE KINGDOM	AS-407d8505e0e9af34ff	현실주의 용사의 왕국 재건기		
 AN-691e7852e1c6aeff3d	영화(개봉 확인)		プックラポッタと森の時間				AS-dfd275fed419a547bd	プックラポッタと森の時間		
-AN-6926f1bd2fca95488e	극장판		映画大好きポンポさん			Eiga Daisuki Pompo-san | POMPO: THE CINEPHILE	AS-3cbcb9213239ea94c7	映画大好きポンポさん		
+AN-6926f1bd2fca95488e	극장판	영화 너무 좋아 폼포씨	映画大好きポンポさん			Eiga Daisuki Pompo-san | POMPO: THE CINEPHILE	AS-3cbcb9213239ea94c7	영화 너무 좋아 폼포씨		
 AN-693b4cd3fbf55d29cc	TVA	MUTEKING THE Dancing HERO	MUTEKING THE Dancing HERO				AS-40fb6e28010065308d	MUTEKING THE Dancing HERO		
 AN-6a3420526496d17c7b	ONA		ブラックアリス				AS-ff524461d3263d213d	ブラックアリス		
 AN-6b5da1597ae3e13402	영화(개봉 확인)		とびだせ！ならせ！ PUI PUI モルカー				AS-6a51aca4064c1ca229	とびだせ！ならせ！ PUI PUI モルカー		
-AN-6b5f3e57fcf293559b	극장판		映画 さよなら私のクラマー ファーストタッチ				AS-7e6969a91bbfd3452f	映画 さよなら私のクラマー ファーストタッチ		
+AN-6b5f3e57fcf293559b	극장판	안녕,나의 크라머: 퍼스트 터치	映画 さよなら私のクラマー ファーストタッチ				AS-7e6969a91bbfd3452f	안녕,나의 크라머: 퍼스트 터치		
 AN-6bc72af4fa62019e17	TVA		裏世界ピクニック		이세계 피크닉	OTHERSIDE PICNIC	AS-1649805675384d8fdc	裏世界ピクニック		
 AN-6c2b475d1e55f31030	극장판	극장판 주술회전 0	劇場版 呪術廻戦 0			Jujutsu Kaisen 0: The Movie	AS-4b8bc17f6412370e6f	주술회전	주술회전 | 주회 | JJK | Jujutsu Kaisen	
 AN-6cf4dd53409dfc215d	TV 스페셜		魔法科高校の劣等生 追憶編			The Irregular at Magic High School: Reminiscence Arc	AS-593183bea7af1c2dd7	마법과고교의 열등생	마법과고교의 열등생 | 마고열 | 마법과고교	
-AN-6d0c6a53a19c10528e	OVA		魔法使いの嫁 西の少年と青嵐の騎士				AS-c798290249d276a7ad	魔法使いの嫁 西の少年と青嵐の騎士		
+AN-6d0c6a53a19c10528e	OVA	마법사의 신부 특별편 : 서쪽의 소년과 청람의 기사	魔法使いの嫁 西の少年と青嵐の騎士				AS-c798290249d276a7ad	마법사의 신부 특별편 : 서쪽의 소년과 청람의 기사		
 AN-6d15cff1b4d862a673	TVA	아이돌즈!	アイドールズ!				AS-ac66bfc180b9b9ecb8	아이돌즈!		
 AN-6d78ab062b720d559e	극장판	아리아 : 더 베네디지오네	ARIA The BENEDIZIONE				AS-14592fe5a78d83db1d	아리아 : 더 베네디지오네		
 AN-6e420ac7c5e404204d	TVA	마지카 파티	マジカパーティ			MAZICA PARTY	AS-028dfeed62595694d1	마지카 파티		
@@ -174,10 +174,10 @@ AN-6f49c24b2e078f321c	TVA	데지 미츠 걸	でーじミーツガール				AS-30
 AN-6f77546d48e973f175	판정 보류	헤이케모노가타리	平家物語		헤이케 이야기		AS-50269be6d6f28d0a45	헤이케모노가타리		
 AN-706c4ebdf678e69b32	판정 보류	에덴	エデン				AS-afebae4f06aab7d4f0	에덴		
 AN-71d26a4a5da7a8771a	TVA		吸血鬼すぐ死ぬ		흡혈귀는 툭하면 죽는다	The Vampire dies in no time.	AS-5b726b1b704cff4d78	吸血鬼すぐ死ぬ		
-AN-71d28fb6f762e5d572	극장판		夏目友人帳 石起こしと怪しき来訪者			Natsume Yuujinchou: Ishi Okoshi to Ayashiki Raihousha	AS-f7b7c06dcf1e039dc9	夏目友人帳 石起こしと怪しき来訪者		
+AN-71d28fb6f762e5d572	극장판	나츠메 우인장：이시오코시와 수상한 방문자	夏目友人帳 石起こしと怪しき来訪者			Natsume Yuujinchou: Ishi Okoshi to Ayashiki Raihousha	AS-f7b7c06dcf1e039dc9	나츠메 우인장：이시오코시와 수상한 방문자		
 AN-72c76e3a32c39c1757	TVA		かげきしょうじょ!!				AS-0bcdd1306831869f42	かげきしょうじょ!!		
 AN-778560eb8217db52c2	TVA	프리티 올 프렌즈 셀렉션	プリティーオールフレンズセレクション				AS-7c121233465264de11	프리티 올 프렌즈 셀렉션		
-AN-78e160a57288676421	TVA		天地創造デザイン部		천지창조 디자인부		AS-fdfef895d8a0767a9a	天地創造デザイン部		
+AN-78e160a57288676421	TVA	천지창조 디자인부	天地創造デザイン部		천지창조 디자인부		AS-fdfef895d8a0767a9a	천지창조 디자인부		
 AN-79fea90c4a914d50c2	OVA		トニカクカワイイ ～SNS～				AS-f4ad09a87a383eaac2	トニカクカワイイ ～SNS～		
 AN-7abc72e241b6fe4332	TVA	180초로 너의 귀를 행복하게 할 수 있을까?	180秒で君の耳を幸せにできるか?			Can I Make Your Ears Happy in 180 Seconds?	AS-c936e37b8444f3d8b3	180초로 너의 귀를 행복하게 할 수 있을까?		
 AN-7afc2d224b28d4dbf5	TVA		約束のネバーランド(第2期)			THE PROMISED NEVERLAND	AS-80f44764f91ff5797f	약속의 네버랜드		
@@ -199,7 +199,7 @@ AN-81e8ec646aaefb63da	극장판		劇場版アルゴナビス 流星のオブリ�
 AN-8234c9b7084ee50ba3	ONA		トラとミケ				AS-da7d7c6a5e1ca23370	トラとミケ		
 AN-82ba3002a39d0f7e93	TVA	러브 라이브! 슈퍼스타!!	ラブライブ！スーパースター!!		러브 라이브! 슈퍼스타!!	Love Live！Superstar!!	AS-9f1fa9f6f519ad52c1	러브 라이브!	러브 라이브! | 럽라 | 러브라이브 | Love Live	
 AN-8321e8f1bfff0f29bf	판정 보류		ぷっちみく♪				AS-ce4d814f28171d9f05	ぷっちみく♪		
-AN-83959040f0fa700014	TVA		転生したらスライムだった件 第2期		전생했더니 슬라임이었던 건에 대하여		AS-75c075f4c34068fca0	전생했더니 슬라임이었던 건에 대하여	전생했더니 슬라임이었던 건에 대하여 | 전생슬 | 텐스라 | Tensura	
+AN-83959040f0fa700014	TVA	전생했더니 슬라임이었던 건에 대하여 2기	転生したらスライムだった件 第2期		전생했더니 슬라임이었던 건에 대하여		AS-75c075f4c34068fca0	전생했더니 슬라임이었던 건에 대하여	전생했더니 슬라임이었던 건에 대하여 | 전생슬 | 텐스라 | Tensura	
 AN-83dd11afa0506a4515	ONA		がんばれ同期ちゃん				AS-55068ed856d42f7b2c	がんばれ同期ちゃん		
 AN-84147b57831d343cdf	TVA		ゲキドル		게키돌		AS-0e3e2e4c9903a4a4b0	ゲキドル		
 AN-8456e69015476fabd7	TVA	거미입니다만, 문제라도?	蜘蛛ですが、なにか？			So I'm a Spider, So What?	AS-ffe5caf2611c2d8c11	거미입니다만, 문제라도?		
@@ -216,8 +216,8 @@ AN-893ee011c539dfbc88	극장판		映画 すみっコぐらし 青い月夜のま
 AN-89cd3d00c7c956b1da	극장판		リョーマ！The Prince of Tennis 新生劇場版テニスの王子様				AS-70d99be2157bb8fcc3	リョーマ！The Prince of Tennis 新生劇場版テニスの王子様		
 AN-89e54179999a9592a9	OVA	썸머 고스트	サマーゴースト			Summer Ghost	AS-3d5e68bd4132d8d1f0	썸머 고스트		
 AN-8ac3e3180b9bb6fb69	TVA		アズールレーン びそくぜんしんっ! 第1期				AS-7f4554eb31f8db4c85	アズールレーン びそくぜんしんっ!	アズールレーン びそくぜんしんっ!	
-AN-8b271a69f7fc780fe5	TVA		ピーチボーイリバーサイド		피치 보이 리버사이드	PEACH BOY RIVERSIDE	AS-ff0020296d34832728	ピーチボーイリバーサイド		
-AN-8b8f26e86a009e2830	TVA		たとえばラストダンジョン前の村の少年が序盤の街で暮らすような物語		예를 들어 라스트 던전 앞 마을의 소년이 초반 마을에서 사는 듯한 이야기	Suppose a Kid from the Last Dungeon Boonies moved to a starter town	AS-e5d8560c742c854421	たとえばラストダンジョン前の村の少年が序盤の街で暮らすような物語		
+AN-8b271a69f7fc780fe5	TVA	피치보이 리버사이드	ピーチボーイリバーサイド		피치 보이 리버사이드	PEACH BOY RIVERSIDE	AS-ff0020296d34832728	피치보이 리버사이드		
+AN-8b8f26e86a009e2830	TVA	예를 들어 라스트 던전 앞마을의 소년이 초반 마을에서 사는 듯한 이야기	たとえばラストダンジョン前の村の少年が序盤の街で暮らすような物語		예를 들어 라스트 던전 앞 마을의 소년이 초반 마을에서 사는 듯한 이야기	Suppose a Kid from the Last Dungeon Boonies moved to a starter town	AS-e5d8560c742c854421	예를 들어 라스트 던전 앞마을의 소년이 초반 마을에서 사는 듯한 이야기		
 AN-8bbfe03660f4218be5	TVA	카기나도	かぎなど				AS-1495972f0a621c100c	카기나도		
 AN-8c3f24032db3310d2d	ONA		おしえて北斎！ -THE ANIMATION-				AS-3ec9fb4124b1ebab87	おしえて北斎！ -THE ANIMATION-		
 AN-8c6a77e818c1920f55	TVA		エデンズゼロ 第1期		에덴즈 제로		AS-b5b31594f1fa76e348	エデンズゼロ 第1期		
@@ -247,7 +247,7 @@ AN-9beaf01d2e45cf7b18	극장판		それいけ！アンパンマン　ふわふ�
 AN-9cd89658b277a7a5ff	영화(개봉 확인)		Tomorrow's Leaves				AS-f373da9ec6bfeddc83	Tomorrow's Leaves		
 AN-9ced805b6553ac871f	극장판		ARIA The CREPUSCOLO				AS-7d7a6dfdfa82886cb9	ARIA The CREPUSCOLO		
 AN-9d4fb6cbf0150851f4	극장판	사슴의 왕	鹿の王 ユナと約束の旅				AS-88438cdaa06e26dcd7	사슴의 왕		
-AN-9ecf589402355bde1c	TVA		精霊幻想記 第1期		정령환상기	Spirit Chronicles	AS-a007d830a030e46a1b	精霊幻想記 第1期		
+AN-9ecf589402355bde1c	TVA	정령환상기	精霊幻想記 第1期		정령환상기	Spirit Chronicles	AS-a007d830a030e46a1b	정령환상기		
 AN-9ee67dbf3e6040d901	TVA	IDOLY PRIDE	IDOLY PRIDE	아이돌리 프라이드			AS-e88a05f51b888989c8	IDOLY PRIDE	아이돌리 프라이드	
 AN-9f35207654fd16eab8	극장판	항구의 니쿠코짱!	漁港の肉子ちゃん				AS-5b5a4d7796ef7565fb	항구의 니쿠코짱!		
 AN-9f50559006197723e1	ONA		パワフルプロ野球 パワフル高校編				AS-6f33960117882c80cd	パワフルプロ野球 パワフル高校編		
@@ -266,7 +266,7 @@ AN-a6f77cac8c7c2b31e6	TVA		ワールドウィッチーズ発進しますっ！		
 AN-a88cd24f7190ca8427	TVA		Thunderbolt Fantasy 東離劍遊紀 3				AS-53a3e47838bdf7daae	Thunderbolt Fantasy 東離劍遊紀 3		
 AN-aab532910d4bac0280	극장판		攻殻機動隊 SAC_2045 持続可能戦争			Ghost in the Shell: SAC_2045 Sustainable War	AS-b72b075131c0c053e3	공각기동대	공각기동대 | 공각 | Ghost in the Shell | GITS	
 AN-aec8fb54da5603e66b	TVA		BLUE REFLECTION RAY/澪				AS-0480d3ebc2f154a4df	BLUE REFLECTION RAY/澪		
-AN-af09da6c8a4ba65a97	TVA		転生したらスライムだった件 転スラ日記			That Time I Got Reincarnated as a Slime: The Slime Diaries | The Slime Diaries: That time I got reincarnated as a Slime | The Slime Diaries	AS-75c075f4c34068fca0	전생했더니 슬라임이었던 건에 대하여	전생했더니 슬라임이었던 건에 대하여 | 전생슬 | 텐스라 | Tensura	
+AN-af09da6c8a4ba65a97	TVA	전생했더니 슬라임이었던 건에 대하여-전생슬라임 일기	転生したらスライムだった件 転スラ日記			That Time I Got Reincarnated as a Slime: The Slime Diaries | The Slime Diaries: That time I got reincarnated as a Slime | The Slime Diaries	AS-75c075f4c34068fca0	전생했더니 슬라임이었던 건에 대하여	전생했더니 슬라임이었던 건에 대하여 | 전생슬 | 텐스라 | Tensura	
 AN-af3ce866cc4f4b41dd	TVA		ナイトヘッド2041				AS-9b4a8351683c513883	ナイトヘッド2041		
 AN-afbc5f4c42b69c5d86	TVA		おとなの防具屋さんⅡ				AS-0e076891aa55913f4b	おとなの防具屋さんⅡ		
 AN-b0c17e717b53d8a212	기타 상영		火づくり				AS-d07ddcc6cbffcfbab4	火づくり		
@@ -279,7 +279,7 @@ AN-b42b803cc8d767aed2	TVA		よるわまわるよ				AS-9835b991d74e60c37f	よる
 AN-b62ef0a1dd0fa1b54b	TVA	Takt op.Destiny	takt op.Destiny				AS-a58dc648c55a259732	Takt op.Destiny		
 AN-b67a71ad92cd714686	ONA	투신기 지즈 플레임	闘神機ジーズフレーム				AS-513ecb2eeeccc28725	투신기 지즈 플레임		
 AN-b77d5ccc7c49a8d2ad	ONA		アーティスウィッチ				AS-1dbc3aa6fe9137da8c	アーティスウィッチ		
-AN-bba351346fb35c0f2c	TVA		小林さんちのメイドラゴンS		코바야시네 메이드래곤	Miss Kobayashi's Dragon Maid S	AS-753435812d33c34d17	미스 고바야시네 메이드래곤	미스 고바야시네 메이드래곤 | 메이드래곤 | 코바야시네 메이드래곤	
+AN-bba351346fb35c0f2c	TVA	코바야시네 메이드래곤 S	小林さんちのメイドラゴンS		코바야시네 메이드래곤	Miss Kobayashi's Dragon Maid S	AS-753435812d33c34d17	미스 고바야시네 메이드래곤	미스 고바야시네 메이드래곤 | 메이드래곤 | 코바야시네 메이드래곤	
 AN-bbcf75c078805eeb1d	TVA		しょうたいむ！〜歌のお姉さんだってしたい〜				AS-6c8c9d010fe4b80ccb	しょうたいむ！～歌のお姉さんだってしたい		
 AN-be3fdf07720eba82fc	TVA	귀멸의 칼날: 유곽 편	鬼滅の刃 遊郭編		귀멸의 칼날	Demon Slayer: Kimetsu no Yaiba Entertainment District Arc	AS-40d894139337f12c30	귀멸의 칼날	귀멸의 칼날 | 귀칼 | 귀멸 | Demon Slayer | Kimetsu no Yaiba	
 AN-bf138d0a019e6043b7	극장판		劇場版 少女☆歌劇 レヴュースタァライト				AS-fe1a97781f31603c78	少女☆歌劇レヴュースタァライト		
@@ -322,7 +322,7 @@ AN-d51e3eb382e47f60ed	ONA		Obey Me!				AS-5b6dc273f5d9bbbee3	Obey Me!
 AN-d616eb964cc1b8afa8	OVA		囀る鳥は羽ばたかない Don’t stay gold				AS-cb1be6209b2d72776e	囀る鳥は羽ばたかない Don’t stay gold		
 AN-d6874b793882a0eae6	TVA		100万の命の上に俺は立っている 第2期		나는 100만 명의 목숨 위에 서 있다	I'M STANDING ON 1,000,000 LIVES. (2nd Season) | I'm Standing on a Million Lives (2nd Season)	AS-88f86e5792fee472b0	100万の命の上に俺は立っている 第1期		
 AN-d8c4426f1ef91093d9	TVA		どすこい すしずもう				AS-faede325fcae3305fd	どすこい すしずもう		
-AN-db218ce52dd81b95f6	OVA		かぐや様は告らせたい？～天才たちの恋愛頭脳戦～ OVA				AS-11adab2e09043b0aea	카구야 님은 고백받고 싶어	카구야 님은 고백받고 싶어 | 카구야님 | 카구야 | Kaguya-sama	
+AN-db218ce52dd81b95f6	OVA	카구야 님은 고백받고 싶어? -천재들의 연애 두뇌전- 시즌2 OVA	かぐや様は告らせたい？～天才たちの恋愛頭脳戦～ OVA				AS-11adab2e09043b0aea	카구야 님은 고백받고 싶어	카구야 님은 고백받고 싶어 | 카구야님 | 카구야 | Kaguya-sama	
 AN-db26b1338a98fc8d1e	TVA	세계 최고의 암살자, 이세계 귀족으로 전생하다	世界最高の暗殺者、異世界貴族に転生する 第1期		세계 최고의 암살자, 이세계 귀족으로 전생하다	The World’s Best Assassin: To Reincarnate in a Different World Aristocrat | The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat	AS-e3730cd7c035abfd74	세계 최고의 암살자, 이세계 귀족으로 전생하다		
 AN-dba7e04665a97a46b4	극장판		劇場編集版かくしごと ―ひめごとはなんですか―				AS-058be2c19c03ddfa65	劇場編集版かくしごと ―ひめごとはなんですか―		
 AN-dcf499ed4f0ac4ade8	극장판		BanG Dream! FILM LIVE 2nd Stage				AS-bf8b474bbdd481bcba	BanG Dream! FILM LIVE 2nd Stage		
@@ -335,7 +335,7 @@ AN-e2cc2b991791ec688c	TVA		猫ジョッキー				AS-d64192464021ece880	猫ジョ
 AN-e3985e4dfd1ee9ac32	TVA		新幹線変形ロボ シンカリオンZ THE ANIMATION				AS-5662984c065b8b7f76	新幹線変形ロボ シンカリオンZ THE ANIMATION		
 AN-e4674d8787913889d4	극장판	시도니아의 기사 : 사랑을 잣는 별	シドニアの騎士 あいつむぐほし			Knights of Sidonia: Love Woven in the Stars | Knights of Sidonia: The Star Where Love is Spun	AS-2865090aaebe48d25d	시도니아의 기사 : 사랑을 잣는 별		
 AN-e5945fab8c83625e0e	TVA	백 애로우	バック・アロウ			BACK ARROW	AS-4cad952ff1722a35f6	백 애로우		
-AN-e625adc9b3f99d7d92	TVA		ゆるキャン△ SEASON2		유루캠△	Yuru Camp (II)	AS-efaf9d3ae90aa77996	유루캠△		
+AN-e625adc9b3f99d7d92	TVA	유루캠△ 2	ゆるキャン△ SEASON2		유루캠△	Yuru Camp (II)	AS-efaf9d3ae90aa77996	유루캠△		
 AN-e67ffa0512fe033d0f	OVA	걸즈 앤 판처 최종장 제3화	ガールズ＆パンツァー 最終章 第3話				AS-18f4dff7cc4b9195c0	걸즈 앤 판처	걸즈 앤 판처 | 걸판 | 걸즈앤판처 | GuP	
 AN-e716ef213cc54c28d0	극장판		劇場版 生徒会役員共 2				AS-f18e429208740788b8	劇場版 生徒会役員共 2		
 AN-e76e686b68963eb0af	TVA	장갑 소녀 전기	装甲娘戦機				AS-25c925c98fd5bf1de9	장갑 소녀 전기		
@@ -370,7 +370,7 @@ AN-fab3e57d351cf414a2	극장판		フラ・フラダンス				AS-f11b9a890e934828
 AN-fabac2f0bd72b09e43	ONA		新テニスの王子様 氷帝vs立海 Game of Future				AS-39db3d73227d0f646e	新テニスの王子様 氷帝vs立海 Game of Future		
 AN-fac4496b18b5d10b6c	TVA		あはれ！名作くん(第6期)				AS-af8305d31461260e1c	あはれ! 名作 くん		
 AN-fad194203e66fa1952	TVA		大家さんと僕(第3シリーズ)				AS-8e1a427222a43b1119	大家さんと僕		
-AN-fb7d21e40d3253ed6a	TVA		Dr.STONE STONE WARS		닥터 스톤	Dr. STONE Season 2	AS-7eec14bdf925c84eee	닥터 스톤	닥터 스톤 | Dr.STONE	
+AN-fb7d21e40d3253ed6a	TVA	닥터스톤 2기	Dr.STONE STONE WARS		닥터 스톤	Dr. STONE Season 2	AS-7eec14bdf925c84eee	닥터 스톤	닥터 스톤 | Dr.STONE	
 AN-fbe98a783e34248aa7	TVA	요란 THE PRINCESS OF SNOW AND BLOOD	擾乱 THE PRINCESS OF SNOW AND BLOOD				AS-f125a0fd18532ed9bb	요란 THE PRINCESS OF SNOW AND BLOOD		
 AN-fc97497a891212b2c5	TVA	샤먼킹 (2021년판)	SHAMAN KING			SHAMAN KING	AS-6223a7f7f30094fc0f	샤먼킹 (2021년판)		
 AN-fcdbd561a377d7a3bd	극장판		劇場版 抱かれたい男1位に脅されています。～スペイン編～				AS-f3ba36770b8a7d26f1	劇場版 抱かれたい男1位に脅されています。～スペイン編～		

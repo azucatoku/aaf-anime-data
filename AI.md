@@ -1,5 +1,11 @@
 # a.a.f | 다른 AI에서 작품 조사와 글쓰기
 
+## 2.2 한국어 대표명
+
+작품별 상세 JSON의 `ko`와 `grades.ko`를 함께 읽습니다. 이번에 보강한 항목에서 `edition.supplement.ko.basis`는 국내 방송사 프로그램(program), 주간 편성표(schedule), 정식 서비스(service)를 구분합니다. 같은 객체의 urls가 인용 근거입니다. 편성 날짜를 일본 최초 공개일이나 국내 초방일로 인용하지 마세요. 예를 들어 [하이큐!! 재능과 센스](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/index/works/99e.json)의 작품 ID는 AN-99e8e4a76681dee914입니다. 2017년 일본 극장판의 국내 표기를 2026년 편성표에서 확인한 사례입니다.
+
+집계 파일의 `ko.domestic_archive`는 이 방식으로 보강한 건수만 셉니다. 전체 공식명 수는 `ko.grades.A`를 확인하세요. 새 표기는 catalog와 검색 색인에 반영하며 별도 bangumi 호환 파일은 원본 행 기준으로 관리합니다.
+
 ## 2.1 필드별 출처 확인
 
 먼저 [수록 현황](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/data/coverage.json)에서 연도별·형식별 빈칸과 등급을 확인할 수 있습니다. 한 판본을 인용할 때는 상세 JSON의 `grades.ko`, `grades.studios`, `grades.genres`를 따로 읽으세요. 새로 보강한 값의 판본별 링크는 `edition.supplement` 아래에 있습니다. A는 해당 근거에서 개별 확인한 값입니다. C는 후보이므로 정식 배급명이나 확정 크레딧으로 단정하지 마세요. 제작사 등급이 없는 이전 기록은 `sources.credits`를 직접 확인하세요. 관련사 등급으로 대체할 수 없습니다.

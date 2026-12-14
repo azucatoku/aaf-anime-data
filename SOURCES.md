@@ -1,5 +1,9 @@
 # a.a.f 출처와 이용 조건
 
+2.2에서는 [애니맥스 프로그램](https://www.animaxtv.co.kr/program?programPart=S) 18쪽의 351개 항목과 [애니박스](https://www.aniboxtv.com/schedule/weekly/?n=2026-02-15)·[애니원](https://www.anionetv.com/schedule/weekly/?n=2023-05-14)의 과거 편성표를 대조했습니다. 두 채널에서 2000~2014년에는 매년 5월, 2015~2026년에는 매 분기 가운데 달의 15일이 속한 주를 표본으로 삼았습니다. 총 126개 주간표 중 프로그램명이 남은 표본은 2023~2026년 32개였습니다. 다른 주차 및 과거 방영 이력 전체를 포괄하지 않습니다.
+
+국내 유통 표기는 [티빙의 OVA](https://www.tving.com/contents/P001775775), [왓챠의 극장판](https://watcha.com/ko/contents/mWpmZpw), [넷플릭스의 온라인 작품](https://www.netflix.com/kr/title/81498882)과 디즈니+, 프라임 비디오, Apple TV 한국어 페이지, 라프텔 공지 등에서 판본별로 확인했습니다. 근거 페이지에는 판매 종료나 지역 제한으로 현재 재생할 수 없는 작품도 있습니다. 국내명과 확인 링크만 선별했고 전체 편성표, 소개문, 영상, 이미지는 포함하지 않았습니다.
+
 2.1의 [필드별 보강 근거](rules/fields.json)는 해당 판본의 확인 경로를 담고 있습니다. 한국어 서비스 표기는 [왓챠](https://watcha.com/ko/contents/tRN7gzz), [티빙](https://www.tving.com/contents/P001781702), [애니맥스](https://www.animaxtv.co.kr/content/687), [라프텔](https://help.laftel.net/hc/ko/articles/14746767807247) 등에서 개별 대조했습니다. 제작사 이력에는 [CloverWorks](https://en.cloverworks.co.jp/works/spy-family2/)와 [MAPPA](https://www.mappa.co.jp/works/)를 사용했습니다. aaf-review는 자체 추천 글의 표기와 명시 장르입니다.
 
 한국어·일본어·영어 위키백과 기여자들의 문서와 애니메이션 분류에서 명칭, 역할, 분류 등 개별 사실을 선별해 판본과 연결하고 표기를 정규화했습니다. 각 oldid 링크에서 해당 판본과 문서 역사의 기여자를 확인할 수 있습니다. 분류는 수집 당시 기준이며 나중에 달라질 수 있습니다. 원문은 [위키미디어 이용 약관](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/en)과 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 등 각 문서의 고지를 확인하세요. 문서 본문, 줄거리, 리뷰 및 이미지는 수록하지 않습니다.
