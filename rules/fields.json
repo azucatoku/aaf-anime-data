@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "entries": {
   "AN-00023f3375669d7283": {
    "fields": {
@@ -43,6 +43,18 @@
   },
   "AN-0022e5d6b9c9c86204": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/612"
+     ],
+     "value": [
+      "액션",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -77,6 +89,27 @@
     2004,
     "극장판",
     "2004-08-13"
+   ]
+  },
+  "AN-0027c3c0080d5d199a": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28295"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    }
+   },
+   "identity": [
+    "さわらないで小手指くん ミニアニメ",
+    2025,
+    "ONA",
+    "2025-10-05"
    ]
   },
   "AN-002d3d504834fc0974": {
@@ -239,6 +272,17 @@
   },
   "AN-008b50311adc2fa1f2": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29124"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -1042,6 +1086,17 @@
   },
   "AN-01f3455c6d90d2b71e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28601"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -1606,6 +1661,19 @@
   },
   "AN-02c81d65165a4762de": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/521"
+     ],
+     "value": [
+      "일상",
+      "코미디",
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -3191,6 +3259,28 @@
     "2014-04-02"
    ]
   },
+  "AN-05a7fc67d827640638": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/239"
+     ],
+     "value": [
+      "괴수",
+      "액션"
+     ]
+    }
+   },
+   "identity": [
+    "SSSS.GRIDMAN",
+    2018,
+    "TVA",
+    "2018-10-07"
+   ]
+  },
   "AN-05abf3ffaaf0eba01a": {
    "fields": {
     "ko": {
@@ -4402,6 +4492,29 @@
     "1993-04"
    ]
   },
+  "AN-076b4f157090659e4d": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "액션",
+      "판타지",
+      "이세계"
+     ]
+    }
+   },
+   "identity": [
+    "オーバーロード",
+    2015,
+    "TVA",
+    "2015-07-07"
+   ]
+  },
   "AN-076df161fb6d2c4760": {
    "fields": {
     "ko": {
@@ -4724,6 +4837,18 @@
   },
   "AN-07f6bb8534d5c580b9": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/101"
+     ],
+     "value": [
+      "액션",
+      "범죄"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -5016,6 +5141,19 @@
   },
   "AN-08705db2bcd1afb6df": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "학원",
+      "코미디",
+      "요리"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -6052,6 +6190,17 @@
   },
   "AN-0a6208be447d09af2d": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -6071,6 +6220,17 @@
   },
   "AN-0a6f9a22a0b52c7779": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23254"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -6518,6 +6678,17 @@
   },
   "AN-0b3f39440a0bde1abb": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/106"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -8631,6 +8802,19 @@
   },
   "AN-0e2b4bad4b1baad51f": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "학원",
+      "코미디",
+      "요리"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -9021,6 +9205,17 @@
   },
   "AN-0ea60dc11e7a508a76": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28707"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -10578,6 +10773,19 @@
   },
   "AN-110c19be69ce9cce56": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/195"
+     ],
+     "value": [
+      "하렘",
+      "코미디",
+      "학원"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -11811,6 +12019,27 @@
     "2007-10-04"
    ]
   },
+  "AN-130e25423db4c16481": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/anne-shirley"
+     ],
+     "value": [
+      "드라마"
+     ]
+    }
+   },
+   "identity": [
+    "アン・シャーリー",
+    2025,
+    "TVA",
+    "2025-04-05"
+   ]
+  },
   "AN-1310c885598dd2c9e9": {
    "fields": {
     "ko": {
@@ -12977,6 +13206,19 @@
   },
   "AN-15174b955555df5528": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://www.hikaritv-docomo.jp/sources/all/pdf/user/guide_htv_202604.pdf#page=24",
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28611"
+     ],
+     "value": [
+      "스포츠",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "A",
      "rank": 1,
@@ -13979,6 +14221,19 @@
   },
   "AN-1734c932e5f6cf360d": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "스포츠",
+      "드라마",
+      "청춘"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -14256,6 +14511,17 @@
   },
   "AN-17dac59b15675c2da0": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28609"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -14782,6 +15048,17 @@
   },
   "AN-187ff52b9ee1f4c95f": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -15185,6 +15462,17 @@
   },
   "AN-1905827b31e90a3f61": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29255"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -15383,6 +15671,17 @@
   },
   "AN-196d79fc36cbcfed17": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27997"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "notation": "season",
@@ -15554,6 +15853,19 @@
   },
   "AN-19b490143c6bcb3625": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "액션",
+      "판타지",
+      "이세계"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -15962,6 +16274,17 @@
   },
   "AN-1aafa4a7e3a9b46493": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28559"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -16146,6 +16469,18 @@
   },
   "AN-1b1f2830e6f767b5ef": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/169"
+     ],
+     "value": [
+      "액션",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "A",
      "rank": 1,
@@ -16599,6 +16934,17 @@
   },
   "AN-1bb26bba32bfc93bf2": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21034"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -17191,6 +17537,17 @@
   },
   "AN-1c8942ba01312bfe80": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28531"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -17480,6 +17837,17 @@
   },
   "AN-1d239d1042a8aa67e1": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20114"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -17518,6 +17886,17 @@
   },
   "AN-1d375308ee0653a22d": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27863"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "notation": "season",
@@ -19013,6 +19392,18 @@
   },
   "AN-1f860bca8416cbddb2": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/611"
+     ],
+     "value": [
+      "액션",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -20434,6 +20825,17 @@
   },
   "AN-21d0a6c2009edafc2c": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28623"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -20624,6 +21026,17 @@
   },
   "AN-2227e678b6a6e954a3": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21220"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -20813,6 +21226,20 @@
   },
   "AN-22559b439a3ed95dcd": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/99"
+     ],
+     "value": [
+      "학원",
+      "하렘",
+      "범죄",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -21098,6 +21525,28 @@
     2017,
     "TVA",
     "2017-01-07"
+   ]
+  },
+  "AN-23035328c9db134b60": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/435"
+     ],
+     "value": [
+      "블랙 코미디",
+      "미스터리"
+     ]
+    }
+   },
+   "identity": [
+    "オッドタクシー",
+    2021,
+    "TVA",
+    "2021-04-06"
    ]
   },
   "AN-2304dff2f4eb58c420": {
@@ -22312,6 +22761,17 @@
   },
   "AN-24f8b89f077c90500d": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28120"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -22403,6 +22863,18 @@
   },
   "AN-25289a045f32e78a87": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/245"
+     ],
+     "value": [
+      "스포츠",
+      "학원"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -22875,6 +23347,17 @@
   },
   "AN-25b865e406f935a28e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28836"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -24357,6 +24840,18 @@
   },
   "AN-285abd2517590c9bc9": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/603"
+     ],
+     "value": [
+      "판타지",
+      "SF"
+     ]
+    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -24680,6 +25175,17 @@
   },
   "AN-28d6df0b692dad16ab": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27900"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -24814,6 +25320,18 @@
   },
   "AN-28fde2a31fd57c514e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/208"
+     ],
+     "value": [
+      "판타지",
+      "코미디"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -25115,6 +25633,18 @@
   },
   "AN-296678f65bf8895d90": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/99"
+     ],
+     "value": [
+      "액션",
+      "코미디"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -25397,6 +25927,19 @@
   },
   "AN-29d97e9c3cae0aa081": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/chihayafuru-3"
+     ],
+     "value": [
+      "드라마",
+      "로맨스",
+      "스포츠"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -25510,6 +26053,17 @@
   },
   "AN-2a00b7b63fa75deca4": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11374"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -25548,6 +26102,17 @@
   },
   "AN-2a02ed6a31adacffc3": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29085"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -27045,6 +27610,17 @@
   },
   "AN-2bae99935ed2e08915": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29058"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -27202,6 +27778,17 @@
   },
   "AN-2bf19231cd6c8c6316": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11611"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -27605,6 +28192,17 @@
   },
   "AN-2c5af78b374bf0b092": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20096"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -30803,6 +31401,17 @@
   },
   "AN-311a95b19fd1fe9043": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/576"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -30861,6 +31470,17 @@
   },
   "AN-3149e4401d696d3165": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27881"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -31210,6 +31830,19 @@
   },
   "AN-31a66389542c3334b6": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/233"
+     ],
+     "value": [
+      "코미디",
+      "학원",
+      "하렘"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -32088,6 +32721,17 @@
   },
   "AN-32c7bb8b0a0ee502fb": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24114"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -32187,6 +32831,17 @@
   },
   "AN-32e7e8a65476068dc3": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28620"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -32451,6 +33106,17 @@
   },
   "AN-335c0300e44e47cd24": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27865"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -33531,6 +34197,19 @@
   },
   "AN-354a6e91373aeea457": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/101"
+     ],
+     "value": [
+      "학원",
+      "코미디",
+      "하렘"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -33872,6 +34551,17 @@
   },
   "AN-36132e419ed2fcade5": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/237"
+     ],
+     "value": [
+      "미스터리"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -33913,6 +34603,19 @@
   },
   "AN-361e3aa26ba1c7a6da": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "액션",
+      "전쟁",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "A",
      "rank": 1,
@@ -34735,6 +35438,20 @@
   },
   "AN-371f545af162cf4630": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/611"
+     ],
+     "value": [
+      "미스터리",
+      "스릴러",
+      "학원",
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -35172,6 +35889,17 @@
   },
   "AN-37a538bad9817e1134": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27606"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -35996,6 +36724,20 @@
   },
   "AN-38b7631ceb4791f948": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/tokyo-ghoul-re"
+     ],
+     "value": [
+      "액션",
+      "판타지",
+      "공포",
+      "서스펜스"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -36431,6 +37173,18 @@
   },
   "AN-39912b44145900fb01": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/195"
+     ],
+     "value": [
+      "학원",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -36452,6 +37206,19 @@
   },
   "AN-3993d013ffcdd12b94": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/609"
+     ],
+     "value": [
+      "미스테리",
+      "청춘",
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -37249,6 +38016,17 @@
   },
   "AN-3af53c364bebf0e461": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://www.netflix.com/jp/title/83138597"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -38544,6 +39322,18 @@
   },
   "AN-3ce409e10575280ded": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/225"
+     ],
+     "value": [
+      "미스터리",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -38564,6 +39354,17 @@
   },
   "AN-3ce55afb1ff46e19d4": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/190"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -38843,6 +39644,18 @@
   },
   "AN-3d49a9ab26619d7707": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/241"
+     ],
+     "value": [
+      "판타지",
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -39688,6 +40501,28 @@
     2017,
     "TVA",
     "2017-10-01"
+   ]
+  },
+  "AN-3e5c425c0bc06cea5f": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/435"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    }
+   },
+   "identity": [
+    "MARS RED",
+    2021,
+    "TVA",
+    "2021-04-06"
    ]
   },
   "AN-3e618cbff6b67f988c": {
@@ -40876,6 +41711,19 @@
   },
   "AN-402f82b7072bd876b2": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-season-3"
+     ],
+     "value": [
+      "모험",
+      "판타지",
+      "이세계"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -41384,6 +42232,17 @@
   },
   "AN-40fe63ca748a0eb06d": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29287"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -42273,6 +43132,17 @@
   },
   "AN-42c2ea7be1ce9aafea": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21360"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -42986,6 +43856,17 @@
   },
   "AN-43a80eb67190316742": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -43110,6 +43991,18 @@
   },
   "AN-43b8374d119d5efb38": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/225"
+     ],
+     "value": [
+      "미스터리",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -43543,6 +44436,18 @@
   },
   "AN-44cd9abe38329e2ea4": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/chitose-is-in-the-ramune-bottle-part-2"
+     ],
+     "value": [
+      "코미디",
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -44144,6 +45049,18 @@
   },
   "AN-45af1648c35068d71e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/228"
+     ],
+     "value": [
+      "코미디",
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -44390,6 +45307,19 @@
   },
   "AN-461fc4762ae1c0dc20": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/232"
+     ],
+     "value": [
+      "일상",
+      "로맨스",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -44525,6 +45455,17 @@
   },
   "AN-464ec13dcda1bdd40e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29251"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -44582,6 +45523,18 @@
   },
   "AN-4661ba6bd9b3ab142e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11582"
+     ],
+     "value": [
+      "코미디",
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -45077,6 +46030,17 @@
   },
   "AN-47259c9c626f894e9a": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/let-s-go-karaoke"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -45471,6 +46435,17 @@
   },
   "AN-47efee46ab86912072": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -45670,6 +46645,19 @@
   },
   "AN-483cc499218c891423": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/422"
+     ],
+     "value": [
+      "판타지",
+      "이세계",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -46737,6 +47725,18 @@
   },
   "AN-4a825b9f8ec0f4dfe2": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/arknights-rise-from-ember"
+     ],
+     "value": [
+      "액션",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -47144,6 +48144,18 @@
   },
   "AN-4b0dfe5938a4cc30af": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/241"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -48558,6 +49570,17 @@
   },
   "AN-4d4212b8ee640b2802": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/puniru-is-a-kawaii-slime-season-2"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -49657,6 +50680,20 @@
   },
   "AN-4e531a2127b48bf580": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/603"
+     ],
+     "value": [
+      "범죄",
+      "액션",
+      "스릴러",
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -49775,6 +50812,18 @@
   },
   "AN-4ed58a48b7527097b2": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "코미디",
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -50210,6 +51259,17 @@
   },
   "AN-4f5acaed3f04e9a632": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28770"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -50524,6 +51584,19 @@
   },
   "AN-4faea076d6003a1995": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/557"
+     ],
+     "value": [
+      "일상",
+      "청춘",
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -50871,6 +51944,17 @@
   },
   "AN-5056007b7e2053ea16": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27886"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -51326,6 +52410,18 @@
   },
   "AN-511a574892b80e43d7": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/611"
+     ],
+     "value": [
+      "액션",
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -51583,6 +52679,18 @@
   },
   "AN-517bfd04a979a10516": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://www.netflix.com/jp/title/81498882"
+     ],
+     "value": [
+      "로맨스",
+      "드라마"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -51885,6 +52993,17 @@
   },
   "AN-51e1917065ca3333bf": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28584"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -52606,6 +53725,18 @@
   },
   "AN-531c12d97776a40cc7": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/435"
+     ],
+     "value": [
+      "미스터리",
+      "학원"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -52626,6 +53757,18 @@
   },
   "AN-531c5a3f13fd0550f9": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/195"
+     ],
+     "value": [
+      "일상",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -52764,6 +53907,19 @@
   },
   "AN-53462665201d24d88c": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/541"
+     ],
+     "value": [
+      "액션",
+      "판타지",
+      "미스터리"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -53576,6 +54732,18 @@
   },
   "AN-5511ceeb50031ec836": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/208"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -54214,6 +55382,18 @@
   },
   "AN-564a9fd8f9e89bfecc": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "액션",
+      "미스터리"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -54229,6 +55409,28 @@
     2015,
     "TVA",
     "2015-01-11"
+   ]
+  },
+  "AN-564da7b792bafdfed2": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/611"
+     ],
+     "value": [
+      "액션",
+      "SF"
+     ]
+    }
+   },
+   "identity": [
+    "機動戦士Gundam GQuuuuuuX",
+    2025,
+    "TVA",
+    "2025-04-09"
    ]
   },
   "AN-565970c64fd41a141c": {
@@ -54765,6 +55967,18 @@
   },
   "AN-5724e7202bbc266d86": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/239"
+     ],
+     "value": [
+      "액션",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -55216,6 +56430,28 @@
     "2012-07-02"
    ]
   },
+  "AN-5797fa2e8238db2ecc": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/hotel-inhumans"
+     ],
+     "value": [
+      "액션",
+      "드라마"
+     ]
+    }
+   },
+   "identity": [
+    "ホテル・インヒューマンズ",
+    2025,
+    "TVA",
+    "2025-07-06"
+   ]
+  },
   "AN-579c468249d49d435f": {
    "fields": {
     "ko": {
@@ -55295,6 +56531,19 @@
   },
   "AN-57d727a594e84ebbd0": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "학원",
+      "코미디",
+      "요리"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -55353,6 +56602,17 @@
   },
   "AN-57e27541f37af3cf26": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28060"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -55993,6 +57253,18 @@
   },
   "AN-58d687c8aabb1cb2db": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "아이돌",
+      "판타지"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -56224,6 +57496,18 @@
   },
   "AN-598cd5aa42ec3a4bf6": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "SF",
+      "드라마"
+     ]
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -56585,6 +57869,17 @@
   },
   "AN-5a277a573b4b42eef3": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/208"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -56826,6 +58121,18 @@
   },
   "AN-5a76111e111a85027b": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "액션",
+      "범죄"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -57108,6 +58415,28 @@
     2018,
     "TVA",
     "2018-10-11"
+   ]
+  },
+  "AN-5b1e2f19b3ed44c527": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/435"
+     ],
+     "value": [
+      "액션",
+      "청춘"
+     ]
+    }
+   },
+   "identity": [
+    "SSSS.DYNAZENON",
+    2021,
+    "TVA",
+    "2021-04-02"
    ]
   },
   "AN-5b282baab42cb6f83e": {
@@ -57784,6 +59113,18 @@
   },
   "AN-5c11744a451f9d37a0": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/208"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -58292,6 +59633,19 @@
   },
   "AN-5ce962fb6b01632545": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/unnamed-memory-season-2"
+     ],
+     "value": [
+      "모험",
+      "판타지",
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -58978,6 +60332,18 @@
   },
   "AN-5de7a8a2b454e00b39": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "학원",
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -59055,6 +60421,17 @@
   },
   "AN-5df95b4d49a944058c": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29297"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -59184,6 +60561,19 @@
   },
   "AN-5e2275f64bc8e95dfb": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "학원",
+      "청춘",
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -59312,6 +60702,17 @@
   },
   "AN-5e67bebf3209e5265f": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20045"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -59934,6 +61335,27 @@
     2005,
     "OVA",
     "2005-08-24"
+   ]
+  },
+  "AN-5fd6d3e1bdd721f112": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28816"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    }
+   },
+   "identity": [
+    "姫騎士は蛮族の嫁",
+    2026,
+    "TVA",
+    "2026-04-09"
    ]
   },
   "AN-5fe2b6533f59f2efd3": {
@@ -62667,6 +64089,18 @@
   },
   "AN-64ddf67b2ad432dd17": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/227"
+     ],
+     "value": [
+      "이세계",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -63318,6 +64752,18 @@
   },
   "AN-65f120275ae88c073c": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/422"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -63749,6 +65195,18 @@
   },
   "AN-669fa0bece844d33c8": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/576"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -64146,6 +65604,18 @@
   },
   "AN-6728a0d8f8169c5556": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/605"
+     ],
+     "value": [
+      "액션",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -64280,6 +65750,18 @@
   },
   "AN-6760706c93e4da3469": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/506"
+     ],
+     "value": [
+      "이세계",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -65073,6 +66555,18 @@
   },
   "AN-68a3cf641dd2306725": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "액션",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -66242,6 +67736,18 @@
   },
   "AN-69fdcd57830ae6fe49": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/609"
+     ],
+     "value": [
+      "미스터리",
+      "청춘"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -66673,6 +68179,28 @@
     "2019-04-06"
    ]
   },
+  "AN-6a7e01b793ea4e0fe6": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/dealing-with-mikadono-sisters-is-a-breeze"
+     ],
+     "value": [
+      "코미디",
+      "로맨스"
+     ]
+    }
+   },
+   "identity": [
+    "帝乃三姉妹は案外、チョロい。",
+    2025,
+    "TVA",
+    "2025-07-10"
+   ]
+  },
   "AN-6a9c6c57516c2b2bb5": {
    "fields": {
     "ko": {
@@ -66838,6 +68366,27 @@
     2025,
     "TVA",
     "2025-01-12"
+   ]
+  },
+  "AN-6adf3fc103b42909f5": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/190"
+     ],
+     "value": [
+      "액션"
+     ]
+    }
+   },
+   "identity": [
+    "バキ",
+    2018,
+    "ONA",
+    "2018-07-02"
    ]
   },
   "AN-6ae4419156c369599b": {
@@ -67409,6 +68958,17 @@
   },
   "AN-6be0c50392d579bb25": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28050"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -67896,6 +69456,17 @@
   },
   "AN-6cb4c7718cf418abb0": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29299"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -68268,6 +69839,19 @@
   },
   "AN-6d5d512eb8fa57e2c4": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "청춘",
+      "로맨스",
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -68484,6 +70068,18 @@
   },
   "AN-6dafde87a7aa28b1ed": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28826"
+     ],
+     "value": [
+      "액션",
+      "코미디"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -68662,6 +70258,17 @@
   },
   "AN-6e0eb08bc8dd6f2861": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28789"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -68714,6 +70321,17 @@
   },
   "AN-6e1689b2542b88cd0d": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/610"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -69401,6 +71019,17 @@
   },
   "AN-6f0222593998a58b5d": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29104"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -70105,6 +71734,21 @@
   },
   "AN-6fd934b673722d298c": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "음악",
+      "액션",
+      "코미디",
+      "드라마",
+      "청춘"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -70723,6 +72367,18 @@
   },
   "AN-70c62ea35f48dc899b": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://www.anime.digital/anime/kakegurui-xx?tl=en"
+     ],
+     "value": [
+      "드라마",
+      "미스터리"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -70763,6 +72419,19 @@
   },
   "AN-70ce5032a2cd0e0f8e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/603"
+     ],
+     "value": [
+      "로맨스",
+      "일상",
+      "학원"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -71755,6 +73424,17 @@
   },
   "AN-721cf24fd4cea27763": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20244"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -71774,6 +73454,18 @@
   },
   "AN-7227decfcf796eabb1": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "드라마",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -72969,6 +74661,18 @@
   },
   "AN-73c9119b04c754ee46": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/99"
+     ],
+     "value": [
+      "액션",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -73113,6 +74817,17 @@
   },
   "AN-7401c3b7e26fefc111": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29259"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -73786,6 +75501,18 @@
   },
   "AN-74f67cb73b0cf64baa": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://www.netflix.com/jp/title/82703495",
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28598"
+     ],
+     "value": [
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -74415,6 +76142,17 @@
   },
   "AN-75fb4dd78d015f6c27": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26645"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -74548,6 +76286,17 @@
   },
   "AN-7617b6101df15e1646": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://www.netflix.com/title/80078599"
+     ],
+     "value": [
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -75049,6 +76798,17 @@
   },
   "AN-770feabe42e9b304b1": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21297"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -76303,6 +78063,17 @@
   },
   "AN-7945d3e35ba494d63a": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29217"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -76762,6 +78533,18 @@
   },
   "AN-7a3f407a52515b18b5": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "액션",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -76855,6 +78638,17 @@
   },
   "AN-7a4f111c2fdd2dd2d3": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28330"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -77377,6 +79171,18 @@
   },
   "AN-7b6b743960aee34689": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/174"
+     ],
+     "value": [
+      "드라마",
+      "미스터리"
+     ]
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -77419,6 +79225,17 @@
   },
   "AN-7b7da21d2532e0ba47": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://times.abema.tv/en/articles/-/10256009?page=1"
+     ],
+     "value": [
+      "이세계 판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -77597,6 +79414,19 @@
   },
   "AN-7beeabf742f22a35cf": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/506"
+     ],
+     "value": [
+      "로맨스",
+      "코미디",
+      "일상"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -78678,6 +80508,19 @@
   },
   "AN-7db1f6ac4d54873fde": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/233"
+     ],
+     "value": [
+      "학원",
+      "하렘",
+      "코미디"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -79201,6 +81044,17 @@
   },
   "AN-7e918166e09b683aad": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29055"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -79241,6 +81095,17 @@
   },
   "AN-7ea00eb29bae3f46cf": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29057"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -79926,6 +81791,27 @@
     2006,
     "TVA",
     "2006-04-05"
+   ]
+  },
+  "AN-7f8626e317222341ea": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27747"
+     ],
+     "value": [
+      "일상"
+     ]
+    }
+   },
+   "identity": [
+    "アポカリプスホテル",
+    2025,
+    "TVA",
+    "2025-04-09"
    ]
   },
   "AN-7f916685d74b097c2d": {
@@ -81049,6 +82935,17 @@
   },
   "AN-814653d39de80997eb": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28794"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "A",
      "rank": 1,
@@ -81783,6 +83680,18 @@
   },
   "AN-825a3256cb9bd9f130": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/rent-a-girlfriend-season-2"
+     ],
+     "value": [
+      "코미디",
+      "로맨스"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -83116,6 +85025,17 @@
   },
   "AN-8431e0a936689a979e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27588"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -83527,6 +85447,17 @@
   },
   "AN-84acfb50331a50dc51": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29261"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -84604,6 +86535,17 @@
   },
   "AN-8628b07853b46baa73": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29284"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -84800,6 +86742,17 @@
   },
   "AN-8694738bbed182e469": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28106"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -84898,6 +86851,18 @@
   },
   "AN-86b8b38d30170721bf": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/610"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -85234,6 +87199,17 @@
   },
   "AN-872402c113120a299c": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/208"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -85697,6 +87673,17 @@
   },
   "AN-87e15b004a3242fcca": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27609"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -87363,6 +89350,18 @@
   },
   "AN-8a3458a2999b1c4a03": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "드라마",
+      "미스터리"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -87403,6 +89402,17 @@
   },
   "AN-8a40ce29edc4df27e2": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/rilakkuma"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -87438,6 +89448,28 @@
     2000,
     "극장판",
     "2000-10-21"
+   ]
+  },
+  "AN-8a52cfac93455528ce": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28350"
+     ],
+     "value": [
+      "일상",
+      "코미디"
+     ]
+    }
+   },
+   "identity": [
+    "野原ひろし 昼メシの流儀",
+    2025,
+    "TVA",
+    "2025-10-03"
    ]
   },
   "AN-8a542124e5cc71a92d": {
@@ -87998,6 +90030,18 @@
   },
   "AN-8b3674ab404fd8777e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/228"
+     ],
+     "value": [
+      "액션",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -88301,6 +90345,19 @@
   },
   "AN-8b858ffa108dd1472b": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "학원",
+      "청춘",
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -88569,6 +90626,19 @@
   },
   "AN-8be31ddcf75a02f095": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/hell-mode-the-hardcore-gamer-dominates-in-another-world-with-garbage-balancing"
+     ],
+     "value": [
+      "액션",
+      "모험",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -88788,6 +90858,17 @@
   },
   "AN-8c20b3ae689169b077": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28116"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -89693,6 +91774,17 @@
   },
   "AN-8d0f4cb4e7a2ce22bc": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27665"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -90607,6 +92699,27 @@
     "2013-01-09"
    ]
   },
+  "AN-8e847b3fa8e4600d8b": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11168"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    }
+   },
+   "identity": [
+    "化物語",
+    2009,
+    "TVA",
+    "2009-07-03"
+   ]
+  },
   "AN-8e876bde1a0a17ffa6": {
    "fields": {
     "ko": {
@@ -90834,6 +92947,17 @@
   },
   "AN-8ee1cd2178807e71fb": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28310"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -91847,6 +93971,18 @@
   },
   "AN-8ff9b8111dcb9f1530": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/608"
+     ],
+     "value": [
+      "액션",
+      "학원"
+     ]
+    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -92996,6 +95132,17 @@
   },
   "AN-918364b3c5966e8ca0": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/208"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -93595,6 +95742,17 @@
   },
   "AN-9246371554f6edc1ec": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20385"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -94143,6 +96301,17 @@
   },
   "AN-9344b1243b6eaf038b": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28406"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -95275,6 +97444,18 @@
   },
   "AN-95d2b1eea6921219ce": {
    "fields": {
+    "genres": {
+     "grade": "A",
+     "rank": 2,
+     "source": "ko-service",
+     "urls": [
+      "https://www.netflix.com/kr/title/81922765"
+     ],
+     "value": [
+      "액션",
+      "스포츠"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -95333,6 +97514,18 @@
   },
   "AN-95dc1a7b64ba7e5708": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/208"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -95712,6 +97905,18 @@
   },
   "AN-962a7aace737367564": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/608"
+     ],
+     "value": [
+      "일상",
+      "코미디"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -95793,6 +97998,17 @@
   },
   "AN-96711ac03f17b81401": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22362"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -96938,6 +99154,17 @@
   },
   "AN-9878c2b650367df748": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/99"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -96954,6 +99181,27 @@
     2013,
     "TVA",
     "2013-10-08"
+   ]
+  },
+  "AN-98891d2b673e7d7ab6": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29064"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    }
+   },
+   "identity": [
+    "転校先の清楚可憐な美少女が、昔男子と思って一緒に遊んだ幼馴染だった件",
+    2026,
+    "TVA",
+    "2026-07-06"
    ]
   },
   "AN-988e46dc6780a296cf": {
@@ -98083,6 +100331,17 @@
   },
   "AN-9a48e4317966ed7f80": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27806"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -98497,6 +100756,18 @@
   },
   "AN-9b22f52f8f72f940e2": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/611"
+     ],
+     "value": [
+      "SF",
+      "판타지"
+     ]
+    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -98731,6 +101002,18 @@
   },
   "AN-9b8b42e834a9cd270a": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/241"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -99154,6 +101437,27 @@
     "2010-06-05"
    ]
   },
+  "AN-9c695dc1f1c65f02d4": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/225"
+     ],
+     "value": [
+      "코미디"
+     ]
+    }
+   },
+   "identity": [
+    "+TIC ELDER SISTER プラスチック姉さん",
+    2012,
+    "OVA",
+    "2012-08-22"
+   ]
+  },
   "AN-9c72c66a6292639d83": {
    "fields": {
     "ko": {
@@ -99227,6 +101531,17 @@
   },
   "AN-9c8fdb2dcaad3d2d8b": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29247"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -99344,6 +101659,18 @@
   },
   "AN-9cc70e4db3627b2f01": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20109"
+     ],
+     "value": [
+      "스포츠",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -100411,6 +102738,17 @@
   },
   "AN-9ed920d15dea4c7225": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29066"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -100585,6 +102923,18 @@
   },
   "AN-9f48700290ac9d79af": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/603"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -101593,6 +103943,19 @@
   },
   "AN-a07efd6b2113b4abed": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://anica.jp/anime/556/bakuman-3rd-season"
+     ],
+     "value": [
+      "코미디",
+      "로맨스",
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -103112,6 +105475,18 @@
   },
   "AN-a2e99da1cdaa24c308": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://thetvdb.com/series/shunka-shuutou-daikousha-haru-no-mai"
+     ],
+     "value": [
+      "드라마",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -103542,6 +105917,17 @@
   },
   "AN-a3707f5ac9eba20e58": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/the-beginning-after-the-end-season-2"
+     ],
+     "value": [
+      "판타지"
+     ]
+    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -103677,6 +106063,19 @@
   },
   "AN-a3c9bd8089e975723f": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/609"
+     ],
+     "value": [
+      "청춘",
+      "로맨스",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -104197,6 +106596,27 @@
     2009,
     "TVA",
     "2009-09-06"
+   ]
+  },
+  "AN-a4b179215d67813f34": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/flower-and-asura"
+     ],
+     "value": [
+      "드라마"
+     ]
+    }
+   },
+   "identity": [
+    "花は咲く、修羅の如く",
+    2025,
+    "TVA",
+    "2025-01-08"
    ]
   },
   "AN-a4b77920f659ee69da": {
@@ -105685,6 +108105,17 @@
   },
   "AN-a724b770545989e283": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28795"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -106204,6 +108635,28 @@
     2020,
     "OVA",
     "2020-01-23"
+   ]
+  },
+  "AN-a7d955c87be96799b7": {
+   "fields": {
+    "genres": {
+     "grade": "A",
+     "rank": 2,
+     "source": "ko-service",
+     "urls": [
+      "https://www.netflix.com/kr/title/82047155"
+     ],
+     "value": [
+      "호러",
+      "드라마"
+     ]
+    }
+   },
+   "identity": [
+    "死亡遊戯で飯を食う。",
+    2026,
+    "TVA",
+    "2026-01-07"
    ]
   },
   "AN-a7e76c3f6a5ad854c4": {
@@ -106910,6 +109363,17 @@
   },
   "AN-a946a77988b5519f9f": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://www.anica.jp/anime/453/gyakkyou-burai-kaiji-hakairoku-hen"
+     ],
+     "value": [
+      "서스펜스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -106925,6 +109389,27 @@
     2011,
     "TVA",
     "2011-04-06"
+   ]
+  },
+  "AN-a960bb3097e6de2216": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28130"
+     ],
+     "value": [
+      "일상"
+     ]
+    }
+   },
+   "identity": [
+    "ふたりソロキャンプ",
+    2025,
+    "TVA",
+    "2025-07-11"
    ]
   },
   "AN-a960e8fff2b3e5f487": {
@@ -108351,6 +110836,17 @@
   },
   "AN-abb38a74042f1ab495": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://thetv.jp/program/0000851836/"
+     ],
+     "value": [
+      "SF"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -108671,6 +111167,27 @@
     "1968-03-30"
    ]
   },
+  "AN-ac6ba5f69393c02517": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://www.hikaritv-docomo.jp/sources/all/pdf/user/guide_htv_202604.pdf#page=24"
+     ],
+     "value": [
+      "서스펜스"
+     ]
+    }
+   },
+   "identity": [
+    "【推しの子】第3期",
+    2026,
+    "TVA",
+    "2026-01-14"
+   ]
+  },
   "AN-ac8473a71e5384f1a7": {
    "fields": {
     "ko": {
@@ -108692,6 +111209,20 @@
   },
   "AN-ac9107f6592711d432": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/tokyo-ghoul-re-2nd-season"
+     ],
+     "value": [
+      "액션",
+      "판타지",
+      "공포",
+      "서스펜스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -109195,6 +111726,17 @@
   },
   "AN-ad59d524a19d881568": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/541"
+     ],
+     "value": [
+      "판타지"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -109348,6 +111890,27 @@
     2024,
     "TVA",
     "2024-01-10"
+   ]
+  },
+  "AN-ad99002c15140f85e4": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28570"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    }
+   },
+   "identity": [
+    "異世界の沙汰は社畜次第",
+    2026,
+    "TVA",
+    "2026-01-06"
    ]
   },
   "AN-ada010b252442c91b9": {
@@ -110432,6 +112995,18 @@
   },
   "AN-af4990b676b487cec2": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/99"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -110587,6 +113162,18 @@
   },
   "AN-af736c6e8eca311ebc": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/101"
+     ],
+     "value": [
+      "코미디",
+      "하렘"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -110643,6 +113230,27 @@
     2008,
     "TVA",
     "2008-10-04"
+   ]
+  },
+  "AN-af79dd995a1ef58e64": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28873"
+     ],
+     "value": [
+      "일상"
+     ]
+    }
+   },
+   "identity": [
+    "クジマ歌えば家ほろろ",
+    2026,
+    "TVA",
+    "2026-04-09"
    ]
   },
   "AN-af8d143f70965910cf": {
@@ -111107,6 +113715,18 @@
   },
   "AN-afeeeb1d841aa8a5a5": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29212"
+     ],
+     "value": [
+      "로맨스",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -111126,6 +113746,18 @@
   },
   "AN-aff4677bca6031adfa": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/610"
+     ],
+     "value": [
+      "드라마",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -111282,6 +113914,17 @@
   },
   "AN-b023b5c0bce18e27df": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29097"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -111905,6 +114548,17 @@
   },
   "AN-b16bd484e3037f85ef": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27621"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -112213,6 +114867,17 @@
   },
   "AN-b2093daaa1f3e3992d": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/221"
+     ],
+     "value": [
+      "SF"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -113751,6 +116416,20 @@
   },
   "AN-b4b999dc90cf40fb02": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "일상",
+      "코미디",
+      "드라마",
+      "청춘"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -114730,6 +117409,19 @@
   },
   "AN-b62ef0a1dd0fa1b54b": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/484"
+     ],
+     "value": [
+      "액션",
+      "음악",
+      "판타지"
+     ]
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -114837,6 +117529,17 @@
   },
   "AN-b63ad031246957ac39": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29293"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -115224,6 +117927,19 @@
   },
   "AN-b6beb25d638c9e071b": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://www.anica.jp/anime/409/bakuman-2nd-season"
+     ],
+     "value": [
+      "코미디",
+      "로맨스",
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -115437,8 +118153,41 @@
     "2020-07-07"
    ]
   },
+  "AN-b6f60ee47130e26fd7": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28778"
+     ],
+     "value": [
+      "일상",
+      "코미디"
+     ]
+    }
+   },
+   "identity": [
+    "メイドさんは食べるだけ",
+    2026,
+    "TVA",
+    "2026-04-05"
+   ]
+  },
   "AN-b6f6e012c51dd28ffa": {
    "fields": {
+    "genres": {
+     "grade": "A",
+     "rank": 2,
+     "source": "ko-service",
+     "urls": [
+      "https://www.tving.com/contents/P001791679"
+     ],
+     "value": [
+      "다크 판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -115877,6 +118626,18 @@
   },
   "AN-b7da93dfd96ce09789": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/612"
+     ],
+     "value": [
+      "로맨스",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -115936,6 +118697,18 @@
   },
   "AN-b7eb43d5027a57c215": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/228"
+     ],
+     "value": [
+      "액션",
+      "범죄"
+     ]
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -115998,6 +118771,27 @@
     "2018-10-08"
    ]
   },
+  "AN-b80acdb17c8149506b": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27616"
+     ],
+     "value": [
+      "액션"
+     ]
+    }
+   },
+   "identity": [
+    "没落予定の貴族だけど、暇だったから魔法を極めてみた",
+    2025,
+    "TVA",
+    "2025-01-07"
+   ]
+  },
   "AN-b821d4e5e9b06717e5": {
    "fields": {
     "ko": {
@@ -116057,6 +118851,20 @@
   },
   "AN-b88158bb53a7bd00e5": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/605"
+     ],
+     "value": [
+      "코미디",
+      "로맨스",
+      "드라마",
+      "학원"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -118249,6 +121057,18 @@
   },
   "AN-bbfccf7c571a9b3d8b": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "액션",
+      "범죄"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -118422,6 +121242,17 @@
   },
   "AN-bc47ae42108f5b500e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29125"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -118996,6 +121827,17 @@
   },
   "AN-bd47b57c65903cd481": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/free-dive-to-the-future"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -119236,6 +122078,27 @@
     2005,
     "TVA",
     "2005-12-03"
+   ]
+  },
+  "AN-bd9e5e2a2e176344f7": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27987"
+     ],
+     "value": [
+      "일상"
+     ]
+    }
+   },
+   "identity": [
+    "ゆるかわメルちゃん",
+    2025,
+    "TVA",
+    "2025-04-03"
    ]
   },
   "AN-bdac972e15d20368d7": {
@@ -121394,6 +124257,28 @@
     "1996-01-08"
    ]
   },
+  "AN-c10e910ea49b8866a3": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28807"
+     ],
+     "value": [
+      "로맨스",
+      "일상"
+     ]
+    }
+   },
+   "identity": [
+    "霧尾ファンクラブ",
+    2026,
+    "TVA",
+    "2026-04-03"
+   ]
+  },
   "AN-c10f3180ce72802db8": {
    "fields": {
     "ko": {
@@ -121501,6 +124386,18 @@
   },
   "AN-c12267fb9e8fb1c1f0": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28022"
+     ],
+     "value": [
+      "액션",
+      "코미디"
+     ]
+    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -122327,6 +125224,29 @@
     "2014-01-07"
    ]
   },
+  "AN-c2b395fd68d416e2ec": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "범죄",
+      "액션",
+      "드라마"
+     ]
+    }
+   },
+   "identity": [
+    "91 Days",
+    2016,
+    "TVA",
+    "2016-07-09"
+   ]
+  },
   "AN-c2b8ac93b129b215e7": {
    "fields": {
     "ko": {
@@ -122509,6 +125429,17 @@
   },
   "AN-c31b70fdd3c08816ca": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29144"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -124454,6 +127385,19 @@
   },
   "AN-c61137d9ac40628b54": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "학원",
+      "코미디",
+      "요리"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -124688,6 +127632,19 @@
   },
   "AN-c6a51bab72d0bcb1e0": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/195"
+     ],
+     "value": [
+      "하렘",
+      "코미디",
+      "학원"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -126756,6 +129713,17 @@
   },
   "AN-c9be80b870c52c90e1": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28574"
+     ],
+     "value": [
+      "공포"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -127329,6 +130297,20 @@
   },
   "AN-ca919eaa5dafdda33c": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "일상",
+      "코미디",
+      "드라마",
+      "청춘"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -127787,6 +130769,17 @@
   },
   "AN-cb65a74cba67fdc5f2": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29283"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -128018,6 +131011,19 @@
   },
   "AN-cbb2a9e01253aef3cb": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://www.netflix.com/jp/title/81756595"
+     ],
+     "value": [
+      "음악",
+      "SF",
+      "드라마"
+     ]
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -128420,6 +131426,17 @@
   },
   "AN-cc757861e3babc6553": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28622"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -128731,6 +131748,17 @@
   },
   "AN-ccf0c0e87ebe2bfbdf": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/akane-banashi"
+     ],
+     "value": [
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -131211,6 +134239,17 @@
   },
   "AN-d1cebf6b28e80c7068": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27809"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -131480,6 +134519,19 @@
   },
   "AN-d21684e9fca622fdf5": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/232"
+     ],
+     "value": [
+      "일상",
+      "로맨스",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -132359,6 +135411,28 @@
     "2006-06-21"
    ]
   },
+  "AN-d3a9abeb80f647cab0": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/435"
+     ],
+     "value": [
+      "괴수",
+      "SF"
+     ]
+    }
+   },
+   "identity": [
+    "ゴジラ S.P",
+    2021,
+    "TVA",
+    "2021-04-01"
+   ]
+  },
   "AN-d3ab8bf88131846a6f": {
    "fields": {
     "ko": {
@@ -133156,6 +136230,17 @@
   },
   "AN-d4a4cf2bba452a4ef5": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21296"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -133286,6 +136371,20 @@
   },
   "AN-d4d6f8b38b28cfdb34": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/99"
+     ],
+     "value": [
+      "학원",
+      "하렘",
+      "범죄",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -134285,6 +137384,17 @@
   },
   "AN-d65d372f749edec913": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29077"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -134459,6 +137569,18 @@
   },
   "AN-d6a1c40c9466b23fab": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "스포츠",
+      "학원"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -135267,6 +138389,17 @@
   },
   "AN-d7e2976348805b2c0c": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21947"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -136066,6 +139199,17 @@
   },
   "AN-d8e88d1ac332fa3490": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29079"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -136303,6 +139447,17 @@
   },
   "AN-d91a68e8052ff63adf": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29264"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -136990,6 +140145,27 @@
     2016,
     "TVA",
     "2016-04-05"
+   ]
+  },
+  "AN-da0553ac1f796f9ff8": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28124"
+     ],
+     "value": [
+      "일상"
+     ]
+    }
+   },
+   "identity": [
+    "フードコートで、また明日。",
+    2025,
+    "TVA",
+    "2025-07-07"
    ]
   },
   "AN-da0e96a3b37cfc3def": {
@@ -138052,6 +141228,17 @@
   },
   "AN-dbc5659ddd8df85e3a": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28743"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -138110,6 +141297,18 @@
   },
   "AN-dc03063f079ba86a77": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/239"
+     ],
+     "value": [
+      "판타지",
+      "액션"
+     ]
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -139163,6 +142362,19 @@
   },
   "AN-de041cef65d1ba2d84": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "액션",
+      "판타지",
+      "이세계"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -139480,6 +142692,19 @@
   },
   "AN-de65a48402aac81d70": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "SF",
+      "학원",
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "A",
      "rank": 1,
@@ -140401,6 +143626,17 @@
   },
   "AN-df7723495908733772": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20099"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -140538,6 +143774,17 @@
   },
   "AN-dfa4e86e6adc332f0c": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29296"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -142015,6 +145262,17 @@
   },
   "AN-e2ab9fb75930817a74": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28900"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -142310,6 +145568,17 @@
   },
   "AN-e315318278832db443": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28769"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -142677,6 +145946,17 @@
   },
   "AN-e3bfb0a40bc9589314": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28213"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -143110,6 +146390,17 @@
   },
   "AN-e49afe08aefa327d9b": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28168"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -144324,6 +147615,17 @@
   },
   "AN-e625adc9b3f99d7d92": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/169"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -145030,6 +148332,28 @@
     "2008-09-24"
    ]
   },
+  "AN-e7291ffb37620956d0": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "범죄",
+      "액션"
+     ]
+    }
+   },
+   "identity": [
+    "GREAT PRETENDER",
+    2020,
+    "TVA",
+    "2020-07-09"
+   ]
+  },
   "AN-e7356a13439e2a76e0": {
    "fields": {
     "ko": {
@@ -145576,6 +148900,17 @@
   },
   "AN-e805ebe0b37395a3db": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28233"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -145656,6 +148991,18 @@
   },
   "AN-e81e147cc4a63ef83d": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/612"
+     ],
+     "value": [
+      "로맨스",
+      "하렘"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -146333,6 +149680,17 @@
   },
   "AN-e929411ef9c7f615f0": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22456"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -146645,6 +150003,19 @@
   },
   "AN-e9b0b8974a6d17d325": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/576"
+     ],
+     "value": [
+      "범죄",
+      "액션",
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -146721,6 +150092,17 @@
   },
   "AN-e9d2ee3be428dbb5e0": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28108"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -147338,6 +150720,29 @@
     "2024-04-05"
    ]
   },
+  "AN-eaca43170f46f13cca": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/106"
+     ],
+     "value": [
+      "학원",
+      "미스터리",
+      "범죄"
+     ]
+    }
+   },
+   "identity": [
+    "ダンガンロンパ 希望の学園と絶望の高校生 THE ANIMATION",
+    2013,
+    "TVA",
+    "2013-07-05"
+   ]
+  },
   "AN-eacb015d42f13c9069": {
    "fields": {
     "ko": {
@@ -147420,6 +150825,17 @@
   },
   "AN-eaf202ee96c346b62d": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/611"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -148501,6 +151917,18 @@
   },
   "AN-ecbee64ae7dcb53cc9": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "청춘",
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -149145,6 +152573,17 @@
   },
   "AN-edbbe6223143651288": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27781"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -149607,6 +153046,17 @@
   },
   "AN-ee7c10c2b799bdbb63": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29062"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -149783,6 +153233,17 @@
   },
   "AN-eefa3fb78ea09618eb": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "드라마"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -150758,6 +154219,19 @@
   },
   "AN-f0b14ab5c58608b321": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/608"
+     ],
+     "value": [
+      "청춘",
+      "드라마",
+      "학원"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -151601,6 +155075,19 @@
   },
   "AN-f20a355e2a7b9f52f4": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://www.anime.digital/anime/kakegurui?tl=en"
+     ],
+     "value": [
+      "드라마",
+      "미스터리",
+      "심리"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -151982,6 +155469,17 @@
   },
   "AN-f27bf5e05518fe789f": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29070"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -152015,6 +155513,17 @@
   },
   "AN-f27ffd78d9756c6ba1": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/195"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -152781,6 +156290,19 @@
   },
   "AN-f393988250130f72da": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/campfire-cooking-in-another-world-with-my-absurd-skill-season-2"
+     ],
+     "value": [
+      "모험",
+      "코미디",
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -153011,6 +156533,17 @@
   },
   "AN-f3e4fbf7aa091391c2": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11380"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -153569,6 +157102,17 @@
   },
   "AN-f50dda2a1e8194d193": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/wandance"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -154246,6 +157790,18 @@
   },
   "AN-f634e49b0b2cf2ab42": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28064"
+     ],
+     "value": [
+      "코미디",
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -154707,6 +158263,17 @@
   },
   "AN-f6a6b01bd0b6b2a2ed": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/228"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -155184,6 +158751,17 @@
   },
   "AN-f77133ee8a83c20956": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29092"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -155482,6 +159060,27 @@
     "2015-09-18"
    ]
   },
+  "AN-f80706f9b755734d6e": {
+   "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28802"
+     ],
+     "value": [
+      "일상"
+     ]
+    }
+   },
+   "identity": [
+    "淡島百景",
+    2026,
+    "TVA",
+    "2026-04-10"
+   ]
+  },
   "AN-f813d9e69942ec7cd8": {
    "fields": {
     "genres": {
@@ -155509,6 +159108,17 @@
   },
   "AN-f8180c0434e68c0c94": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/506"
+     ],
+     "value": [
+      "판타지"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -156443,6 +160053,18 @@
   },
   "AN-f9224364120847fb2e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://animecorner.me/db/anime/rent-a-girlfriend"
+     ],
+     "value": [
+      "코미디",
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -158209,6 +161831,17 @@
   },
   "AN-fb9470c3ae0dc5ff86": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29307"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -158281,6 +161914,17 @@
   },
   "AN-fbac2f69b3eeb39b9a": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://www.video.unext.jp/title/SID0308079"
+     ],
+     "value": [
+      "공포"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -159002,6 +162646,19 @@
   },
   "AN-fd03ef8518fc4b747e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "드라마",
+      "로맨스",
+      "SF"
+     ]
+    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -159527,6 +163184,17 @@
   },
   "AN-fda02c72f055057ca1": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/610"
+     ],
+     "value": [
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -160100,6 +163768,19 @@
   },
   "AN-fe89606949f64758c1": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/227"
+     ],
+     "value": [
+      "일상",
+      "드라마",
+      "코미디"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -160158,6 +163839,19 @@
   },
   "AN-febb365ad45024c488": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "en-genre",
+     "urls": [
+      "https://www.anica.jp/anime/692/chihayafuru-2"
+     ],
+     "value": [
+      "로맨스",
+      "드라마",
+      "스포츠"
+     ]
+    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -160268,6 +163962,19 @@
   },
   "AN-feda0a7c2526a43fb1": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/169"
+     ],
+     "value": [
+      "드라마",
+      "청춘",
+      "미스터리"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -160421,6 +164128,17 @@
   },
   "AN-fefc5ff3235ea8e63e": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29282"
+     ],
+     "value": [
+      "액션"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -160867,6 +164585,17 @@
   },
   "AN-ff80981f073e50850b": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28278"
+     ],
+     "value": [
+      "로맨스"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -160962,6 +164691,17 @@
   },
   "AN-ffb92a50c83644e154": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "ja-genre",
+     "urls": [
+      "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22198"
+     ],
+     "value": [
+      "일상"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -161013,6 +164753,17 @@
   },
   "AN-ffc33b6daa6ce9a9b6": {
    "fields": {
+    "genres": {
+     "grade": "C",
+     "rank": 3,
+     "source": "aaf-review",
+     "urls": [
+      "https://azunyaa.tistory.com/555"
+     ],
+     "value": [
+      "스포츠"
+     ]
+    },
     "ko": {
      "grade": "C",
      "rank": 3,

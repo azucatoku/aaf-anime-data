@@ -52,23 +52,23 @@
     }
   },
   "since2000": {
-    "all_three": 3071,
+    "all_three": 3326,
     "genres": {
-      "added": 1035,
-      "filled": 3875,
+      "added": 1327,
+      "filled": 4167,
       "grades": {
-        "A": 63,
-        "C": 3811,
+        "A": 66,
+        "C": 4100,
         "개별 대조": 1
       },
-      "missing": 6774,
+      "missing": 6482,
       "sources": {
-        "aaf-review": 68,
-        "en-genre": 23,
+        "aaf-review": 200,
+        "en-genre": 54,
         "ja-anime-category": 748,
-        "ja-genre": 168,
+        "ja-genre": 294,
         "ko-genre": 9,
-        "ko-service": 19
+        "ko-service": 22
       }
     },
     "ko": {
@@ -129,19 +129,20 @@
   },
   "since2000_by_format": {
     "ONA": {
-      "all_three": 38,
+      "all_three": 45,
       "genres": {
-        "added": 13,
-        "filled": 102,
+        "added": 31,
+        "filled": 120,
         "grades": {
-          "A": 31,
-          "C": 71
+          "A": 32,
+          "C": 88
         },
-        "missing": 481,
+        "missing": 463,
         "sources": {
-          "aaf-review": 1,
+          "aaf-review": 7,
           "en-genre": 1,
-          "ja-genre": 11
+          "ja-genre": 22,
+          "ko-service": 1
         }
       },
       "ko": {
@@ -187,13 +188,14 @@
     "OVA": {
       "all_three": 23,
       "genres": {
-        "added": 19,
-        "filled": 220,
+        "added": 22,
+        "filled": 223,
         "grades": {
-          "C": 220
+          "C": 223
         },
-        "missing": 1615,
+        "missing": 1612,
         "sources": {
+          "aaf-review": 3,
           "en-genre": 3,
           "ja-anime-category": 15,
           "ja-genre": 1
@@ -242,16 +244,18 @@
       }
     },
     "TV 스페셜": {
-      "all_three": 3,
+      "all_three": 4,
       "genres": {
-        "added": 1,
-        "filled": 21,
+        "added": 3,
+        "filled": 23,
         "grades": {
-          "C": 21
+          "C": 23
         },
-        "missing": 132,
+        "missing": 130,
         "sources": {
-          "ja-anime-category": 1
+          "aaf-review": 1,
+          "ja-anime-category": 1,
+          "ja-genre": 1
         }
       },
       "ko": {
@@ -291,22 +295,22 @@
       }
     },
     "TVA": {
-      "all_three": 2820,
+      "all_three": 3065,
       "genres": {
-        "added": 979,
-        "filled": 2965,
+        "added": 1246,
+        "filled": 3232,
         "grades": {
-          "A": 23,
-          "C": 2942
+          "A": 25,
+          "C": 3207
         },
-        "missing": 2963,
+        "missing": 2696,
         "sources": {
-          "aaf-review": 67,
-          "en-genre": 19,
+          "aaf-review": 189,
+          "en-genre": 49,
           "ja-anime-category": 709,
-          "ja-genre": 156,
+          "ja-genre": 269,
           "ko-genre": 9,
-          "ko-service": 19
+          "ko-service": 21
         }
       },
       "ko": {
@@ -363,18 +367,20 @@
       }
     },
     "극장판": {
-      "all_three": 186,
+      "all_three": 188,
       "genres": {
-        "added": 23,
-        "filled": 516,
+        "added": 25,
+        "filled": 518,
         "grades": {
           "A": 9,
-          "C": 506,
+          "C": 508,
           "개별 대조": 1
         },
-        "missing": 1448,
+        "missing": 1446,
         "sources": {
-          "ja-anime-category": 23
+          "en-genre": 1,
+          "ja-anime-category": 23,
+          "ja-genre": 1
         }
       },
       "ko": {
@@ -642,23 +648,23 @@
     }
   },
   "total": {
-    "all_three": 3178,
+    "all_three": 3433,
     "genres": {
-      "added": 1051,
-      "filled": 4882,
+      "added": 1343,
+      "filled": 5174,
       "grades": {
-        "A": 63,
-        "C": 4818,
+        "A": 66,
+        "C": 5107,
         "개별 대조": 1
       },
-      "missing": 11139,
+      "missing": 10847,
       "sources": {
-        "aaf-review": 68,
-        "en-genre": 23,
+        "aaf-review": 200,
+        "en-genre": 54,
         "ja-anime-category": 758,
-        "ja-genre": 174,
+        "ja-genre": 300,
         "ko-genre": 9,
-        "ko-service": 19
+        "ko-service": 22
       }
     },
     "ko": {
@@ -3689,13 +3695,14 @@
     "2000": {
       "all_three": 40,
       "genres": {
-        "added": 18,
-        "filled": 79,
+        "added": 19,
+        "filled": 80,
         "grades": {
-          "C": 79
+          "C": 80
         },
-        "missing": 172,
+        "missing": 171,
         "sources": {
+          "aaf-review": 1,
           "ja-anime-category": 16,
           "ja-genre": 2
         }
@@ -3975,16 +3982,17 @@
       }
     },
     "2005": {
-      "all_three": 82,
+      "all_three": 84,
       "genres": {
-        "added": 19,
-        "filled": 101,
+        "added": 21,
+        "filled": 103,
         "grades": {
           "A": 1,
-          "C": 100
+          "C": 102
         },
-        "missing": 214,
+        "missing": 212,
         "sources": {
+          "aaf-review": 2,
           "ja-anime-category": 15,
           "ja-genre": 4
         }
@@ -4034,17 +4042,18 @@
       }
     },
     "2006": {
-      "all_three": 133,
+      "all_three": 134,
       "genres": {
-        "added": 22,
-        "filled": 169,
+        "added": 24,
+        "filled": 171,
         "grades": {
-          "C": 169
+          "C": 171
         },
-        "missing": 236,
+        "missing": 234,
         "sources": {
+          "aaf-review": 1,
           "ja-anime-category": 17,
-          "ja-genre": 5
+          "ja-genre": 6
         }
       },
       "ko": {
@@ -4093,16 +4102,16 @@
       }
     },
     "2007": {
-      "all_three": 110,
+      "all_three": 111,
       "genres": {
-        "added": 29,
-        "filled": 152,
+        "added": 30,
+        "filled": 153,
         "grades": {
-          "C": 152
+          "C": 153
         },
-        "missing": 248,
+        "missing": 247,
         "sources": {
-          "aaf-review": 1,
+          "aaf-review": 2,
           "en-genre": 1,
           "ja-anime-category": 22,
           "ja-genre": 5
@@ -4216,17 +4225,18 @@
       }
     },
     "2009": {
-      "all_three": 93,
+      "all_three": 96,
       "genres": {
-        "added": 21,
-        "filled": 124,
+        "added": 24,
+        "filled": 127,
         "grades": {
-          "C": 124
+          "C": 127
         },
-        "missing": 295,
+        "missing": 292,
         "sources": {
+          "aaf-review": 2,
           "ja-anime-category": 15,
-          "ja-genre": 5,
+          "ja-genre": 6,
           "ko-genre": 1
         }
       },
@@ -4279,17 +4289,18 @@
       }
     },
     "2010": {
-      "all_three": 91,
+      "all_three": 93,
       "genres": {
-        "added": 33,
-        "filled": 120,
+        "added": 35,
+        "filled": 122,
         "grades": {
-          "C": 120
+          "C": 122
         },
-        "missing": 305,
+        "missing": 303,
         "sources": {
+          "aaf-review": 1,
           "ja-anime-category": 27,
-          "ja-genre": 6
+          "ja-genre": 7
         }
       },
       "ko": {
@@ -4341,17 +4352,19 @@
       }
     },
     "2011": {
-      "all_three": 93,
+      "all_three": 101,
       "genres": {
-        "added": 25,
-        "filled": 120,
+        "added": 33,
+        "filled": 128,
         "grades": {
-          "C": 120
+          "C": 128
         },
-        "missing": 348,
+        "missing": 340,
         "sources": {
+          "aaf-review": 4,
+          "en-genre": 2,
           "ja-anime-category": 23,
-          "ja-genre": 2
+          "ja-genre": 4
         }
       },
       "ko": {
@@ -4402,18 +4415,19 @@
       }
     },
     "2012": {
-      "all_three": 127,
+      "all_three": 132,
       "genres": {
-        "added": 38,
-        "filled": 150,
+        "added": 44,
+        "filled": 156,
         "grades": {
-          "C": 150
+          "C": 156
         },
-        "missing": 332,
+        "missing": 326,
         "sources": {
-          "aaf-review": 4,
+          "aaf-review": 8,
+          "en-genre": 1,
           "ja-anime-category": 25,
-          "ja-genre": 9
+          "ja-genre": 10
         }
       },
       "ko": {
@@ -4465,18 +4479,19 @@
       }
     },
     "2013": {
-      "all_three": 140,
+      "all_three": 148,
       "genres": {
-        "added": 44,
-        "filled": 163,
+        "added": 52,
+        "filled": 171,
         "grades": {
-          "C": 163
+          "C": 171
         },
-        "missing": 341,
+        "missing": 333,
         "sources": {
-          "aaf-review": 3,
+          "aaf-review": 8,
+          "en-genre": 1,
           "ja-anime-category": 30,
-          "ja-genre": 10,
+          "ja-genre": 12,
           "ko-genre": 1
         }
       },
@@ -4528,19 +4543,19 @@
       }
     },
     "2014": {
-      "all_three": 140,
+      "all_three": 152,
       "genres": {
-        "added": 48,
-        "filled": 177,
+        "added": 60,
+        "filled": 189,
         "grades": {
-          "C": 177
+          "C": 189
         },
-        "missing": 335,
+        "missing": 323,
         "sources": {
-          "aaf-review": 1,
+          "aaf-review": 9,
           "en-genre": 2,
           "ja-anime-category": 34,
-          "ja-genre": 11
+          "ja-genre": 15
         }
       },
       "ko": {
@@ -4595,19 +4610,19 @@
       }
     },
     "2015": {
-      "all_three": 117,
+      "all_three": 136,
       "genres": {
-        "added": 52,
-        "filled": 147,
+        "added": 71,
+        "filled": 166,
         "grades": {
-          "C": 147
+          "C": 166
         },
-        "missing": 336,
+        "missing": 317,
         "sources": {
-          "aaf-review": 3,
-          "en-genre": 1,
+          "aaf-review": 14,
+          "en-genre": 2,
           "ja-anime-category": 39,
-          "ja-genre": 9
+          "ja-genre": 16
         }
       },
       "ko": {
@@ -4660,19 +4675,19 @@
       }
     },
     "2016": {
-      "all_three": 129,
+      "all_three": 137,
       "genres": {
-        "added": 57,
-        "filled": 152,
+        "added": 68,
+        "filled": 163,
         "grades": {
-          "C": 152
+          "C": 163
         },
-        "missing": 373,
+        "missing": 362,
         "sources": {
-          "aaf-review": 4,
+          "aaf-review": 13,
           "en-genre": 1,
           "ja-anime-category": 41,
-          "ja-genre": 10,
+          "ja-genre": 12,
           "ko-genre": 1
         }
       },
@@ -4727,19 +4742,19 @@
       }
     },
     "2017": {
-      "all_three": 115,
+      "all_three": 125,
       "genres": {
-        "added": 55,
-        "filled": 143,
+        "added": 65,
+        "filled": 153,
         "grades": {
-          "C": 143
+          "C": 153
         },
-        "missing": 288,
+        "missing": 278,
         "sources": {
-          "aaf-review": 5,
-          "en-genre": 1,
+          "aaf-review": 12,
+          "en-genre": 2,
           "ja-anime-category": 40,
-          "ja-genre": 9
+          "ja-genre": 11
         }
       },
       "ko": {
@@ -4792,20 +4807,20 @@
       }
     },
     "2018": {
-      "all_three": 131,
+      "all_three": 150,
       "genres": {
-        "added": 55,
-        "filled": 166,
+        "added": 76,
+        "filled": 187,
         "grades": {
           "A": 1,
-          "C": 165
+          "C": 186
         },
-        "missing": 264,
+        "missing": 243,
         "sources": {
-          "aaf-review": 1,
-          "en-genre": 1,
+          "aaf-review": 18,
+          "en-genre": 4,
           "ja-anime-category": 43,
-          "ja-genre": 10
+          "ja-genre": 11
         }
       },
       "ko": {
@@ -4858,18 +4873,18 @@
       }
     },
     "2019": {
-      "all_three": 113,
+      "all_three": 120,
       "genres": {
-        "added": 51,
-        "filled": 140,
+        "added": 59,
+        "filled": 148,
         "grades": {
           "A": 2,
-          "C": 138
+          "C": 146
         },
-        "missing": 256,
+        "missing": 248,
         "sources": {
-          "aaf-review": 2,
-          "en-genre": 2,
+          "aaf-review": 8,
+          "en-genre": 4,
           "ja-anime-category": 39,
           "ja-genre": 8
         }
@@ -4922,18 +4937,18 @@
       }
     },
     "2020": {
-      "all_three": 107,
+      "all_three": 116,
       "genres": {
-        "added": 48,
-        "filled": 133,
+        "added": 57,
+        "filled": 142,
         "grades": {
           "A": 6,
-          "C": 127
+          "C": 136
         },
-        "missing": 169,
+        "missing": 160,
         "sources": {
-          "aaf-review": 5,
-          "en-genre": 3,
+          "aaf-review": 13,
+          "en-genre": 4,
           "ja-anime-category": 34,
           "ja-genre": 6
         }
@@ -4985,17 +5000,17 @@
       }
     },
     "2021": {
-      "all_three": 126,
+      "all_three": 136,
       "genres": {
-        "added": 47,
-        "filled": 157,
+        "added": 57,
+        "filled": 167,
         "grades": {
           "A": 3,
-          "C": 154
+          "C": 164
         },
-        "missing": 207,
+        "missing": 197,
         "sources": {
-          "aaf-review": 8,
+          "aaf-review": 18,
           "en-genre": 1,
           "ja-anime-category": 26,
           "ja-genre": 11,
@@ -5052,18 +5067,18 @@
       }
     },
     "2022": {
-      "all_three": 136,
+      "all_three": 145,
       "genres": {
-        "added": 56,
-        "filled": 164,
+        "added": 65,
+        "filled": 173,
         "grades": {
           "A": 8,
-          "C": 156
+          "C": 165
         },
-        "missing": 181,
+        "missing": 172,
         "sources": {
-          "aaf-review": 11,
-          "en-genre": 3,
+          "aaf-review": 19,
+          "en-genre": 4,
           "ja-anime-category": 35,
           "ja-genre": 5,
           "ko-genre": 2
@@ -5121,20 +5136,20 @@
       }
     },
     "2023": {
-      "all_three": 156,
+      "all_three": 162,
       "genres": {
-        "added": 54,
-        "filled": 183,
+        "added": 61,
+        "filled": 190,
         "grades": {
           "A": 19,
-          "C": 164
+          "C": 171
         },
-        "missing": 181,
+        "missing": 174,
         "sources": {
-          "aaf-review": 5,
+          "aaf-review": 11,
           "en-genre": 1,
           "ja-anime-category": 29,
-          "ja-genre": 9,
+          "ja-genre": 10,
           "ko-genre": 1,
           "ko-service": 9
         }
@@ -5190,17 +5205,17 @@
       }
     },
     "2024": {
-      "all_three": 149,
+      "all_three": 158,
       "genres": {
-        "added": 62,
-        "filled": 172,
+        "added": 74,
+        "filled": 184,
         "grades": {
           "A": 14,
-          "C": 158
+          "C": 170
         },
-        "missing": 192,
+        "missing": 180,
         "sources": {
-          "aaf-review": 11,
+          "aaf-review": 23,
           "en-genre": 1,
           "ja-anime-category": 34,
           "ja-genre": 8,
@@ -5256,22 +5271,22 @@
       }
     },
     "2025": {
-      "all_three": 171,
+      "all_three": 214,
       "genres": {
-        "added": 48,
-        "filled": 191,
+        "added": 105,
+        "filled": 248,
         "grades": {
-          "A": 6,
-          "C": 185
+          "A": 7,
+          "C": 241
         },
-        "missing": 207,
+        "missing": 150,
         "sources": {
-          "aaf-review": 4,
-          "en-genre": 3,
+          "aaf-review": 13,
+          "en-genre": 13,
           "ja-anime-category": 34,
-          "ja-genre": 4,
+          "ja-genre": 41,
           "ko-genre": 1,
-          "ko-service": 2
+          "ko-service": 3
         }
       },
       "ko": {
@@ -5325,18 +5340,21 @@
       }
     },
     "2026": {
-      "all_three": 169,
+      "all_three": 233,
       "genres": {
-        "added": 53,
-        "filled": 189,
+        "added": 127,
+        "filled": 263,
         "grades": {
-          "C": 188,
+          "A": 2,
+          "C": 260,
           "개별 대조": 1
         },
-        "missing": 215,
+        "missing": 141,
         "sources": {
+          "en-genre": 8,
           "ja-anime-category": 47,
-          "ja-genre": 6
+          "ja-genre": 70,
+          "ko-service": 2
         }
       },
       "ko": {
