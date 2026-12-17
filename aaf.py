@@ -66,6 +66,8 @@ def search_anime(q='',year=None,format='',genre='',limit=10,offset=0,quarter='',
             hit={k:r[k] for k in ('id','year','date','format','ko','original','series_id','series_name','series_size','listing')}
             if quarter:hit.update(quarter=quarter,status=state)
             hit.update(matched_on=matched,ko_grade=r['grades']['ko'])
+            hit['genre_grade']=r['grades'].get('genres')
+            hit['genre_source']=r['edition'].get('supplement',{}).get('genres',{}).get('source')
             if 'ko_proposal' in r['edition']:hit['ko_proposal']=r['edition']['ko_proposal']
             if matched in ('related_ko','english','aliases','search_aliases','abbreviations','other_titles'):hit[matched]=r[matched]
             hits.append((score,r['year'],r['date'] or '9999',r['id'],hit))

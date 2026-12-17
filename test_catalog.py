@@ -46,6 +46,16 @@ class CatalogTests(unittest.TestCase):
         with DATA.with_suffix('.csv').open(encoding='utf-8-sig',newline='') as f:
             self.assertEqual([r['작품ID'] for r in csv.DictReader(f)],[r['id'] for r in self.records])
 
+    def test_genre_sources_and_seasons(self):
+        from fields import SOURCES
+        self.assertNotIn('aaf-review', SOURCES['genres'])
+        self.assertFalse(any(r['edition'].get('supplement',{}).get('genres',{}).get('source')=='aaf-review'
+                             for r in self.records))
+        by_id={r['id']:r for r in self.records}
+        self.assertEqual(by_id['AN-33e4fa58e41aa11004']['ko'],'일곱 개의 대죄: 묵시록의 4기사')
+        self.assertNotIn(by_id['AN-22b1ed9dd4992bddac']['ko'],by_id['AN-33e4fa58e41aa11004']['aliases'])
+        self.assertNotEqual(by_id['AN-33e4fa58e41aa11004']['ko'],by_id['AN-22b1ed9dd4992bddac']['ko'])
+
     def test_fields(self):
         from fields import coverage,apply_fields
         from copy import deepcopy

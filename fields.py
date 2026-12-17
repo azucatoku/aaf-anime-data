@@ -12,7 +12,7 @@ SOURCES={
     'ko':{'ko-anime','interwiki','aaf-review','ko-service','ko-film','ko-common','ko-kobis',
           'ko-local','ko-institution','ko-usage','ko-lexicon'},
     'studios':{'madb','syoboi','ja-credit','en-credit','official-staff'},
-    'genres':{'ko-genre','ja-genre','ja-anime-category','aaf-review','en-genre','ko-service'}
+    'genres':{'ko-genre','ja-genre','ja-anime-category','en-genre','ko-service'}
 }
 LOCAL_SITES={
     'programs.sbs.co.kr':'/enter/',

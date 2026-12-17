@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-17",
  "entries": {
   "AN-00023f3375669d7283": {
    "fields": {
@@ -43,18 +43,6 @@
   },
   "AN-0022e5d6b9c9c86204": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/612"
-     ],
-     "value": [
-      "액션",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -1661,19 +1649,6 @@
   },
   "AN-02c81d65165a4762de": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/521"
-     ],
-     "value": [
-      "일상",
-      "코미디",
-      "로맨스"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -1788,19 +1763,6 @@
   },
   "AN-02fea1d410aaef0f68": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/106"
-     ],
-     "value": [
-      "학원",
-      "스포츠",
-      "로맨스"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -1853,19 +1815,6 @@
   },
   "AN-031141d2c599bf5d8e": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/610"
-     ],
-     "value": [
-      "미스터리",
-      "액션",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "A",
      "rank": 1,
@@ -3259,28 +3208,6 @@
     "2014-04-02"
    ]
   },
-  "AN-05a7fc67d827640638": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/239"
-     ],
-     "value": [
-      "괴수",
-      "액션"
-     ]
-    }
-   },
-   "identity": [
-    "SSSS.GRIDMAN",
-    2018,
-    "TVA",
-    "2018-10-07"
-   ]
-  },
   "AN-05abf3ffaaf0eba01a": {
    "fields": {
     "ko": {
@@ -4492,29 +4419,6 @@
     "1993-04"
    ]
   },
-  "AN-076b4f157090659e4d": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "액션",
-      "판타지",
-      "이세계"
-     ]
-    }
-   },
-   "identity": [
-    "オーバーロード",
-    2015,
-    "TVA",
-    "2015-07-07"
-   ]
-  },
   "AN-076df161fb6d2c4760": {
    "fields": {
     "ko": {
@@ -4837,18 +4741,6 @@
   },
   "AN-07f6bb8534d5c580b9": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/101"
-     ],
-     "value": [
-      "액션",
-      "범죄"
-     ]
-    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -5141,19 +5033,6 @@
   },
   "AN-08705db2bcd1afb6df": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "학원",
-      "코미디",
-      "요리"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -5355,29 +5234,6 @@
     2004,
     "TVA",
     "2004-04-12"
-   ]
-  },
-  "AN-08daae431ec498b6ee": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/219"
-     ],
-     "value": [
-      "판타지",
-      "이세계",
-      "액션"
-     ]
-    }
-   },
-   "identity": [
-    "灰と幻想の グリムガル",
-    2016,
-    "TVA",
-    "2016-01-11"
    ]
   },
   "AN-08f367220aca454c96": {
@@ -6190,17 +6046,6 @@
   },
   "AN-0a6208be447d09af2d": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "스포츠"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -6486,20 +6331,6 @@
   },
   "AN-0abc9bc4a7a2d74d94": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "청춘",
-      "드라마",
-      "음악",
-      "로맨스"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -6536,28 +6367,6 @@
     2014,
     "TVA",
     "2014-07-07"
-   ]
-  },
-  "AN-0aca8262eb99292f9c": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/228"
-     ],
-     "value": [
-      "미스터리",
-      "드라마"
-     ]
-    }
-   },
-   "identity": [
-    "ACCA13区監察課",
-    2017,
-    "TVA",
-    "2017-01-12"
    ]
   },
   "AN-0ad786db128534ce94": {
@@ -6678,17 +6487,6 @@
   },
   "AN-0b3f39440a0bde1abb": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/106"
-     ],
-     "value": [
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -8326,28 +8124,6 @@
     "2019-04-03"
    ]
   },
-  "AN-0d881df8664511b28d": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/195"
-     ],
-     "value": [
-      "스릴러",
-      "미스터리"
-     ]
-    }
-   },
-   "identity": [
-    "殺戮の天使",
-    2018,
-    "TVA",
-    "2018-07-06"
-   ]
-  },
   "AN-0d91b8d4c1d6115964": {
    "fields": {
     "genres": {
@@ -8802,19 +8578,6 @@
   },
   "AN-0e2b4bad4b1baad51f": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "학원",
-      "코미디",
-      "요리"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -10773,19 +10536,6 @@
   },
   "AN-110c19be69ce9cce56": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/195"
-     ],
-     "value": [
-      "하렘",
-      "코미디",
-      "학원"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -12611,19 +12361,6 @@
   },
   "AN-13e09e54297ba0f6e6": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/612"
-     ],
-     "value": [
-      "SF",
-      "괴수",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "A",
      "rank": 1,
@@ -13763,18 +13500,6 @@
   },
   "AN-16438270d81abf23fa": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/169"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -14221,19 +13946,6 @@
   },
   "AN-1734c932e5f6cf360d": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "스포츠",
-      "드라마",
-      "청춘"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -14795,18 +14507,6 @@
   },
   "AN-18209aa553b8ba5a67": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/605"
-     ],
-     "value": [
-      "액션",
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -15048,17 +14748,6 @@
   },
   "AN-187ff52b9ee1f4c95f": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -15602,29 +15291,6 @@
     "2022-12-23"
    ]
   },
-  "AN-191adb41bc40b1bc18": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "학원",
-      "청춘",
-      "코미디"
-     ]
-    }
-   },
-   "identity": [
-    "銀の匙 Silver Spoon",
-    2013,
-    "TVA",
-    "2013-07-12"
-   ]
-  },
   "AN-19435315115585510f": {
    "fields": {
     "studios": {
@@ -15853,19 +15519,6 @@
   },
   "AN-19b490143c6bcb3625": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "액션",
-      "판타지",
-      "이세계"
-     ]
-    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -16469,18 +16122,6 @@
   },
   "AN-1b1f2830e6f767b5ef": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/169"
-     ],
-     "value": [
-      "액션",
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "A",
      "rank": 1,
@@ -17422,19 +17063,6 @@
   },
   "AN-1c60fe11f8a4f7df92": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/603"
-     ],
-     "value": [
-      "이세계",
-      "판타지",
-      "일상"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -18557,29 +18185,6 @@
     "2026-04-06"
    ]
   },
-  "AN-1e213a15d5561e6125": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/227"
-     ],
-     "value": [
-      "청춘",
-      "로맨스",
-      "학원"
-     ]
-    }
-   },
-   "identity": [
-    "ココロコネクト",
-    2012,
-    "TVA",
-    "2012-07-08"
-   ]
-  },
   "AN-1e26ff30eaa3a897d0": {
    "fields": {
     "genres": {
@@ -19392,18 +18997,6 @@
   },
   "AN-1f860bca8416cbddb2": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/611"
-     ],
-     "value": [
-      "액션",
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -21226,20 +20819,6 @@
   },
   "AN-22559b439a3ed95dcd": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/99"
-     ],
-     "value": [
-      "학원",
-      "하렘",
-      "범죄",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -21525,28 +21104,6 @@
     2017,
     "TVA",
     "2017-01-07"
-   ]
-  },
-  "AN-23035328c9db134b60": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/435"
-     ],
-     "value": [
-      "블랙 코미디",
-      "미스터리"
-     ]
-    }
-   },
-   "identity": [
-    "オッドタクシー",
-    2021,
-    "TVA",
-    "2021-04-06"
    ]
   },
   "AN-2304dff2f4eb58c420": {
@@ -22250,18 +21807,6 @@
   },
   "AN-23fed7d5970be199b2": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/608"
-     ],
-     "value": [
-      "액션",
-      "괴수"
-     ]
-    },
     "ko": {
      "grade": "A",
      "rank": 1,
@@ -22863,18 +22408,6 @@
   },
   "AN-25289a045f32e78a87": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/245"
-     ],
-     "value": [
-      "스포츠",
-      "학원"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -23411,29 +22944,6 @@
     2011,
     "TVA",
     "2011-04-08"
-   ]
-  },
-  "AN-25e365bab4d22b41a3": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/227"
-     ],
-     "value": [
-      "청춘",
-      "일상",
-      "드라마"
-     ]
-    }
-   },
-   "identity": [
-    "白い砂のアクアトープ",
-    2021,
-    "TVA",
-    "2021-07-09"
    ]
   },
   "AN-25f2bd585299015c2c": {
@@ -24840,18 +24350,6 @@
   },
   "AN-285abd2517590c9bc9": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/603"
-     ],
-     "value": [
-      "판타지",
-      "SF"
-     ]
-    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -25320,18 +24818,6 @@
   },
   "AN-28fde2a31fd57c514e": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "판타지",
-      "코미디"
-     ]
-    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -25633,18 +25119,6 @@
   },
   "AN-296678f65bf8895d90": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/99"
-     ],
-     "value": [
-      "액션",
-      "코미디"
-     ]
-    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -26514,29 +25988,6 @@
     "2012-04-08"
    ]
   },
-  "AN-2a6a7d11dbfe9a8560": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/609"
-     ],
-     "value": [
-      "미스터리",
-      "로맨스",
-      "청춘"
-     ]
-    }
-   },
-   "identity": [
-    "【推しの子】第2期",
-    2024,
-    "TVA",
-    "2024-07-03"
-   ]
-  },
   "AN-2a6e554e1a98c3128e": {
    "fields": {
     "ko": {
@@ -26883,19 +26334,6 @@
   },
   "AN-2af4ec87c33c0af9b1": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/486"
-     ],
-     "value": [
-      "판타지",
-      "액션",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -31401,17 +30839,6 @@
   },
   "AN-311a95b19fd1fe9043": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/576"
-     ],
-     "value": [
-      "스포츠"
-     ]
-    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -31830,19 +31257,6 @@
   },
   "AN-31a66389542c3334b6": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/233"
-     ],
-     "value": [
-      "코미디",
-      "학원",
-      "하렘"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -34151,18 +33565,6 @@
   },
   "AN-354404ddcf9d25d078": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/221"
-     ],
-     "value": [
-      "미스터리",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -34197,19 +33599,6 @@
   },
   "AN-354a6e91373aeea457": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/101"
-     ],
-     "value": [
-      "학원",
-      "코미디",
-      "하렘"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -34498,19 +33887,6 @@
   },
   "AN-35e1f0f71771a31e6e": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/608"
-     ],
-     "value": [
-      "학원",
-      "백합",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -34551,17 +33927,6 @@
   },
   "AN-36132e419ed2fcade5": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/237"
-     ],
-     "value": [
-      "미스터리"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -34603,19 +33968,6 @@
   },
   "AN-361e3aa26ba1c7a6da": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "액션",
-      "전쟁",
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "A",
      "rank": 1,
@@ -35438,20 +34790,6 @@
   },
   "AN-371f545af162cf4630": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/611"
-     ],
-     "value": [
-      "미스터리",
-      "스릴러",
-      "학원",
-      "로맨스"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -37173,18 +36511,6 @@
   },
   "AN-39912b44145900fb01": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/195"
-     ],
-     "value": [
-      "학원",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -37206,19 +36532,6 @@
   },
   "AN-3993d013ffcdd12b94": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/609"
-     ],
-     "value": [
-      "미스테리",
-      "청춘",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -37664,19 +36977,6 @@
   },
   "AN-3a63a8ff5b923b0b95": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/557"
-     ],
-     "value": [
-      "이세계",
-      "액션",
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -39097,17 +38397,6 @@
   },
   "AN-3c8ff3c9c0ddbecec8": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/435"
-     ],
-     "value": [
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -39143,29 +38432,6 @@
     2017,
     "TVA",
     null
-   ]
-  },
-  "AN-3c9bb9438e432c79a5": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/609"
-     ],
-     "value": [
-      "액션",
-      "판타지",
-      "이세계"
-     ]
-    }
-   },
-   "identity": [
-    "異世界スーサイド・スクワッド",
-    2024,
-    "TVA",
-    "2024-07-06"
    ]
   },
   "AN-3c9d3cc94da2d762fc": {
@@ -39322,18 +38588,6 @@
   },
   "AN-3ce409e10575280ded": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/225"
-     ],
-     "value": [
-      "미스터리",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -39354,17 +38608,6 @@
   },
   "AN-3ce55afb1ff46e19d4": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/190"
-     ],
-     "value": [
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -39644,18 +38887,6 @@
   },
   "AN-3d49a9ab26619d7707": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/241"
-     ],
-     "value": [
-      "판타지",
-      "로맨스"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -40503,28 +39734,6 @@
     "2017-10-01"
    ]
   },
-  "AN-3e5c425c0bc06cea5f": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/435"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    }
-   },
-   "identity": [
-    "MARS RED",
-    2021,
-    "TVA",
-    "2021-04-06"
-   ]
-  },
   "AN-3e618cbff6b67f988c": {
    "fields": {
     "ko": {
@@ -41119,20 +40328,6 @@
   },
   "AN-3f4e83cbd8ce1283c9": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/190"
-     ],
-     "value": [
-      "코미디",
-      "드라마",
-      "미스터리",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -43856,17 +43051,6 @@
   },
   "AN-43a80eb67190316742": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -43991,18 +43175,6 @@
   },
   "AN-43b8374d119d5efb38": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/225"
-     ],
-     "value": [
-      "미스터리",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -44885,19 +44057,6 @@
   },
   "AN-4568d36411ce558524": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/219"
-     ],
-     "value": [
-      "드라마",
-      "판타지",
-      "포스트아포칼립스"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -45049,18 +44208,6 @@
   },
   "AN-45af1648c35068d71e": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/228"
-     ],
-     "value": [
-      "코미디",
-      "일상"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -45307,19 +44454,6 @@
   },
   "AN-461fc4762ae1c0dc20": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/232"
-     ],
-     "value": [
-      "일상",
-      "로맨스",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -46435,17 +45569,6 @@
   },
   "AN-47efee46ab86912072": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "스포츠"
-     ]
-    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -46645,19 +45768,6 @@
   },
   "AN-483cc499218c891423": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/422"
-     ],
-     "value": [
-      "판타지",
-      "이세계",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -47349,27 +46459,6 @@
     "2013-05-10"
    ]
   },
-  "AN-49a46d45584d5e2ff7": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/611"
-     ],
-     "value": [
-      "스포츠"
-     ]
-    }
-   },
-   "identity": [
-    "ウマ娘 シンデレラグレイ",
-    2025,
-    "TVA",
-    "2025-04-06"
-   ]
-  },
   "AN-49b05cd9b703ec38b0": {
    "fields": {
     "ko": {
@@ -47868,28 +46957,6 @@
     "2016-12-03"
    ]
   },
-  "AN-4ab284f11bc8cd1563": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/190"
-     ],
-     "value": [
-      "판타지",
-      "학원"
-     ]
-    }
-   },
-   "identity": [
-    "ロクでなし魔術講師と 禁忌教典",
-    2017,
-    "TVA",
-    "2017-04-04"
-   ]
-  },
   "AN-4abb326ba1a2b52c58": {
    "fields": {
     "ko": {
@@ -48144,18 +47211,6 @@
   },
   "AN-4b0dfe5938a4cc30af": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/241"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -48446,18 +47501,6 @@
   },
   "AN-4bbdf4989a590b257f": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/590"
-     ],
-     "value": [
-      "코미디",
-      "로맨스"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -50680,20 +49723,6 @@
   },
   "AN-4e531a2127b48bf580": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/603"
-     ],
-     "value": [
-      "범죄",
-      "액션",
-      "스릴러",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -50812,18 +49841,6 @@
   },
   "AN-4ed58a48b7527097b2": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "코미디",
-      "일상"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -51584,19 +50601,6 @@
   },
   "AN-4faea076d6003a1995": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/557"
-     ],
-     "value": [
-      "일상",
-      "청춘",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -51918,28 +50922,6 @@
     2014,
     "TVA",
     "2014-10-02"
-   ]
-  },
-  "AN-504b426035f8532abd": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/611"
-     ],
-     "value": [
-      "음악",
-      "드라마"
-     ]
-    }
-   },
-   "identity": [
-    "ロックは淑女の嗜みでして",
-    2025,
-    "TVA",
-    "2025-04-03"
    ]
   },
   "AN-5056007b7e2053ea16": {
@@ -52410,18 +51392,6 @@
   },
   "AN-511a574892b80e43d7": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/611"
-     ],
-     "value": [
-      "액션",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -53487,17 +52457,6 @@
   },
   "AN-52c6517cb8780457e9": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/219"
-     ],
-     "value": [
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -53725,18 +52684,6 @@
   },
   "AN-531c12d97776a40cc7": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/435"
-     ],
-     "value": [
-      "미스터리",
-      "학원"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -53757,18 +52704,6 @@
   },
   "AN-531c5a3f13fd0550f9": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/195"
-     ],
-     "value": [
-      "일상",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -53907,19 +52842,6 @@
   },
   "AN-53462665201d24d88c": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/541"
-     ],
-     "value": [
-      "액션",
-      "판타지",
-      "미스터리"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -54732,18 +53654,6 @@
   },
   "AN-5511ceeb50031ec836": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -55382,18 +54292,6 @@
   },
   "AN-564a9fd8f9e89bfecc": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "액션",
-      "미스터리"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -55409,28 +54307,6 @@
     2015,
     "TVA",
     "2015-01-11"
-   ]
-  },
-  "AN-564da7b792bafdfed2": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/611"
-     ],
-     "value": [
-      "액션",
-      "SF"
-     ]
-    }
-   },
-   "identity": [
-    "機動戦士Gundam GQuuuuuuX",
-    2025,
-    "TVA",
-    "2025-04-09"
    ]
   },
   "AN-565970c64fd41a141c": {
@@ -55967,18 +54843,6 @@
   },
   "AN-5724e7202bbc266d86": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/239"
-     ],
-     "value": [
-      "액션",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -56531,19 +55395,6 @@
   },
   "AN-57d727a594e84ebbd0": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "학원",
-      "코미디",
-      "요리"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -57253,18 +56104,6 @@
   },
   "AN-58d687c8aabb1cb2db": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "아이돌",
-      "판타지"
-     ]
-    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -57496,18 +56335,6 @@
   },
   "AN-598cd5aa42ec3a4bf6": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "SF",
-      "드라마"
-     ]
-    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -57869,17 +56696,6 @@
   },
   "AN-5a277a573b4b42eef3": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "일상"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -58121,18 +56937,6 @@
   },
   "AN-5a76111e111a85027b": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "액션",
-      "범죄"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -58415,28 +57219,6 @@
     2018,
     "TVA",
     "2018-10-11"
-   ]
-  },
-  "AN-5b1e2f19b3ed44c527": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/435"
-     ],
-     "value": [
-      "액션",
-      "청춘"
-     ]
-    }
-   },
-   "identity": [
-    "SSSS.DYNAZENON",
-    2021,
-    "TVA",
-    "2021-04-02"
    ]
   },
   "AN-5b282baab42cb6f83e": {
@@ -59006,18 +57788,6 @@
   },
   "AN-5bf3ff5ba0df75129a": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/484"
-     ],
-     "value": [
-      "코미디",
-      "일상"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -59113,18 +57883,6 @@
   },
   "AN-5c11744a451f9d37a0": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -60332,18 +59090,6 @@
   },
   "AN-5de7a8a2b454e00b39": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "학원",
-      "일상"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -60561,19 +59307,6 @@
   },
   "AN-5e2275f64bc8e95dfb": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "학원",
-      "청춘",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -62305,18 +61038,6 @@
   },
   "AN-61a2d95bd8e2bcc883": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/603"
-     ],
-     "value": [
-      "드라마",
-      "미스터리"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -64089,18 +62810,6 @@
   },
   "AN-64ddf67b2ad432dd17": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/227"
-     ],
-     "value": [
-      "이세계",
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -64752,18 +63461,6 @@
   },
   "AN-65f120275ae88c073c": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/422"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -65195,18 +63892,6 @@
   },
   "AN-669fa0bece844d33c8": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/576"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -65604,18 +64289,6 @@
   },
   "AN-6728a0d8f8169c5556": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/605"
-     ],
-     "value": [
-      "액션",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -65750,18 +64423,6 @@
   },
   "AN-6760706c93e4da3469": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/506"
-     ],
-     "value": [
-      "이세계",
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -66555,18 +65216,6 @@
   },
   "AN-68a3cf641dd2306725": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "액션",
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -67736,18 +66385,6 @@
   },
   "AN-69fdcd57830ae6fe49": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/609"
-     ],
-     "value": [
-      "미스터리",
-      "청춘"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -68366,27 +67003,6 @@
     2025,
     "TVA",
     "2025-01-12"
-   ]
-  },
-  "AN-6adf3fc103b42909f5": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/190"
-     ],
-     "value": [
-      "액션"
-     ]
-    }
-   },
-   "identity": [
-    "バキ",
-    2018,
-    "ONA",
-    "2018-07-02"
    ]
   },
   "AN-6ae4419156c369599b": {
@@ -69839,19 +68455,6 @@
   },
   "AN-6d5d512eb8fa57e2c4": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "청춘",
-      "로맨스",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -70321,17 +68924,6 @@
   },
   "AN-6e1689b2542b88cd0d": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/610"
-     ],
-     "value": [
-      "스포츠"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -71734,21 +70326,6 @@
   },
   "AN-6fd934b673722d298c": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "음악",
-      "액션",
-      "코미디",
-      "드라마",
-      "청춘"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -72419,19 +70996,6 @@
   },
   "AN-70ce5032a2cd0e0f8e": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/603"
-     ],
-     "value": [
-      "로맨스",
-      "일상",
-      "학원"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -72554,20 +71118,6 @@
   },
   "AN-7114b002473769959c": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/190"
-     ],
-     "value": [
-      "코미디",
-      "학원",
-      "청춘",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -73454,18 +72004,6 @@
   },
   "AN-7227decfcf796eabb1": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "드라마",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -73485,18 +72023,6 @@
   },
   "AN-722b712ed9affe824c": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/195"
-     ],
-     "value": [
-      "미스터리",
-      "SF"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -74661,18 +73187,6 @@
   },
   "AN-73c9119b04c754ee46": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/99"
-     ],
-     "value": [
-      "액션",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -76192,19 +74706,6 @@
   },
   "AN-76072095aadceb211d": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/608"
-     ],
-     "value": [
-      "음악",
-      "청춘",
-      "드라마"
-     ]
-    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -78533,18 +77034,6 @@
   },
   "AN-7a3f407a52515b18b5": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "액션",
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -78840,29 +77329,6 @@
     2014,
     "TVA",
     "2014-05-02"
-   ]
-  },
-  "AN-7ab0c009f95c2ac937": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/611"
-     ],
-     "value": [
-      "SF",
-      "로맨스",
-      "드라마"
-     ]
-    }
-   },
-   "identity": [
-    "九龍ジェネリックロマンス",
-    2025,
-    "TVA",
-    "2025-04-05"
    ]
   },
   "AN-7ab244aaa5afb397ba": {
@@ -79171,18 +77637,6 @@
   },
   "AN-7b6b743960aee34689": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/174"
-     ],
-     "value": [
-      "드라마",
-      "미스터리"
-     ]
-    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -79414,19 +77868,6 @@
   },
   "AN-7beeabf742f22a35cf": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/506"
-     ],
-     "value": [
-      "로맨스",
-      "코미디",
-      "일상"
-     ]
-    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -80508,19 +78949,6 @@
   },
   "AN-7db1f6ac4d54873fde": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/233"
-     ],
-     "value": [
-      "학원",
-      "하렘",
-      "코미디"
-     ]
-    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -81255,27 +79683,6 @@
     2005,
     "TVA",
     "2005-12-02"
-   ]
-  },
-  "AN-7ec216dd4ada4d0483": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/169"
-     ],
-     "value": [
-      "스포츠"
-     ]
-    }
-   },
-   "identity": [
-    "SK∞ エスケーエイト",
-    2021,
-    "TVA",
-    "2021-01-10"
    ]
   },
   "AN-7ec2f3f914768cfbfc": {
@@ -82864,29 +81271,6 @@
     2018,
     "TVA",
     "2018-04-08"
-   ]
-  },
-  "AN-81303f0cf025e31794": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/169"
-     ],
-     "value": [
-      "일상",
-      "판타지",
-      "코미디"
-     ]
-    }
-   },
-   "identity": [
-    "はたらく細胞BLACK",
-    2021,
-    "TVA",
-    "2021-01-10"
    ]
   },
   "AN-8134bfbfe6af11e97b": {
@@ -85088,17 +83472,6 @@
   },
   "AN-8439fc51bb4b5f161b": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/224"
-     ],
-     "value": [
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -85685,29 +84058,6 @@
     2024,
     "TVA",
     "2024-04-11"
-   ]
-  },
-  "AN-8517a68b75ff931cd5": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "로맨스",
-      "코미디",
-      "학원"
-     ]
-    }
-   },
-   "identity": [
-    "となりの 怪物 くん",
-    2012,
-    "TVA",
-    "2012-10-02"
    ]
   },
   "AN-8518b97217845b8862": {
@@ -86851,18 +85201,6 @@
   },
   "AN-86b8b38d30170721bf": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/610"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -87131,17 +85469,6 @@
   },
   "AN-8718f882c6487fda55": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/219"
-     ],
-     "value": [
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -87199,17 +85526,6 @@
   },
   "AN-872402c113120a299c": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "일상"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -89350,18 +87666,6 @@
   },
   "AN-8a3458a2999b1c4a03": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "드라마",
-      "미스터리"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -90030,18 +88334,6 @@
   },
   "AN-8b3674ab404fd8777e": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/228"
-     ],
-     "value": [
-      "액션",
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -90345,19 +88637,6 @@
   },
   "AN-8b858ffa108dd1472b": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "학원",
-      "청춘",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -92365,27 +90644,6 @@
     "2015-04-09"
    ]
   },
-  "AN-8dec0d0198f227ec24": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/220"
-     ],
-     "value": [
-      "판타지"
-     ]
-    }
-   },
-   "identity": [
-    "超次元ゲイム ネプテューヌ THE ANIMATION",
-    2013,
-    "TVA",
-    "2013-07-12"
-   ]
-  },
   "AN-8df05fcb410be7b36a": {
    "fields": {
     "ko": {
@@ -93759,19 +92017,6 @@
   },
   "AN-8fd2ecaacadb0df1a4": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/506"
-     ],
-     "value": [
-      "로맨스",
-      "코미디",
-      "일상"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -93971,18 +92216,6 @@
   },
   "AN-8ff9b8111dcb9f1530": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/608"
-     ],
-     "value": [
-      "액션",
-      "학원"
-     ]
-    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -94086,28 +92319,6 @@
     2023,
     "극장판",
     "2023-05-26"
-   ]
-  },
-  "AN-9005ca1b377e5d5e21": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "판타지",
-      "SF"
-     ]
-    }
-   },
-   "identity": [
-    "ユーレイデコ",
-    2022,
-    "TVA",
-    "2022-07-03"
    ]
   },
   "AN-9007926f5682e92b6a": {
@@ -95132,17 +93343,6 @@
   },
   "AN-918364b3c5966e8ca0": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "일상"
-     ]
-    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -95638,17 +93838,6 @@
   },
   "AN-9237810168936a8b95": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/251"
-     ],
-     "value": [
-      "일상"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -97514,18 +95703,6 @@
   },
   "AN-95dc1a7b64ba7e5708": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -97905,18 +96082,6 @@
   },
   "AN-962a7aace737367564": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/608"
-     ],
-     "value": [
-      "일상",
-      "코미디"
-     ]
-    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -99154,17 +97319,6 @@
   },
   "AN-9878c2b650367df748": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/99"
-     ],
-     "value": [
-      "스포츠"
-     ]
-    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -100756,18 +98910,6 @@
   },
   "AN-9b22f52f8f72f940e2": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/611"
-     ],
-     "value": [
-      "SF",
-      "판타지"
-     ]
-    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -101002,18 +99144,6 @@
   },
   "AN-9b8b42e834a9cd270a": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/241"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -101435,27 +99565,6 @@
     2010,
     "극장판",
     "2010-06-05"
-   ]
-  },
-  "AN-9c695dc1f1c65f02d4": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/225"
-     ],
-     "value": [
-      "코미디"
-     ]
-    }
-   },
-   "identity": [
-    "+TIC ELDER SISTER プラスチック姉さん",
-    2012,
-    "OVA",
-    "2012-08-22"
    ]
   },
   "AN-9c72c66a6292639d83": {
@@ -101986,28 +100095,6 @@
     2012,
     "OVA",
     "2012-12-04"
-   ]
-  },
-  "AN-9d640a879a4f365558": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/609"
-     ],
-     "value": [
-      "코미디",
-      "일상"
-     ]
-    }
-   },
-   "identity": [
-    "VTuberなんだが配信切り忘れたら伝説になってた",
-    2024,
-    "TVA",
-    "2024-07-07"
    ]
   },
   "AN-9d732573bce456da20": {
@@ -102923,18 +101010,6 @@
   },
   "AN-9f48700290ac9d79af": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/603"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -103468,29 +101543,6 @@
     "2025-06-27"
    ]
   },
-  "AN-9ffbca515a9d1c7439": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/608"
-     ],
-     "value": [
-      "음악",
-      "청춘",
-      "드라마"
-     ]
-    }
-   },
-   "identity": [
-    "夜のクラゲは泳げない",
-    2024,
-    "TVA",
-    "2024-04-07"
-   ]
-  },
   "AN-9ffdba4f5147577791": {
    "fields": {
     "ko": {
@@ -103568,18 +101620,6 @@
   },
   "AN-a01e918a64e251c533": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/101"
-     ],
-     "value": [
-      "학원",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -104383,18 +102423,6 @@
   },
   "AN-a124643dc609b13e76": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "음식",
-      "일상"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -105115,29 +103143,6 @@
     "2024-07-18"
    ]
   },
-  "AN-a223d5874bb3fcc61f": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/228"
-     ],
-     "value": [
-      "일상",
-      "코미디",
-      "학원"
-     ]
-    }
-   },
-   "identity": [
-    "Do It Yourself!! -どぅー・いっと・ゆあせるふ-",
-    2022,
-    "TVA",
-    "2022-10-06"
-   ]
-  },
   "AN-a22d3b3d578ab038cb": {
    "fields": {
     "genres": {
@@ -105661,17 +103666,6 @@
   },
   "AN-a319e96be7609bcdcd": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/609"
-     ],
-     "value": [
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -106063,19 +104057,6 @@
   },
   "AN-a3c9bd8089e975723f": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/609"
-     ],
-     "value": [
-      "청춘",
-      "로맨스",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -111726,17 +109707,6 @@
   },
   "AN-ad59d524a19d881568": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/541"
-     ],
-     "value": [
-      "판타지"
-     ]
-    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -112995,18 +110965,6 @@
   },
   "AN-af4990b676b487cec2": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/99"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -113042,27 +111000,6 @@
     2006,
     "TVA",
     "2006-07-02"
-   ]
-  },
-  "AN-af5e03e6bddf9d9b3b": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/190"
-     ],
-     "value": [
-      "일상"
-     ]
-    }
-   },
-   "identity": [
-    "放課後ていぼう日誌",
-    2020,
-    "TVA",
-    "2020-04-07"
    ]
   },
   "AN-af5e73fa2ed950ee22": {
@@ -113162,18 +111099,6 @@
   },
   "AN-af736c6e8eca311ebc": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/101"
-     ],
-     "value": [
-      "코미디",
-      "하렘"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -113746,18 +111671,6 @@
   },
   "AN-aff4677bca6031adfa": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/610"
-     ],
-     "value": [
-      "드라마",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -113773,27 +111686,6 @@
     2024,
     "TV 스페셜",
     "2024-10-20"
-   ]
-  },
-  "AN-aff70bca0ea295af5a": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/220"
-     ],
-     "value": [
-      "액션"
-     ]
-    }
-   },
-   "identity": [
-    "天晴爛漫!",
-    2020,
-    "TVA",
-    "2020-04-10"
    ]
   },
   "AN-b00097f2f3f8edaab3": {
@@ -114867,17 +112759,6 @@
   },
   "AN-b2093daaa1f3e3992d": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/221"
-     ],
-     "value": [
-      "SF"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -115374,28 +113255,6 @@
     2018,
     "TVA",
     "2018-01-09"
-   ]
-  },
-  "AN-b2e7bd6224f5c2ba02": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/219"
-     ],
-     "value": [
-      "SF",
-      "판타지"
-     ]
-    }
-   },
-   "identity": [
-    "地球外少年少女",
-    2022,
-    "ONA",
-    null
    ]
   },
   "AN-b2e80920934287fe7f": {
@@ -116416,20 +114275,6 @@
   },
   "AN-b4b999dc90cf40fb02": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "일상",
-      "코미디",
-      "드라마",
-      "청춘"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -117409,19 +115254,6 @@
   },
   "AN-b62ef0a1dd0fa1b54b": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/484"
-     ],
-     "value": [
-      "액션",
-      "음악",
-      "판타지"
-     ]
-    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -118626,18 +116458,6 @@
   },
   "AN-b7da93dfd96ce09789": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/612"
-     ],
-     "value": [
-      "로맨스",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -118697,18 +116517,6 @@
   },
   "AN-b7eb43d5027a57c215": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/228"
-     ],
-     "value": [
-      "액션",
-      "범죄"
-     ]
-    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -118851,20 +116659,6 @@
   },
   "AN-b88158bb53a7bd00e5": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/605"
-     ],
-     "value": [
-      "코미디",
-      "로맨스",
-      "드라마",
-      "학원"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -119733,27 +117527,6 @@
     2005,
     "TVA",
     "2005-10-06"
-   ]
-  },
-  "AN-ba0cf5661003acb7cb": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/195"
-     ],
-     "value": [
-      "드라마"
-     ]
-    }
-   },
-   "identity": [
-    "神様になった日",
-    2020,
-    "TVA",
-    "2020-10-11"
    ]
   },
   "AN-ba0d7b4ec8eff1d0e5": {
@@ -120966,17 +118739,6 @@
   },
   "AN-bbc9d36a99f0018b24": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/190"
-     ],
-     "value": [
-      "스포츠"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -121057,18 +118819,6 @@
   },
   "AN-bbfccf7c571a9b3d8b": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "액션",
-      "범죄"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -125224,29 +122974,6 @@
     "2014-01-07"
    ]
   },
-  "AN-c2b395fd68d416e2ec": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "범죄",
-      "액션",
-      "드라마"
-     ]
-    }
-   },
-   "identity": [
-    "91 Days",
-    2016,
-    "TVA",
-    "2016-07-09"
-   ]
-  },
   "AN-c2b8ac93b129b215e7": {
    "fields": {
     "ko": {
@@ -126276,18 +124003,6 @@
   },
   "AN-c4357b7e8de6b06e33": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "청춘",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -127210,17 +124925,6 @@
   },
   "AN-c5d64145ae4089c68b": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/225"
-     ],
-     "value": [
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -127242,18 +124946,6 @@
   },
   "AN-c5d6a5ed4299d99da2": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/101"
-     ],
-     "value": [
-      "학원",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -127385,19 +125077,6 @@
   },
   "AN-c61137d9ac40628b54": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "학원",
-      "코미디",
-      "요리"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -127632,19 +125311,6 @@
   },
   "AN-c6a51bab72d0bcb1e0": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/195"
-     ],
-     "value": [
-      "하렘",
-      "코미디",
-      "학원"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -130297,20 +127963,6 @@
   },
   "AN-ca919eaa5dafdda33c": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "일상",
-      "코미디",
-      "드라마",
-      "청춘"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -132562,18 +130214,6 @@
   },
   "AN-ce53f06c33ab2d8ffa": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/245"
-     ],
-     "value": [
-      "스포츠",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -134519,19 +132159,6 @@
   },
   "AN-d21684e9fca622fdf5": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/232"
-     ],
-     "value": [
-      "일상",
-      "로맨스",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -135411,28 +133038,6 @@
     "2006-06-21"
    ]
   },
-  "AN-d3a9abeb80f647cab0": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/435"
-     ],
-     "value": [
-      "괴수",
-      "SF"
-     ]
-    }
-   },
-   "identity": [
-    "ゴジラ S.P",
-    2021,
-    "TVA",
-    "2021-04-01"
-   ]
-  },
   "AN-d3ab8bf88131846a6f": {
    "fields": {
     "ko": {
@@ -136180,18 +133785,6 @@
   },
   "AN-d4a00286b40c9e26db": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/106"
-     ],
-     "value": [
-      "일상",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -136371,20 +133964,6 @@
   },
   "AN-d4d6f8b38b28cfdb34": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/99"
-     ],
-     "value": [
-      "학원",
-      "하렘",
-      "범죄",
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -137078,18 +134657,6 @@
   },
   "AN-d5eae14c72ed373a6e": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/557"
-     ],
-     "value": [
-      "SF",
-      "학원"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -137569,18 +135136,6 @@
   },
   "AN-d6a1c40c9466b23fab": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "스포츠",
-      "학원"
-     ]
-    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -138799,18 +136354,6 @@
   },
   "AN-d85f8b3cbcf4a391da": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/576"
-     ],
-     "value": [
-      "판타지",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -141297,18 +138840,6 @@
   },
   "AN-dc03063f079ba86a77": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/239"
-     ],
-     "value": [
-      "판타지",
-      "액션"
-     ]
-    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -141874,17 +139405,6 @@
   },
   "AN-dd32869b893ae792b0": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/246"
-     ],
-     "value": [
-      "코미디"
-     ]
-    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -142362,19 +139882,6 @@
   },
   "AN-de041cef65d1ba2d84": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "액션",
-      "판타지",
-      "이세계"
-     ]
-    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -142692,19 +140199,6 @@
   },
   "AN-de65a48402aac81d70": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "SF",
-      "학원",
-      "일상"
-     ]
-    },
     "ko": {
      "grade": "A",
      "rank": 1,
@@ -147562,19 +145056,6 @@
   },
   "AN-e61ddc1a9abf6548a5": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/605"
-     ],
-     "value": [
-      "이세계",
-      "판타지",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -147615,17 +145096,6 @@
   },
   "AN-e625adc9b3f99d7d92": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/169"
-     ],
-     "value": [
-      "일상"
-     ]
-    },
     "ko": {
      "basis": "service",
      "grade": "A",
@@ -148332,28 +145802,6 @@
     "2008-09-24"
    ]
   },
-  "AN-e7291ffb37620956d0": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "범죄",
-      "액션"
-     ]
-    }
-   },
-   "identity": [
-    "GREAT PRETENDER",
-    2020,
-    "TVA",
-    "2020-07-09"
-   ]
-  },
   "AN-e7356a13439e2a76e0": {
    "fields": {
     "ko": {
@@ -148991,18 +146439,6 @@
   },
   "AN-e81e147cc4a63ef83d": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/612"
-     ],
-     "value": [
-      "로맨스",
-      "하렘"
-     ]
-    },
     "ko": {
      "basis": "program",
      "grade": "A",
@@ -150003,19 +147439,6 @@
   },
   "AN-e9b0b8974a6d17d325": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/576"
-     ],
-     "value": [
-      "범죄",
-      "액션",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -150720,29 +148143,6 @@
     "2024-04-05"
    ]
   },
-  "AN-eaca43170f46f13cca": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/106"
-     ],
-     "value": [
-      "학원",
-      "미스터리",
-      "범죄"
-     ]
-    }
-   },
-   "identity": [
-    "ダンガンロンパ 希望の学園と絶望の高校生 THE ANIMATION",
-    2013,
-    "TVA",
-    "2013-07-05"
-   ]
-  },
   "AN-eacb015d42f13c9069": {
    "fields": {
     "ko": {
@@ -150825,17 +148225,6 @@
   },
   "AN-eaf202ee96c346b62d": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/611"
-     ],
-     "value": [
-      "액션"
-     ]
-    },
     "ko": {
      "basis": "schedule",
      "grade": "A",
@@ -151917,18 +149306,6 @@
   },
   "AN-ecbee64ae7dcb53cc9": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "청춘",
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -153233,17 +150610,6 @@
   },
   "AN-eefa3fb78ea09618eb": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "드라마"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -154219,19 +151585,6 @@
   },
   "AN-f0b14ab5c58608b321": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/608"
-     ],
-     "value": [
-      "청춘",
-      "드라마",
-      "학원"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -154390,27 +151743,6 @@
     2010,
     "TVA",
     "2010-04-12"
-   ]
-  },
-  "AN-f109102b3ac096b6da": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/190"
-     ],
-     "value": [
-      "드라마"
-     ]
-    }
-   },
-   "identity": [
-    "舟を編む",
-    2016,
-    "TVA",
-    "2016-10-14"
    ]
   },
   "AN-f10a811321355927f0": {
@@ -155513,17 +152845,6 @@
   },
   "AN-f27ffd78d9756c6ba1": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/195"
-     ],
-     "value": [
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -158263,17 +155584,6 @@
   },
   "AN-f6a6b01bd0b6b2a2ed": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/228"
-     ],
-     "value": [
-      "액션"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -158889,28 +156199,6 @@
     "2026-01-09"
    ]
   },
-  "AN-f7a5004ac0b2157478": {
-   "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/576"
-     ],
-     "value": [
-      "액션",
-      "드라마"
-     ]
-    }
-   },
-   "identity": [
-    "REVENGER",
-    2023,
-    "TVA",
-    "2023-01-05"
-   ]
-  },
   "AN-f7a71c03cf9ebfe85a": {
    "fields": {
     "genres": {
@@ -159108,17 +156396,6 @@
   },
   "AN-f8180c0434e68c0c94": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/506"
-     ],
-     "value": [
-      "판타지"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -159379,18 +156656,6 @@
   },
   "AN-f86fc2ec9e6e1ff23d": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/208"
-     ],
-     "value": [
-      "로맨스",
-      "청춘"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -162482,18 +159747,6 @@
   },
   "AN-fcdba3d889aeb0dad4": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/541"
-     ],
-     "value": [
-      "액션",
-      "범죄"
-     ]
-    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -162646,19 +159899,6 @@
   },
   "AN-fd03ef8518fc4b747e": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "드라마",
-      "로맨스",
-      "SF"
-     ]
-    },
     "studios": {
      "grade": "C",
      "rank": 3,
@@ -163184,17 +160424,6 @@
   },
   "AN-fda02c72f055057ca1": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/610"
-     ],
-     "value": [
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -163768,19 +160997,6 @@
   },
   "AN-fe89606949f64758c1": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/227"
-     ],
-     "value": [
-      "일상",
-      "드라마",
-      "코미디"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -163962,19 +161178,6 @@
   },
   "AN-feda0a7c2526a43fb1": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/169"
-     ],
-     "value": [
-      "드라마",
-      "청춘",
-      "미스터리"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -164035,18 +161238,6 @@
   },
   "AN-feece5d8d2a48abf39": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/557"
-     ],
-     "value": [
-      "액션",
-      "스포츠"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
@@ -164753,17 +161944,6 @@
   },
   "AN-ffc33b6daa6ce9a9b6": {
    "fields": {
-    "genres": {
-     "grade": "C",
-     "rank": 3,
-     "source": "aaf-review",
-     "urls": [
-      "https://azunyaa.tistory.com/555"
-     ],
-     "value": [
-      "스포츠"
-     ]
-    },
     "ko": {
      "grade": "C",
      "rank": 3,
